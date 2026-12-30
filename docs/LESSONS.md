@@ -11,6 +11,12 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L185 (2026-12-30): the owner asked for the contrary of each strategy, and the answer was one more payer
+- **What happened.** The owner wants every strategy known, each with one that gains when it loses. I drew the pairs before writing: on 229 days a break of the day followed on bitcoin and ether gains 9 dollars on the 15 worst days of our Paradex order, and 46 on its 15 best. Then [R1442](../experiments/companion_v1/FINDINGS.md), frozen, on stock factors outside America: a past link of −0.45 is −0.25 afterwards; with the most opposite partner the yearly Sharpe goes from 0.42 to 0.62, with the best pair to 0.76, with all of them to 1.28.
+- **What surprised me.** (1) Our waiting orders are not short of violence, as rule 17 says of every payer we kept: they are paid by it, so what gains in a rush gains with them. The week-end orders do have contraries, the slow trend and the volatility contract bought for the same week-end. (2) The lab had its map since November, 32 families, and I had not filed a method in it for eight weeks: 370 methods and 266 rounds had no family.
+- **What I do differently.** Before a hedge I ask what the strategy is paid by, and I look at its best days as well as its worst. The next hour goes to one more payer rather than to a better hedge. A new method gets its family in the same commit.
+- **Instruction changed:** CLAUDE.md, rule 25; [the rulebook](methods/decision_rules.md), row 8 bis; `scripts/edge_map.py --ask`.
+
 ## L184 (2026-12-29): I copied a venue's data before reading the page that forbids it, and a pass can be nearly dead the day it is read
 - **What happened.** Derive sells accounts closed by force to whoever takes them first. The rule looked like the best lead of the day, and I had counted, copied and tried a month of it before opening the terms: section 10.3 forbids collecting, storing or publishing their data by a program without written consent. I deleted the copies, took the figures out of the register and wrote no recorder. The same check, made late on Paradex, found a sentence against "data mining, robots, scraping" that covers their APIs, after six rounds built on them.
 - **Also.** R1441 reads PAYS at t 4.6 on 88 days, and its months are +195, +85, +8 ([findings](../experiments/people_coins_v1/FINDINGS.md)). The word is right by its page and says nothing of January.

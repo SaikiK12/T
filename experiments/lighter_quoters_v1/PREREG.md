@@ -1,7 +1,7 @@
 # PREREG: `lighter_quoters_v1` (R1433). What is a served waiting order worth five minutes later on Lighter, for everybody who leaves small orders there?
 
-- **Registry id:** R1433, to be registered at the freeze. **Family:** micro. **Method:** M655 (parent M654; rounds R1432, R700, R702).
-- **State: DRAFT of 2026-12-29, not frozen.** To be frozen after the one design day (29 December) and before any other file of `claude/lighter-quoters-data` is opened.
+- **Registry id:** R1433. **Family:** micro. **Method:** M655 (parent M654; rounds R1432, R700, R702).
+- **State:** written on 2026-12-29, its power on 30 December from the one design day (29 December). No other file of `claude/lighter-quoters-data` was opened before the freeze.
 
 **What it is for.** [R1432](../prize_quoters_v1/FINDINGS.md) followed the small accounts that Lighter's prize had paid: two in three gain, and five make nearly all the gain. Their profit mixes orders, bets and money kept elsewhere. Here the question loses all of that: **an order was served; what is it worth a little later?** The answer does not depend on who owns the order or on his wealth, so nobody is chosen, neither by prize nor by profit. If it is all true, a robot with 2,000 dollars of orders on a platform that does not exclude France earns at least a euro a day; answer on 20 January 2027.
 
@@ -22,8 +22,12 @@ Bounds: 5% and 95%, accounts drawn again, then days drawn again; the wider of th
 ## What can make it wrong
 - The average small account is a robot already there. A newcomer waits behind it in the queue and is served when the price goes through, so he does worse.
 - Twenty days, year-end holidays among them.
+- The recorder keeps 250 orders a side: where a book is deeper within 50 bp, the resting dollars are too low, the speed and the dollars a day too high, and some larger accounts pass for small ones.
+- "Small" is known on the same days as the gain. An account that grows after winning leaves the class with its earlier fills; that would push e down (not measured).
 - The middle price of a thin market can be moved by the trade itself for some minutes: the 1,800-second line shows it.
 - A served dollar is valued as if one more order would not change anything.
 
 ## Power and forecast
-From the design day: *to be written before the freeze* (error of one day by account, speed). Before any data: P(PAYS) 0.20, P(TOO SMALL) 0.08, P(LOSES) 0.35, P(UNDECIDED) 0.37. Reasons: from September to December R1432's paid accounts made +0.22 bp for each dollar traded and the never-paid −1.25, all roles together; R700 and R702 lost on crypto; the family passes 9% of the time.
+- **From the design day** (29 December, 18 whole hours, no value of a fill printed: [output](results/design.txt)): 3,737 accounts were served while waiting, 2,489 of them small, for 18% of 383 million dollars. The error of one day is 0.78 bp a served dollar; over twenty days about 0.17, more if days differ. The five largest small accounts are served 29% of the dollars.
+- **What it can see.** A resting dollar is served 165 times a day, so 2,000 dollars resting would be served 330,000 a day and one dollar a day is only 0.03 bp. PAYS needs e at about 0.35 bp or more, that is some 11 dollars a day at that speed. **A smaller gain, still worth having, will read UNDECIDED; TOO SMALL can hardly be said.** Our own order would be served far less often than these robots' orders.
+- **Forecast,** before 30 December's files are opened: P(PAYS) 0.15, P(TOO SMALL) 0.01, P(LOSES) 0.40, P(UNDECIDED) 0.44. Reasons: from September to December R1432's paid accounts made +0.22 bp for each dollar traded and the never-paid −1.25, all roles together; R700 and R702 lost on crypto; the family passes 9% of the time.

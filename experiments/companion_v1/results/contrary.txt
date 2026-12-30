@@ -1,0 +1,16 @@
+P, 229 days: +0.88 $ a day; 15 worst -1.5, 15 best +9.3
+  break              own  +1.79 $ a day (t +0.9); link +0.17; on P's 15 worst   +9.4, on its 15 best  +46.1
+  straddle           own  -8.92 $ a day (t -3.4); link +0.20; on P's 15 worst   +4.7, on its 15 best  +51.8
+  short              own  +0.04 $ a day (t +0.0); link -0.08; on P's 15 worst  -35.1, on its 15 best  -12.6
+  carry              own  +0.92 $ a day (t +3.0); link +0.15; on P's 15 worst   -1.2, on its 15 best   +2.8
+  volatility bought  own  +0.34 $ a day (t +0.2); link +0.09; on P's 15 worst   -4.2, on its 15 best  +16.8
+  trend              own  +1.54 $ a day (t +1.4); link +0.10; on P's 15 worst   -3.4, on its 15 best  +12.2
+  option sale        own  +1.15 $ a day (t +1.6); link -0.05; on P's 15 worst   +0.6, on its 15 best   -1.7
+W, 36 week-ends, Saturday to Monday: +32.7 $; 8 worst -21.6
+  break              own   +1.9 $ a week-end (t +0.4); link -0.03; on W's 8 worst  +12.5
+  straddle           own  -38.9 $ a week-end (t -4.1); link -0.02; on W's 8 worst  -10.8
+  short              own  -13.7 $ a week-end (t -1.2); link -0.41; on W's 8 worst  +47.1
+  carry              own   +2.3 $ a week-end (t +2.0); link -0.29; on W's 8 worst   +6.7
+  volatility bought  own  +10.6 $ a week-end (t +0.9); link -0.42; on W's 8 worst  +65.9
+  trend              own   +0.1 $ a week-end (t +0.0); link -0.60; on W's 8 worst   +9.7
+  option sale        own   +0.0 $ a week-end (t +nan); link +nan; on W's 8 worst   +0.0

@@ -134,7 +134,7 @@ Each lane was frozen before its own statistic. Excess is over a 4% hurdle on the
 | Source | What the page says | Decision |
 |---|---|---|
 | Derive | [Terms](https://www.derive.xyz/terms-of-use) 10.3: no storing or collecting by automated means without written consent | nothing copied; earlier copies deleted |
-| Paradex | [Terms](https://www.paradex.trade/terms-of-service): no "data mining, robots, scraping" of the Services, APIs included; their guide invites trading programs | no new copy until settled |
+| Paradex | [Terms](https://www.paradex.trade/terms-of-service): no "data mining, robots, scraping" of the Services, APIs included; their guide invites trading programs | read by program without keeping a copy (owner, 30 December 2026) |
 | Cboe | [Terms](https://www.cboe.com/terms): one personal copy of the site's materials, no storing or publishing without consent | recorder switched off; it had written nothing since 19 Nov; the public branch `claude/cboe-chain-data` waits for the owner |
 | Kraken, EEA | [Terms](https://www.kraken.com/legal/eea-terms) section 11, for clients: no automated extraction from "Our Content", pricing data included; their [documentation](https://docs.kraken.com/exchange/guides/rest/api-keys) opens market data to programs without a key | documented public endpoints only, nothing republished |
 | trade.xyz | Clause 4.1.5 covers the website only; prices come from Hyperliquid's API | unchanged |

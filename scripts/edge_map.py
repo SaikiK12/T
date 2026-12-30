@@ -7,8 +7,11 @@ registry/methods.csv and registry/rounds.csv, so the map stays a view of the liv
 Inputs: registry/edge_families.csv (one row per family) and registry/edge_map_links.csv (item -> family; an item is
 a method id M### or a round id R### that no method links). A method's rounds come from its `rid` field.
 
-usage: python scripts/edge_map.py           write docs/EDGE_MAP.md
-       python scripts/edge_map.py --check   exit 1 if the file differs from what the registry generates
+Each family also says when it wins, when it loses, which family gains then, and what the lab measured a day.
+
+usage: python scripts/edge_map.py              write docs/EDGE_MAP.md
+       python scripts/edge_map.py --check      exit 1 if the file differs from what the registry generates
+       python scripts/edge_map.py --ask WORDS  any strategy (method, round, book, published signal), its payer and its contrary
 """
 import argparse
 import csv
@@ -87,16 +90,54 @@ def _rows(path):
         return list(csv.DictReader(f))
 
 
+def book(root=ROOT):
+    """The strategies of "151 Trading Strategies" (Kakushadze and Serur), from the two reading tables: id -> (name, rule)."""
+    out = {}
+    for p in sorted(Path(root).glob("docs/reviews/room_20261201/miss_151_[ab].md")):
+        for line in p.read_text().splitlines():
+            c = [x.strip() for x in line.strip().strip("|").split("|")]
+            if line.startswith("|") and re.fullmatch(r"\d+(\.\d+)+", c[0]):
+                out["B" + c[0]] = (c[1], c[2])
+    return out
+
+
+def signals(root=ROOT):
+    """The published share signals of Open Source Asset Pricing, where the private copy is held."""
+    p = Path(root) / "data/osap_202610/SignalDoc.csv"
+    return [(r["Acronym"], f"{r['LongDescription']} ({r['Authors']} {r['Year']})") for r in _rows(p)] if p.exists() else []
+
+
+def ask(words, root=ROOT, most=12):
+    """What the lab knows of a strategy named in a few words: the closest items, their family, who pays, the contrary, the measure."""
+    families, links, methods, rounds = load(root)
+    fam, home, b = {f["id"]: f for f in families}, {x["item"]: x["family"] for x in links}, book(root)
+    text = {i: (m["method"], f"{m['status']} {m['rid']}") for i, m in methods.items()}
+    text |= {i: (f"{r['lane']}: {r['title']}", r["verdict"]) for i, r in rounds.items()} | {i: (f"{n}: {r}", "book") for i, (n, r) in b.items()}
+    text |= {f"S {a}": (d, "published share signal") for a, d in signals(root)}
+    want = [w.lower() for w in words]
+    kind = [f["id"] for f in families if all(w in f"{f['id']} {f['family']} {f['payer']}".lower() for w in want)]
+    hits = [(sum(len(re.findall(rf"\b{re.escape(w)}", f"{i} {t}".lower())) for w in want), i) for i, (t, _) in text.items() if all(re.search(rf"\b{re.escape(w)}", f"{i} {t}".lower()) for w in want)]
+    hits = [i for _, i in sorted(hits, key=lambda x: -x[0])]
+    found = Counter(home.get(i, "P6") for i in hits)
+    out = [f"{len(hits)} of {len(text)} entries: " + (", ".join(f"{k} {n}" for k, n in found.most_common()) or "none")]
+    for k in list(dict.fromkeys(kind + [k for k, _ in found.most_common(2)]))[:3]:
+        f = fam[k]
+        out += [f"\n{k} {f['family']}", f"  who pays:  {f['payer']}", f"  wins when: {f['wins_when']}", f"  loses when: {f['loses_when']}", f"  contrary:  {f['opposite']}", f"  net a day on 2,000 euros (cash 0.24): {f['net_a_day']}", f"  read so far: {f['reading']}", f"  next: {f['next']}"]
+    return "\n".join(out + [""] + [f"{i} [{home.get(i, 'P6')}] {text[i][0][:170]} | {text[i][1][:60]}" for i in hits[:most]])
+
+
 def load(root=ROOT):
     root = Path(root)
     families = _rows(root / "registry/edge_families.csv")
     links = _rows(root / "registry/edge_map_links.csv")
     methods = {r["id"]: r for r in _rows(root / "registry/methods.csv")}
-    rounds = {r["id"]: r for r in _rows(root / "registry/rounds.csv")}
+    read = root / "registry/headline_t.csv"                                      # a round's line is never edited: its verdict, once read, stands here
+    word = {r["id"]: r["verdict_read"] for r in _rows(read)} if read.exists() else {}
+    rounds = {r["id"]: r | {"verdict": word.get(r["id"], r["verdict"]) if r["verdict"] == "PENDING" else r["verdict"]} for r in _rows(root / "registry/rounds.csv")}
     return families, links, methods, rounds
 
 
-def problems(families, links, methods, rounds):
+def problems(families, links, methods, rounds, shelf=()):
     """Structural errors: unknown family, unknown item, an item placed twice."""
     ids = {f["id"] for f in families}
     out = []
@@ -105,7 +146,7 @@ def problems(families, links, methods, rounds):
     for link in links:
         if link["family"] not in ids:
             out.append(f"{link['item']} points to unknown family {link['family']}")
-        if link["item"] not in methods and link["item"] not in rounds:
+        if link["item"] not in methods and link["item"] not in rounds and link["item"] not in shelf:
             out.append(f"{link['item']} is not in methods.csv or rounds.csv")
     return out
 
@@ -128,7 +169,7 @@ def summarize(families, links, methods, rounds):
             row = rounds[r]
             key = "running" if row["status"] in LIVE and row["verdict"] == "PENDING" else row["verdict"].lower()
             by_verdict[key].append(r)
-        table.append(dict(fam, methods=ms, method_status=Counter(methods[m]["status"] for m in ms),
+        table.append(dict(fam, methods=ms, shelf=[i for i in items if i[0] == "B"], method_status=Counter(methods[m]["status"] for m in ms),
                           rounds=by_verdict))
     unplaced_methods = sorted(set(methods) - {link["item"] for link in links}, key=lambda x: int(x[1:]))
     unplaced_rounds = sorted(set(rounds) - placed_rounds, key=lambda x: int(x[1:]))
@@ -141,18 +182,19 @@ def _ids(xs):
 
 def render(root=ROOT):
     families, links, methods, rounds = load(root)
-    errors = problems(families, links, methods, rounds)
+    shelf = book(root)
+    errors = problems(families, links, methods, rounds, shelf)
     if errors:
         raise ValueError("; ".join(errors))
     table, unplaced_methods, unplaced_rounds = summarize(families, links, methods, rounds)
     out = [HEADER, "## Overview", "",
-           "| Id | Family | Group | Methods (open) | Confirmed | Partial | Null | Running |",
-           "|---|---|---|---|---|---|---|---|"]
+           "| Id | Family | Methods (open) | Null rounds | Net a day on 2,000 € (cash 0.24) | It loses when | Its contrary |",
+           "|---|---|---|---|---|---|---|"]
     for f in table:
         n_open = sum(f["method_status"][s] for s in OPEN)
         r = f["rounds"]
-        out.append(f"| {f['id']} | {f['family']} | {f['group']} | {len(f['methods'])} ({n_open}) | "
-                   f"{len(r['confirmed'])} | {len(r['partial'])} | {len(r['null'])} | {len(r['running'])} |")
+        out.append(f"| {f['id']} | {f['family']} | {len(f['methods'])} ({n_open}) | {len(r['null'])} | "
+                   f"{f['net_a_day']} | {f['loses_when']} | {f['opposite']} |")
     out += ["", "Rounds are counted in every family whose methods link them (the R185 atlas, for example, is a gross "
             "screen linked from many families). Confirmed means confirmed by that round's own frozen rule, which "
             "for R185/R192/R195 was a gross (before-cost) screen.", ""]
@@ -162,10 +204,15 @@ def render(root=ROOT):
         other = {k: v for k, v in r.items() if k not in ("confirmed", "partial", "null", "running")}
         out += [f"## {f['id']} {f['family']} ({f['group']})", "",
                 f"- **Who pays:** {f['payer']}",
+                f"- **Wins when:** {f['wins_when']}",
+                f"- **Loses when:** {f['loses_when']}",
+                f"- **Its contrary:** {f['opposite']}",
+                f"- **Net a day on 2,000 €:** {f['net_a_day']}",
                 f"- **Equation:** `{f['equation']}`",
                 f"- **Binding constraint:** {f['binding_constraint']}",
                 f"- **Fake-edge checks:** {f['fake_edge_checks']}",
                 f"- **Methods ({len(f['methods'])}):** {status}. {_ids(f['methods'])}",
+                f"- **In the book of 151 strategies:** {', '.join(shelf[i][0] for i in f['shelf']) or 'none'}",
                 f"- **Rounds:** confirmed {_ids(r['confirmed'])}; partial {_ids(r['partial'])}; "
                 f"null {_ids(r['null'])}; running {_ids(r['running'])}"
                 + "".join(f"; {k} {_ids(v)}" for k, v in sorted(other.items())),
@@ -182,7 +229,11 @@ def render(root=ROOT):
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument("--check", action="store_true")
+    p.add_argument("--ask", nargs="+")
     a = p.parse_args(argv)
+    if a.ask:
+        print(ask(a.ask))
+        return 0
     text = render(ROOT)
     path = ROOT / OUT
     if a.check:

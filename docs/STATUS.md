@@ -2,7 +2,7 @@
 
 > **Si les sessions de Claude s'arrêtent :** ce qui continue seul, le calendrier et comment lire : [PASSATION.fr.md](guides/PASSATION.fr.md). Les verdicts de décembre en français : [LISEZMOI](reviews/december_reads/LISEZMOI.md).
 
-**Rewritten in place, never appended. Last rewrite: 2026-12-29 by Claude, for "En bref" and the dates; sections 1, 2, 4 and 5 are of 2026-11-18 to 11-23.**
+**Rewritten in place, never appended. Last rewrite: 2026-12-30 by Claude, for "En bref" and the dates; sections 1, 2, 4 and 5 are of 2026-11-18 to 11-23.**
 - If this date is more than two weeks old, trust `registry/rounds.csv` and `python scripts/lane_census.py` over this
   page.
 - Why this page exists: [reviews/stepback_20261116.md](reviews/stepback_20261116.md). The plan it follows:
@@ -17,8 +17,12 @@
   - **Sans plateforme de trading :** primes de bienvenue, fonds d'actions du monde dans un PEA, concours de prévision pour robots ([fiches F, G et H](STRATEGY_BOOK.md)).
   - **Pour chaque décision, la meilleure règle mesurée :** [le livre des règles](methods/decision_rules.md). Les questions ouvertes : [le registre](reviews/open_questions.md).
   - **Les entrées d'avant le 22-12** sont dans [l'archive](archive/status_entries_202612.md).
+- **30-12-2026, « toutes les connaître, chacune avec sa contraire » : la carte est refaite et le choix de la deuxième stratégie est testé (R1442, [résultat](../experiments/companion_v1/FINDINGS.md)). Pas de mise.**
+  - **La carte :** [34 familles](EDGE_MAP.md), avec qui paie, quand elle gagne, quand elle perd, laquelle gagne alors. `python scripts/edge_map.py --ask mots` répond tout de suite sur 1 680 fiches.
+  - **Le test (actions hors d'Amérique, 1988 à 2018, sans frais) :** régularité par an de 0,42 pour une stratégie seule, 0,62 avec la plus opposée, 0,76 avec la meilleure paire, 1,28 avec toutes. Il vaut mieux une deuxième qui gagne qu'une simple contraire, et toutes valent mieux que deux.
+  - **Nos pistes, sur des jours déjà vus jusqu'au 9 novembre :** ordres du week-end et ordres réservés aux gens sur le même compte, 1,84 à 5,24 dollars par jour selon ce que l'on retranche, pire semaine −66 à −90. Les ordres du week-end ont deux contraires (tendance lente, volatilité du week-end) ; l'autre n'en a pas.
+  - **Paradex :** le propriétaire permet de lire et de calculer sans garder de copie. R1440 suit son cours, premier regard le 16 février.
 - **29-12-2026 (soir), la règle réparée sur six autres monnaies (R1441, [résultat](../experiments/people_coins_v1/FINDINGS.md)) : oui par sa page, mais le gain s'éteint. Pas de mise.** 3,28 dollars par jour sur 2 000 en moyenne (t 4,6) : 195 en octobre, 85 en novembre, 8 en décembre. Le critique attend environ 0,50 par jour en janvier.
-  - **En attente :** la suite de R1440 et R1441 dépend d'une phrase des conditions de Paradex contre la récolte de données par robot. Plus aucune copie automatique là-bas avant de l'avoir éclaircie ; rien n'y est dû avant le 16 février.
   - **Accès lu à la source :** Hyperliquid ne nomme pas la France parmi les exclus ; trade.xyz non plus, mais il exclut aussi tout pays où il lui faudrait une licence qu'il n'a pas. Ce point reste ouvert avant toute mise sur les contrats d'actions du week-end ([page d'accès](reviews/venue_access_fr_20261110.md)).
   - **Derive, piste fermée le jour même :** des comptes fermés de force y sont vendus au rabais à qui les prend, mais leurs conditions interdisent de copier leurs données par programme. Les copies faites avant de lire cette page ont été supprimées.
   - **Septième bilan de ma méthode :** [ici](reviews/self_review_20261229.md). Un gain vu une première fois garde environ un dixième de sa taille sur des jours neufs.
@@ -45,7 +49,7 @@
 - **28-12-2026 (nuit), vendre le week-end des jetons d'actions que personne ne peut fabriquer avant lundi (R1431, [résultat](../experiments/token_premium_v1/FINDINGS.md)) : non.** Aucune vente possible sur huit week-ends jamais regardés ; un seul week-end, fin août, avait fait croire à l'idée. Pas de suivi.
 - **28-12-2026 (nuit), ce que gardent les petits comptes que Lighter paie pour laisser des ordres en attente (R1432, [résultat](../experiments/prize_quoters_v1/FINDINGS.md)) : ni oui ni non. Pas de mise.** Douze semaines, 117 adresses, toutes suivies même après leur départ. Deux sur trois gagnent, mais cinq adresses font presque tout le gain du groupe, et la prime du compte du milieu vaut six centimes par jour pour 2 000 €. La page avait écrit « ça paie » ; elle oubliait l'argent gardé ailleurs sur la plateforme. La suite en janvier, sur les ordres vraiment servis relevés depuis le 28 décembre.
 - **29-12-2026 (nuit), un ordre qu'une bougie dit servi l'a-t-il vraiment été ? Pas toujours, et ceux qui ne l'ont pas été semblaient gagner le plus** ([mesure](methods/calendar_weekend.md)). Chez Kraken : 29 ordres sur 107 sur de petites monnaies. L'idée testée (attendre loin du prix, un gros ordre vide le carnet) est arrêtée : environ un dollar par jour pour 2 000 sur les deux semaines qui l'avaient choisie, rien sans les cinq meilleures monnaies. Notre meilleure piste (R1425) porte maintenant cette épreuve sur sa fiche. **Erreur de Claude :** quatre monnaies réservées ont été lues sur deux semaines ([registre](GATES_ADDENDA.md)).
-- **29-12-2026 (nuit), Lighter : que vaut un ordre servi cinq minutes plus tard, pour tous les petits qui en laissent ?** Page et programme prêts ([brouillon](../experiments/lighter_quoters_v1/PREREG.md)), à figer après la journée du 29 décembre, lecture le 20 janvier.
+- **29-12-2026 (nuit), Lighter : que vaut un ordre servi cinq minutes plus tard, pour tous les petits qui en laissent ?** Page figée le 30 décembre ([R1433](../experiments/lighter_quoters_v1/PREREG.md)), une lecture à partir du 19 janvier, 15 % de chances.
 - **28-12-2026, le contrat de volatilité d'Hyperliquid (`mkts:BVIV`) a été fermé par sa plateforme vers 5 h 30 (heure universelle).** Sans annonce trouvée ; il l'aurait déjà été une fois, puis rouvert. R596 (son coût réel, lecture le 25 janvier) s'arrête là s'il ne rouvre pas ([note](../experiments/vol_cost_v1/DEVIATIONS.md)). R597 (l'achat du week-end) n'est pas touché : il suit le contrat de Bitfinex. Leçon pour toute fiche : une plateforme peut fermer un contrat et solder les positions à son propre prix.
 - **28-12-2026, notre formule « moins d'argent sur les contrats très échangés » (R1421, [résultat](../experiments/busy_weekend_v1/FINDINGS.md)) : n'aide pas.** Le nombre d'échanges ne dit pas si un écart est une nouvelle ou une poussée.
 - **25-12-2026, dix actions que le test principal du week-end avait laissées de côté (R1419, [résultat](../experiments/late_hours_v1/FINDINGS.md)) : le retour y est aussi, mais les frais en mangent les deux tiers et il n'a rien donné sur les cinq derniers week-ends.** Pas de mise.
@@ -410,6 +414,7 @@
 | owner, any time | Rule 6: keep it (A) or add a measurement-pilot exception (B) ([plan](reviews/plan_20261117.md) section 9). With B, the pilot's plan is frozen and registered before any order |
 | before 2027-01-15 | Owner: which venues you can hold, and the stake you would risk on a first real trial ([plan](reviews/plan_20261117.md) section 5); the small-stake plan is frozen with them before 2027-01-20 |
 | 2027-01-20 / 01-21 | First looks of carry books R278 (A, B, C) and R279 (A, B), then R294 |
+| **2027-01-19, once** | R1433, what a served waiting order is worth on Lighter: `git archive origin/claude/lighter-quoters-data \| tar -x -C DIR`, then `python scripts/run_lighter_served.py read DIR` ([page](../experiments/lighter_quoters_v1/PREREG.md)) |
 | 2027-02-01 | R469 `asiaclose_c`, its one read |
 | 2027-02-02 | R390 C14 Binance + Gate, first look |
 | 2027-02-08 | first frozen look of the R441-R447 reads (`claude-xperp-reads.yml`) |

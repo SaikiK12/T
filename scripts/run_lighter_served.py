@@ -50,8 +50,9 @@ def worth(x, col=MAIN):
 def draws(x, by, col=MAIN, n=4000, seed=1433):
     """The same number with accounts (or days) drawn again, each with all its fills."""
     g = x.assign(v=x[col] - x.fee).groupby(by)[["v", "usd"]].sum().to_numpy()
-    k = np.random.default_rng(seed).integers(0, len(g), (n, len(g)))
-    return g[k, 0].sum(1) / g[k, 1].sum(1) * 1e4
+    r = np.random.default_rng(seed)
+    s = np.concatenate([g[r.integers(0, len(g), (min(100, n - i), len(g)))].sum(1) for i in range(0, n, 100)])   # by hundreds: the whole table would not fit in memory
+    return s[:, 0] / s[:, 1] * 1e4
 
 
 def judge(x, rest, hours):

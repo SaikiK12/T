@@ -1063,3 +1063,15 @@ F1180,resolve,R1441_undecided,2026-12-29T16:27Z,,,experiments/people_coins_v1/re
 F1181,resolve,R1441_loses,2026-12-29T16:27Z,,,experiments/people_coins_v1/results/read.txt,0,"read once 29 December 2026: PAYS (+3.28 dollars a day, t 4.63); by month +195, +85, +8"
 F1182,resolve,R1441_toofew,2026-12-29T16:27Z,,,experiments/people_coins_v1/results/read.txt,0,"read once 29 December 2026: PAYS (+3.28 dollars a day, t 4.63); by month +195, +85, +8"
 F1183,resolve,R1441_toosmall,2026-12-29T16:27Z,,,experiments/people_coins_v1/results/read.txt,0,"read once 29 December 2026: PAYS (+3.28 dollars a day, t 4.63); by month +195, +85, +8"
+F1184,forecast,R1442 A,2026-12-30T18:30Z,GOOD FIRST,0.85,experiments/companion_v1/PREREG.md,,
+F1185,forecast,R1442 B,2026-12-30T18:30Z,OPPOSITE BEATS CHANCE,0.65,experiments/companion_v1/PREREG.md,,
+F1186,forecast,R1442 C,2026-12-30T18:30Z,HOLD ALL,0.45,experiments/companion_v1/PREREG.md,,
+F1187,forecast,R1442 D,2026-12-30T18:30Z,THE LINK HELPS,0.08,experiments/companion_v1/PREREG.md,,
+F1188,resolve,R1442 A,2026-12-30T18:32Z,,,experiments/companion_v1/results/read.txt,1,"read once 30 December 2026: A GOOD FIRST (t 4.4), B UNDECIDED (t 1.7), C HOLD ALL (t 4.3), D UNDECIDED (t 1.3)"
+F1189,resolve,R1442 B,2026-12-30T18:32Z,,,experiments/companion_v1/results/read.txt,0,"read once 30 December 2026: A GOOD FIRST (t 4.4), B UNDECIDED (t 1.7), C HOLD ALL (t 4.3), D UNDECIDED (t 1.3)"
+F1190,resolve,R1442 C,2026-12-30T18:32Z,,,experiments/companion_v1/results/read.txt,1,"read once 30 December 2026: A GOOD FIRST (t 4.4), B UNDECIDED (t 1.7), C HOLD ALL (t 4.3), D UNDECIDED (t 1.3)"
+F1191,resolve,R1442 D,2026-12-30T18:32Z,,,experiments/companion_v1/results/read.txt,0,"read once 30 December 2026: A GOOD FIRST (t 4.4), B UNDECIDED (t 1.7), C HOLD ALL (t 4.3), D UNDECIDED (t 1.3)"
+F1192,forecast,R1433 PAYS,2026-12-30T18:35Z,PAYS,0.15,experiments/lighter_quoters_v1/PREREG.md,,0 for every word if fewer than 240 hours are heard
+F1193,forecast,R1433 TOO SMALL,2026-12-30T18:35Z,TOO SMALL,0.01,experiments/lighter_quoters_v1/PREREG.md,,0 for every word if fewer than 240 hours are heard
+F1194,forecast,R1433 LOSES,2026-12-30T18:35Z,LOSES,0.4,experiments/lighter_quoters_v1/PREREG.md,,0 for every word if fewer than 240 hours are heard
+F1195,forecast,R1433 UNDECIDED,2026-12-30T18:35Z,UNDECIDED,0.44,experiments/lighter_quoters_v1/PREREG.md,,0 for every word if fewer than 240 hours are heard

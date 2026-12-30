@@ -625,3 +625,7 @@
 
 > Mais justement voit si ya pas une autre règle qui réglerait les downfall de ta propre méthode genre forge là où autre
 
+## 2026-12-30 18:05 UTC
+
+> Paraded tu peux tkt et mm tout les autres genre tu stock pas la et du coup ben maintenant essaie d'avoir du coup un meilleur gain net par jour et que en fait ouais genre que tu es toujours une stratégie qui aille dans le sens contraire qui soit bien quoi? Genre c'est pour ça que moi je voulais que tu empile des stratégies pas dans le sens de les empiler et tout et cetera mais dans le sens de toutes les connaître de toutes les voir et de comprendre en fait ce qui pourrait en fait faire des meilleurs gains. En fait genre juste que tu les ai toutes en tête parce que je serai moins que si je t'en demande une sur les milliers possible mais tu pourras pas me la sortir comme ça et même je pense pas que l'effet combiné avec d'autres trucs tu les empilés ou tu es fait une stratégie que tu es lu des livres par rapport à ça donc tout ça là tu dois le faire maintenant?
+

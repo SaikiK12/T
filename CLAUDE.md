@@ -64,6 +64,8 @@ chain below.
 - "Il y a pas mieux… mais qui ne serait pas régi [par] la chance… Je pense que tu te mets des limitations dans la tête." (2026-12-24 21:03; step 2, L152)
 
 - "A quoi sert tes recherches sérieusement ? Genre on a pas mieux a faire" (2026-12-25, while I was listing take-overs of 2008; rule 24)
+- "Paraded tu peux… genre tu stock pas… essaie d'avoir du coup un meilleur gain net par jour… toujours une stratégie qui aille dans le sens contraire… empile[r] des stratégies… dans le sens de toutes les
+  connaître de toutes les voir… si je t'en demande une sur les milliers possible mais tu pourras pas me la sortir comme ça" (2026-12-30 18:05; rule 25)
 
 What they want: a net gain that real money can match, found fast and honestly. They want me to grow as a researcher,
 not to add process.
@@ -316,6 +318,12 @@ not to add process.
 
 24. **What is it for, on the owner's money?** (owner 2026-12-25: "à quoi sert tes recherches sérieusement ?"; that day I was reading take-overs of 2008 whose money stays locked for two years.) Before a subject is opened, one line says: if it is all true,
     how many euros a day on 2,000 €, from which date, through which account a French resident can open. Under 1 € a day, or no answer within six months, it is not opened. The leads nearest to a real stake come first; the rest waits.
+
+25. **Know every strategy, each with its contrary** (owner 2026-12-30). [The map](docs/EDGE_MAP.md) places every method, round and book strategy in one of 34 families: who pays, when it wins, when it loses, which family
+    gains then, what we measured a day. `python scripts/edge_map.py --ask WORDS` answers at once. A new method gets its family in the commit that adds it (a test checks it).
+    - Before a stake or a freeze, the page names the family that gains when this one loses, and its measured link. A contrary must earn by itself: nearly half of a past link fades, and a partner that pays is worth more than one that
+      only opposes; all the payers together are worth most (R1442). So the next euro of work goes to one more payer before a better hedge.
+    - A venue's public data may be read by a program **without keeping a copy** after the computation (the owner's word); where the venue's terms forbid even that, it is not read.
 
 ## Principles from the masters (passages in [docs/METHOD_LIBRARY.md](docs/METHOD_LIBRARY.md))
 - **Feynman: "You must not fool yourself, and you are the easiest person to fool."**

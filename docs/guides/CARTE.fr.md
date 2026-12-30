@@ -31,12 +31,12 @@
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
 | [Week-ends, sessions et calendrier](#calendar) | 48 | 0 | 5 | 10 | 9 | 24 |
 | [Options, volatilité et signaux de marché](#options) | 24 | 0 | 1 | 14 | 0 | 9 |
-| [Très court terme (secondes, minutes)](#micro) | 32 | 0 | 1 | 10 | 1 | 20 |
+| [Très court terme (secondes, minutes)](#micro) | 33 | 0 | 1 | 10 | 1 | 21 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
-| [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 24 | 1 | 3 | 8 | 5 | 7 |
+| [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 25 | 1 | 3 | 8 | 5 | 8 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 43 | 0 | 16 | 1 | 3 | 23 |
-| **Total** | **478** | **17** | **52** | **156** | **87** | **166** |
+| **Total** | **480** | **17** | **52** | **156** | **87** | **168** |
 
 <a id="carry"></a>
 
@@ -518,6 +518,7 @@ Aller plus vite que le carnet d'ordres. Presque tout est nul : le délai de cett
 | R1439 | [`people_patient_v1`](../../experiments/people_patient_v1) | The repair at the exit: an order only people can take on Paradex (Bitcoin and Ether, 20 bp from the fair pric… | enregistré |
 | R1440 | [`people_patient_fwd`](../../experiments/people_patient_fwd) | Rehearsal of R1439 on days that do not exist yet: the order only people can take on Paradex (Bitcoin and Ethe… | enregistré |
 | R1441 | [`people_coins_v1`](../../experiments/people_coins_v1) | R1440's order unchanged on six other coins of Paradex (SOL, HYPE, ZEC, BNB, XRP, PAXG): 20 bp from the fair p… | enregistré |
+| R1433 | [`lighter_quoters_v1`](../../experiments/lighter_quoters_v1) | What a served waiting order is worth 300 seconds later on Lighter, for every small quoter of 38 rewarded mark… | enregistré |
 
 <a id="vaults"></a>
 
@@ -578,6 +579,7 @@ Combiner les stratégies, les dimensionner, simuler les règles des challenges d
 | R1411 | [`weekend_pool_v1`](../../experiments/weekend_pool_v1) | Three frozen week-end books held together in equal amounts (shares against their median R530, near-twins R140… | enregistré |
 | R945 | [`x_conviction_v1`](../../experiments/x_conviction_v1) | Forward monitor (owner 2026-12-26): do stakes proportional to the written, updated probability beat equal sta… | en cours |
 | R946 | [`x_ruleseq_v1`](../../experiments/x_ruleseq_v1) | Is the forward judging rule (NW t >= 2.5 at day 90 or 180) the best one? Five rules and pooling on made-up bo… | confirmé (historique) |
+| R1442 | [`companion_v1`](../../experiments/companion_v1) | Once a strategy pays, which second one is held with it: the most opposite, the best in its bad months, the be… | enregistré |
 
 <a id="reserved"></a>
 

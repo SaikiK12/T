@@ -1,0 +1,8 @@
+{
+ "scripts/run_lighter_served.py": "47131a23835434500473c4a1904451df47abe7a36f0aa5f3c6902863747e5818",
+ "scripts/record_lighter_quoters.py": "1eb71b32771c68b89864d0dd03ca224302ab8b8790202c35458b32159b22c78f",
+ "experiments/lighter_quoters_v1/markets.csv": "4e575b0639ad677a988c3e900978f7f8742b17cb21323383061fa2146d503710",
+ "tests/test_run_lighter_served.py": "e78a9426017df36fcf5627fc9c2ba0feb4af22af758b2046776abacd61432f81",
+ "tests/test_record_lighter_quoters.py": "336ec23dfbda68f63ab04ea0161036bf02f6b40d740dc33e539c423f37160f73",
+ "experiments/lighter_quoters_v1/results/design.txt": "6b0eb903063bf196e71aefcebe8ef60cdd379de083fc4a0fd0cce7a15ed48408"
+}

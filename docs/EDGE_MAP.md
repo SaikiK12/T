@@ -57,63 +57,75 @@ The map is refined one family at a time, cheapest informative test first, each a
 
 ## Overview
 
-| Id | Family | Group | Methods (open) | Confirmed | Partial | Null | Running |
-|---|---|---|---|---|---|---|---|
-| P1 | Cross-venue funding carry | Risk premia | 8 (3) | 4 | 15 | 0 | 5 |
-| P2 | Spot-perp carry and dated basis | Risk premia | 3 (1) | 3 | 5 | 1 | 2 |
-| P3 | Funding and basis as signals | Risk premia | 8 (1) | 0 | 2 | 5 | 0 |
-| P4 | Liquidity provision and market making | Risk premia | 14 (9) | 0 | 1 | 3 | 3 |
-| P5 | Volatility and tail premia | Risk premia | 12 (4) | 0 | 0 | 5 | 0 |
-| P6 | Characteristic premia (cross-section) | Risk premia | 14 (2) | 0 | 1 | 5 | 0 |
-| B1 | Short-term reversal and price levels | Price patterns | 31 (11) | 1 | 3 | 17 | 0 |
-| B2 | Momentum and trend | Price patterns | 22 (8) | 0 | 0 | 11 | 2 |
-| B3 | Calendar and session clocks | Price patterns | 14 (4) | 1 | 0 | 6 | 1 |
-| B4 | Technical indicators and chart-rule mining | Price patterns | 19 (8) | 2 | 1 | 7 | 1 |
-| F1 | Taker order flow and book imbalance | Flow and positioning | 15 (7) | 2 | 1 | 4 | 9 |
-| F2 | Positioning and crowding | Flow and positioning | 16 (4) | 3 | 1 | 7 | 3 |
-| F3 | Options flow and dealer positioning | Flow and positioning | 12 (6) | 0 | 0 | 4 | 0 |
-| F4 | Skill transfer: leaders, vaults, wallets | Flow and positioning | 8 (7) | 0 | 0 | 2 | 0 |
-| E1 | Funding settlement mechanics | Forced and scheduled events | 9 (4) | 2 | 4 | 7 | 3 |
-| E2 | Liquidations, cascades and squeezes | Forced and scheduled events | 9 (3) | 1 | 0 | 6 | 1 |
-| E3 | Supply events (unlocks, airdrops) | Forced and scheduled events | 4 (2) | 1 | 3 | 0 | 2 |
-| E4 | Venue announcements and listings | Forced and scheduled events | 12 (8) | 0 | 0 | 5 | 3 |
-| E5 | Expiries, fixings, index rolls | Forced and scheduled events | 9 (7) | 0 | 0 | 3 | 0 |
-| E6 | Macro and scheduled releases | Forced and scheduled events | 8 (4) | 0 | 0 | 2 | 2 |
-| L1 | Cross-venue and cross-asset lead-lag | Information and speed | 8 (4) | 0 | 0 | 3 | 0 |
-| L2 | Sub-second microstructure | Information and speed | 11 (7) | 0 | 0 | 6 | 1 |
-| L3 | Alternative data | Information and speed | 11 (9) | 0 | 1 | 1 | 0 |
-| R1 | Cross-venue price arbitrage | Relative value | 9 (9) | 0 | 1 | 0 | 1 |
-| R2 | TradFi-linked perps vs their underlying | Relative value | 6 (2) | 0 | 0 | 2 | 2 |
-| R3 | Statistical arbitrage | Relative value | 4 (2) | 0 | 0 | 2 | 0 |
-| M1 | Execution and cost reduction | Multipliers (not an edge alone) | 10 (5) | 0 | 0 | 2 | 1 |
-| M2 | Sizing, leverage, stops and risk | Multipliers (not an edge alone) | 19 (5) | 0 | 1 | 8 | 1 |
-| M3 | Model combination, ML and regime switching | Multipliers (not an edge alone) | 34 (20) | 2 | 2 | 13 | 2 |
-| M4 | Account wrappers (prop firms) | Multipliers (not an edge alone) | 4 (2) | 0 | 3 | 0 | 0 |
-| V1 | Venue incentives and collateral yield | Untested source | 1 (0) | 0 | 0 | 0 | 0 |
-| X0 | Infrastructure, validation and claims | Infrastructure and claims | 17 (3) | 0 | 0 | 0 | 1 |
+| Id | Family | Methods (open) | Null rounds | Net a day on 2,000 € (cash 0.24) | It loses when | Its contrary |
+|---|---|---|---|---|---|---|
+| P1 | Cross-venue funding carry | 93 (14) | 16 | 0.27 to 0.36 € expected of Kraken + Hyperliquid; 0.68 € on its 39 paper days, closing paid (R510) | The gap closes or turns just after the entry; a venue fails or closes one leg by force | P5 bought: no measured link (129 weeks). The real opposite is a cap per venue: the loss that counts is a venue, not a market |
+| P2 | Spot-perp carry and dated basis | 23 (3) | 8 | Under cash since 2025 (R190, R191) | Funding turns negative or the gap widens before the end of the hold | B2 allowed to sell: it gains in the long falls when nobody pays to be long any more (assumed) |
+| P3 | Funding and basis as signals | 9 (1) | 6 | Nothing found | The crowd is right and keeps paying | B2: it holds with the crowd |
+| P4 | Liquidity provision and market making | 39 (14) | 6 | Week-end orders 4.2 € on 26 week-ends never opened before (R1422), about 3 € if the queue serves us less, one last read in June 2027 (R1425); people-only order 1.9 € on winter days, 0.3 € in December (R1439, R1441); forced-sale volunteer 0 to 3 €, about 1 in the middle (R1434) | The hurry was news: price goes on through the order (a week-end of 30 May, -111 €); the order is served last, or by a robot that knows | Week-end orders: on the same three days, the slow trend of B2 (link -0.60 over 36 week-ends) and P5 bought (-0.42; up 66 $ on average on their eight worst). People-only order: none found, it is paid by agitation |
+| P5 | Volatility and tail premia | 21 (4) | 8 | Sale of one week, hedged: 0.7 € seen, on paper to July 2027 (R593); purchase for the week-end 2.6 € seen with a worst week of -158 €, on paper (R597) | SOLD: one violent week. BOUGHT: quiet week after quiet week | Each side is the other's opposite; the sale's worst weeks are also covered in part by B2 (link -0.10 over 129 weeks: weak) |
+| P6 | Characteristic premia (cross-section) | 16 (3) | 5 | Nothing after costs on coins (R222, R236, R238, R298) | Everyone who holds the same signal leaves at once | Its own mirror: cheapness against momentum, link -0.53 in American shares, 1972-2011 (Asness, Moskowitz, Pedersen 2013, Table I) |
+| B1 | Short-term reversal and price levels | 32 (12) | 18 | Nothing after costs in open markets | The push was the start of a trend | B2: link -0.19 with the reversal of coins over 129 weeks |
+| B2 | Momentum and trend | 33 (8) | 13 | 0 to 0.51 € (bitcoin and ether, one to eight weeks: card E, R573, R574) | Sharp turns and flat years: many small losses | B1 and P5 sold: they gain when price goes nowhere |
+| B3 | Calendar and session clocks | 15 (4) | 8 | Nothing after costs | The habit moves or everybody knows it | None: a clock has no contrary, only the same clock with nobody in a hurry |
+| B4 | Technical indicators and chart-rule mining | 22 (8) | 9 | 2 ideas passed of 23 | Same as B1 or B2 | The rule of the other camp: breaks (B2) against bounces (B1) |
+| F1 | Taker order flow and book imbalance | 17 (8) | 5 | Nothing kept: the only confirmed signal failed on its reserve (R198) | The flow was one big order, now finished | P4: the one who waits takes the other side of that flow |
+| F2 | Positioning and crowding | 20 (6) | 8 | Nothing kept | The crowd was right | B2 |
+| F3 | Options flow and dealer positioning | 13 (6) | 8 | Nothing kept in three tests of the cheap version | Dealers are long of options: they hold price still | P5: sold when dealers hold price still, bought when they push it |
+| F4 | Skill transfer: leaders, vaults, wallets | 25 (9) | 6 | Nothing kept | The gain was luck, or the copy comes too late | Being the house: Lighter's and Hyperliquid's vaults gain when the crowd loses (V1) |
+| E1 | Funding settlement mechanics | 9 (4) | 7 | Nothing after costs | Price has already given it back | None: too short |
+| E2 | Liquidations, cascades and squeezes | 16 (3) | 8 | Taking over Kraken's forced sales: see P4 (R1434); catching falls in the book: nothing | The fall has only begun | Follow the fall instead of catching it: B2 on short time, P5 bought |
+| E3 | Supply events (unlocks, airdrops) | 9 (3) | 3 | +3.2% an event in sample, on a calendar not always known at the time (R265); 20% of chance on paper (R1412) | The whole market rises, or everybody has sold before | H1: hold bitcoin of the same size, which the rule already does |
+| E4 | Venue announcements and listings | 16 (8) | 6 | Nothing after costs | Everybody reads the notice at the same second | None |
+| E5 | Expiries, fixings, index rolls | 17 (9) | 5 | Nothing kept | It was done early | The one who sells to them before: same event, other side |
+| E6 | Macro and scheduled releases | 9 (4) | 2 | Nothing kept | Price jumps in one step and stops | P5 bought before the hour, sold after it |
+| L1 | Cross-venue and cross-asset lead-lag | 9 (4) | 4 | Nothing after costs | It is as fast as we are | P4: the slow quote that is hit is the loser of this bet |
+| L2 | Sub-second microstructure | 11 (7) | 6 | Out of reach: our loop takes 150 ms | Somebody is faster than us | P4, as above |
+| L3 | Alternative data | 20 (12) | 3 | Nothing kept | Price knew | None |
+| R1 | Cross-venue price arbitrage | 25 (14) | 3 | 0.6 € on one pair (Samsung on Kraken and trade.xyz), undecided | They part further, or one venue shuts | None in the market: a cap per venue |
+| R2 | TradFi-linked perps vs their underlying | 29 (6) | 9 | Copper 1.0 € on 13 week-ends never opened before, undecided (R1417); week-end shares 1.1 €, almost nothing since mid-September (R1416) | The move was news, confirmed at the opening | Follow the move when it has news, a volume or an hour of its own (tried, R1421: volume does not tell); P5 bought |
+| R3 | Statistical arbitrage | 11 (2) | 2 | 0.5 €, error 0.8 (R1402) | One of them has really changed | B2 between the two: hold the stronger |
+| M1 | Execution and cost reduction | 22 (6) | 3 | Half of the carry's cost at 50 dollars a leg | Waiting to pay less, price leaves | - |
+| M2 | Sizing, leverage, stops and risk | 43 (8) | 13 | No gain of its own | The edge is luck: a bigger stake only loses faster | - |
+| M3 | Model combination, ML and regime switching | 53 (24) | 16 | Four books 0.7 € at ordinary costs, 1.6 € seen (R599) | They meet in one venue | - |
+| M4 | Account wrappers (prop firms) | 7 (2) | 0 | Negative without an edge | The fee is lost | - |
+| V1 | Venue incentives and collateral yield | 34 (3) | 3 | Lighter's prize: the middle account gets 0.06 € (R1432) | The prize is shared among more people, or paid in a coin that falls | Its own hedge: sell the coin of the prize |
+| X0 | Infrastructure, validation and claims | 31 (5) | 3 | - | - | - |
+| H1 | Holding what grows: shares, bonds, gold, commodities, bitcoin | 2 (0) | 1 | 0.30 € in a French share account, 1999-2026, error 0.18 | Crashes and long bear years: -57% from 2000 to 2003 | B2: over the eight worst falls of American shares (1985-2018), a capped three-month trend made +35.1% a year, and +7.6% over all days; puts +42.4% and -7.4% (Harvey and others 2019, Exhibit 2, before costs) |
+| C1 | Deals and contracts: take-overs, rights, new shares, sales of tokens | 2 (0) | 0 | Fragile (R1413); nothing on new shares and token sales | The deal breaks, often in a crash | B2 or puts on the index (assumed) |
 
 Rounds are counted in every family whose methods link them (the R185 atlas, for example, is a gross screen linked from many families). Confirmed means confirmed by that round's own frozen rule, which for R185/R192/R195 was a gross (before-cost) screen.
 
 ## P1 Cross-venue funding carry (Risk premia)
 
 - **Who pays:** Leveraged traders on the venue whose funding is higher; capital and margin cannot move freely between venues.
+- **Wins when:** One venue's crowd pays more funding than the other's for days on end
+- **Loses when:** The gap closes or turns just after the entry; a venue fails or closes one leg by force
+- **Its contrary:** P5 bought: no measured link (129 weeks). The real opposite is a cap per venue: the loss that counts is a venue, not a market
+- **Net a day on 2,000 €:** 0.27 to 0.36 € expected of Kraken + Hyperliquid; 0.68 € on its 39 paper days, closing paid (R510)
 - **Equation:** `day net = sum_pairs[(f_short - f_long) + (r_long - r_short)] / 2K - c x legs traded / 2K; pays when E[f_short - f_long] over the hold > 4c`
 - **Binding constraint:** Cost and capacity on thin coins; per-venue margin; delisting and freshness accounting.
 - **Fake-edge checks:** Freshness rule by bar length (audit H1); constant-notional marks (H2); stale delisted legs (F4, F5); band vs per-coin cost (F7); funding-interval scaling (R384); name mis-joins (H6).
-- **Methods (8):** BLOCKED 1, PARTIAL 3, QUEUED 1, TESTED 2, UNTESTED 1. M059, M241, M409, M410, M449, M468, M469, M470
-- **Rounds:** confirmed R288, R391, R437, R438; partial R275, R277, R312, R313, R314, R315, R316, R317, R318, R319, R322, R323, R384, R401, R402; null none; running R278, R279, R294, R390, R404; pending R310, R311
-- **Reading:** The only family confirmed on data nobody had read (R288, R391), and it is small: R391 earns +2.5%/yr on book capital. No forward lane has decided yet. The audit found artifacts in both directions: H1 hides dYdX, F4/F5 inflate R278.
+- **Methods (93):** BLOCKED 4, PARTIAL 10, QUEUED 2, REGISTERED 5, TESTED 64, UNTESTED 8. M059, M241, M409, M410, M449, M468, M469, M470, M488, M497, M498, M502, M527, M533, M552, M553, M554, M556, M557, M558, M559, M560, M566, M576, M577, M579, M580, M581, M594, M596, M626, M634, M900, M920, M1104, M1105, M1106, M1107, M1109, M1119, M1181, M1182, M1185, M1186, M1187, M1188, M1190, M1191, M1192, M1193, M1194, M1197, M1200, M1204, M1214, M1215, M1216, M1217, M1223, M1230, M1231, M1232, M1234, M1237, M1239, M1260, M1261, M1262, M1263, M1264, M1267, M1268, M1272, M1273, M1274, M1275, M1276, M1277, M1278, M1301, M1302, M1308, M1309, M1312, M1313, M1316, M1317, M1319, M1320, M1360, M1361, M1362, M1364
+- **In the book of 151 strategies:** none
+- **Rounds:** confirmed R288, R391, R437, R438, R439, R884; partial R275, R277, R312, R313, R314, R315, R316, R317, R318, R319, R322, R323, R384, R401, R402, R404, R872, R883, R920; null R470, R533, R566, R568, R630, R810, R861, R862, R866, R867, R868, R893, R894, R895, R925, R927; running R278, R279, R294, R390, R440, R482, R509, R512, R520, R524, R569, R600, R620, R877, R878, R922, R923, R924, R926, R943; fail R517, R518, R519, R521, R547, R570; inconclusive R1409; other R310, R311, R424, R443, R535, R598; pass R507, R508, R510, R511, R515, R516, R523, R525, R526, R527, R541, R565
+- **Reading:** Confirmed on data nobody had read (R288, R391) and on 39 paper days (R510): Kraken + Hyperliquid, small.
 - **Gaps:** Venue-neutral engine; dYdX long tail (H1); measured thin-coin costs (R401/R402 priced 2 of 28 contracts); collateral yield on top; capacity per coin.
-- **Next:** M468 engine, then M469 re-test at measured costs; M470 dead-leg split of R278-R390.
+- **Next:** R569 from 1 July 2027.
 
 ## P2 Spot-perp carry and dated basis (Risk premia)
 
 - **Who pays:** Leveraged longs who pay funding or a futures premium to hold exposure.
+- **Wins when:** Many people buy with borrowed money and pay for it, as in 2021
+- **Loses when:** Funding turns negative or the gap widens before the end of the hold
+- **Its contrary:** B2 allowed to sell: it gains in the long falls when nobody pays to be long any more (assumed)
+- **Net a day on 2,000 €:** Under cash since 2025 (R190, R191)
 - **Equation:** `net = sum f_t - (basis_exit - basis_entry) - 4c - borrow; dated: (F - S)/S at entry - 4c, held to expiry`
 - **Binding constraint:** Funding level is regime-bound; spot and perp fees on both legs.
 - **Fake-edge checks:** Funding-interval changes; spot borrow availability; survivorship of coins with spot markets.
-- **Methods (3):** BLOCKED 1, PARTIAL 1, TESTED 1. M047, M134, M244
-- **Rounds:** confirmed R185, R190, R191; partial R324, R325, R326, R327, R328; null R405; running R220, R406; data_pass R335, R407
+- **Methods (23):** BLOCKED 1, PARTIAL 7, TESTED 13, UNTESTED 2. M047, M134, M244, M478, M480, M481, M484, M487, M490, M493, M501, M503, M504, M529, M530, M531, M532, M548, M551, M901, M1242, M1266, M1370
+- **In the book of 151 strategies:** Long box / conversion (2.52), Carry factor, bonds (5.11), Roll-down the curve (5.12), Cash and carry index arbitrage (6.2)
+- **Rounds:** confirmed R185, R190, R191, R483; partial R324, R325, R326, R327, R328, R475, R476, R477, R478; null R405, R430, R436, R442, R444, R481, R866, R944; running R220, R406, R413, R479, R480, R501, R601; data_pass R335, R407, R412; measure R557; other R418, R441, R445, R474, R502, R506, R536
 - **Reading:** Real but regime-bound: R190/R191 earned about +35% in 2021, ~0 in 2022-23, +8% in 2024 and about 1%/yr since. Dated cash-and-carry rounds R324-R328 are PARTIAL.
 - **Gaps:** Regime trigger for when the premium comes back; dated futures on more venues.
 - **Next:** No new test; keep a regime monitor and combine with P1 capital.
@@ -121,11 +133,16 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 ## P3 Funding and basis as signals (Risk premia)
 
 - **Who pays:** Crowded leveraged side, if its crowding forecasts price (not just pays carry).
+- **Wins when:** A crowd that pays a lot is soon forced out
+- **Loses when:** The crowd is right and keeps paying
+- **Its contrary:** B2: it holds with the crowd
+- **Net a day on 2,000 €:** Nothing found
 - **Equation:** `r_i(t, t+h) = a + b z(funding or basis)_i + e, net of funding paid and 2c`
 - **Binding constraint:** Signal decays inside the cost.
 - **Fake-edge checks:** Funding paid while holding must be netted; interval scaling; look-ahead on settlement time.
-- **Methods (8):** BLOCKED 1, TESTED 7. M145, M170, M171, M251, M262, M263, M274, M295
-- **Rounds:** confirmed none; partial R276, R282; null R222, R238, R297, R301, R302; running none
+- **Methods (9):** BLOCKED 1, TESTED 8. M145, M170, M171, M251, M262, M263, M274, M295, M535
+- **In the book of 151 strategies:** none
+- **Rounds:** confirmed none; partial R276, R282; null R222, R238, R297, R301, R302, R488; running none
 - **Reading:** As a cross-sectional or timing signal it has not paid: R222, R238, R297, R301, R302 NULL; R276/R282 partial rank ICs only.
 - **Gaps:** Little left that is cheap.
 - **Next:** Closed unless a new mechanism appears.
@@ -133,34 +150,49 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 ## P4 Liquidity provision and market making (Risk premia)
 
 - **Who pays:** Impatient takers pay the spread; makers bear adverse selection and inventory risk.
+- **Wins when:** Many people are in a hurry for no reason: they come back on their price and pay the one who waited
+- **Loses when:** The hurry was news: price goes on through the order (a week-end of 30 May, -111 €); the order is served last, or by a robot that knows
+- **Its contrary:** Week-end orders: on the same three days, the slow trend of B2 (link -0.60 over 36 week-ends) and P5 bought (-0.42; up 66 $ on average on their eight worst). People-only order: none found, it is paid by agitation
+- **Net a day on 2,000 €:** Week-end orders 4.2 € on 26 week-ends never opened before (R1422), about 3 € if the queue serves us less, one last read in June 2027 (R1425); people-only order 1.9 € on winter days, 0.3 € in December (R1439, R1441); forced-sale volunteer 0 to 3 €, about 1 in the middle (R1434)
 - **Equation:** `per fill: spread/2 + rebate - E[adverse move after fill | fill] - inventory cost; pays when spread/2 + rebate > adverse selection`
 - **Binding constraint:** Queue position and fill realism; needs live quoting, which only the owner can run.
 - **Fake-edge checks:** Optimistic fill model (touch vs trade-through); ignoring queue; paper fills that a real resting order would not get; adverse selection measured after the fact.
-- **Methods (14):** BLOCKED 8, N/A 1, PARTIAL 2, QUEUED 1, TESTED 2. M049, M058, M073, M153, M240, M242, M243, M285, M322, M325, M427, M428, M433, M474
-- **Rounds:** confirmed none; partial R319; null R193, R194, R308; running R426, R427, R428; pending R367
-- **Reading:** Never tested as market making. Only directional maker entries (R193/R194 NULL) and stress-reversal liquidity (R308 NULL). R319 partial; R367 (selective maker on Binance USDC, M427) is registered.
+- **Methods (39):** BLOCKED 10, N/A 1, PARTIAL 2, QUEUED 3, REGISTERED 14, TESTED 8, UNTESTED 1. M049, M058, M073, M153, M240, M242, M243, M285, M322, M325, M427, M428, M433, M474, M495, M496, M561, M644, M645, M646, M647, M648, M649, M651, M656, M657, M658, M659, M660, M661, M1000, M1002, M1227, M1228, M1229, M1236, M1246, M1247, M655
+- **In the book of 151 strategies:** Market making (3.19)
+- **Rounds:** confirmed none; partial R319; null R193, R194, R308, R865, R880, R1437; running R700, R702, R1425, R1429, R1430, R1433, R1435, R1440; fail R522, R1426; other R367, R426, R427, R428; pass R1422, R1423, R1424, R1434, R1439, R1441; undecided R1427, R1436, R1438
+- **Reading:** Quoting on crypto without a prize loses (R700-R702, R880, R865). Waiting far away while the home market is shut pays on trade.xyz and Lighter (R1422-R1424), not on Asian shares (R1426), undecided on Kraken (R1427) and OKX. Orders only people can take pay in winter and fade (R1439, R1441).
 - **Gaps:** Two-sided quoting on zero-fee venues (Lighter 0/0, MEXC 0 maker) replayed on the recorded raw tape and Lighter trades, with a queue model.
-- **Next:** A replay of passive quotes on the recorded tape with a conservative queue model; R367 run.
+- **Next:** R1440 from 16 February 2027, R1435 from 2 April, R1425 from 8 June.
 
 ## P5 Volatility and tail premia (Risk premia)
 
 - **Who pays:** Hedgers pay for insurance: implied vol above realized; crash protection.
+- **Wins when:** SOLD: people pay for insurance and nothing happens. BOUGHT (Saturday to Monday): something happens while the desks are away
+- **Loses when:** SOLD: one violent week. BOUGHT: quiet week after quiet week
+- **Its contrary:** Each side is the other's opposite; the sale's worst weeks are also covered in part by B2 (link -0.10 over 129 weeks: weak)
+- **Net a day on 2,000 €:** Sale of one week, hedged: 0.7 € seen, on paper to July 2027 (R593); purchase for the week-end 2.6 € seen with a worst week of -158 €, on paper (R597)
 - **Equation:** `E[IV^2 - RV^2] > 0 for short vol; tail timing: E[r | state] < 0`
 - **Binding constraint:** Selling vol needs an options account; the lab can only time vol.
 - **Fake-edge checks:** Short-vol P&L is dominated by rare crashes, so short samples look great.
-- **Methods (12):** BLOCKED 3, QUEUED 1, TESTED 8. M099, M136, M138, M197, M214, M215, M224, M226, M236, M249, M278, M284
-- **Rounds:** confirmed none; partial none; null R207, R209, R239, R241, R283; running none
-- **Reading:** All NULL on held data (R207, R209, R239, R241, R283).
+- **Methods (21):** BLOCKED 3, PARTIAL 3, QUEUED 1, TESTED 14. M099, M136, M138, M197, M214, M215, M224, M226, M236, M249, M278, M284, M477, M582, M620, M621, M622, M623, M625, M1051, M1053
+- **In the book of 151 strategies:** Covered call (2.2), Covered put (2.3), Protective put (2.4), Protective call (2.5), Bull call spread (2.6), Bull put spread (2.7), Bear call spread (2.8), Bear put spread (2.9), Synthetic forward long (2.10), Synthetic forward short (2.11), Long risk reversal / combo (2.12), Short risk reversal (2.13), Bull call ladder (2.14), Bull put ladder (2.15), Bear call ladder (2.16), Bear put ladder (2.17), Calendar call spread (2.18), Calendar put spread (2.19), Diagonal call spread (2.20), Diagonal put spread (2.21), Long straddle (2.22), Long strangle (2.23), Long guts (2.24), Short straddle (2.25), Short strangle (2.26), Short guts (2.27), Long call synthetic straddle (2.28), Long put synthetic straddle (2.29), Short call synthetic straddle (2.30), Short put synthetic straddle (2.31), Covered short straddle (2.32), Covered short strangle (2.33), Strap (2.34), Strip (2.35), Call ratio backspread (2.36), Put ratio backspread (2.37), Ratio call spread (2.38), Ratio put spread (2.39), Long call butterfly (2.40), Modified call butterfly (2.40.1), Long put butterfly (2.41), Modified put butterfly (2.41.1), Short call butterfly (2.42), Short put butterfly (2.43), Long iron butterfly (2.44), Short iron butterfly (2.45), Long call condor (2.46), Long put condor (2.47), Short call condor (2.48), Short put condor (2.49), Long iron condor (2.50), Short iron condor (2.51), Collar (2.53), Bullish short seagull (2.54), Bearish long seagull (2.55), Bearish short seagull (2.56), Bullish long seagull (2.57), Index dispersion trading (6.3), Dispersion, portfolio subset (6.3.1), VIX futures basis trading (7.2), Volatility carry, two ETNs (7.3), VXX hedge with VIX futures (7.3.1), Volatility risk premium (7.4), VRP with gamma hedging (7.4.1), Volatility skew combo, long (7.5), Variance swaps (7.6)
+- **Rounds:** confirmed none; partial R755; null R207, R209, R239, R241, R283, R408, R409, R410; running R593, R597, R751; data_pass R411; other R594, R595; pass R592
+- **Reading:** Selling the insurance of one week pays a little if the hedge is free (R592); the volatility contract gains from Saturday to Monday (R595).
 - **Gaps:** Option selling itself is untestable without an options venue.
-- **Next:** Closed for now.
+- **Next:** R596 25 January, R593 and R597 5 July 2027.
 
 ## P6 Characteristic premia (cross-section) (Risk premia)
 
 - **Who pays:** Investors who overpay for lottery-like, small or illiquid coins, or demand liquidity.
+- **Wins when:** Money moves slowly from one kind of share or coin to another
+- **Loses when:** Everyone who holds the same signal leaves at once
+- **Its contrary:** Its own mirror: cheapness against momentum, link -0.53 in American shares, 1972-2011 (Asness, Moskowitz, Pedersen 2013, Table I)
+- **Net a day on 2,000 €:** Nothing after costs on coins (R222, R236, R238, R298)
 - **Equation:** `r_i = alpha + beta MKT + gamma x characteristic_i; long-short quintile net of 2c x turnover`
 - **Binding constraint:** Turnover cost and short availability on small coins.
 - **Fake-edge checks:** Survivorship (delisted coins); illiquid prints; look-ahead in market caps.
-- **Methods (14):** BLOCKED 1, PARTIAL 4, TESTED 8, UNTESTED 1. M002, M093, M143, M144, M180, M193, M217, M225, M269, M270, M271, M273, M275, M276
+- **Methods (16):** BLOCKED 1, PARTIAL 4, TESTED 9, UNTESTED 2. M002, M093, M143, M144, M180, M193, M217, M225, M269, M270, M271, M273, M275, M276, M608, M936
+- **In the book of 151 strategies:** Value (3.3), Low-volatility anomaly (3.4), Low-risk factor, bonds (5.9), Value factor, bonds (5.10)
 - **Rounds:** confirmed none; partial R282; null R222, R236, R238, R239, R298; running none
 - **Reading:** Classic crypto factors did not survive costs (R222, R236, R238, R298 NULL). R282 found rank ICs but no book.
 - **Gaps:** Slower rebalance (monthly) to cut cost.
@@ -169,35 +201,50 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 ## B1 Short-term reversal and price levels (Price patterns)
 
 - **Who pays:** Liquidity demanders who push price past fair value; stop runs.
+- **Wins when:** A push in price came from haste, not from news
+- **Loses when:** The push was the start of a trend
+- **Its contrary:** B2: link -0.19 with the reversal of coins over 129 weeks
+- **Net a day on 2,000 €:** Nothing after costs in open markets
 - **Equation:** `E[r(t, t+h) | r(t-k, t) extreme] = -rho x r(t-k, t); net = |rho r| - 2c`
 - **Binding constraint:** Per-trade gross (median 5-11 bp) is below taker cost.
 - **Fake-edge checks:** Day-weighted vs trade-weighted means (H4); web vs API fee (F3); bar-close fills.
-- **Methods (31):** BLOCKED 7, PARTIAL 4, QUEUED 2, TESTED 16, UNTESTED 2. M008, M011, M012, M014, M076, M110, M111, M112, M117, M178, M181, M203, M207, M218, M229, M230, M231, M232, M302, M305, M307, M320, M323, M404, M405, M406, M407, M408, M412, M426, M457
-- **Rounds:** confirmed R185; partial R330, R336, R349; null R193, R238, R239, R243, R245, R246, R247, R248, R249, R263, R290, R303, R306, R333, R337, R351, R380; running none
-- **Reading:** Gross reversal is present (R185) but too small per trade for taker costs. Levels, ICT, round numbers and S/R are NULL after costs; R336 PARTIAL is NULL at API fees (F3); R349 PARTIAL.
+- **Methods (32):** BLOCKED 7, PARTIAL 4, QUEUED 2, TESTED 16, UNTESTED 3. M008, M011, M012, M014, M076, M110, M111, M112, M117, M178, M181, M203, M207, M218, M229, M230, M231, M232, M302, M305, M307, M320, M323, M404, M405, M406, M407, M408, M412, M426, M457, M1207
+- **In the book of 151 strategies:** ETF mean reversion, IBS (4.4)
+- **Rounds:** confirmed R185; partial R330, R336, R349; null R193, R238, R239, R243, R245, R246, R247, R248, R249, R263, R290, R303, R306, R333, R337, R351, R380, R562; running none
+- **Reading:** Present before costs (R185), too small after them in open markets; it pays while a market is shut (see R2 and P4).
 - **Gaps:** Only as a maker (P4) or on zero-fee venues with measured books.
-- **Next:** Fold into P4: reversal as the maker's quote skew.
+- **Next:** None.
 
 ## B2 Momentum and trend (Price patterns)
 
 - **Who pays:** Underreaction and slow-moving capital.
+- **Wins when:** A move lasts for weeks: long falls, long rises
+- **Loses when:** Sharp turns and flat years: many small losses
+- **Its contrary:** B1 and P5 sold: they gain when price goes nowhere
+- **Net a day on 2,000 €:** 0 to 0.51 € (bitcoin and ether, one to eight weeks: card E, R573, R574)
 - **Equation:** `position = sign(r_past) or rank(r_past); net = phi x |r| - c x turnover`
 - **Binding constraint:** Crypto trend decays fast; costs on rebalances.
 - **Fake-edge checks:** Parameter mining across horizons; survivorship.
-- **Methods (22):** BLOCKED 6, PARTIAL 2, QUEUED 1, TESTED 12, UNTESTED 1. M009, M017, M034, M035, M046, M139, M146, M147, M148, M182, M184, M194, M212, M216, M246, M250, M277, M283, M318, M319, M448, M451
-- **Rounds:** confirmed none; partial none; null R203, R222, R229, R230, R232, R237, R238, R239, R242, R284, R300; running R371, R457
-- **Reading:** NULL on perps, spot and cross-asset (R222, R229, R230, R237, R242, R300). R371 is the forward test of R300's US-open leaders book.
+- **Methods (33):** BLOCKED 6, PARTIAL 2, QUEUED 1, REGISTERED 1, TESTED 22, UNTESTED 1. M009, M017, M034, M035, M046, M139, M146, M147, M148, M182, M184, M194, M212, M216, M246, M250, M277, M283, M318, M319, M448, M451, M584, M587, M589, M590, M593, M618, M619, M935, M1100, M1101, M1329
+- **In the book of 151 strategies:** Price momentum (3.1), Residual momentum (3.7), Moving average (3.11), Two moving averages (3.12), Three moving averages (3.13), Sector momentum rotation (4.1), Sector momentum with MA filter (4.1.1), Sector dual momentum (4.1.2), Alpha rotation ETFs (4.2), R-squared (4.3), Multi-asset trend following (4.6)
+- **Rounds:** confirmed R800, R881; partial R392; null R203, R222, R229, R230, R232, R237, R238, R239, R242, R284, R300, R590, R591; running R371, R457, R574, R941; other R572, R575; pass R573
+- **Reading:** Bitcoin and ether, one to eight weeks: passed on 2013-2019 (R573); one day: nothing after costs. Leaders of the hour: nothing (R590, R591).
 - **Gaps:** None cheap.
-- **Next:** Wait for R371.
+- **Next:** R574 on 2 April 2027.
 
 ## B3 Calendar and session clocks (Price patterns)
 
 - **Who pays:** Recurring flows at fixed times (opens, fixes, funding, weekends).
+- **Wins when:** The same people must trade at the same hour
+- **Loses when:** The habit moves or everybody knows it
+- **Its contrary:** None: a clock has no contrary, only the same clock with nobody in a hurry
+- **Net a day on 2,000 €:** Nothing after costs
 - **Equation:** `E[r | clock state] != 0; pays when |mean| > 2c per round trip`
 - **Binding constraint:** Effects are a few bp, below costs.
 - **Fake-edge checks:** Time zones and DST (audit D1); multiple clocks tested.
-- **Methods (14):** BLOCKED 2, PARTIAL 3, QUEUED 1, TESTED 7, UNTESTED 1. M010, M013, M023, M077, M113, M114, M195, M196, M206, M213, M219, M301, M315, M464
-- **Rounds:** confirmed R185; partial none; null R235, R239, R242, R246, R256, R289; running R372
+- **Methods (15):** BLOCKED 2, PARTIAL 3, QUEUED 1, TESTED 8, UNTESTED 1. M010, M013, M023, M077, M113, M114, M195, M196, M206, M213, M219, M301, M315, M464, M492
+- **In the book of 151 strategies:** none
+- **Rounds:** confirmed R185; partial none; null R235, R239, R242, R246, R256, R289, R372, R435; running none
 - **Reading:** Exists gross (R185) but none pays after costs (R235, R242, R246, R256, R289 NULL). R372 registered.
 - **Gaps:** Clock as a timing filter for P1 entries/exits rather than a standalone trade.
 - **Next:** Low priority.
@@ -205,11 +252,16 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 ## B4 Technical indicators and chart-rule mining (Price patterns)
 
 - **Who pays:** Same payers as B1/B2, re-expressed with more parameters.
+- **Wins when:** Same as B1 or B2, under another drawing
+- **Loses when:** Same as B1 or B2
+- **Its contrary:** The rule of the other camp: breaks (B2) against bounces (B1)
+- **Net a day on 2,000 €:** 2 ideas passed of 23
 - **Equation:** `position = rule(indicators); the same as B1/B2 under another parameterization`
 - **Binding constraint:** Multiple testing.
 - **Fake-edge checks:** The place where selection fakes edges most easily: thousands of rules, best-of picks, look-ahead in pattern detection.
-- **Methods (19):** BLOCKED 5, PARTIAL 4, TESTED 7, UNTESTED 3. M005, M019, M022, M030, M068, M074, M075, M078, M115, M123, M157, M200, M201, M202, M204, M205, M208, M210, M245
-- **Rounds:** confirmed R185, R195; partial R319; null R182, R201, R204, R243, R247, R251, R263; running R184
+- **Methods (22):** BLOCKED 5, PARTIAL 4, TESTED 10, UNTESTED 3. M005, M019, M022, M030, M068, M074, M075, M078, M115, M123, M157, M200, M201, M202, M204, M205, M208, M210, M245, M1255, M1256, M1257
+- **In the book of 151 strategies:** Support and resistance (3.14), Channel (3.15)
+- **Rounds:** confirmed R185, R195; partial R319; null R182, R201, R204, R243, R247, R251, R263, R563, R890; running R184
 - **Reading:** Thousands of rules NULL after selection and costs (R247; R263: 5,472 strategies).
 - **Gaps:** None.
 - **Next:** Closed.
@@ -217,11 +269,16 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 ## F1 Taker order flow and book imbalance (Flow and positioning)
 
 - **Who pays:** Informed or forced takers whose flow persists; liquidity that absorbs it then reverts.
+- **Wins when:** Orders in one direction are followed by more of the same
+- **Loses when:** The flow was one big order, now finished
+- **Its contrary:** P4: the one who waits takes the other side of that flow
+- **Net a day on 2,000 €:** Nothing kept: the only confirmed signal failed on its reserve (R198)
 - **Equation:** `r(t, t+h) = beta x OFI_t + e, OFI = (buy - sell notional) / total`
 - **Binding constraint:** Signal half-life vs our decision delay; turnover.
 - **Fake-edge checks:** Late-computed hours (audit F9); archive vs live rebuild; entry delay (R213).
-- **Methods (15):** BLOCKED 5, PARTIAL 1, QUEUED 2, TESTED 7. M016, M055, M081, M082, M084, M085, M086, M116, M119, M126, M152, M179, M238, M264, M306
-- **Rounds:** confirmed R185, R197; partial R349; null R196, R198, R226, R291; running R199, R200, R214, R215, R218, R221, R448, R458, R534
+- **Methods (17):** BLOCKED 6, PARTIAL 1, QUEUED 2, TESTED 8. M016, M055, M081, M082, M084, M085, M086, M116, M119, M126, M152, M179, M238, M264, M306, M517, M567
+- **In the book of 151 strategies:** none
+- **Rounds:** confirmed R185, R197; partial R349, R448; null R196, R198, R226, R291, R559; running R200, R214, R215, R218, R221, R458; other R199, R534, R558
 - **Reading:** The best directional lead: R197 flow book confirmed in sample, but its holdout R198 did not (+104% over 457 days, t 1.22). Forward lanes R199, R214, R215, R218, R221 running.
 - **Gaps:** Flow on zero-fee venues as the maker's skew (P4).
 - **Next:** Read the forward lanes with late hours split out (M473).
@@ -229,11 +286,16 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 ## F2 Positioning and crowding (Flow and positioning)
 
 - **Who pays:** Crowded retail leverage that unwinds; top traders who know more.
+- **Wins when:** The crowd is on one side with borrowed money and must leave
+- **Loses when:** The crowd was right
+- **Its contrary:** B2
+- **Net a day on 2,000 €:** Nothing kept
 - **Equation:** `r_i(t, t+h) = beta x z(positioning)_i + e (crowd vs top traders, OI change)`
 - **Binding constraint:** Data only on venues that publish ratios.
 - **Fake-edge checks:** Metric availability look-ahead (M459); publication delay.
-- **Methods (16):** BLOCKED 4, PARTIAL 4, TESTED 8. M001, M020, M024, M048, M050, M071, M089, M100, M118, M122, M127, M129, M141, M220, M223, M272
-- **Rounds:** confirmed R185, R192, R197; partial R282; null R198, R205, R206, R211, R212, R234, R240; running R221, R448, R458; data_pass R216
+- **Methods (20):** BLOCKED 4, PARTIAL 4, QUEUED 2, TESTED 10. M001, M020, M024, M048, M050, M071, M089, M100, M118, M122, M127, M129, M141, M220, M223, M272, M510, M511, M536, M591
+- **In the book of 151 strategies:** none
+- **Rounds:** confirmed R185, R192, R197; partial R282, R448; null R198, R205, R206, R211, R212, R234, R240, R484; running R221, R453, R454, R455, R456, R458; data_pass R216; other R451
 - **Reading:** top_vs_crowd (R197) is the one component that replicated in sample; decompositions and other venues are NULL (R205, R211, R212, R234, R240).
 - **Gaps:** Positioning on venues with public account data (Hyperliquid, Lighter) via F4.
 - **Next:** Through the forward flow lanes.
@@ -241,11 +303,16 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 ## F3 Options flow and dealer positioning (Flow and positioning)
 
 - **Who pays:** Dealers forced to hedge gamma; option flow informed traders.
+- **Wins when:** Dealers short of options must buy rises and sell falls
+- **Loses when:** Dealers are long of options: they hold price still
+- **Its contrary:** P5: sold when dealers hold price still, bought when they push it
+- **Net a day on 2,000 €:** Nothing kept in three tests of the cheap version
 - **Equation:** `dealer hedge flow ~ -Gamma_dealer x dS: pinning when Gamma > 0, amplification when Gamma < 0`
 - **Binding constraint:** Deribit-only view of dealer books.
 - **Fake-edge checks:** Sign of dealer inventory is inferred, not observed.
-- **Methods (12):** BLOCKED 3, QUEUED 3, TESTED 6. M174, M235, M237, M300, M308, M309, M310, M311, M313, M316, M317, M446
-- **Rounds:** confirmed none; partial none; null R292, R295, R296, R307; running none
+- **Methods (13):** BLOCKED 3, PARTIAL 1, QUEUED 3, TESTED 6. M174, M235, M237, M300, M308, M309, M310, M311, M313, M316, M317, M446, M486
+- **In the book of 151 strategies:** Implied-vol change (3.5)
+- **Rounds:** confirmed none; partial none; null R292, R295, R296, R307, R416, R538, R539, R540; running none
 - **Reading:** Deribit-based dealer and flow signals are NULL (R292, R295, R296, R307).
 - **Gaps:** GEX from the option chain (M300) not run.
 - **Next:** Low priority.
@@ -253,23 +320,33 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 ## F4 Skill transfer: leaders, vaults, wallets (Flow and positioning)
 
 - **Who pays:** Persistently skilled traders, if skill persists and can be copied in time.
+- **Wins when:** A skilled person stays skilled long enough to be copied
+- **Loses when:** The gain was luck, or the copy comes too late
+- **Its contrary:** Being the house: Lighter's and Hyperliquid's vaults gain when the crowd loses (V1)
+- **Net a day on 2,000 €:** Nothing kept
 - **Equation:** `E[R_leader(t+1) | top rank at t] - E[R | median] > profit share + fees + mirror lag`
 - **Binding constraint:** Data: account histories are bulk downloads; survivorship of closed accounts.
 - **Fake-edge checks:** Survivorship (only live accounts visible); ranking on the same window that is scored; market makers mixed with directional traders.
-- **Methods (8):** BLOCKED 5, PARTIAL 1, UNTESTED 2. M025, M063, M064, M065, M066, M429, M466, M467
-- **Rounds:** confirmed none; partial none; null R205, R931; running none
-- **Reading:** Barely tested (R205 relation only). Blocked on Hyperliquid vaults (~300 MB), Lighter accounts (~1 GB) and leaderboard history.
+- **Methods (25):** BLOCKED 5, PARTIAL 1, REGISTERED 2, TESTED 13, UNTESTED 4. M025, M063, M064, M065, M066, M429, M466, M467, M507, M1328, M1330, M1331, M1332, M1333, M1334, M1335, M1336, M1337, M1338, M1339, M1340, M1341, M1342, M1343, M1348
+- **In the book of 151 strategies:** none
+- **Rounds:** confirmed none; partial none; null R205, R450, R452, R930, R931, R932; running R933, R941; other R560, R561
+- **Reading:** Copying Hyperliquid's leaders, Numerai's newest model, bigger accounts: nothing kept (R579, R1432).
 - **Gaps:** Whole family.
-- **Next:** Hyperliquid vault persistence (M466) once the vault download runs.
+- **Next:** None.
 
 ## E1 Funding settlement mechanics (Forced and scheduled events)
 
 - **Who pays:** Venue formulas that transfer a known lump at a known time.
+- **Wins when:** A fixed sum is paid at a known second
+- **Loses when:** Price has already given it back
+- **Its contrary:** None: too short
+- **Net a day on 2,000 €:** Nothing after costs
 - **Equation:** `F = P + clamp(r - P, +-0.05%) per interval; trade: E[lump] - hedge funding - price giveback - 4c`
 - **Binding constraint:** Costs at the coin and minute of the settlement.
 - **Fake-edge checks:** Volume-band cost vs per-coin book (audit F1); payment credited before the exit price (F2); 4 h formula scaling (H3).
 - **Methods (9):** BLOCKED 1, PARTIAL 1, QUEUED 1, TESTED 4, UNTESTED 2. M090, M135, M172, M261, M267, M458, M460, M461, M471
-- **Rounds:** confirmed R190, R191; partial R354, R356, R363, R373; null R223, R273, R274, R353, R362, R387, R388; running R355, R364, R374
+- **In the book of 151 strategies:** none
+- **Rounds:** confirmed R190, R191; partial R354, R356, R363, R373; null R223, R273, R274, R353, R362, R387, R388; running R355, R364; other R374
 - **Reading:** Settled-rate capture and onsets are NULL (R223, R273, R274, R353, R362, R387, R388). The PASSes R354/R356/R363 are cost artifacts (F1). R355 and R364 forward on live books decide.
 - **Gaps:** None cheap until the forward lanes report.
 - **Next:** Wait for R355/R364; M471 re-score for the record.
@@ -277,23 +354,33 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 ## E2 Liquidations, cascades and squeezes (Forced and scheduled events)
 
 - **Who pays:** Forced sellers or buyers who must trade regardless of price.
+- **Wins when:** People are sold out by force and price goes too far
+- **Loses when:** The fall has only begun
+- **Its contrary:** Follow the fall instead of catching it: B2 on short time, P5 bought
+- **Net a day on 2,000 €:** Taking over Kraken's forced sales: see P4 (R1434); catching falls in the book: nothing
 - **Equation:** `overshoot dP ~ lambda x V_liq, then reversion kappa: fade earns kappa x lambda x V_liq - 2c`
 - **Binding constraint:** Timing: the overshoot is minutes; costs widen in cascades.
 - **Fake-edge checks:** Cascade proxies built from bars that close after the move.
-- **Methods (9):** BLOCKED 3, PARTIAL 1, TESTED 5. M021, M069, M070, M140, M176, M177, M233, M286, M435
-- **Rounds:** confirmed R185; partial none; null R206, R207, R252, R255, R303, R652; running R650
-- **Reading:** Liquidation fades and cascade timing are NULL (R206, R207, R252, R255, R303).
+- **Methods (16):** BLOCKED 3, PARTIAL 1, TESTED 12. M021, M069, M070, M140, M176, M177, M233, M286, M435, M950, M952, M1248, M1250, M1251, M1252, M1253
+- **In the book of 151 strategies:** none
+- **Rounds:** confirmed R185; partial none; null R206, R207, R252, R255, R303, R652, R870, R880; running R650; other R571
+- **Reading:** Fades and timing of cascades: nothing (R206, R207, R252, R255, R303). Being handed the forced positions at a discount: narrowly (R1434).
 - **Gaps:** Bybit public liquidation stream (M435).
-- **Next:** Low priority.
+- **Next:** R1435 from 2 April 2027.
 
 ## E3 Supply events (unlocks, airdrops) (Forced and scheduled events)
 
 - **Who pays:** Insiders and airdrop recipients who sell a known supply at a known date.
+- **Wins when:** Holders receive coins on a known day and sell
+- **Loses when:** The whole market rises, or everybody has sold before
+- **Its contrary:** H1: hold bitcoin of the same size, which the rule already does
+- **Net a day on 2,000 €:** +3.2% an event in sample, on a calendar not always known at the time (R265); 20% of chance on paper (R1412)
 - **Equation:** `E[r(D-k, D) | unlock size / float] < 0; the short earns -r - funding paid - 2c`
 - **Binding constraint:** Event count; borrow/funding on the short.
 - **Fake-edge checks:** Unlock calendars revised after the fact (point-in-time events needed).
-- **Methods (4):** BLOCKED 1, PARTIAL 2, UNTESTED 1. M057, M072, M156, M297
-- **Rounds:** confirmed R181; partial R258, R259, R265; null none; running R180, R266
+- **Methods (9):** BLOCKED 2, PARTIAL 4, TESTED 2, UNTESTED 1. M057, M072, M156, M297, M518, M537, M538, M637, M1213
+- **In the book of 151 strategies:** none
+- **Rounds:** confirmed R181; partial R258, R259, R265; null R485, R486, R885; running R180, R266, R1412
 - **Reading:** R181 confirmed, R265 PARTIAL (+3.24% per event 2021-26, 422 events); forward R266 running. One of the two event edges with a positive history.
 - **Gaps:** Post-airdrop supply short (M297).
 - **Next:** Keep R266 forward; test M297 on held data.
@@ -301,11 +388,16 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 ## E4 Venue announcements and listings (Forced and scheduled events)
 
 - **Who pays:** Holders forced out by delistings or monitoring tags; listing hype buyers.
+- **Wins when:** Holders must leave at a notice, or a rule sells them something at a fixed price
+- **Loses when:** Everybody reads the notice at the same second
+- **Its contrary:** None
+- **Net a day on 2,000 €:** Nothing after costs
 - **Equation:** `E[r(tau, tau+h) | notice type], tau = first-seen time`
 - **Binding constraint:** Our notice latency; MEXC fees by order route.
 - **Fake-edge checks:** Web vs API fee in forward lanes (audit F8); notice time vs publication time.
-- **Methods (12):** BLOCKED 6, PARTIAL 3, TESTED 1, UNTESTED 2. M015, M060, M061, M062, M155, M190, M260, M280, M282, M294, M400, M465
-- **Rounds:** confirmed none; partial none; null R188, R189, R267, R269, R271; running R268, R270, R272
+- **Methods (16):** BLOCKED 6, PARTIAL 3, TESTED 5, UNTESTED 2. M015, M060, M061, M062, M155, M190, M260, M280, M282, M294, M400, M465, M1224, M1225, M1226, M1245
+- **In the book of 151 strategies:** none
+- **Rounds:** confirmed none; partial none; null R188, R189, R267, R269, R271, R876; running R268, R270, R272
 - **Reading:** Rules NULL (R188, R189, R267, R269, R271 family failed its reality check); forward lanes R268, R270, R272 running.
 - **Gaps:** Other venues' notices (M280); wallet suspensions (M294); Korean caution flags (M465).
 - **Next:** Add the API-fee column to the forward lanes (M473).
@@ -313,11 +405,16 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 ## E5 Expiries, fixings, index rolls (Forced and scheduled events)
 
 - **Who pays:** Mechanically defined flows at a fixing, expiry or index step.
+- **Wins when:** An index or an expiry obliges a trade at a known time
+- **Loses when:** It was done early
+- **Its contrary:** The one who sells to them before: same event, other side
+- **Net a day on 2,000 €:** Nothing kept
 - **Equation:** `around T: E[dP] from the defined flow, or the step the book has not priced yet; net - 2c`
 - **Binding constraint:** Few events a month.
 - **Fake-edge checks:** DST and window definitions (audit D1); settlement price vs traded price.
-- **Methods (9):** BLOCKED 3, QUEUED 3, TESTED 2, UNTESTED 1. M175, M221, M289, M303, M304, M440, M462, M463, M472
-- **Rounds:** confirmed none; partial none; null R289, R296, R651; running none; pending R389
+- **Methods (17):** BLOCKED 5, QUEUED 3, TESTED 8, UNTESTED 1. M175, M221, M289, M303, M304, M440, M462, M463, M472, M494, M519, M522, M523, M528, M562, M565, M951
+- **In the book of 151 strategies:** Leveraged ETFs (4.5)
+- **Rounds:** confirmed none; partial R473; null R289, R296, R472, R532, R651; running none; fail R528, R529; other R389
 - **Reading:** Expiry and settlement windows NULL (R289, R296). R389 (Lighter Brent roll) forward from 2026-11-06; ex-dividend M463 blocked.
 - **Gaps:** ETF fixing hour (M304); month-end fix (M221).
 - **Next:** R389 forward; M472 DST successor before 2027-03-28.
@@ -325,11 +422,16 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 ## E6 Macro and scheduled releases (Forced and scheduled events)
 
 - **Who pays:** Information released at a known time; slow digestion.
+- **Wins when:** News is digested slowly
+- **Loses when:** Price jumps in one step and stops
+- **Its contrary:** P5 bought before the hour, sold after it
+- **Net a day on 2,000 €:** Nothing kept
 - **Equation:** `r(T, T+h) = beta x surprise + drift; net of spread widening at T`
 - **Binding constraint:** Speed: the move is over in seconds (R370).
 - **Fake-edge checks:** Surprise measured after the fact; release time precision.
-- **Methods (8):** BLOCKED 4, PARTIAL 3, TESTED 1. M096, M191, M279, M290, M444, M445, M450, M453
-- **Rounds:** confirmed none; partial none; null R242, R368; running R369, R750; pending R370
+- **Methods (9):** BLOCKED 4, PARTIAL 3, TESTED 2. M096, M191, M279, M290, M444, M445, M450, M453, M1050
+- **In the book of 151 strategies:** Earnings momentum (3.2)
+- **Rounds:** confirmed none; partial none; null R242, R368; running R369, R750, R753, R754; other R370
 - **Reading:** EIA drift NULL (R368); CME->Binance lag INCONCLUSIVE (R370); FOMC drift NULL (R242); R369 forward.
 - **Gaps:** CPI/NFP on crypto (M290).
 - **Next:** Wait for R369.
@@ -337,11 +439,16 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 ## L1 Cross-venue and cross-asset lead-lag (Information and speed)
 
 - **Who pays:** Slow venues or assets that update after a leader.
+- **Wins when:** One market is slow
+- **Loses when:** It is as fast as we are
+- **Its contrary:** P4: the slow quote that is hit is the loser of this bet
+- **Net a day on 2,000 €:** Nothing after costs
 - **Equation:** `r_follower(t + d) = beta x r_leader(t) + e; pays when beta |r_leader| > c and d > our decision delay`
 - **Binding constraint:** Our latency.
 - **Fake-edge checks:** Timestamp alignment across venues; bar closes vs trade times.
-- **Methods (8):** PARTIAL 1, TESTED 3, UNTESTED 4. M004, M033, M142, M186, M198, M293, M296, M454
-- **Rounds:** confirmed none; partial none; null R219, R244, R261; running none
+- **Methods (9):** PARTIAL 1, TESTED 4, UNTESTED 4. M004, M033, M142, M186, M198, M293, M296, M454, M1001
+- **In the book of 151 strategies:** none
+- **Rounds:** confirmed none; partial none; null R219, R244, R261, R701; running none
 - **Reading:** Big-coin, TradFi and weekend lead-lags NULL (R219, R244, R261).
 - **Gaps:** Pre-market perps (M296); volume bursts (M293).
 - **Next:** Low priority.
@@ -349,11 +456,16 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 ## L2 Sub-second microstructure (Information and speed)
 
 - **Who pays:** Stale quotes and slow participants.
+- **Wins when:** We are faster than the quote
+- **Loses when:** Somebody is faster than us
+- **Its contrary:** P4, as above
+- **Net a day on 2,000 €:** Out of reach: our loop takes 150 ms
 - **Equation:** `edge = E[dP | event] - c - latency slippage; needs latency below the signal's decay`
 - **Binding constraint:** Cloud latency and public feeds.
 - **Fake-edge checks:** Receive time vs match time; replay without our own latency.
 - **Methods (11):** BLOCKED 3, PARTIAL 1, TESTED 3, UNTESTED 4. M083, M087, M088, M425, M430, M431, M432, M436, M437, M438, M441
-- **Rounds:** confirmed none; partial none; null R193, R213, R348, R386, R431, R433; running R400; pending R347
+- **In the book of 151 strategies:** none
+- **Rounds:** confirmed none; partial none; null R193, R213, R348, R386, R431, R433; running none; other R400; pending R347
 - **Reading:** Seconds-scale screens NULL (R348, R386); Lighter quote lag abandoned (R347); R400 refused for label coverage.
 - **Gaps:** Maker-side use (P4) is the only realistic route.
 - **Next:** Fold into P4.
@@ -361,11 +473,16 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 ## L3 Alternative data (Information and speed)
 
 - **Who pays:** Information not yet in price (on-chain flows, premiums, sentiment).
+- **Wins when:** A figure is known before price has moved
+- **Loses when:** Price knew
+- **Its contrary:** None
+- **Net a day on 2,000 €:** Nothing kept
 - **Equation:** `r(t, t+h) = beta x x_t + e, with x_t as available at t`
 - **Binding constraint:** No feed or no history for most sources.
 - **Fake-edge checks:** Revised or back-filled data; availability time.
-- **Methods (11):** BLOCKED 8, TESTED 2, UNTESTED 1. M091, M092, M094, M095, M097, M098, M137, M189, M192, M268, M291
-- **Rounds:** confirmed none; partial R282; null R210; running none
+- **Methods (20):** BLOCKED 9, QUEUED 2, TESTED 8, UNTESTED 1. M091, M092, M094, M095, M097, M098, M137, M189, M192, M268, M291, M499, M500, M512, M514, M937, M1115, M1116, M1117, M1118
+- **In the book of 151 strategies:** none
+- **Rounds:** confirmed none; partial R282; null R210, R460, R863; running none
 - **Reading:** Coinbase premium NULL (R210); Korean premium per coin NULL (R282). Most sources are blocked.
 - **Gaps:** Exchange netflows (M091); stablecoin supply (M192).
 - **Next:** Low priority.
@@ -373,47 +490,67 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 ## R1 Cross-venue price arbitrage (Relative value)
 
 - **Who pays:** Fragmented liquidity: the same asset priced differently on two venues.
+- **Wins when:** Two prices of the same thing meet again
+- **Loses when:** They part further, or one venue shuts
+- **Its contrary:** None in the market: a cap per venue
+- **Net a day on 2,000 €:** 0.6 € on one pair (Samsung on Kraken and trade.xyz), undecided
 - **Equation:** `g = P_A - P_B; profit = |g| - (c_A + c_B) - transfer and settlement risk`
 - **Binding constraint:** Funded accounts on both venues and fast execution: owner-run only.
 - **Fake-edge checks:** Indicative vs executable prices; withdrawal suspensions make gaps untradeable.
-- **Methods (9):** BLOCKED 7, QUEUED 1, UNTESTED 1. M056, M173, M187, M239, M247, M248, M288, M402, M434
-- **Rounds:** confirmed none; partial R319; null none; running R215; data_pass R216
-- **Reading:** Tested only as signals (R215 forward, R319 partial).
+- **Methods (25):** BLOCKED 9, QUEUED 1, REGISTERED 6, TESTED 5, UNTESTED 4. M056, M173, M187, M239, M247, M248, M288, M402, M434, M489, M491, M578, M615, M652, M933, M1218, M1219, M1220, M1241, M1243, M1350, M1351, M1352, M1353, M1354
+- **In the book of 151 strategies:** CDS basis arbitrage (5.14), Swap spread arbitrage (5.15), Intraday index ETF arbitrage (6.4)
+- **Rounds:** confirmed none; partial R319; null R567, R885, R1431; running R215, R555, R942; data_pass R216; other R425, R587; pass R553
+- **Reading:** One Trading, Bitstamp, Robinhood's tokens: gaps gone or not sellable (R566, R1431).
 - **Gaps:** Executable-depth arbitrage on recorded books (M239).
-- **Next:** Low priority.
+- **Next:** None.
 
 ## R2 TradFi-linked perps vs their underlying (Relative value)
 
 - **Who pays:** 24/7 perps on assets whose home market is closed.
+- **Wins when:** The home market is shut and the move is only haste
+- **Loses when:** The move was news, confirmed at the opening
+- **Its contrary:** Follow the move when it has news, a volume or an hour of its own (tried, R1421: volume does not tell); P5 bought
+- **Net a day on 2,000 €:** Copper 1.0 € on 13 week-ends never opened before, undecided (R1417); week-end shares 1.1 €, almost nothing since mid-September (R1416)
 - **Equation:** `P_perp - fair(P_underlying) converges at the reopen; weekend move -> reopen gap`
 - **Binding constraint:** Few contracts; reopen liquidity.
 - **Fake-edge checks:** Reference price at the reopen; dividends (M463).
-- **Methods (6):** BLOCKED 1, PARTIAL 3, TESTED 1, UNTESTED 1. M051, M128, M188, M321, M443, M447
-- **Rounds:** confirmed none; partial none; null R432, R434; running R369, R459; data_pass R216; pending R370
-- **Reading:** TradFi perps track their underlying (R216 data pass). Weekend and reopen effects are untested (M188, M321, M447).
+- **Methods (29):** BLOCKED 1, PARTIAL 10, QUEUED 2, REGISTERED 2, TESTED 11, UNTESTED 3. M051, M128, M188, M321, M443, M447, M513, M515, M516, M520, M521, M524, M525, M526, M563, M628, M629, M630, M631, M632, M633, M635, M639, M640, M641, M642, M643, M1211, M1373
+- **In the book of 151 strategies:** none
+- **Rounds:** confirmed none; partial R462, R465, R468, R947, R1419; null R432, R434, R461, R464, R471, R1401, R1402, R1410, R1421; running R369, R459, R463, R467, R469, R530, R1403, R1404, R1406, R1408, R1415, R1416, R1418, R1420; data_pass R216; inconclusive R1417; other R370, R466, R537, R1400; pass R1405, R1407
+- **Reading:** Shares, copper and leveraged funds come back at the reopening, less since September (R462, R1400, R1417, R1407).
 - **Gaps:** Weekend gap and CME reopen re-anchoring (M447, M321).
-- **Next:** A cheap held-data test of M447/M321.
+- **Next:** R1404 and R1408 from 9 February, R1418 about March, R1416 from 23 April 2027.
 
 ## R3 Statistical arbitrage (Relative value)
 
 - **Who pays:** Temporary residual mispricing among related coins.
+- **Wins when:** Two cousins part for no reason
+- **Loses when:** One of them has really changed
+- **Its contrary:** B2 between the two: hold the stronger
+- **Net a day on 2,000 €:** 0.5 €, error 0.8 (R1402)
 - **Equation:** `e_i = r_i - beta' F; de = -theta e dt + sigma dW; trade |e| > k sigma; pays when theta is large vs cost`
 - **Binding constraint:** Turnover cost.
 - **Fake-edge checks:** Look-ahead in the factor fit.
-- **Methods (4):** BLOCKED 1, TESTED 2, UNTESTED 1. M045, M183, M298, M411
-- **Rounds:** confirmed none; partial none; null R250, R287; running none
-- **Reading:** Pairs and PCA residual reversion NULL (R250, R287).
+- **Methods (11):** BLOCKED 1, PARTIAL 1, REGISTERED 1, TESTED 7, UNTESTED 1. M045, M183, M298, M411, M588, M609, M610, M611, M612, M613, M614
+- **In the book of 151 strategies:** Pairs trading (3.8), Mean reversion, one group (3.9), Mean reversion, multiple groups (3.9.1), Weighted-regression mean reversion (3.10), Statistical arbitrage, optimization (3.18), Duration-dollar-neutral butterfly (5.6), Fifty-fifty butterfly (5.7), Regression-weighted butterfly (5.8), Maturity-weighted butterfly (5.8.1), Flattener and steepener (5.13)
+- **Rounds:** confirmed none; partial none; null R250, R287; running none; other R585; pass R581, R582, R583, R586
+- **Reading:** Pairs of coins: nothing (R250, R287). Two classes of a same share: undecided or gone (R581-R586). Twin contracts at week-ends: undecided (R1402).
 - **Gaps:** None cheap.
-- **Next:** Closed.
+- **Next:** R1404 from 9 February 2027.
 
 ## M1 Execution and cost reduction (Multipliers (not an edge alone))
 
 - **Who pays:** Not an edge: it decides whether a gross edge survives.
+- **Wins when:** Always: a cost not paid is a sure gain
+- **Loses when:** Waiting to pay less, price leaves
+- **Its contrary:** -
+- **Net a day on 2,000 €:** Half of the carry's cost at 50 dollars a leg
 - **Equation:** `net = gross - c(route, size); c = fee + spread/2 + impact(sqrt(Q/V))`
 - **Binding constraint:** Measuring real fills needs owner orders.
 - **Fake-edge checks:** Band costs vs per-coin books (audit F1, F7); web vs API fees (F3, F8).
-- **Methods (10):** BLOCKED 3, PARTIAL 2, TESTED 3, UNTESTED 2. M006, M036, M052, M067, M149, M154, M227, M292, M401, M439
-- **Rounds:** confirmed none; partial none; null R213, R231; running R224; data_pass R262
+- **Methods (22):** BLOCKED 3, PARTIAL 4, REGISTERED 5, TESTED 7, UNTESTED 3. M006, M036, M052, M067, M149, M154, M227, M292, M401, M439, M546, M547, M555, M624, M653, M1113, M1183, M1184, M1201, M1240, M1249, M1325
+- **In the book of 151 strategies:** none
+- **Rounds:** confirmed none; partial none; null R213, R231, R880; running R224, R499, R509, R512, R514, R546, R596, R882, R892, R941, R1430; data_pass R262, R497; other R417, R421, R498, R500, R542, R543, R544, R545; pass R513
 - **Reading:** Cost is the term that decides most verdicts. Per-coin books were 3-80x the bands some backtests used. R224 records MEXC books forward.
 - **Gaps:** Per-coin book costs for the carry long tail and the zero-fee venues.
 - **Next:** Public book snapshots for M469 first; owner calibration orders only when a lane is about to trade.
@@ -421,11 +558,16 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 ## M2 Sizing, leverage, stops and risk (Multipliers (not an edge alone))
 
 - **Who pays:** Not an edge: it changes risk, not the sign of the mean.
+- **Wins when:** The edge is real
+- **Loses when:** The edge is luck: a bigger stake only loses faster
+- **Its contrary:** -
+- **Net a day on 2,000 €:** No gain of its own
 - **Equation:** `growth ~ mu L - (1/2) sigma^2 L^2`
 - **Binding constraint:** None.
 - **Fake-edge checks:** Stops fitted on the same sample.
-- **Methods (19):** BLOCKED 1, PARTIAL 6, TESTED 8, UNTESTED 4. M007, M018, M031, M037, M038, M039, M079, M130, M131, M132, M133, M150, M185, M209, M228, M265, M266, M403, M455
-- **Rounds:** confirmed none; partial R320; null R208, R217, R232, R263, R281, R309, R321, R382; running R225; data_pass R280
+- **Methods (43):** BLOCKED 1, PARTIAL 7, REGISTERED 3, TESTED 25, UNTESTED 7. M007, M018, M031, M037, M038, M039, M079, M130, M131, M132, M133, M150, M185, M209, M228, M265, M266, M403, M455, M476, M485, M534, M601, M902, M930, M931, M932, M938, M939, M1102, M1103, M1203, M1212, M1238, M1254, M1258, M1259, M1310, M1314, M1315, M1326, M1363, M1371
+- **In the book of 151 strategies:** Bond immunization (5.5), Index vol targeting (6.5)
+- **Rounds:** confirmed R881; partial R320, R487; null R208, R217, R232, R263, R281, R309, R321, R382, R810, R870, R871, R890, R928; running R225, R602, R924, R941, R943, R945, R1415; data_pass R280; measure R550, R556; other R417, R576, R577; pass R526
 - **Reading:** No overlay turned a null into a pass (R208, R217, R281, R309, R382 NULL). R280: isolated legs are liquidated by pumps even at 1x.
 - **Gaps:** None.
 - **Next:** Apply only to a confirmed edge.
@@ -433,22 +575,32 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 ## M3 Model combination, ML and regime switching (Multipliers (not an edge alone))
 
 - **Who pays:** Not an edge: it adds value only if the combined net beats the best input.
+- **Wins when:** The payers differ and their bad weeks do not meet
+- **Loses when:** They meet in one venue
+- **Its contrary:** -
+- **Net a day on 2,000 €:** Four books 0.7 € at ordinary costs, 1.6 € seen (R599)
 - **Equation:** `forecast = sum_k w_k s_k; adds value iff combined net IC after turnover > best single`
 - **Binding constraint:** Overfitting.
 - **Fake-edge checks:** Selection on the test period; leakage in features (R299 audit).
-- **Methods (34):** BLOCKED 13, PARTIAL 4, QUEUED 1, TESTED 10, UNTESTED 6. M003, M026, M027, M032, M040, M041, M042, M043, M044, M053, M054, M080, M101, M102, M103, M104, M105, M106, M107, M108, M109, M120, M121, M124, M125, M151, M158, M234, M281, M287, M299, M312, M314, M456
-- **Rounds:** confirmed R185, R192; partial R299, R304; null R186, R187, R201, R204, R228, R233, R253, R257, R260, R293, R305, R332, R385; running R184, R285
-- **Reading:** Merges, ML rankers and regime switches did not beat their inputs net of costs (R186, R187, R299, R304, R332).
+- **Methods (53):** BLOCKED 13, PARTIAL 6, QUEUED 2, REGISTERED 6, TESTED 17, UNTESTED 9. M003, M026, M027, M032, M040, M041, M042, M043, M044, M053, M054, M080, M101, M102, M103, M104, M105, M106, M107, M108, M109, M120, M121, M124, M125, M151, M158, M234, M281, M287, M299, M312, M314, M456, M482, M550, M564, M600, M603, M617, M627, M636, M934, M1202, M1205, M1206, M1208, M1327, M1344, M1345, M1346, M1347, M662
+- **In the book of 151 strategies:** Multifactor portfolio (3.6), Machine learning: KNN per stock (3.17), Alpha combination (3.20), Bullets (5.2), Barbells (5.3), Ladders (5.4)
+- **Rounds:** confirmed R185, R192; partial R299, R304; null R186, R187, R201, R204, R228, R233, R253, R257, R260, R293, R305, R332, R385, R414, R630, R871; running R184, R285, R331, R415, R599, R933, R941, R1411; fail R531; other R589; pass R1442
+- **Reading:** Merged signals did not beat their inputs (R186, R187, R299); books with different payers on the same money smooth the gain on days already seen (R599, not read yet). Which second book to take: R1442.
 - **Gaps:** None.
-- **Next:** Closed until two confirmed edges exist (R285 cross-family sleeve is forward).
+- **Next:** R599 on 5 July 2027.
 
 ## M4 Account wrappers (prop firms) (Multipliers (not an edge alone))
 
 - **Who pays:** Fee payers who fail challenges.
+- **Wins when:** The rules let a lucky path be paid
+- **Loses when:** The fee is lost
+- **Its contrary:** -
+- **Net a day on 2,000 €:** Negative without an edge
 - **Equation:** `EV = P(pass) x P(payout) x E[payout] - fees`
 - **Binding constraint:** Needs a pre-existing edge.
 - **Fake-edge checks:** Simulated rules vs real firm rules.
-- **Methods (4):** BLOCKED 1, PARTIAL 2, UNTESTED 1. M028, M199, M211, M452
+- **Methods (7):** BLOCKED 1, PARTIAL 2, TESTED 3, UNTESTED 1. M028, M199, M211, M452, M583, M586, M592
+- **In the book of 151 strategies:** none
 - **Rounds:** confirmed none; partial R143, R144, R202; null none; running none
 - **Reading:** EV is negative without an edge (R143, R144, R202).
 - **Gaps:** None.
@@ -457,30 +609,74 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 ## V1 Venue incentives and collateral yield (Untested source)
 
 - **Who pays:** Venues paying for volume and liquidity (points, rebates, referral); yield on posted collateral.
+- **Wins when:** A venue pays to be used
+- **Loses when:** The prize is shared among more people, or paid in a coin that falls
+- **Its contrary:** Its own hedge: sell the coin of the prize
+- **Net a day on 2,000 €:** Lighter's prize: the middle account gets 0.06 € (R1432)
 - **Equation:** `total = strategy net + y x collateral + value(points, rebates) - opportunity cost`
 - **Binding constraint:** Requires owner accounts; points have uncertain value.
 - **Fake-edge checks:** Counting points at a hoped-for price; yield-bearing collateral haircuts and depeg risk.
-- **Methods (1):** PARTIAL 1. M475
-- **Rounds:** confirmed none; partial none; null none; running none
-- **Reading:** Not in the queue and never measured. On zero-fee venues it can be the whole edge of market making; on P1 it adds the collateral yield.
+- **Methods (34):** BLOCKED 1, PARTIAL 4, REGISTERED 1, TESTED 26, UNTESTED 2. M475, M505, M506, M508, M509, M595, M597, M598, M604, M605, M606, M654, M1052, M1110, M1111, M1114, M1189, M1195, M1196, M1198, M1199, M1209, M1210, M1221, M1222, M1233, M1244, M1265, M1269, M1270, M1271, M1303, M1304, M1305
+- **In the book of 151 strategies:** none
+- **Rounds:** confirmed R884; partial R872; null R867, R891, R921; running R752; data_pass R860; other R446, R447, R449, R549, R551, R554, R579; undecided R1432
+- **Reading:** Lighter's prize goes to five accounts in 117 (R1432); staking hedged is Kiro's.
 - **Gaps:** The whole family.
-- **Next:** Add the collateral-yield term to M469's report; map venue incentive programs from public docs.
+- **Next:** R1433 from 19 January 2027.
 
 ## X0 Infrastructure, validation and claims (Infrastructure and claims)
 
 - **Who pays:** Not an edge.
+- **Wins when:** -
+- **Loses when:** -
+- **Its contrary:** -
+- **Net a day on 2,000 €:** -
 - **Equation:** `-`
 - **Binding constraint:** -
 - **Fake-edge checks:** -
-- **Methods (17):** N/A 13, QUEUED 1, TESTED 1, UNTESTED 2. M029, M159, M160, M161, M162, M163, M164, M165, M166, M167, M168, M169, M222, M324, M442, M459, M473
-- **Rounds:** confirmed none; partial none; null none; running R286; data_pass R183, R264, R403
+- **Methods (31):** N/A 13, PARTIAL 1, QUEUED 1, REGISTERED 1, TESTED 11, UNTESTED 4. M029, M159, M160, M161, M162, M163, M164, M165, M166, M167, M168, M169, M222, M324, M442, M459, M473, M479, M483, M585, M599, M607, M1112, M1235, M1300, M1307, M1311, M1318, M1321, M1322, M1372
+- **In the book of 151 strategies:** Bond basics (5.1), Index background (6.1), Volatility background (7.1)
+- **Rounds:** confirmed R946; partial R920; null R925, R927, R928; running R415, R892, R923; data_pass R183, R264, R403; other R419, R420, R422, R423, R425, R429; pass R286, R580
 - **Reading:** Process checks, claims that cannot be tested, and the audit's ledger fixes.
 - **Gaps:** -
 - **Next:** -
 
+## H1 Holding what grows: shares, bonds, gold, commodities, bitcoin (Risk premia)
+
+- **Who pays:** Those who want to be rid of the risk of a fall.
+- **Wins when:** The world gets richer, slowly
+- **Loses when:** Crashes and long bear years: -57% from 2000 to 2003
+- **Its contrary:** B2: over the eight worst falls of American shares (1985-2018), a capped three-month trend made +35.1% a year, and +7.6% over all days; puts +42.4% and -7.4% (Harvey and others 2019, Exhibit 2, before costs)
+- **Net a day on 2,000 €:** 0.30 € in a French share account, 1999-2026, error 0.18
+- **Equation:** `net = E[r] - r_cash - fund fee - tax`
+- **Binding constraint:** Time: about 27 years for one t of 1.6.
+- **Fake-edge checks:** One country that won; dividends without tax; a start chosen today.
+- **Methods (2):** TESTED 2. M549, M602
+- **In the book of 151 strategies:** none
+- **Rounds:** confirmed none; partial none; null R505; running R503, R504; other R506, R577
+- **Reading:** A world share fund in a French share account beat cash by 1.48 bp a day from 1999 to 2026 (EURO1, error 0.91); no rule of entry and exit did better in a proven way (R577).
+- **Gaps:** The premium to come is not known.
+- **Next:** None: it is held, not tested.
+
+## C1 Deals and contracts: take-overs, rights, new shares, sales of tokens (Forced and scheduled events)
+
+- **Who pays:** Holders who receive something they cannot or will not keep, and those who pay to end the wait.
+- **Wins when:** The deal closes, the holder sells in haste
+- **Loses when:** The deal breaks, often in a crash
+- **Its contrary:** B2 or puts on the index (assumed)
+- **Net a day on 2,000 €:** Fragile (R1413); nothing on new shares and token sales
+- **Equation:** `net = P(done) x gain - (1 - P) x loss - costs`
+- **Binding constraint:** Few events a year; money locked for months.
+- **Fake-edge checks:** Terms read after the event; quotes nobody could trade; the deals that broke left out.
+- **Methods (2):** PARTIAL 1, TESTED 1. M616, M638
+- **In the book of 151 strategies:** Event: M&A arbitrage (3.16)
+- **Rounds:** confirmed none; partial none; null none; running none; other R587, R588; pass R1413
+- **Reading:** Rights given with take-overs pay but the result is fragile (R1413); new shares in Warsaw and public token sales do not (R587, R588).
+- **Gaps:** Broken deals outside the United States.
+- **Next:** Paused by rule 24: the money stays locked for two years.
+
 ## Not yet placed
 
-- **Methods:** M476, M477, M478, M479, M480, M481, M482, M483, M484, M485, M486, M487, M488, M489, M490, M491, M492, M493, M494, M495, M496, M497, M498, M499, M500, M501, M502, M503, M504, M505, M506, M507, M508, M509, M510, M511, M512, M513, M514, M515, M516, M517, M518, M519, M520, M521, M522, M523, M524, M525, M526, M527, M528, M529, M530, M531, M532, M533, M534, M535, M536, M537, M538, M546, M547, M548, M549, M550, M551, M552, M553, M554, M555, M556, M557, M558, M559, M560, M561, M562, M563, M564, M565, M566, M567, M576, M577, M578, M579, M580, M581, M582, M583, M584, M585, M586, M587, M588, M589, M590, M591, M592, M593, M594, M595, M596, M597, M598, M599, M600, M601, M602, M603, M604, M605, M606, M607, M608, M609, M610, M611, M612, M613, M614, M615, M616, M617, M618, M619, M620, M621, M622, M623, M624, M625, M626, M627, M628, M629, M630, M631, M632, M633, M634, M635, M636, M637, M638, M639, M640, M641, M642, M643, M644, M645, M646, M647, M648, M649, M651, M652, M653, M654, M656, M900, M901, M902, M920, M930, M931, M932, M933, M934, M935, M936, M937, M938, M939, M950, M951, M952, M1000, M1001, M1002, M1050, M1051, M1052, M1053, M1100, M1101, M1102, M1103, M1104, M1105, M1106, M1107, M1109, M1110, M1111, M1112, M1113, M1114, M1115, M1116, M1117, M1118, M1119, M1181, M1182, M1183, M1184, M1185, M1186, M1187, M1188, M1189, M1190, M1191, M1192, M1193, M1194, M1195, M1196, M1197, M1198, M1199, M1200, M1201, M1202, M1203, M1204, M1205, M1206, M1207, M1208, M1209, M1210, M1211, M1212, M1213, M1214, M1215, M1216, M1217, M1218, M1219, M1220, M1221, M1222, M1223, M1224, M1225, M1226, M1227, M1228, M1229, M1230, M1231, M1232, M1233, M1234, M1235, M1236, M1237, M1238, M1239, M1240, M1241, M1242, M1243, M1244, M1245, M1246, M1247, M1248, M1249, M1250, M1251, M1252, M1253, M1254, M1255, M1256, M1257, M1258, M1259, M1260, M1261, M1262, M1263, M1264, M1265, M1266, M1267, M1268, M1269, M1270, M1271, M1272, M1273, M1274, M1275, M1276, M1277, M1278, M1300, M1301, M1302, M1303, M1304, M1305, M1307, M1308, M1309, M1310, M1311, M1312, M1313, M1314, M1315, M1316, M1317, M1318, M1319, M1320, M1321, M1322, M1325, M1326, M1327, M1328, M1329, M1330, M1331, M1332, M1333, M1334, M1335, M1336, M1337, M1338, M1339, M1340, M1341, M1342, M1343, M1344, M1345, M1346, M1347, M1348, M1350, M1351, M1352, M1353, M1354, M1360, M1361, M1362, M1363, M1364, M1370, M1371, M1372, M1373
-- **Rounds:** R331, R392, R408, R409, R410, R411, R412, R413, R414, R415, R416, R417, R418, R419, R420, R421, R422, R423, R424, R425, R429, R430, R435, R436, R439, R440, R441, R442, R443, R444, R445, R446, R447, R449, R450, R451, R452, R453, R454, R455, R456, R460, R461, R462, R463, R464, R465, R466, R467, R468, R469, R470, R471, R472, R473, R474, R475, R476, R477, R478, R479, R480, R481, R482, R483, R484, R485, R486, R487, R488, R497, R498, R499, R500, R501, R502, R503, R504, R505, R506, R507, R508, R509, R510, R511, R512, R513, R514, R515, R516, R517, R518, R519, R520, R521, R522, R523, R524, R525, R526, R527, R528, R529, R530, R531, R532, R533, R535, R536, R537, R538, R539, R540, R541, R542, R543, R544, R545, R546, R547, R549, R550, R551, R553, R554, R555, R556, R557, R558, R559, R560, R561, R562, R563, R565, R566, R567, R568, R569, R570, R571, R572, R573, R574, R575, R576, R577, R579, R580, R581, R582, R583, R585, R586, R587, R588, R589, R590, R591, R592, R593, R594, R595, R596, R597, R598, R599, R600, R601, R602, R620, R630, R700, R701, R702, R751, R752, R753, R754, R755, R800, R810, R860, R861, R862, R863, R865, R866, R867, R868, R870, R871, R872, R876, R877, R878, R880, R881, R882, R883, R884, R885, R890, R891, R892, R893, R894, R895, R920, R921, R922, R923, R924, R925, R926, R927, R928, R930, R932, R933, R941, R942, R943, R944, R945, R946, R947, R1400, R1401, R1402, R1403, R1404, R1405, R1406, R1407, R1408, R1409, R1410, R1411, R1412, R1413, R1415, R1416, R1417, R1418, R1419, R1420, R1421, R1422, R1423, R1424, R1425, R1426, R1427, R1429, R1430, R1431, R1432, R1434
+- **Methods:** none
+- **Rounds:** none
 
 Place a new method by adding a row to `registry/edge_map_links.csv`, then regenerate.
