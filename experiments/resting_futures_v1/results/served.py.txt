@@ -1,0 +1,55 @@
+"""How many dollars really traded beyond each order of R1452, from every public trade of trade.xyz (Hydromancer's copy). Week-ends already read only. Prints dollars and seconds, no price."""
+import sys; sys.path[:0]=["/home/user/T/scripts","/tmp/claude-0/s/502728273239/scratchpad/wfut"]
+import run_resting_futures as r,fetch_xyz_fills as f,fwd,pandas as pd,numpy as np,pyarrow as pa,pyarrow.compute as pc,pyarrow.parquet as pq,time,os
+from concurrent.futures import ProcessPoolExecutor
+OUT="/tmp/claude-0/s/502728273239/scratchpad/wfut/trades/"; os.makedirs(OUT,exist_ok=True)
+def orders():
+    L=[]
+    for n in ("winter","pilot"):
+        x=fwd.sample(n)
+        for w,win in (("shut",r.shut),("late",fwd.late)):
+            q,s=r.play(x,window=win,need=0.); q=q[q.s>=x.d.min()+pd.Timedelta(days=7)]
+            for z in q.itertuples():
+                y=x[(x.coin==z.coin)&(x.d<win(z.s)[2])]; L.append(dict(sample=n,win=w,s=z.s,coin=z.coin,side=z.side,t=z.t,gross=z.gross,p=y.close.iloc[-1]/(1+z.side*z.gross/1e4)))
+    return pd.DataFrame(L)
+def get(a):
+    d,coins=a; o=f"{OUT}{d}.parquet"
+    if os.path.exists(o): return d,"held"
+    t0=time.time(); q=pq.ParquetFile(f.Far(f"fills_perp/xyz/fills_perp_xyz_{d}.parquet")); k=[]; C=pa.array([f"xyz:{c}" for c in coins])
+    for g in range(q.metadata.num_row_groups):
+        st=q.metadata.row_group(g).column(q.schema_arrow.names.index("coin")).statistics
+        if st is not None and st.has_min_max and not any(st.min<=c<=st.max for c in C.to_pylist()): continue
+        t=q.read_row_group(g,columns=["coin","price","size","timestamp","crossed","is_liquidation","address"]); m=pc.and_(pc.is_in(pc.cast(t["coin"],"string"),value_set=C),t["crossed"]); k.append(t.filter(m).to_pandas())
+    x=pd.concat(k); x["who"]=pd.factorize(x.address)[0]; x.drop(columns="address").to_parquet(o); return d,len(x),round(time.time()-t0)
+if __name__=="__main__":
+    q=orders(); q.to_parquet(OUT+"../orders.parquet"); need=q.groupby(q.t.dt.strftime("%Y-%m-%d")).coin.unique(); print(len(q),"orders,",len(need),"days",flush=True)
+    with ProcessPoolExecutor(3) as p:
+        for v in p.map(get,[(d,sorted(c)) for d,c in need.items()]): print(*v,flush=True)
+
+# ===== the count
+import pandas as pd,numpy as np,glob,sys; sys.path[:0]=["/home/user/T/scripts"]; import run_resting_futures as r
+B="/tmp/claude-0/s/502728273239/scratchpad/wfut/"; q=pd.read_parquet(B+"orders.parquet"); D={}
+rows=[]
+for z in q.itertuples():
+    d=str(z.t.date()); x=D.get(d)
+    if x is None:
+        x=pd.read_parquet(f"{B}trades/{d}.parquet"); x["coin"]=x.coin.astype(str).str[4:]; ts=pd.to_numeric(x.timestamp) if x.timestamp.dtype.kind in "iu" else None
+        x["d"]=pd.to_datetime(x.timestamp,unit="ms") if ts is not None else pd.to_datetime(x.timestamp).dt.tz_localize(None) if getattr(x.timestamp.dt,"tz",None) is not None else pd.to_datetime(x.timestamp); x["price"]=x.price.astype(float); x["size"]=x["size"].astype(float); D[d]=x
+    y=x[(x.coin==z.coin)&(x.d>=z.t)&(x.d<z.t+pd.Timedelta(minutes=5))]; b=y[(y.price<z.p) if z.side>0 else (y.price>z.p)]; first=b[b.d<z.t+pd.Timedelta(minutes=1)]
+    usd=lambda v:(v.price*v["size"]).sum()
+    gone=y[(y.d>b.d.min())&((y.price>=z.p) if z.side>0 else (y.price<=z.p))].d.min() if len(b) else pd.NaT
+    rows.append(dict(usd1=usd(first),usd5=usd(b),n=len(b),who=b.who.nunique(),forced=usd(b[b.is_liquidation.astype(bool)])/max(usd(b),1),best=(abs(b.price/z.p-1).max()*1e4 if len(b) else 0),secs=(gone-b.d.min()).total_seconds() if len(b) and pd.notna(gone) else 300))
+q=pd.concat([q.reset_index(drop=True),pd.DataFrame(rows)],axis=1); q["net"]=q.gross-q.coin.map(r.COST).fillna(5.); q.to_parquet(B+"served.parquet")
+def acc(k,n,w):
+    x=r.load(n); s=[v for v in r.saturdays(x.d) if v>=x.d.min()+pd.Timedelta(days=7)]; return r.book(k,s)[0]
+S={n:acc.__globals__["r"].saturdays(r.load(n).d) for n in ("winter","pilot")}; X0={n:r.load(n).d.min()+pd.Timedelta(days=7) for n in S}
+for w in ("shut","late"):
+    for n in ("winter","pilot"):
+        k=q[(q.win==w)&(q["sample"]==n)]; sat=[v for v in S[n] if v>=X0[n]]
+        print(f"\n{w} {n}: {len(k)} orders passed; dollars beyond in its first minute: median {k.usd1.median():,.0f}; 5 min {k.usd5.median():,.0f}; forced share {np.average(k.forced):.0%}; seconds beyond, median {k.secs.median():.1f}; takers {k.who.median():.0f}")
+        for need in (0,1000,5000,20000,100000):
+            g=k[k.usd1>=need]; e,_=r.book(g,sat); print(f"   at least {need:>7,} $ beyond in the first minute: {len(g):3d} orders, a fill {g.net.mean():+6.1f}, a week-end {e.mean():+6.1f} t {r.word(e)[1]:+.2f} worst {e.min():+.0f} without 3 best {e.sort_values().iloc[:-3].mean():+.0f}")
+        for lo,hi in ((0,2),(2,30),(30,301)):
+            g=k[(k.secs>=lo)&(k.secs<hi)]; print(f"   beyond {lo}-{hi} s: {len(g)} orders, {g.net.mean():+.0f} a fill",end=";")
+        print()
+k=q[q.win=="late"]; print("\nby contract, late, both:"); print(k.groupby("coin").agg(n=("net","size"),net=("net","mean"),usd1=("usd1","median"),low=("usd1",lambda v:(v<1000).mean())).round(1).to_string())

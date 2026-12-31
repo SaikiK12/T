@@ -1,0 +1,47 @@
+
+shut winter: 41 orders passed; dollars beyond in its first minute: median 146,463; 5 min 270,503; forced share 3%; seconds beyond, median 1.2; takers 3
+   at least       0 $ beyond in the first minute:  41 orders, a fill  +40.8, a week-end  +41.8 t +2.25 worst -99 without 3 best +14
+   at least   1,000 $ beyond in the first minute:  38 orders, a fill  +39.9, a week-end  +37.9 t +1.94 worst -105 without 3 best +9
+   at least   5,000 $ beyond in the first minute:  35 orders, a fill  +41.1, a week-end  +36.0 t +1.86 worst -120 without 3 best +8
+   at least  20,000 $ beyond in the first minute:  33 orders, a fill  +44.0, a week-end  +36.3 t +1.87 worst -120 without 3 best +9
+   at least 100,000 $ beyond in the first minute:  25 orders, a fill  +48.2, a week-end  +30.1 t +1.79 worst -117 without 3 best +8
+   beyond 0-2 s: 21 orders, +76 a fill;   beyond 2-30 s: 11 orders, -15 a fill;   beyond 30-301 s: 9 orders, +27 a fill;
+
+shut pilot: 79 orders passed; dollars beyond in its first minute: median 22,322; 5 min 41,422; forced share 3%; seconds beyond, median 5.5; takers 5
+   at least       0 $ beyond in the first minute:  79 orders, a fill  +51.0, a week-end  +71.3 t +4.00 worst -80 without 3 best +49
+   at least   1,000 $ beyond in the first minute:  64 orders, a fill  +44.1, a week-end  +46.7 t +3.46 worst -80 without 3 best +34
+   at least   5,000 $ beyond in the first minute:  54 orders, a fill  +43.3, a week-end  +40.3 t +2.72 worst -158 without 3 best +27
+   at least  20,000 $ beyond in the first minute:  42 orders, a fill  +47.4, a week-end  +34.3 t +2.29 worst -158 without 3 best +17
+   at least 100,000 $ beyond in the first minute:  25 orders, a fill  +41.2, a week-end  +17.8 t +1.50 worst -141 without 3 best +4
+   beyond 0-2 s: 28 orders, +69 a fill;   beyond 2-30 s: 22 orders, +58 a fill;   beyond 30-301 s: 29 orders, +29 a fill;
+
+late winter: 38 orders passed; dollars beyond in its first minute: median 155,992; 5 min 243,421; forced share 2%; seconds beyond, median 0.7; takers 13
+   at least       0 $ beyond in the first minute:  38 orders, a fill  +64.7, a week-end  +61.5 t +3.73 worst +0 without 3 best +36
+   at least   1,000 $ beyond in the first minute:  35 orders, a fill  +58.7, a week-end  +51.4 t +2.92 worst -41 without 3 best +25
+   at least   5,000 $ beyond in the first minute:  33 orders, a fill  +53.6, a week-end  +44.2 t +2.51 worst -41 without 3 best +16
+   at least  20,000 $ beyond in the first minute:  32 orders, a fill  +59.1, a week-end  +47.3 t +2.73 worst -41 without 3 best +20
+   at least 100,000 $ beyond in the first minute:  23 orders, a fill  +39.4, a week-end  +22.7 t +2.72 worst -41 without 3 best +11
+   beyond 0-2 s: 28 orders, +90 a fill;   beyond 2-30 s: 5 orders, -50 a fill;   beyond 30-301 s: 5 orders, +36 a fill;
+
+late pilot: 71 orders passed; dollars beyond in its first minute: median 34,010; 5 min 79,612; forced share 3%; seconds beyond, median 3.3; takers 11
+   at least       0 $ beyond in the first minute:  71 orders, a fill  +50.0, a week-end  +58.5 t +3.96 worst -125 without 3 best +41
+   at least   1,000 $ beyond in the first minute:  62 orders, a fill  +49.5, a week-end  +50.2 t +3.11 worst -190 without 3 best +34
+   at least   5,000 $ beyond in the first minute:  54 orders, a fill  +50.8, a week-end  +48.1 t +2.90 worst -166 without 3 best +30
+   at least  20,000 $ beyond in the first minute:  41 orders, a fill  +42.7, a week-end  +30.2 t +2.21 worst -166 without 3 best +17
+   at least 100,000 $ beyond in the first minute:  30 orders, a fill  +52.3, a week-end  +27.0 t +2.23 worst -153 without 3 best +14
+   beyond 0-2 s: 26 orders, +54 a fill;   beyond 2-30 s: 21 orders, +61 a fill;   beyond 30-301 s: 24 orders, +36 a fill;
+
+by contract, late, both:
+            n    net       usd1  low
+coin                                
+COPPER     25   15.8    62677.8  0.0
+EUR         1  153.0   120778.5  0.0
+GBP         3   38.4       11.8  0.7
+GOLD        6   14.6  2304827.3  0.0
+JP225      18   45.8     5485.8  0.3
+JPY         3  111.6   113359.4  0.0
+PALLADIUM  16   84.4     9377.1  0.2
+PLATINUM    4  163.3    17933.6  0.2
+SILVER     19   53.1   382685.3  0.0
+SP500       3  120.6  1258399.3  0.0
+XYZ100     11   66.0   387759.4  0.0

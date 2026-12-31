@@ -11,6 +11,12 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L196 (2026-12-31): a harder test that looks at what happens after the fill is not harder, it is another rule
+- **What happened.** Orders left 1% away on indices, metals and currencies passed their bar on twenty unread week-ends ([R1452](../experiments/resting_futures_v1/FINDINGS.md)). A critic asked that the price stay beyond the order for a second minute: the gain fell from 41 to 7. It looked like proof that the fills were inventions of the candles. Every public trade said the contrary: 146,000 dollars had passed beyond the middle order within the minute, and the push had lasted a second. The short pushes are the ones that pay; asking for a second minute kept the others.
+- **What surprised me.** The gap was in our own list: five pages on that rule, all on shares, and nobody had asked it of the S&P 500 or of silver on the same venue. And I had told the owner that seventeen contracts shut at night had « their whole history »: they have eight weeks of it.
+- **What I do differently.** "Would I have been served?" is answered by the trades beyond the price, counted in dollars, before any condition on the minutes that follow. A rule that worked is listed against every kind of contract of its venue the same day. The date a rule of the venue began is read before its history is announced.
+- **Which line it changes.** `CLAUDE.md`, "What does each number mean?".
+
 ## L195 (2026-12-31): a table of "who" that also held "where", and counters read while they were turning
 - **What happened.** The owner's reel says that large orders hurt the one who waits. My table on trade.xyz said the contrary, with a t of 7. A critic cut it again at the best price only: large orders cost 5.1 bp in a second there, small ones leave 2.1 ([Reel 35](REELS_TRANSCRIPT.md)). A large order sweeps many levels, and the far ones pay whoever comes: my line "large" was mostly a line "far". The same hour, three figures I had read on the video's frames were wrong: its counters were still turning.
 - **What surprised me.** The higher the t, the less I looked for what else changed with the size of the order.

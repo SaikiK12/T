@@ -1,0 +1,14 @@
+import sys; sys.path[:0]=["/home/user/T/scripts","/home/user/T"]
+import numpy as np,pandas as pd,run_busy_weekend as busy,run_resting_holiday as H,run_resting_fwd as F,run_resting_futures as r
+from lab import money
+P,days=busy.panel("ask"); L=busy.panel("learn")[1]
+clos=[(pd.Timestamp(f)+pd.Timedelta(days=1),12) for f in list(L)+list(days)]+[(pd.Timestamp(d),18) for d in H.SHUT.values()]; clos.sort()
+a,q=F.account(P,clos); print("shares alone",len(a),round(a.mean(),1),"t",round(r.word(a)[1],2),"worst",round(a.min()),"fills",round(len(q)/len(a),1))
+sat=pd.Series(a.to_numpy(),index=[ (d if d.dayofweek==5 else d+pd.Timedelta(days=(5-d.dayofweek)%7)) for d in a.index])
+e=pd.read_csv("/tmp/claude-0/s/502728273239/scratchpad/wfut/e_late_100.csv",index_col=0,parse_dates=True).iloc[:,0]
+j=pd.concat([sat.rename("shares"),e.rename("futures")],axis=1).dropna(); print(len(j),"common week-ends; correlation",round(j.corr().iloc[0,1],2),"rank",round(j.corr("spearman").iloc[0,1],2))
+j["both"]=j.shares+j.futures
+for c in j: x=j[c]; print(f"{c:8s} mean {x.mean():+.1f} sd {x.std():.0f} t {r.word(x)[1]:.2f} worst {x.min():+.0f} above0 {(x>0).mean():.0%} euros/day {x.mean()/1e4*2000/7:.2f}")
+bad=j.nsmallest(8,"shares"); print("in the 8 worst week-ends of the shares:",bad.futures.round().tolist(),"mean",round(bad.futures.mean(),1))
+m=j.groupby(j.index.to_period("M")).sum()*.2; print((m).round(0).T.to_string())
+nq=q.groupby("friday").size(); print("share lines a closure: mean",round(nq.mean(),1),"max",nq.max(),"-> capital locked at 6% a line, mean",round(nq.mean()*6),"%")

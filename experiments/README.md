@@ -112,12 +112,13 @@ batch or a measurement; this heading does not turn them into forward paper evide
 
 </details>
 
-## Other registered rounds (done, registered or planned) (394)
+## Other registered rounds (done, registered or planned) (395)
 
 <details>
 <summary>Open the list</summary>
 
-- **[resting_futures_v1](resting_futures_v1/)** R1452, REGISTERED PENDING, 1 trial. Orders left waiting 1% away on trade.xyz's index, metal and currency contracts from Friday 17:00 to Sunday 18:00 New York, while their futures market is shut: the winter of 2025-26, never read for this ([PREREG](resting_futures_v1/PREREG.md))
+- **[resting_futures_fwd](resting_futures_fwd/)** R1453, REGISTERED PENDING, 1 trial. R1452's waiting orders, 1% from the last trade on trade.xyz's index, metal and currency contracts, on the 23 week-ends of 2 January to 5 June 2027 ([PREREG](resting_futures_fwd/PREREG.md))
+- **[resting_futures_v1](resting_futures_v1/)** R1452, REGISTERED PENDING, 1 trial. Orders left waiting 1% away on trade.xyz's index, metal and currency contracts from Friday 17:00 to Sunday 18:00 New York, while their futures market is shut: the winter of 2025-26, never read for this ([PREREG](resting_futures_v1/PREREG.md), [FINDINGS](resting_futures_v1/FINDINGS.md))
 - **[push_law_v1](push_law_v1/)** R1451, REGISTERED PENDING, 2 trials. R1449's push robot, unchanged, on every USDT perpetual of Binance from 2021 to October 2025, dead ones included; and is a push paid only when other coins are pushed with it ([PREREG](push_law_v1/PREREG.md), [FINDINGS](push_law_v1/FINDINGS.md))
 - **[push_exit_v1](push_exit_v1/)** R1450, REGISTERED PENDING, 0 trials. What it really costs R1449's robot to get out: every order it was served since 15 December 2025, closed against the order book photographed at that minute instead of the last trade ([PREREG](push_exit_v1/PREREG.md), [FINDINGS](push_exit_v1/FINDINGS.md))
 - **[catch_push_v1](catch_push_v1/)** R1449, REGISTERED PENDING, 1 trial. A small robot on Hyperliquid: when a coin has moved 3% from the last price of the hour before, one order three seconds later at 8%, out four hours after; 2,000 euros, 40 lines of 50; 30 September to 20 December 2026, never opened ([PREREG](catch_push_v1/PREREG.md), [FINDINGS](catch_push_v1/FINDINGS.md))

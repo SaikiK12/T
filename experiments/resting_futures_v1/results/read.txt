@@ -1,0 +1,24 @@
+winter: 20 week-ends, Saturdays 2025-11-29 to 2026-04-11; 40 fills on 8 contracts; bp of the capital, 50% a fill
+THE RULE                                       fills 2.00  a fill   +41.4 (middle   +53.2,  55% won)  a week-end   +41.4 bp  t +2.22  halves  +37.7  +45.1  worst    -99  +1.18 euros a day
+  word: PAYS
+
+costs twice                                    fills 2.00  a fill   +35.3 (middle   +45.7,  55% won)  a week-end   +35.3 bp  t +1.90  halves  +32.4  +38.1  worst   -104  +1.01 euros a day
+costs three times                              fills 2.00  a fill   +29.1 (middle   +38.2,  55% won)  a week-end   +29.1 bp  t +1.56  halves  +27.2  +31.1  worst   -109  +0.83 euros a day
+served by any trade that goes past             fills 2.05  a fill   +40.8 (middle   +44.3,  56% won)  a week-end   +41.8 bp  t +2.25  halves  +37.7  +45.9  worst    -99  +1.19 euros a day
+passed by 20 bp                                fills 1.70  a fill   +34.2 (middle   +54.6,  53% won)  a week-end   +29.1 bp  t +1.65  halves  +24.1  +34.1  worst    -99  +0.83 euros a day
+passed by 50 bp                                fills 1.30  a fill   +45.3 (middle   +70.8,  58% won)  a week-end   +29.5 bp  t +1.90  halves  +38.3  +20.6  worst   -128  +0.84 euros a day
+out at the worst price of the last minute      fills 2.00  a fill   +29.5 (middle   +52.3,  55% won)  a week-end   +29.5 bp  t +1.54  halves  +18.1  +40.8  worst   -112  +0.84 euros a day
+out fifteen minutes later                      fills 2.00  a fill   +33.9 (middle   +51.4,  57% won)  a week-end   +33.9 bp  t +1.68  halves  +35.8  +32.0  worst   -120  +0.97 euros a day
+75 bp away                                     fills 3.00  a fill   +22.3 (middle   +51.3,  58% won)  a week-end   +32.9 bp  t +2.03  halves  +29.4  +36.4  worst   -149  +0.94 euros a day
+150 bp away                                    fills 1.20  a fill   +88.3 (middle  +119.7,  62% won)  a week-end   +53.0 bp  t +2.99  halves  +50.6  +55.3  worst     -1  +1.51 euros a day
+200 bp away                                    fills 0.65  a fill  +182.3 (middle  +179.0,  85% won)  a week-end   +59.2 bp  t +2.59  halves  +64.0  +54.5  worst     +0  +1.69 euros a day
+distance from Friday's close                   fills 2.55  a fill   +15.5 (middle   +31.1,  55% won)  a week-end   +19.8 bp  t +1.04  halves   +3.0  +36.6  worst   -149  +0.57 euros a day
+CONTROL, Friday, futures open                  fills 2.85  a fill   -12.3 (middle   -10.9,  43% won)  a week-end   -17.2 bp  t -0.51  halves  -38.9   +4.6  worst   -381  -0.49 euros a day
+with oil and gas                               fills 4.25  a fill   +20.3 (middle   +54.8,  53% won)  a week-end   +39.5 bp  t +1.33  halves  +34.5  +44.5  worst   -280  +1.13 euros a day
+without the two best contracts                 fills 1.25  a fill   +23.6 (middle   +33.4,  52% won)  a week-end   +14.7 bp  t +0.97  halves   +0.0  +29.4  worst   -100  +0.42 euros a day
+without the three best week-ends: +13.4 bp a week-end; share of week-ends above zero 55%, at zero 35%
+  index                                        fills 0.30  a fill   +40.7 (middle   +50.8,  50% won)  a week-end    +6.1 bp  t +0.91  halves   +5.9   +6.3  worst    -69  +0.17 euros a day
+  metal                                        fills 1.60  a fill   +36.9 (middle   +38.8,  53% won)  a week-end   +29.5 bp  t +1.62  halves  +20.2  +38.9  worst   -159  +0.84 euros a day
+  currency                                     fills 0.10  a fill  +115.7 (middle  +115.7, 100% won)  a week-end    +5.8 bp  t +1.45  halves  +11.6   +0.0  worst     +0  +0.17 euros a day
+  by contract, fills and mean a fill: COPPER 12 +15, GOLD 4 -29, JPY 2 +116, PALLADIUM 1 +44, PLATINUM 3 +106, SILVER 12 +62, SP500 1 -65, XYZ100 5 +62
+  by week-end: 11-29 +0 12-06 +0 12-13 +59 12-20 +0 12-27 +0 01-03 +71 01-10 -99 01-17 +252 01-24 +73 01-31 +20 02-07 -60 02-14 +140 02-21 +0 02-28 +0 03-07 +97 03-14 +29 03-21 +208 03-28 +0 04-04 +0 04-11 +36

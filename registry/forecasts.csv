@@ -1148,3 +1148,8 @@ F1239,resolve,R1451 A SISTER PAGE,2026-12-31T15:37Z,,,experiments/push_law_v1/FI
 F1240,forecast,R1452 PAYS,2026-12-31T18:37Z,the rule PAYS on the winter 2025-26,0.3,experiments/resting_futures_v1/PREREG.md,,
 F1241,forecast,R1452 LOSES,2026-12-31T18:37Z,the rule LOSES on the winter 2025-26,0.27,experiments/resting_futures_v1/PREREG.md,,
 F1242,forecast,R1452 oil lowers the mean,2026-12-31T18:37Z,with oil and gas the mean of a week-end is lower than without,0.6,experiments/resting_futures_v1/PREREG.md,,
+F1243,forecast,R1453 PAYS,2026-12-31T18:46Z,the rule PAYS on the week-ends of January to June 2027,0.38,experiments/resting_futures_fwd/PREREG.md,,
+F1244,forecast,R1453 LOSES,2026-12-31T18:46Z,the rule LOSES on the week-ends of January to June 2027,0.18,experiments/resting_futures_fwd/PREREG.md,,
+F1240,resolve,R1452 PAYS,2026-12-31T18:46Z,,,experiments/resting_futures_v1/FINDINGS.md,1,t 2.22 against a bar of 1.73
+F1241,resolve,R1452 LOSES,2026-12-31T18:46Z,,,experiments/resting_futures_v1/FINDINGS.md,0,mean +41 bp
+F1242,resolve,R1452 oil lowers the mean,2026-12-31T18:46Z,,,experiments/resting_futures_v1/FINDINGS.md,1,"+39.5 with, +41.4 without"

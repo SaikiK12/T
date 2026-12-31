@@ -1,0 +1,12 @@
+{
+ "scripts/run_resting_futures_fwd.py": "ce26b0fb636cc64153151a7df3b75ba29609b9b0e6d388483c267c9e8c6185bc",
+ "scripts/run_resting_futures.py": "f2bd3506d6e6c3c85a37f122661580f5ea067e5ee063a3735b453e6dcdb54a90",
+ "scripts/record_xyz_minutes.py": "be1d815e0aef3514fb593f470d776df43fa0cdba6404f85642afb5f451f92e77",
+ "lab/money.py": "3acc737ed2a0018db082d37deb16b41df56c9658d4da7a92e31561526d544c28",
+ "tests/test_run_resting_futures_fwd.py": "a4bb1cb912915f9eeb03312bd016ef076bb82a4500c9e9b357cdcdd7b62df9dd",
+ "experiments/resting_futures_fwd/results/beside_shares.py.txt": "b8fd1e498e907f397c22e6e4c4f9f8fe023265f445289f623cd02a667bf844a5",
+ "experiments/resting_futures_fwd/results/beside_shares.txt": "3de26eae3e34316c7656cd91ad024ee802b34532666d1f8137475d101dd86034",
+ "experiments/resting_futures_fwd/results/seen.txt": "38be8f29df3735cbfb82af5cd6c6067d7a8ad0cf3291520cd172acd426b4ffa4",
+ "experiments/resting_futures_fwd/results/tries.py.txt": "27b13017c7590a7bc60e7e49370d7fc84c92f0e3dfde98b14dd08a4f09ef5bda",
+ "experiments/resting_futures_fwd/results/tries.txt": "e7afca12220f88cc4ac95486a8b52a2686936c0b7e84e7b9fa33c987475f5602"
+}

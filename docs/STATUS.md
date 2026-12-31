@@ -16,6 +16,8 @@ Une page, réécrite et jamais allongée. Dernière fois : 31-12-2026. Ce qu'ell
   carnets d'ordres ([R1450](../experiments/push_exit_v1/FINDINGS.md)), mais une perte sans ses cinq meilleurs jours. La même règle sur
   Binance, de 2021 à 2025 : +2,79 € par jour en moyenne, **−1,90 € sur la dernière année** ([R1451](../experiments/push_law_v1/FINDINGS.md)). Second
   contrôle après le 31 mars 2027.
+- **La plus récente, le 31 décembre :** les ordres du week-end marchent aussi, de justesse, sur les indices, les métaux et les monnaies : 1,18 € par jour sur
+  20 week-ends jamais lus, 0,38 sans les trois meilleurs ([R1452](../experiments/resting_futures_v1/FINDINGS.md)). Pas de mise ; suite sur 2027.
 
 ## Ce que je fais maintenant
 - Chercher où, en 2026, quelqu'un est encore obligé d'accepter un mauvais prix : les règles qui servent les gens tiennent mieux que les mouvements de prix.
@@ -31,7 +33,7 @@ Une page, réécrite et jamais allongée. Dernière fois : 31-12-2026. Ce qu'ell
 | 16 février | L'ordre réservé aux humains ([R1440](../experiments/people_patient_fwd/PREREG.md)) | 30 sur 100, avec le 2 avril |
 | 17 février | Le loyer entre deux plateformes, à 90 jours (R509) | 19 sur 100 |
 | 2 avril | La secousse ([R1449](../experiments/catch_push_v1/PREREG.md)) et les positions liquidées ([R1435](../experiments/assignee_fwd/PREREG.md)) | 27 et 24 sur 100 |
-| 8 juin | Les ordres du week-end ([R1425](../experiments/resting_fwd/PREREG.md)), puis le compte entier ([R1444](../experiments/account_v1/PREREG.md)) | 43 et 17 sur 100 |
+| 8 juin | Les ordres du week-end ([R1425](../experiments/resting_fwd/PREREG.md)), les mêmes sur indices, métaux et monnaies ([R1453](../experiments/resting_futures_fwd/PREREG.md)), puis le compte entier ([R1444](../experiments/account_v1/PREREG.md)) | 43, 38 et 17 sur 100 |
 
 ## Ce qui dépend du propriétaire
 - Ouvrir un compte et placer un ordre, jamais avant une réussite. Trois plateformes (trade.xyz, Lighter, Paradex) n'ont pas de licence
@@ -40,7 +42,7 @@ Une page, réécrite et jamais allongée. Dernière fois : 31-12-2026. Ce qu'ell
 
 ## Pour les agents
 
-- **Numéros libres :** R1452, M672, F1240, L196. Mes blocs : R1400 à R1459, F500 et plus. Ceux de Kiro et de Cursor bougent :
+- **Numéros libres :** R1454, M674, F1245, L197. Mes blocs : R1400 à R1459, F500 et plus. Ceux de Kiro et de Cursor bougent :
   chercher un numéro sur toutes les branches distantes avant de le prendre.
 - **Ce qui tourne :** les enregistreurs et les paris sur papier sont des workflows GitHub ; chacun écrit dans sa branche
   `claude/*-data` ou dans son dossier. La liste : `python scripts/lab_board.py`. Si Claude s'arrête :
@@ -77,6 +79,7 @@ Une page, réécrite et jamais allongée. Dernière fois : 31-12-2026. Ce qu'ell
 | **after the week-ends of 2027-04-23, 06-04, 08-27** | R1416, the main week-end bet: read trade.xyz's list of changes, write `opening.csv` if the public can trade shares at week-ends, then `python scripts/run_xyzbal_fwd2.py look` ([PREREG](../experiments/xyzbal_fwd2/PREREG.md)). After its last word: R1420 `python scripts/run_home_shut.py look` |
 | about 2027-03 and end of June (12, then 24 trades) | R1418, copper alone: `python scripts/run_copper_fwd.py count`, then `look 1\|2` |
 | from 2027-06-08, once | R1425, one waiting purchase and one waiting sale at week-ends, after R1416's look of 4 June: `python scripts/run_resting_fwd.py look` |
+| from 2027-06-08, once, right after R1425 | R1453, the same orders on indices, metals and currencies: `git archive origin/claude/xyz-minutes-data \| tar -x -C DIR`, `python scripts/run_resting_futures_fwd.py count DIR`, then `look DIR` ([page](../experiments/resting_futures_fwd/PREREG.md)) |
 | from 2027-06-08, once, after R1425 | R1444 `account_v1`, look 1, the money rule on the same trades at 8x a line: `python scripts/run_weekend_account.py look 1` |
 | from 2027-06-08, once, right after R1425 | R1430, were those orders really served: `python scripts/check_resting_served.py TRADES_DIR` on the content of `claude/xyz-trades-data` ([page](../experiments/resting_served/PREREG.md)) |
 | from 2027-06-08, once, after R1425 and R1430 | R1429, the same rule on OKX Europe: first `mkdir -p data/okx_share_4h && git archive origin/claude/okx-xperp-data share_4h \| tar -x --strip-components=1 -C data/okx_share_4h`, then `python scripts/run_resting_okx.py look` ([page](../experiments/resting_okx_fwd/PREREG.md)) |
