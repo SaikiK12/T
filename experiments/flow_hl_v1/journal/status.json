@@ -1,5 +1,5 @@
 {
- "last_r200_hour": "2026-12-31T03:00:00+00:00",
+ "last_r200_hour": "2026-12-31T04:00:00+00:00",
  "complete_days": 49,
  "hl_coins": [
   "ADA",
@@ -17,6 +17,7 @@
   "SOL",
   "STRK",
   "SUI",
+  "TAO",
   "TRUMP",
   "UNI",
   "WLD",
