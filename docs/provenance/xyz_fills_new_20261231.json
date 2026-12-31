@@ -1,0 +1,80 @@
+{
+"folder": "data/xyz_fills_new",
+"source": "every fill of trade.xyz's 76 share contracts, 13 November to 30 November 2026 (Friday to Monday 04:00 UTC of three closures), both sides, accounts as numbers: huggingface.co/datasets/Hydromancer/hyperliquid-reservoir, fills_perp/xyz (CC BY 4.0)",
+"script": "scripts/run_far_still.py",
+"recorded_utc": "2026-12-31T11:22:48Z",
+"excluded": [],
+"files": 12,
+"bytes": 332144397,
+"combined_sha256": "a2375288050afef0403a3d296da2ea4f617e17d6235ad35e3443f50426357b45",
+"subfolders": {
+".": {
+"files": 12,
+"bytes": 332144397
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "2026-11-13.parquet",
+"bytes": 55344710,
+"sha256": "70db81abd1fa493afd627027eae1b618a594d93adb7ed77ce43ee981e3959bb7"
+},
+{
+"path": "2026-11-14.parquet",
+"bytes": 24172877,
+"sha256": "2a51ee4b2fdea7cf88631277d2fed56534340d2e219763c2b322a37b4b237d00"
+},
+{
+"path": "2026-11-15.parquet",
+"bytes": 29566056,
+"sha256": "6d2a6ddf9dddac62469fb6c4200cc6256d53caa44a2bc07917fb8bae9a9f090b"
+},
+{
+"path": "2026-11-16.parquet",
+"bytes": 12564739,
+"sha256": "aeedf998a31970f5c63f06fa8d1becbd55e48d72cec273880c3e3a6ca445f765"
+},
+{
+"path": "2026-11-20.parquet",
+"bytes": 63712641,
+"sha256": "240e1c6a2d168a9556f6a2d233b20c73fa9fe460e042d4ea813a3318a8b3a366"
+},
+{
+"path": "2026-11-21.parquet",
+"bytes": 25177232,
+"sha256": "d9d7c06fa4ae7a7a1fc3ddc8d5855fb159a869f926c07c769661a2c78efa470e"
+},
+{
+"path": "2026-11-22.parquet",
+"bytes": 22102537,
+"sha256": "a04abbc069083f03c5a99c5352463ddd2dfe1a9ab96d0ee2bb4a6a5c40dd913f"
+},
+{
+"path": "2026-11-23.parquet",
+"bytes": 13000264,
+"sha256": "a56fdf1082ec15d83a5be2326d36e98adfcecfd15cde81d371a22628d94c4c12"
+},
+{
+"path": "2026-11-27.parquet",
+"bytes": 46328922,
+"sha256": "1348690ec153a795fc3ec856a12410b7e17bcea3734639aa8fb4203a0c119db9"
+},
+{
+"path": "2026-11-28.parquet",
+"bytes": 8866184,
+"sha256": "788d8a3882dabba3bf3538b6b1d69c4c6aa99f8afd75ffe84c61408eb29c383c"
+},
+{
+"path": "2026-11-29.parquet",
+"bytes": 19908283,
+"sha256": "b9b090949e523e7fa214642e8e8f9052fe7468dd26b7ac987d0e4a9c36ddc699"
+},
+{
+"path": "2026-11-30.parquet",
+"bytes": 11399952,
+"sha256": "297ad037cdf258bbc4ef4326a3e2523e77f8abc3765874b3c638fb3ffb4c5d96"
+}
+]
+}

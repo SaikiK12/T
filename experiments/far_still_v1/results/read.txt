@@ -1,0 +1,6 @@
+word: STILL PAID
+three closures: +133 bp a fill after costs, 2 of 3 above zero, 96 fills
+small accounts that waited far (no word): +172 bp of the dollars they waited with, 70% of 624 above zero
+  2026-11-14: +166 bp, 31 fills; small accounts +134 bp, 75% of 339
+  2026-11-21: +261 bp, 41 fills; small accounts +429 bp, 85% of 148
+  2026-11-28: -29 bp, 24 fills; small accounts -47 bp, 41% of 137

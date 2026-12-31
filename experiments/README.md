@@ -106,7 +106,7 @@ batch or a measurement; this heading does not turn them into forward paper evide
 
 ## Other registered rounds (done, registered or planned) (389)
 
-- **[far_still_v1](far_still_v1/)** R1447, REGISTERED PENDING, 1 trial. On three week-ends nobody here had read (14, 21, 28 November 2026), were those who wait 200 bp from the fair price on trade.xyz's share contracts still paid? Real trades of the whole platform ([PREREG](far_still_v1/PREREG.md))
+- **[far_still_v1](far_still_v1/)** R1447, REGISTERED PENDING, 1 trial. On three week-ends nobody here had read (14, 21, 28 November 2026), were those who wait 200 bp from the fair price on trade.xyz's share contracts still paid? Real trades of the whole platform ([PREREG](far_still_v1/PREREG.md), [FINDINGS](far_still_v1/FINDINGS.md))
 - **[announced_big](announced_big/)** R1446, REGISTERED PENDING, 2 trials. R1445's rule unchanged on Bitcoin, Ether, Solana and HYPE only, orders of 1 October to 27 December 2026 ([PREREG](announced_big/PREREG.md), [FINDINGS](announced_big/FINDINGS.md))
 - **[announced_v1](announced_v1/)** R1445, REGISTERED PENDING, 12 trials. Follow the large sliced orders (TWAP) that traders announce on Hyperliquid, at Lighter's prices, orders of July to September 2026 ([PREREG](announced_v1/PREREG.md), [FINDINGS](announced_v1/FINDINGS.md))
 - **[account_v1](account_v1/)** R1444, REGISTERED PENDING, 1 trial. The account of 2,000 dollars: the week-end orders with each line isolated at 8x, read by the money rule with its own imagined worst (7.5%) ([PREREG](account_v1/PREREG.md))
