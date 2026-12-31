@@ -1116,3 +1116,11 @@ F1222,forecast,R1448 HELD,2026-12-31T12:44Z,word A is HELD: at least one chosen 
 F1223,forecast,R1448 main,2026-12-31T12:44Z,"the main cell (waits, 800 bp, next fifty coins, every day, four hours) is held",0.6,experiments/whole_tape_v1/PREREG.md,,
 F1224,forecast,R1448 euro,2026-12-31T12:44Z,"a held cell makes 1 euro a day or more on 2,000 in the answering half",0.7,experiments/whole_tape_v1/PREREG.md,,
 F1225,forecast,R1448 A WAY,2026-12-31T12:44Z,word B is A WAY,0.25,experiments/whole_tape_v1/PREREG.md,,
+F1222,resolve,R1448 HELD,2026-12-31T13:00Z,,,experiments/whole_tape_v1/results/read.txt,1,15 of 24 chosen cells held
+F1223,resolve,R1448 main,2026-12-31T13:00Z,,,experiments/whole_tape_v1/results/read.txt,1,net t 3.32 on 22 unread weeks; five coins make 138% of the summed gain
+F1224,resolve,R1448 euro,2026-12-31T13:00Z,,,experiments/whole_tape_v1/results/read.txt,1,"4.34 as written, orders on every coin; not a plan for 2,000"
+F1225,resolve,R1448 A WAY,2026-12-31T13:00Z,,,experiments/whole_tape_v1/results/read.txt,0,37 ways asked
+F1226,forecast,R1449 look 1 PAYS,2026-12-31T13:05Z,look 1 of catch_push_v1 says PAYS (t 2 or more on 82 unread days),0.17,experiments/catch_push_v1/PREREG.md,,
+F1227,forecast,R1449 look 1 LOSES,2026-12-31T13:05Z,look 1 says LOSES (t -1 or less),0.09,experiments/catch_push_v1/PREREG.md,,
+F1228,forecast,R1449 above zero,2026-12-31T13:05Z,the 82 unread days of look 1 sum above zero,0.7,experiments/catch_push_v1/PREREG.md,,
+F1229,forecast,R1449 ever PAYS,2026-12-31T13:05Z,catch_push_v1 says PAYS at look 1 or look 2,0.36,experiments/catch_push_v1/PREREG.md,,

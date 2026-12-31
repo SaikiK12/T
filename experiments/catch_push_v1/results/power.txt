@@ -1,0 +1,6 @@
+read year: 4.02 euros a day, t 3.40; by quarter [5.25, 4.97, 4.0, 1.82] ; pushes a day 205 orders served and taken 2714
+whole: look 1 PAYS 0.46 LOSES 0.01 CONTINUE 0.53; then PAYS 0.37 UNDECIDED 0.16 LOSES 0.01; ever PAYS 0.83; first 82 days above zero 0.95
+half: look 1 PAYS 0.15 LOSES 0.04 CONTINUE 0.81; then PAYS 0.24 UNDECIDED 0.49 LOSES 0.08; ever PAYS 0.39; first 82 days above zero 0.79
+the last quarter's level: look 1 PAYS 0.13 LOSES 0.05 CONTINUE 0.82; then PAYS 0.21 UNDECIDED 0.51 LOSES 0.10; ever PAYS 0.34; first 82 days above zero 0.77
+a quarter: look 1 PAYS 0.06 LOSES 0.11 CONTINUE 0.83; then PAYS 0.11 UNDECIDED 0.53 LOSES 0.20; ever PAYS 0.17; first 82 days above zero 0.66
+none: look 1 PAYS 0.02 LOSES 0.21 CONTINUE 0.77; then PAYS 0.03 UNDECIDED 0.42 LOSES 0.32; ever PAYS 0.05; first 82 days above zero 0.49

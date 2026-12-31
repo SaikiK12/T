@@ -1,0 +1,11 @@
+{
+ "scripts/run_catch_push.py": "a72664c768722f6f8a8e3795515ef536a9e880e6380ca522d0b8fdf37dd644ee",
+ "scripts/scan_tape.py": "22d8cc3eccdf0580f40ced8529249b777b074409b520b94d8cf3d603d71ac1de",
+ "lab/money.py": "3acc737ed2a0018db082d37deb16b41df56c9658d4da7a92e31561526d544c28",
+ ".github/workflows/claude-heavy.yml": "fd9685b85dea4e429e8dfb9493ceec25f94fde0cf0f78731256c6554ebe1d830",
+ "docs/provenance/catch_push_seen_20261231.json": "06c3b50fc7203e97c32b75b7d384a9046bd3c2bf7eddfa62524f2398eb0fecfd",
+ "experiments/catch_push_v1/results/seen.txt": "d37c0e7723ea3acf21d95b1961627b8c0b680218ebcd52157cc7a877ce88b6b4",
+ "experiments/catch_push_v1/results/power.txt": "b08f56c72cfc502af5ef6cefa91f958f58ed38cc59f6e54168e86b635bd12e95",
+ "experiments/catch_push_v1/results/power.py": "8718c0e1109b00161a52d510544a07de3159f5e93e218105be93ddcf8317db7f",
+ "tests/test_run_catch_push.py": "9c633aca4382f50ff33d0c56cc549846a47a1e4ae4f240f44f9db7d952247275"
+}

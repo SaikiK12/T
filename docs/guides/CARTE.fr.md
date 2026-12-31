@@ -31,12 +31,12 @@
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
 | [Week-ends, sessions et calendrier](#calendar) | 49 | 0 | 5 | 10 | 9 | 25 |
 | [Options, volatilité et signaux de marché](#options) | 24 | 0 | 1 | 14 | 0 | 9 |
-| [Très court terme (secondes, minutes)](#micro) | 34 | 0 | 1 | 10 | 1 | 22 |
+| [Très court terme (secondes, minutes)](#micro) | 35 | 0 | 1 | 10 | 1 | 23 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 26 | 1 | 3 | 8 | 5 | 9 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 44 | 0 | 16 | 1 | 3 | 24 |
-| **Total** | **486** | **17** | **52** | **156** | **87** | **174** |
+| **Total** | **487** | **17** | **52** | **156** | **87** | **175** |
 
 <a id="carry"></a>
 
@@ -523,6 +523,7 @@ Aller plus vite que le carnet d'ordres. Presque tout est nul : le délai de cett
 | R1441 | [`people_coins_v1`](../../experiments/people_coins_v1) | R1440's order unchanged on six other coins of Paradex (SOL, HYPE, ZEC, BNB, XRP, PAXG): 20 bp from the fair p… | enregistré |
 | R1433 | [`lighter_quoters_v1`](../../experiments/lighter_quoters_v1) | What a served waiting order is worth 300 seconds later on Lighter, for every small quoter of 38 rewarded mark… | enregistré |
 | R1448 | [`whole_tape_v1`](../../experiments/whole_tape_v1) | On every trade of Hyperliquid's own contracts for ten months: when a coin is pushed 1 to 8% within an hour, i… | enregistré |
+| R1449 | [`catch_push_v1`](../../experiments/catch_push_v1) | A small robot on Hyperliquid: when a coin has moved 3% from the last price of the hour before, one order thre… | enregistré |
 
 <a id="vaults"></a>
 
