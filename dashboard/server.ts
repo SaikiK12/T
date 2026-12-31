@@ -13,10 +13,10 @@ import {
   getProprietaryEdgeReport,
   getRepoCompletenessAudit,
   getUntested26Report,
-} from "./dashboard/lib/dashboardData.js";
-import { getPaperArenaClientScript, getPaperArenaStyles } from "./dashboard/lib/paperArenaUi.js";
+} from "./lib/dashboardData.js";
+import { getPaperArenaClientScript, getPaperArenaStyles } from "./lib/paperArenaUi.js";
 
-const REPO_ROOT = process.cwd();
+const REPO_ROOT = path.resolve(import.meta.dirname, "..");
 const PORT = Number(process.env.PORT) || 3000;
 // Local only unless HOST says otherwise: the POST routes below start the paper traders and have no auth. A hosted
 // container (Cloud Run sets K_SERVICE) must listen on every interface, so it keeps 0.0.0.0 there.

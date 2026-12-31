@@ -11,6 +11,17 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L193 (2026-12-31): a public page is read by strangers, and a script that copies by itself publishes by itself
+- **Surprise.** The owner: "la façade… beaucoup trop de choses en désordre". Looking at the repository as a visitor: the state page had 545 lines, the
+  index 543, my own rules 541, with paragraphs dated November under a title that said "true now". And `scripts/owner_ledger.py`, meant to copy the
+  owner's words, had copied 379 lines of my own working notes into the public page that morning, because the harness had put one new line before them.
+  The commit's checks looked at lines removed, never at what was added.
+- **Differently.** Every page a visitor opens first fits one screen; what it said before goes to the archive the same day, word for word. A script
+  that writes in a public file from a private source is given a list of what it may let in, a test for each kind of thing it must refuse, and its
+  difference is read before each commit.
+- **Line changed.** Rule 29 of `CLAUDE.md`, new; `CLAUDE.md` itself goes from 541 lines to about 160 (the rest is in the archive), and a reader compared the
+  two and found fourteen instructions weakened or lost, put back before the commit.
+
 ## L192 (2026-12-31): The whole question took minutes, and the notebook lost a red month twice in a day
 - **What happened.** The owner asked for a one-page notebook, and for GitHub's machines on questions I leave out because they are too long. Sixteen to twenty machines read 130 GB, every trade of Hyperliquid, in a few minutes: who waits 8% away is paid on both halves, who follows the push is not seen to be ([R1448](../experiments/whole_tape_v1/FINDINGS.md)). The same evening's robot, one that 2,000 euros could hold, earned 2.56 a day on 82 days never opened, without proof ([R1449](../experiments/catch_push_v1/FINDINGS.md)).
 - **What surprised me.** The question I had closed as too small in one night on two weeks of Kraken (SWEEP1) was alive on a whole venue. And the page's headline cell held at t 3.3 while five coins made 138% of its gain: a word can be true and its euros empty. The forecast drawn from the last quarter (1.8) was nearer the truth than the mean (4.0).

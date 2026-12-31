@@ -1129,3 +1129,7 @@ F1227,resolve,R1449 look 1 LOSES,2026-12-31T13:08Z,,,experiments/catch_push_v1/r
 F1228,resolve,R1449 above zero,2026-12-31T13:08Z,,,experiments/catch_push_v1/results/read.txt,1,+210 euros in 82 days
 F1230,forecast,R1449 look 2 PAYS,2026-12-31T13:08Z,look 2 of catch_push_v1 says PAYS (t 1.75 or more on 183 days to 31 March 2027),0.27,experiments/catch_push_v1/results/then.txt,,
 F1231,forecast,R1449 183 days above zero,2026-12-31T13:08Z,the 183 days of look 2 sum above zero,0.9,experiments/catch_push_v1/results/then.txt,,
+F1232,forecast,R1450 AS COUNTED,2026-12-31T14:42Z,the read says AS COUNTED,0.2,experiments/push_exit_v1/PREREG.md,,
+F1233,forecast,R1450 DEARER,2026-12-31T14:42Z,the read says DEARER,0.7,experiments/push_exit_v1/PREREG.md,,
+F1234,forecast,R1450 TOO DEAR,2026-12-31T14:42Z,the read says TOO DEAR,0.1,experiments/push_exit_v1/PREREG.md,,
+F1235,forecast,R1450 82 days at the book,2026-12-31T14:42Z,the 82 days earn 2.00 euros a day or more when closed at the book,0.6,experiments/push_exit_v1/PREREG.md,,

@@ -21,13 +21,13 @@ START, END = "<!-- calepin:start (scripts/calepin.py) -->", "<!-- calepin:end --
 # id, name, who pays, chance in 100 of passing its next check and of being above zero that day (rows of registry/forecasts.csv, a test compares them), day of that check, what stops it, page
 METHODS = [
     ("weekend", "Attendre le week-end", "Quand la Bourse est fermée, des gens pressés paient cher. On laisse des ordres loin du prix et on attend.", ("F881", 43), ("F882", 84), "8 juin 2027", "la plateforme se ferme aux Français, ou la Bourse ouvre pour de bon le week-end", "experiments/far_still_v1/FINDINGS.md"),
-    ("people", "L'ordre réservé aux humains", "Sur Paradex, certains ordres ne peuvent être pris que par des gens, pas par des robots. On les sert, puis on se protège aussitôt ailleurs.", ("F1168", 30), ("F1218", 70), "16 février 2027", "notre robot met plus d'une demi-seconde, ou la plateforme se vide", "experiments/people_patient_v1/FINDINGS.md"),
+    ("people", "L'ordre réservé aux humains", "Sur Paradex, certains ordres ne peuvent être pris que par des gens, pas par des robots. On laisse un ordre pour eux ; dès qu'ils le prennent, on fait l'inverse sur une autre plateforme pour ne rien risquer sur le prix.", ("F1168", 30), ("F1218", 70), "16 février 2027", "notre robot met plus d'une demi-seconde, ou la plateforme se vide", "experiments/people_patient_v1/FINDINGS.md"),
     ("carry", "Le loyer entre deux plateformes", "Une même monnaie, achetée d'un côté et vendue de l'autre : on encaisse la différence de loyer entre Kraken et Hyperliquid.", ("F1060", 19), ("F1219", 85), "17 février 2027", "le loyer passe sous 0,35 € par jour, ou une plateforme tombe", "experiments/xfund_eea_v1/FINDINGS.md"),
-    ("push", "Attraper la secousse", "Sur Hyperliquid, une petite monnaie bouge de 3 % dans l'heure. Un robot pose alors un ordre plus loin, à 8 %, et ressort quatre heures après. Sur 82 jours jamais regardés, d'octobre à décembre 2026 : encore 2,56 € par jour, mais tout vient de novembre, et sans les cinq meilleurs jours il ne reste rien. Novembre 2025, hors du dessin, est compté : −159 €.", ("F1230", 27), ("F1231", 90), "2 avril 2027", "les secousses ne reviennent plus, ou la plateforme se ferme aux Français", "experiments/catch_push_v1/FINDINGS.md"),
+    ("push", "Attraper la secousse", "Sur Hyperliquid, une petite monnaie bouge de 3 % dans l'heure. Un robot pose alors un ordre plus loin, à 8 %, et ressort quatre heures après. Du 30 septembre au 20 décembre 2026, 82 jours jamais regardés : encore 2,56 € par jour, mais tout vient de novembre, et sans les cinq meilleurs jours il ne reste rien. Novembre 2025, hors du dessin, est compté : −159 €.", ("F1230", 27), ("F1231", 90), "2 avril 2027", "les secousses ne reviennent plus, ou la plateforme se ferme aux Français", "experiments/catch_push_v1/FINDINGS.md"),
     ("trend", "Suivre la grande tendance", "Bitcoin et Ether : on suit doucement le mouvement des dernières semaines. Petites pertes, rares gros gains. Sur les longues années, plutôt 0,50 € par jour ou moins.", ("F579", 5), ("F578", 50), "2 avril 2027", "le papier de 2027 finit sous zéro ; un mauvais mois ne suffit pas", "experiments/big_trend_v1/FINDINGS.md"),
     ("insurance", "Vendre l'assurance d'une semaine", "Des gens paient pour être protégés d'un gros mouvement des cryptos. On leur vend cette protection quand elle est trop chère. Demande environ 4 000 € pour tenir avec les autres.", ("F754", 24), ("F756", 67), "5 juillet 2027", "un krach, ou une protection qui coûte trop cher à tenir", "experiments/vrpsell_v2/FINDINGS.md"),
     ("fear", "Acheter la peur du week-end", "Un contrat qui monte quand le marché s'agite, acheté samedi et revendu lundi. Un seul gros mois a fait tout le gain.", ("F778", 25), ("F1220", 50), "5 juillet 2027", "l'aller-retour coûte presque 1 %, ou le contrat est retiré", "experiments/vol_weekend_v1/PREREG.md"),
-    ("volunteer", "Reprendre les positions liquidées", "Chez Kraken, des volontaires reçoivent avec un rabais les positions fermées de force. On les revend en quelques secondes.", ("F1117", 24), ("F1221", 60), "2 avril 2027", "moins de 25 grosses positions dans le mois : elle dort", "experiments/assignee_fwd/PREREG.md"),
+    ("volunteer", "Reprendre les positions liquidées", "Chez Kraken, des volontaires reçoivent avec un rabais les positions des clients qui n'ont plus assez d'argent pour les tenir. On les revend en quelques secondes.", ("F1117", 24), ("F1221", 60), "2 avril 2027", "moins de 25 grosses positions de ce genre dans le mois : elle dort", "experiments/assignee_fwd/PREREG.md"),
 ]
 ON = {"weekend", "people", "carry", "trend"}                                     # ticked when the page is first opened: the four that 2,000 can hold together in small lots
 RULES = ["Garde-en plusieurs à la fois. Sur des dizaines d'années de stratégies publiées, quatre tenues ensemble finissent devant la meilleure du passé 63 fois sur 100.",
@@ -36,8 +36,8 @@ RULES = ["Garde-en plusieurs à la fois. Sur des dizaines d'années de stratégi
          "L'argent réel entre après un contrôle réussi sur des jours jamais vus, et par petites sommes."]
 BENCH = ["Le pari du dimanche soir sur les actions : 0,8 à 1,9 € par jour sur le passé, presque rien depuis mi-septembre. Contrôle le 23 avril 2027. Mêmes week-ends que la première méthode, donc il n'amortit rien.",
          "Le cuivre le dimanche : environ 1 € par jour sur le passé, indécis sur des semaines neuves. Contrôle vers mars 2027.",
-         "Vendre une monnaie avant un gros déblocage de jetons : 0,6 à 1,2 € par jour sur le passé, par grands coups. Contrôle au printemps 2027 au plus tôt.",
-         "Le fonds à levier contre son action, le week-end : 0,35 € par jour sur le passé. Contrôle le 9 février 2027."]
+         "Vendre une monnaie juste avant que ses créateurs en reçoivent un gros paquet : 0,6 à 1,2 € par jour sur le passé, par grands coups. Contrôle au printemps 2027 au plus tôt.",
+         "Un fonds qui double les mouvements d'une action, contre cette action, le week-end : 0,35 € par jour sur le passé. Contrôle le 9 février 2027."]
 DEAD = ["Suivre les gros ordres annoncés sur Hyperliquid : gagnait, puis plus rien depuis juillet 2026.",
         "Les mêmes ordres en attente sur les actions d'Asie la nuit : perdants.",
         "Les figures des chartistes : 2 idées sur 23 ont passé un contrôle.",
@@ -92,6 +92,11 @@ def data(root=ROOT):
                 foot="Gains recalculés sur d'anciens prix, frais comptés, sans ordre réel ; euros et dollars comptés pareil. Presque tous ces mois ont servi à choisir les règles, donc attends-toi à moins. En forme : les trois derniers mois connus gagnent au moins la moitié de l'habitude. S'essouffle : moins que ça. Par à-coups : quatre mois rouges sur dix, ou tout le gain dans un seul mois. En panne : pas mieux que l'argent qui dort. Réussir un contrôle demande plus qu'être en gain : le gain doit être trop grand pour venir du hasard.")
 
 
+HOW = ("**Comment lire.** Ce sont des calculs sur d'anciens prix, frais comptés, sans ordre réel. Presque tous ces mois ont servi à choisir les règles : attends-toi à moins. *En forme* : les trois derniers mois connus "
+       "gagnent au moins la moitié de l'habitude ; *s'essouffle* : moins que ça ; *par à-coups* : beaucoup de mois rouges, ou un seul mois fait tout. *Chances* : l'estimation, écrite d'avance, que le prochain contrôle, sur des "
+       "jours que personne n'a encore vus, dise oui.")
+
+
 def table(d, link):
     rows = ["| Méthode | € par jour, passé | Sans son meilleur mois | Mois rouges | État | Prochain contrôle | Chances de le réussir |", "|---|---|---|---|---|---|---|"]
     for m in d["methods"]:
@@ -105,11 +110,11 @@ def pages(root=ROOT):
     months = ["| Mois | " + " | ".join(m["name"] for m in d["methods"]) + " |", "|---|" + "---|" * len(d["methods"])]
     months += [f"| {k} | " + " | ".join("" if m["eur"][i] is None else str(m["eur"][i]).replace("-", "−") for m in d["methods"]) + " |" for i, k in enumerate(d["months"])]
     bullets = lambda x: "\n".join(f"- {t}" for t in x)                           # noqa: E731
-    note = "\n\n".join(["# Le calepin : les méthodes qui ont gagné", d["top"] + " Sur 2 000 €, l'argent qui dort donne 0,24 € par jour.", table(d, "../"), "## Mois par mois, en euros sur 2 000 €", "\n".join(months), "## Ce que fait chacune",
+    note = "\n\n".join(["# Le calepin : les méthodes qui ont gagné", d["top"] + " Sur 2 000 €, l'argent qui dort donne 0,24 € par jour.", table(d, "../"), HOW, "## Mois par mois, en euros sur 2 000 €", "\n".join(months), "## Ce que fait chacune",
                         bullets(f"**{m['name']}.** {m['who']} Ce qui l'arrête : {m['kills']}." for m in d["methods"]), "## Comment choisir", bullets(RULES), "## En réserve", bullets(BENCH), "## Déjà essayées, à ne pas refaire", bullets(DEAD),
                         d["foot"] + " Page générée par `python scripts/calepin.py` ; la version à cocher est `docs/calepin.html`."]) + "\n"
     front, html = (root / "README.md").read_text(encoding="utf-8"), (root / "docs/calepin.html").read_text(encoding="utf-8")
-    short = f"{START}\n{d['top']} Sur 2 000 €, l'argent qui dort donne 0,24 € par jour.\n\n{table(d, '')}\n\n[Le calepin entier : mois par mois, comment choisir, ce qui est en réserve](docs/CALEPIN.md)\n{END}"
+    short = f"{START}\n{d['top']} Sur 2 000 €, l'argent qui dort donne 0,24 € par jour.\n\n{table(d, '')}\n\n{HOW}\n\n[Le calepin entier : mois par mois, comment choisir, ce qui est en réserve](docs/CALEPIN.md)\n{END}"
     front = re.sub(re.escape(START) + ".*?" + re.escape(END), lambda _: short, front, flags=re.S)
     keep = {k: v for k, v in d.items()} | {"methods": [{k: v for k, v in m.items() if k not in ("last", "every", "rest", "red", "known", "ok", "up", "when", "page")} for m in d["methods"]]}
     html = re.sub(r"/\*data\*/.*?/\*end\*/", lambda _: "/*data*/" + json.dumps(keep, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + "/*end*/", html, flags=re.S)

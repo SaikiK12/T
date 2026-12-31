@@ -39,6 +39,21 @@ connaître le verdict actuel. Ouvre les preuves natives indiquées par la recher
 Les notes et rapports datés conservent leur contexte historique ; les CSV du
 registre et les preuves de l'expérience définissent le périmètre exact.
 
+## Dix mots pour tout lire
+
+| Mot | Ce qu'il veut dire ici |
+|---|---|
+| Perpétuel | un contrat qui suit le prix d'une monnaie ou d'une action, sans date de fin |
+| Loyer (« funding ») | ce qu'un côté du contrat paie à l'autre, toutes les heures ou toutes les huit heures |
+| Carnet d'ordres | la liste des acheteurs et des vendeurs qui attendent, avec leur prix |
+| Ordre en attente | un prix que l'on pose et que l'on laisse ; il est « servi » si quelqu'un vient le prendre |
+| Liquidation | la plateforme ferme de force la position de quelqu'un qui n'a plus assez d'argent |
+| Levier 5 | 100 € déposés pour tenir une position de 500 € : les gains et les pertes sont multipliés par cinq |
+| Point de base (bp) | un centième de pour cent ; 1 bp par jour sur 2 000 € fait 0,20 € |
+| Papier | un essai sans argent, au fil des vrais prix |
+| Figé | la règle est écrite, avec une empreinte, avant de regarder les données ; elle ne change plus |
+| t | le gain divisé par ce que le hasard fait à lui seul ; à partir de 2 environ, on commence à y croire |
+
 ## Chercher dans le dépôt
 
 Tu peux lire les documents directement dans GitHub. Si l'environnement Python

@@ -1,6 +1,7 @@
 # T
 
-Un labo qui cherche des façons de gagner de l'argent sur les marchés, et qui les vérifie avant de miser.
+Un labo qui cherche des façons de gagner de l'argent sur les marchés, surtout ceux des cryptomonnaies, ouverts jour et nuit. Chaque idée est écrite d'avance, puis vérifiée sur des jours
+jamais regardés, avant toute mise.
 
 ## Le calepin
 <!-- calepin:start (scripts/calepin.py) -->
@@ -17,6 +18,8 @@ Aujourd'hui, rien n'est misé : aucune méthode n'a encore passé la règle d'ar
 | [Acheter la peur du week-end](experiments/vol_weekend_v1/PREREG.md) | 0,80 | −1,09 | 5 sur 10 | Par à-coups | 5 juillet 2027 | 25 sur 100 |
 | [Reprendre les positions liquidées](experiments/assignee_fwd/PREREG.md) | 2,31 | 1,34 | 0 sur 3 | En forme | 2 avril 2027 | 24 sur 100 |
 
+**Comment lire.** Ce sont des calculs sur d'anciens prix, frais comptés, sans ordre réel. Presque tous ces mois ont servi à choisir les règles : attends-toi à moins. *En forme* : les trois derniers mois connus gagnent au moins la moitié de l'habitude ; *s'essouffle* : moins que ça ; *par à-coups* : beaucoup de mois rouges, ou un seul mois fait tout. *Chances* : l'estimation, écrite d'avance, que le prochain contrôle, sur des jours que personne n'a encore vus, dise oui.
+
 [Le calepin entier : mois par mois, comment choisir, ce qui est en réserve](docs/CALEPIN.md)
 <!-- calepin:end -->
 
@@ -29,7 +32,7 @@ Aujourd'hui, rien n'est misé : aucune méthode n'a encore passé la règle d'ar
 | Savoir si une idée a déjà été essayée | [La carte des familles](docs/EDGE_MAP.md), ou `python scripts/edge_map.py --ask MOTS` |
 | Comprendre les mots et les numéros | [Le guide de lecture](docs/guides/START_HERE.fr.md) |
 | Trouver n'importe quel document | [L'index](docs/README.md#every-document-by-role) |
-| Changer quelque chose (agents compris) | [AGENTS.md](AGENTS.md) d'abord, puis [CLAUDE.md](CLAUDE.md) |
+| Changer quelque chose (pour les agents) | [AGENTS.md](AGENTS.md) d'abord, puis [CLAUDE.md](CLAUDE.md) |
 
 Les expériences sont dans [`experiments/`](experiments/README.md), les programmes dans [`scripts/`](scripts/README.md) et [`lab/`](lab/README.md), les registres dans `registry/`.
 
@@ -46,17 +49,17 @@ Les expériences sont dans [`experiments/`](experiments/README.md), les programm
 .github/                              53  GitHub workflows (forward lanes, recorders, December reads, CI), the PR template and the hygiene allow list
 .gitignore                                what Git never tracks (bulk data, caches)
 .python-version                           Python version read by the workflows
-dashboard/                            10  the Control Room page served by server.ts
+dashboard/                            14  the control room: a local web page and its small server (`cd dashboard && npm install && npm start`)
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                947  reading guides, rules, method dossiers, reviews and provenance
-  archive/                           132  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
+docs/                                948  reading guides, rules, method dossiers, reviews and provenance
+  archive/                           133  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                             16  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
   methods/                            18  one dossier per method: definition, variants, lab tests, rungs not climbed
   provenance/                        201  one provenance record per data folder
   reviews/                           564  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        5739  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+experiments/                        5742  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 186  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             19  rounds, methods, forecasts, lane families, data manifest (append-only journals)
@@ -68,14 +71,12 @@ research/                            512  received sources, research designs and
   intake/                            408  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
   portfolio/                           2  the living portfolio's board (board.csv), rendered to docs/guides/PORTEFEUILLE.fr.md
-scripts/                             956  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             957  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               729  unittest suite, one module per script or lab module
+tests/                               730  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
-metadata.json                             app metadata of the Node control room
 opencode.jsonc                            opencode agent config (free-tier providers)
-package.json                              Node scripts for server.ts
 README.md                                 the front page: the notebook of the methods that gained, and six doors
 requirements-net.in                       network dependencies (source)
 requirements-net.lock                     network dependencies (hashed lock)
@@ -84,8 +85,6 @@ requirements-pytest.lock                  pytest for the pytest-style test modul
 requirements-test.in                      test dependencies (source)
 requirements-test.lock                    test dependencies (hashed lock, read by the workflows)
 rust-toolchain.toml                       Rust toolchain for engine/
-server.ts                                 Node control room (Express), serves dashboard/ and launches the paper bots
-tsconfig.json                             TypeScript config (server.ts, dashboard/lib)
 data/                                     local market inputs and recordings (untracked; provenance in docs/provenance/)
 ```
 

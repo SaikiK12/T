@@ -8,6 +8,9 @@ One folder per lane. A lane is frozen (`PREREG.md`) before any statistic and rep
 forward paper lane also keeps a `journal/`. The ids, statuses and trial counts come from
 [`registry/rounds.csv`](../registry/rounds.csv). Newest first.
 
+Looking for an idea rather than a number? `python scripts/edge_map.py --ask WORDS`, or
+[every experiment by family, in French](../docs/guides/CARTE.fr.md).
+
 Status: RUNNING, DONE, ARMED (waits for an event), REGISTERED or PLANNED.
 Verdict: CONFIRMED, PARTIAL, NULL, DATA_PASS (a measurement), PENDING.
 
@@ -15,6 +18,9 @@ These are recorded statuses, not process-health or freshness checks. Running rou
 batch or a measurement; this heading does not turn them into forward paper evidence.
 
 ## Running or armed registered rounds (87)
+
+<details>
+<summary>Open the list</summary>
 
 - **[two_clocks_fwd](two_clocks_fwd/)** R1406, RUNNING PENDING, 1 trial. TWOCLK1 forward: R1405's rule on Korea's fund against Samsung and SK hynix, the fund alone; look 1 on candles of openings 2026-10-01 to 11-10, looks 2 (2027-02-09) and 3 (2027-05-11) at recorded quotes from 2026-11-17 ([PREREG](two_clocks_fwd/PREREG.md), [FINDINGS](two_clocks_fwd/FINDINGS.md))
 - **[twin_weekend_fwd2](twin_weekend_fwd2/)** R1404, RUNNING PENDING, 1 trial. TWINWK1 forward (supersedes R1403, withdrawn before any read: a failing test in its test file): the week-end gap between near-twin contracts (S&P/Nasdaq, WTI/Brent, platinum/palladium, euro/yen) at recorded quotes of 5,000 dollars, New York clock (Friday 20, Sunday 16, Sunday 20), week-ends from 2026-11-13; looks at 13, 26 and 39 week-ends (2027-02-09, 05-11, 08-10) ([PREREG](twin_weekend_fwd2/PREREG.md))
@@ -104,8 +110,14 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[mexc_fwd](mexc_fwd/)** R215, RUNNING PENDING, 2 trials. R200 forward signals traded on MEXC prices and funding, one bar late (owner venue) ([PREREG](mexc_fwd/PREREG.md), [journal](mexc_fwd/journal/))
 - **[flow72_fwd3](flow72_fwd3/)** R214, RUNNING PENDING, 3 trials. R200 forward books entered one bar after the signal bar (Codex timing finding) ([PREREG](flow72_fwd3/PREREG.md), [journal](flow72_fwd3/journal/))
 
-## Other registered rounds (done, registered or planned) (391)
+</details>
 
+## Other registered rounds (done, registered or planned) (392)
+
+<details>
+<summary>Open the list</summary>
+
+- **[push_exit_v1](push_exit_v1/)** R1450, REGISTERED PENDING, 0 trials. What it really costs R1449's robot to get out: every order it was served since 15 December 2025, closed against the order book photographed at that minute instead of the last trade ([PREREG](push_exit_v1/PREREG.md))
 - **[catch_push_v1](catch_push_v1/)** R1449, REGISTERED PENDING, 1 trial. A small robot on Hyperliquid: when a coin has moved 3% from the last price of the hour before, one order three seconds later at 8%, out four hours after; 2,000 euros, 40 lines of 50; 30 September to 20 December 2026, never opened ([PREREG](catch_push_v1/PREREG.md), [FINDINGS](catch_push_v1/FINDINGS.md))
 - **[whole_tape_v1](whole_tape_v1/)** R1448, REGISTERED PENDING, 282 trials. On every trade of Hyperliquid's own contracts for ten months: when a coin is pushed 1 to 8% within an hour, is the one who waited there paid, or the one who follows; and which way of trading of small accounts goes on earning ([PREREG](whole_tape_v1/PREREG.md), [FINDINGS](whole_tape_v1/FINDINGS.md))
 - **[far_still_v1](far_still_v1/)** R1447, REGISTERED PENDING, 1 trial. On three week-ends nobody here had read (14, 21, 28 November 2026), were those who wait 200 bp from the fair price on trade.xyz's share contracts still paid? Real trades of the whole platform ([PREREG](far_still_v1/PREREG.md), [FINDINGS](far_still_v1/FINDINGS.md))
@@ -498,6 +510,8 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[merge_v1](merge_v1/)** R186, DONE NULL, 3,564 trials. walk-forward composite of confident atlas cells, cost-threshold trading ([PREREG](merge_v1/PREREG.md), [FINDINGS](merge_v1/FINDINGS.md))
 - **[atlas_v1](atlas_v1/)** R185, DONE CONFIRMED, 338,240 trials. gross-edge atlas: 284 price + 6 clock + 37 flow views x bins x 5 horizons x groupings ([PREREG](atlas_v1/PREREG.md), [FINDINGS](atlas_v1/FINDINGS.md))
 - **[battery_v1](battery_v1/)** R184, PLANNED PENDING, trials not set. adaptive selection: does recent performance pick next week winners out of a mined rule library? ([PREREG](battery_v1/PREREG.md))
+
+</details>
 
 ## Registered rounds with no local folder (6)
 

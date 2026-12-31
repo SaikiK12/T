@@ -1,95 +1,35 @@
-# Documentation
+# Les documents
 
-[Accueil et calepin](../README.md) · [Every document, by role](#every-document-by-role)
+[Accueil et calepin](../README.md)
 
-**Open these first:**
-
-| Need | Start here |
+| Je veux… | Ouvrir |
 |---|---|
-| What is true now | [STATUS](STATUS.md), rewritten in place |
-| Understand the project without running code | [Guide en français](guides/START_HERE.fr.md) |
-| Install, inspect, test or run the software | [Operator guide](guides/OPERATIONS.md) |
-| The research rules | [GATES](GATES.md), [FOUNDATION](guides/FOUNDATION.md) and [AGENTS.md](../AGENTS.md) |
-| Get everything back without Claude | [HANDOVER](guides/HANDOVER.md) |
-| Any other note, audit or review | [The grouped index](#every-document-by-role) |
+| Voir les méthodes qui ont gagné | [Le calepin](CALEPIN.md) |
+| Savoir ce qui est vrai aujourd'hui | [L'état du labo](STATUS.md) |
+| Comprendre sans lire de code | [Le guide de lecture](guides/START_HERE.fr.md) |
+| Lire une méthode en détail | [Le livre des stratégies](STRATEGY_BOOK.md), puis [les dossiers](methods/README.md) |
+| Savoir si une idée a déjà été essayée | [La carte des familles](EDGE_MAP.md), ou `python scripts/edge_map.py --ask MOTS` |
+| Voir toutes les expériences | [Par famille, en français](guides/CARTE.fr.md), ou [par numéro](../experiments/README.md) |
+| Installer, tester, lancer | [Le guide technique](guides/OPERATIONS.md) |
+| Changer quelque chose | [Les règles](../AGENTS.md), puis [comment Claude travaille](../CLAUDE.md) |
+| Tout reprendre sans Claude | [La passation](guides/HANDOVER.md) |
 
-**How this folder is laid out:**
-- **The top level holds only what is read now** (15 files since 2026-12-31): the status, the lessons, the owner's
-  words, the gates and their addenda, the playbook, the method library, the strategy book, the reels table, the two
-  generated views (PANEL, EDGE_MAP), and two pages that frozen files hash (VENUE_STRUCTURE,
-  QUANTPEDIA_RESEARCH_REVIEW). The [index below](#every-document-by-role) groups every page by role.
-- **Four working subfolders and one archive** (owner 2026-12-14: "rester minimaliste… il est nested"):
-  - `guides/`: how-tos for people, in French and English, the handover, the scheduled checks, the carried-over rules
-    (FOUNDATION), the agents' room (ROOM), the data sources and the web-search protocol;
-  - `methods/`: one dossier per method;
-  - `reviews/`: dated reviews and the Haiku room's reports, named `<topic>_<yyyymmdd>.md`;
-  - `provenance/`: dataset identities;
-  - and [`archive/`](archive/README.md): one flat folder for pages no longer maintained, with the table of every
-    old path (frozen files still name some of them).
-- **A new page goes into an existing file or folder.** A new folder needs a reason that it removes more than it adds.
-- **Authorities:**
-  - [`registry/methods.csv`](../registry/methods.csv) for current methods;
-  - [`registry/rounds.csv`](../registry/rounds.csv) for registered rounds;
-  - each lane's own PREREG and FINDINGS for its exact result.
-  - This guide does not copy their status.
+**Quatre dossiers et une archive :** `guides/` (modes d'emploi), `methods/` (un dossier par méthode), `reviews/` (relectures datées),
+`provenance/` (d'où vient chaque donnée), et [`archive/`](archive/README.md) pour ce qui n'est plus tenu à jour.
 
-## The project in five lines
-A pre-registered strategy-discovery lab for crypto perpetual futures.
-- **Goal:** the best net PnL the owner can trade, proven on data the search never saw, and handed over through the
-  gates in [`docs/GATES.md`](GATES.md).
-- **Scope:** on 2026-11-16 the owner put MEXC, Binance, Gate and KuCoin back in scope, at their own access risk. These
-  venues do not serve French residents with perps ([status](STATUS.md)).
-- **What counts as an edge:** nothing does until it survives:
-  - pre-registration;
-  - its family's reality check;
-  - an unread sample or forward paper days;
-  - costs at 1x, 2x and 3x.
+**Où est la vérité :** [`registry/methods.csv`](../registry/methods.csv) pour les idées,
+[`registry/rounds.csv`](../registry/rounds.csv) pour les tests, et les pages PREREG et FINDINGS de chaque test pour son résultat exact.
+Un document qui n'est pas marqué **live** porte sa date et peut être dépassé.
 
-## Start here
+<details>
+<summary>Where new writing goes, and the commands that inspect the repository</summary>
 
-| I want to… | Open |
-|---|---|
-| Understand the project and the identifiers | [Human reading guide](guides/START_HERE.fr.md) |
-| See what is true now and what is next | [Status](STATUS.md), then the [live methods queue](../registry/methods.csv); [direction](archive/DIRECTION.md) keeps dated owner decisions |
-| See the whole lab in one screen | `python scripts/lab_board.py` (repo health, stale labels, data end dates, recorders, open forecasts, refresh queue) and the [refresh queue](../registry/refresh_queue.csv) |
-| See the strategies, their evidence and the money calendar | The owner's [notebook](CALEPIN.md) (French, one page, `python scripts/calepin.py`), the [strategy book](STRATEGY_BOOK.md) and the [December decision](archive/december_decision_20261125.md) |
-| See every research plan's answer and next step | [Family ledger](reviews/family_ledger.md) and [Method dossiers (all 13 families)](methods/README.md) |
-| See how the work is done after a discovery | [Quant playbook](QUANT_PLAYBOOK.md) |
-| Read an experiment's actual scope and result | [Experiment catalog](../experiments/README.md), then its PREREG and FINDINGS |
-| Find a source, a reel or a research design | [Research folder guide](../research/README.md) and the [intake guide](../research/intake/README.md) |
-| Set up, inspect or run the software | [Operator guide](guides/OPERATIONS.md) |
-| Make a change | [AGENTS.md](../AGENTS.md), then fresh writer claims in [issue #7](https://github.com/SaikiK12/T/issues/7) |
-| See how Claude chooses, reads and improves | [CLAUDE.md](../CLAUDE.md) (its working chain) and [docs/LESSONS.md](LESSONS.md) (one lesson per session); [docs/METHOD_LIBRARY.md](METHOD_LIBRARY.md) (method passages from Feynman, Hamming, López de Prado and the queue) |
-
-## Current status
-
-**What is true now is one page: [docs/STATUS.md](STATUS.md).**
-- It covers money, what runs, dates, and the charter of 2026-11-16 for how the project runs.
-- It is rewritten in place; check its date.
-- Why it exists: [the 2026-11-16 step-back review](reviews/stepback_20261116.md).
-- The plan it follows to 2027-05: [plan of 2026-11-17](reviews/plan_20261117.md), revised the same evening after
-  the [Haiku room](archive/room_haiku_20261117.md).
-- Every experiment by family, in French: [CARTE.fr.md](guides/CARTE.fr.md) (generated by `scripts/carte.py`).
-
-Coordination:
-- [Issue #7](https://github.com/SaikiK12/T/issues/7) holds writer claims and handoffs.
-- [Room #71](https://github.com/SaikiK12/T/issues/71) held Codex's subagent triage (historical).
-- Codex has been unavailable since 2026-11-09. Its R420 runtime ends its dispatch by design on 2026-11-19, and
-  [Operations](archive/OPERATIONS.md) keeps its details.
-
-Process success, complete on-time data, and admission through the [research gates](GATES.md) are separate
-states. This page does not copy changing returns, observation counts or process-health claims.
-
-## Where things are
-
-The tree of folders is at the foot of the [front page](../README.md).
-
-Folder guides: [docs](README.md) · [registry](../registry/README.md) · [experiments](../experiments/README.md) ·
-[research](../research/README.md) · [archive](archive/README.md) ·
-[lab](../lab/README.md) · [scripts](../scripts/README.md) · [engine](../engine/README.md) ·
-[dashboard](../dashboard/README.md) · [templates](../templates/README.md) · [tests](../tests/README.md).
-
-## Use
+- What is true now: rewrite [`docs/STATUS.md`](STATUS.md) in place.
+- A lane's result: its own FINDINGS.
+- A source, a web search, or a reel or video the owner sent: a dated note in [`research/intake/`](../research/intake/README.md),
+  listed in that folder's guide.
+- A dated review or audit: `docs/reviews/<topic>_<yyyymmdd>.md`.
+- A how-to: `docs/guides/`.
 
 Reading documents on GitHub needs no environment setup. After following the
 [operator setup](guides/OPERATIONS.md#setup-inspection-and-explicit-execution),
@@ -118,31 +58,27 @@ python3 -m unittest discover -s tests -t . -v
 - **Generated catalogs** come from `scripts/catalog.py`. Stage intended registry and source changes before
   regenerating; `python scripts/catalog.py --check` reports stale views without rewriting them.
 
+Folder guides: [registry](../registry/README.md) · [experiments](../experiments/README.md) · [research](../research/README.md) ·
+[lab](../lab/README.md) · [scripts](../scripts/README.md) · [engine](../engine/README.md) ·
+[dashboard](../dashboard/README.md) · [templates](../templates/README.md) · [tests](../tests/README.md).
+
+</details>
+
 ## Every document, by role
 
-Read by task, not the whole list.
-- **Authorities:**
-  - [`docs/STATUS.md`](STATUS.md) for what is true now;
-  - [`registry/methods.csv`](../registry/methods.csv) for ideas and their state;
-  - [`registry/rounds.csv`](../registry/rounds.csv) for registered rounds;
-  - each lane's PREREG and FINDINGS for its exact scope and result.
-- **Marks:** documents marked **live** are kept current. Everything else is dated reference or history. Check its date,
-  and check STATUS and the registry, before acting on it.
-- **Why files do not move:** frozen PREREGs, pinned inputs and the source intake link to these paths. Moving a file
-  would break a frozen link, so `docs/` stays flat and this index groups it instead.
-
-**Where new writing goes**
-- What is true now: rewrite [`docs/STATUS.md`](STATUS.md) in place.
-- A lane's result: its own FINDINGS.
-- A source, a web search, or a reel or video the owner sent: a dated note in [`research/intake/`](../research/intake/README.md),
-  listed in that folder's guide.
-- A dated review or audit: `docs/reviews/<topic>_<yyyymmdd>.md`.
-- A how-to: `docs/guides/`.
+Tous les documents, rangés par rôle. Chaque liste s'ouvre d'un clic.
 
 ### 1. Live: status, rules and operations
-- [`STATUS.md`](STATUS.md) **live**: money, what runs, dates, and the charter of 2026-11-16.
-  Its entries of 2026-11-17 to 2026-12-18 moved to [`archive/status_entries_202612.md`](archive/status_entries_202612.md) (2026-12-23).
+
+<details>
+<summary>Vivant : état, règles, mode d’emploi (51 liens)</summary>
+
+- [`STATUS.md`](STATUS.md) **live**: one screen, what is true today, the next answers and their dates. What it said before 2026-12-31:
+  [`archive/status_entries_202612.md`](archive/status_entries_202612.md).
 - [`methods/README.md`](methods/README.md) **live**: ladder dossiers covering all 13 research families (`vaults`, `flow`, `calendar_weekend`, `forced_flows`, `carry`, `gex`, `xsec_micro`).
+- [`LESSONS.md`](LESSONS.md) **live**: one lesson per session. [`METHOD_LIBRARY.md`](METHOD_LIBRARY.md) **live**: how the masters work, their words, and where traders write.
+- [The December decision](archive/december_decision_20261125.md): what each December verdict meant for the money.
+- [`archive/claude_rules_20261231.md`](archive/claude_rules_20261231.md): the long version of `CLAUDE.md`, with the owner's words and the story behind each rule.
 - [`QUANT_PLAYBOOK.md`](QUANT_PLAYBOOK.md) **live**: 30 steps before, right after and while a discovery lives, each tied to a check.
 - [`CALEPIN.md`](CALEPIN.md) **live**, generated: the few methods that gained, month by month, with their state and next check, in French.
 - [`STRATEGY_BOOK.md`](STRATEGY_BOOK.md) **live**: every strategy card, in French.
@@ -196,7 +132,13 @@ Read by task, not the whole list.
   - [Découverte : trouver un nouvel edge en six questions (qui paie, pourquoi, quelle règle, quel frottement, les deux côtés, la prochaine copie)](guides/DECOUVERTE.fr.md)
   - [Lectures de 2027 : quelles lectures, quand, et ce que tu verras (R877, R878, R922, R923, R924, R926)](guides/LECTURES_2027.fr.md)
 
+</details>
+
 ### 2. Venues, costs and execution
+
+<details>
+<summary>Plateformes, coûts, exécution (15 liens)</summary>
+
 - [Fee map and cost method, 2026-11-16](../research/intake/fee_map_20261116.md):
   - fees from official pages, and the taker cost of each zero-fee route;
   - five cost levers, in the order they pay;
@@ -207,7 +149,7 @@ Read by task, not the whole list.
   - Binance, Gate, MEXC and KuCoin do not serve French residents with perps;
   - OKX Europe X-Perps and the DEXs do.
   - Since 2026-11-16 the owner keeps the first four in research scope, at their own access risk.
-  - The lanes this led to (R441-R482) are listed with their state in STATUS section 1 and the
+  - The lanes this led to (R441-R482) are listed with their state in the archived state page and the
     [experiment catalog](../experiments/README.md).
 - [`VENUE_STRUCTURE.md`](VENUE_STRUCTURE.md): venues and their fees (Lighter's zero-fee API, Paradex,
   Hyperliquid), and the prop trader's three edges.
@@ -221,14 +163,26 @@ Read by task, not the whole list.
 - [`PROP_FIRMS.md`](archive/PROP_FIRMS.md): prop firms' rules and economics, and their fit with the lab's books.
 - [`INFRA_GAP.md`](archive/INFRA_GAP.md): why fast firms win, and a ledger of edges only their scale would flip.
 
+</details>
+
 ### 3. Data
+
+<details>
+<summary>Données (4 liens)</summary>
+
 - [`DATA_SOURCES.md`](guides/DATA_SOURCES.md) **live**: every data folder, its source and its digests.
   `docs/provenance/` holds the records.
 - [`DATA_PROVENANCE_AUDIT.md`](archive/DATA_PROVENANCE_AUDIT.md): the provenance and gap-coverage audit.
 - [`BENCHMARK.md`](archive/BENCHMARK.md): the lab against open-source quant projects and free data.
 - [`FREE_AI_AGENT.md`](archive/FREE_AI_AGENT.md): running a coding agent from a phone through GitHub Actions.
 
+</details>
+
 ### 4. Evidence summaries (dated)
+
+<details>
+<summary>Bilans datés (6 liens)</summary>
+
 - [PnL ranking, 2026-11-11](archive/pnl_ranking_20261111.md): every method ranked by net return and evidence,
   with France access.
 - [`EDGE_MAP.md`](EDGE_MAP.md): every method, round and book strategy in one of 34 families, each with who pays, when it wins and loses,
@@ -238,7 +192,13 @@ Read by task, not the whole list.
 - [`LEADS.md`](archive/LEADS.md): the owner's digest of the best leads (2026-11-02).
 - [`OLD_SESSION_EDGES.md`](archive/OLD_SESSION_EDGES.md): the edges of the owner's old session, and their replications.
 
+</details>
+
 ### 5. Methods, sources and topic notes
+
+<details>
+<summary>Méthodes, sources, sujets (21 liens)</summary>
+
 - **Sources:**
   - [`SOURCES.md`](archive/SOURCES.md) and [`CLAIMS.md`](archive/CLAIMS.md);
   - [`PRIMARY_EQUATIONS.md`](archive/PRIMARY_EQUATIONS.md): bounded primary reading and exact equations;
@@ -266,7 +226,13 @@ Read by task, not the whole list.
   - [hybrid review, 2026-10-29](archive/HYBRID_REVIEW_20261029.md): ranked combinations of leading strategies;
   - [the research folder guide](../research/README.md).
 
+</details>
+
 ### 6. What the owner sent: reels, videos and talks
+
+<details>
+<summary>Ce que le propriétaire a envoyé (5 liens)</summary>
+
 - [`REELS_TRANSCRIPT.md`](REELS_TRANSCRIPT.md): the owner's Instagram reels, from 2026-10-19 to early November.
 - [`VIDEO_DIG.md`](archive/VIDEO_DIG.md): the owner's TikToks, and long practitioner shows.
 - [`COMMENT_DIG.md`](archive/COMMENT_DIG.md): comment sections and transcripts.
@@ -274,7 +240,13 @@ Read by task, not the whole list.
 - Later reels have dated notes in `research/intake/reels_*.md`. The
   [intake guide](../research/intake/README.md#owner-sent-reels-and-videos) lists every one with its verdict.
 
+</details>
+
 ### 7. Audits and reviews
+
+<details>
+<summary>Audits et relectures (218 liens)</summary>
+
 - **Dated reviews in `docs/reviews/`, newest first:**
   - [Track A campaign summary: cross-venue funding, basis and carry, 2026-12-21](reviews/track_a_carry_campaign_20261221.md):
     R600-R602 all fail on the sealed window 2026-09-01..11-30 (NULL, NULL, LEVER_NONE), so no forward lane; the EEA
@@ -508,7 +480,13 @@ Read by task, not the whole list.
   - [Stakes that follow confidence (R945, a forward monitor): what the lab tried to size by conviction, what paid (volatility targets, agreement of signals, wider week-end gaps) and what lost (recent profit, switching to the winner), the owner's words in technical terms, and ten research axes](reviews/conviction_20261226.md)
 - [Audit des règles de base (26/12)](reviews/rules_audit_20261226.md): which of the lab's rules are measured, which are habits, and R946's contest of judging rules.
 
+</details>
+
 ### 8. History: dated plans and handoffs
+
+<details>
+<summary>Histoire : anciens plans (8 liens)</summary>
+
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of
 them.
 - [`METHODS_QUEUE.md`](archive/METHODS_QUEUE.md): a snapshot of the queue (2026-10-23). The live queue is
@@ -521,7 +499,13 @@ them.
 - [`docs/archive/PROSPECTIVE_LEADS_DRAFT_20261029.md`](archive/PROSPECTIVE_LEADS_DRAFT_20261029.md): the M090 and M322
   implementation review (not a PREREG).
 
+</details>
+
 ### 9. Engineering pointers
+
+<details>
+<summary>Pour les ingénieurs (15 liens)</summary>
+
 - **Paper vetoes** (not strategy approval, not real orders):
   - [`PaperSolvencyGuard`](../lab/paper_solvency.py) and its read-only
     [snapshot check](../scripts/check_paper_solvency.py);
@@ -539,5 +523,4 @@ them.
 - **Raw events:** [R400 path response](../experiments/path_response_v1/FINDINGS.md) and its
   [timestamp-only diagnosis](../scripts/audit_path_timing.py).
 
-Generated folder catalogs come from `scripts/catalog.py`. Edit their registry or docstring sources, not the
-generated text.
+</details>

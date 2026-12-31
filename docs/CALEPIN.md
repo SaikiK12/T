@@ -13,6 +13,8 @@ Aujourd'hui, rien n'est misé : aucune méthode n'a encore passé la règle d'ar
 | [Acheter la peur du week-end](../experiments/vol_weekend_v1/PREREG.md) | 0,80 | −1,09 | 5 sur 10 | Par à-coups | 5 juillet 2027 | 25 sur 100 |
 | [Reprendre les positions liquidées](../experiments/assignee_fwd/PREREG.md) | 2,31 | 1,34 | 0 sur 3 | En forme | 2 avril 2027 | 24 sur 100 |
 
+**Comment lire.** Ce sont des calculs sur d'anciens prix, frais comptés, sans ordre réel. Presque tous ces mois ont servi à choisir les règles : attends-toi à moins. *En forme* : les trois derniers mois connus gagnent au moins la moitié de l'habitude ; *s'essouffle* : moins que ça ; *par à-coups* : beaucoup de mois rouges, ou un seul mois fait tout. *Chances* : l'estimation, écrite d'avance, que le prochain contrôle, sur des jours que personne n'a encore vus, dise oui.
+
 ## Mois par mois, en euros sur 2 000 €
 
 | Mois | Attendre le week-end | L'ordre réservé aux humains | Le loyer entre deux plateformes | Attraper la secousse | Suivre la grande tendance | Vendre l'assurance d'une semaine | Acheter la peur du week-end | Reprendre les positions liquidées |
@@ -34,13 +36,13 @@ Aujourd'hui, rien n'est misé : aucune méthode n'a encore passé la règle d'ar
 ## Ce que fait chacune
 
 - **Attendre le week-end.** Quand la Bourse est fermée, des gens pressés paient cher. On laisse des ordres loin du prix et on attend. Ce qui l'arrête : la plateforme se ferme aux Français, ou la Bourse ouvre pour de bon le week-end.
-- **L'ordre réservé aux humains.** Sur Paradex, certains ordres ne peuvent être pris que par des gens, pas par des robots. On les sert, puis on se protège aussitôt ailleurs. Ce qui l'arrête : notre robot met plus d'une demi-seconde, ou la plateforme se vide.
+- **L'ordre réservé aux humains.** Sur Paradex, certains ordres ne peuvent être pris que par des gens, pas par des robots. On laisse un ordre pour eux ; dès qu'ils le prennent, on fait l'inverse sur une autre plateforme pour ne rien risquer sur le prix. Ce qui l'arrête : notre robot met plus d'une demi-seconde, ou la plateforme se vide.
 - **Le loyer entre deux plateformes.** Une même monnaie, achetée d'un côté et vendue de l'autre : on encaisse la différence de loyer entre Kraken et Hyperliquid. Ce qui l'arrête : le loyer passe sous 0,35 € par jour, ou une plateforme tombe.
-- **Attraper la secousse.** Sur Hyperliquid, une petite monnaie bouge de 3 % dans l'heure. Un robot pose alors un ordre plus loin, à 8 %, et ressort quatre heures après. Sur 82 jours jamais regardés, d'octobre à décembre 2026 : encore 2,56 € par jour, mais tout vient de novembre, et sans les cinq meilleurs jours il ne reste rien. Novembre 2025, hors du dessin, est compté : −159 €. Ce qui l'arrête : les secousses ne reviennent plus, ou la plateforme se ferme aux Français.
+- **Attraper la secousse.** Sur Hyperliquid, une petite monnaie bouge de 3 % dans l'heure. Un robot pose alors un ordre plus loin, à 8 %, et ressort quatre heures après. Du 30 septembre au 20 décembre 2026, 82 jours jamais regardés : encore 2,56 € par jour, mais tout vient de novembre, et sans les cinq meilleurs jours il ne reste rien. Novembre 2025, hors du dessin, est compté : −159 €. Ce qui l'arrête : les secousses ne reviennent plus, ou la plateforme se ferme aux Français.
 - **Suivre la grande tendance.** Bitcoin et Ether : on suit doucement le mouvement des dernières semaines. Petites pertes, rares gros gains. Sur les longues années, plutôt 0,50 € par jour ou moins. Ce qui l'arrête : le papier de 2027 finit sous zéro ; un mauvais mois ne suffit pas.
 - **Vendre l'assurance d'une semaine.** Des gens paient pour être protégés d'un gros mouvement des cryptos. On leur vend cette protection quand elle est trop chère. Demande environ 4 000 € pour tenir avec les autres. Ce qui l'arrête : un krach, ou une protection qui coûte trop cher à tenir.
 - **Acheter la peur du week-end.** Un contrat qui monte quand le marché s'agite, acheté samedi et revendu lundi. Un seul gros mois a fait tout le gain. Ce qui l'arrête : l'aller-retour coûte presque 1 %, ou le contrat est retiré.
-- **Reprendre les positions liquidées.** Chez Kraken, des volontaires reçoivent avec un rabais les positions fermées de force. On les revend en quelques secondes. Ce qui l'arrête : moins de 25 grosses positions dans le mois : elle dort.
+- **Reprendre les positions liquidées.** Chez Kraken, des volontaires reçoivent avec un rabais les positions des clients qui n'ont plus assez d'argent pour les tenir. On les revend en quelques secondes. Ce qui l'arrête : moins de 25 grosses positions de ce genre dans le mois : elle dort.
 
 ## Comment choisir
 
@@ -53,8 +55,8 @@ Aujourd'hui, rien n'est misé : aucune méthode n'a encore passé la règle d'ar
 
 - Le pari du dimanche soir sur les actions : 0,8 à 1,9 € par jour sur le passé, presque rien depuis mi-septembre. Contrôle le 23 avril 2027. Mêmes week-ends que la première méthode, donc il n'amortit rien.
 - Le cuivre le dimanche : environ 1 € par jour sur le passé, indécis sur des semaines neuves. Contrôle vers mars 2027.
-- Vendre une monnaie avant un gros déblocage de jetons : 0,6 à 1,2 € par jour sur le passé, par grands coups. Contrôle au printemps 2027 au plus tôt.
-- Le fonds à levier contre son action, le week-end : 0,35 € par jour sur le passé. Contrôle le 9 février 2027.
+- Vendre une monnaie juste avant que ses créateurs en reçoivent un gros paquet : 0,6 à 1,2 € par jour sur le passé, par grands coups. Contrôle au printemps 2027 au plus tôt.
+- Un fonds qui double les mouvements d'une action, contre cette action, le week-end : 0,35 € par jour sur le passé. Contrôle le 9 février 2027.
 
 ## Déjà essayées, à ne pas refaire
 

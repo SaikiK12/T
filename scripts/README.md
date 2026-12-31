@@ -9,6 +9,9 @@ line is the first line of the script's own docstring.
 
 ## Fetch: download archives and public history (87)
 
+<details>
+<summary>Open the list</summary>
+
 - [`fetch_adlstress.py`](fetch_adlstress.py): Inputs for adlstress_v1 (R487, M534): public daily candles (and 1h candles of 2025-10-09/10) for every (venue, coin) leg of the carry pairs open on 2025-10-10.
 - [`fetch_allvenue_funding.py`](fetch_allvenue_funding.py): All-venue funding and price panel for the Track A carry lanes (edge campaign 1, R600-R602).
 - [`fetch_asiaclose.py`](fetch_asiaclose.py): Inputs for R468 asiaclose_v1 (Asian single-stock perps across the daily local closure, on trade.xyz and Lighter).
@@ -97,7 +100,12 @@ line is the first line of the script's own docstring.
 - [`fetch_xyz_wknd.py`](fetch_xyz_wknd.py): Inputs for R462 xyzwknd_v1 (trade.xyz US-equity perps over the weekend).
 - [`fetch_xyztwin.py`](fetch_xyztwin.py): Inputs for R477 xyztwin_v1: xyz index, ETF and metal perps against a USD UCITS ETF or ETC twin on the LSE. Keyless.
 
+</details>
+
 ## Record: point-in-time collectors (cannot be backfilled) (50)
+
+<details>
+<summary>Open the list</summary>
 
 - [`record_book_costs.py`](record_book_costs.py): book_costs_v1 (R404): what a taker order costs on dYdX v4, KuCoin futures and MEXC futures for every listed perp, measured from the public order books, as set out in ...
 - [`record_cboe_chain.py`](record_cboe_chain.py): Twice-daily snapshot of the Cboe delayed option chains for QQQ, SPY and SPX: open interest, volume, implied volatility, delta, gamma, bid and ask of every listed option, from Cboe's free public ...
@@ -150,7 +158,12 @@ line is the first line of the script's own docstring.
 - [`scrape_hyperliquid.py`](scrape_hyperliquid.py): Forward collector of on-chain trader data from Hyperliquid, for docs/archive/CLAIMS.md C04 (do top on-chain traders keep winning; does mirroring their positions pay).
 - [`scrape_leaderboards.py`](scrape_leaderboards.py): Daily snapshots of public copy-trading leaderboards (Binance, OKX) for a forward persistence test (docs/archive/CLAIMS.md C02, C21, C22).
 
+</details>
+
 ## Forward: paper lanes and the loops that run them (43)
+
+<details>
+<summary>Open the list</summary>
 
 - [`archive_recordings.sh`](archive_recordings.sh): Pack the live recordings into the `data-archive` branch and push it (the owner chose this place on 2026-10-29).
 - [`forward_a_orderly_clamp.py`](forward_a_orderly_clamp.py): Forward paper lane a_orderly_clamp_fwd (R620, ORDERLYFWD 2026-12-22): long Orderly / short Extended, clamp gap.
@@ -196,7 +209,12 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (396)
+</details>
+
+## Run: one lane's frozen measurement (397)
+
+<details>
+<summary>Open the list</summary>
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -444,6 +462,7 @@ line is the first line of the script's own docstring.
 - [`run_presence.py`](run_presence.py): R383 presence_v1: does R282's oi_mcap book depend on whether a row has Binance metrics?.
 - [`run_prize_quoters.py`](run_prize_quoters.py): What a small account paid by Lighter's Liquidity Partner Program really earns (R1432): the weekly prize in LIT plus everything its trading made or lost, over the money it had on the platform.
 - [`run_propfirm.py`](run_propfirm.py): propfirm_v1 (R202): the lab's return streams under prop-firm rule sets, as set out in experiments/propfirm_v1/PREREG.md.
+- [`run_push_exit.py`](run_push_exit.py): R1450: what it really costs R1449's robot to get out.
 - [`run_qbasis.py`](run_qbasis.py): qbasis_v1 (R301): the dated-futures basis as a cross-sectional signal on Binance perps (M170, from Chi, Hao, Hu and Ran, J. Futures Markets 2023).
 - [`run_rawlead.py`](run_rawlead.py): R431 rawlead_v1 (M430 + M431): the sub-second lead of Binance's USDT perp book over its USDC perp book on the raw event tape, and what is left of it after this machine's latency and the taker fee.
 - [`run_rebalancing.py`](run_rebalancing.py): R232: fixed equal-weight rebalance cadences versus unchanged buy-and-hold units.
@@ -595,7 +614,12 @@ line is the first line of the script's own docstring.
 - [`run_xyzwknd_fwd.py`](run_xyzwknd_fwd.py): xyzwknd_fwd (R463): R462's weekend fade of trade.xyz US-stock perps, tested forward on fresh weekends from 2026-11-13, as set out in experiments/xyzwknd_fwd/PREREG.md.
 - [`run_zero_fee_book.py`](run_zero_fee_book.py): R589: many small signals, minute by minute, in one book that relearns every day and knows what each trade costs, at the prices of a venue without fees (Lighter).
 
+</details>
+
 ## Check: parity, audits and integrity (54)
+
+<details>
+<summary>Open the list</summary>
 
 - [`audit_fee_routes.py`](audit_fee_routes.py): R317 fixed fee-route decomposition on already-seen sealed R316 books.
 - [`audit_funding_notional.py`](audit_funding_notional.py): Run an invented funding-notional sign-flip demo; never reads market files.
@@ -652,7 +676,12 @@ line is the first line of the script's own docstring.
 - [`verify_literature_edges.py`](verify_literature_edges.py): Independent mathematical & empirical verification suite for literature-sourced edges.
 - [`xfund_parity.py`](xfund_parity.py): lab.xfund (the Python twin of qx spread) against a frozen engine run's output on the archive.
 
+</details>
+
 ## Build: tables, views and symbol maps (12)
+
+<details>
+<summary>Open the list</summary>
 
 - [`build_daily.py`](build_daily.py): Build the daily point-in-time panel (lab/daily.py): one row per (day, Binance perp) from every source the lab holds, plus the market-wide series, into data/daily/.
 - [`build_daily_v2.py`](build_daily_v2.py): Build the daily panel again with the complete Binance metrics (data/metrics_full/metrics_1h, from scripts/fetch_metrics_full.py) in place of data/metrics_1h, into data/daily_v2/. Same code ...
@@ -667,7 +696,12 @@ line is the first line of the script's own docstring.
 - [`venue_symbols_kd.py`](venue_symbols_kd.py): Symbol table for the KuCoin / dYdX venue replication of R275 and R276: one row per Binance USD-M perp with the file stem of the same coin on Gate, KuCoin and dYdX (empty where it is not listed or ...
 - [`venue_table.py`](venue_table.py): Write a qx spread symbol table from lab.venues: one row per Binance perp found on at least one of the venues asked for, columns `key`, `binance` and one per venue (the venue's symbol, '' where it ...
 
+</details>
+
 ## Research: videos, podcasts and transcripts (docs/archive/VIDEO_DIG.md) (5)
+
+<details>
+<summary>Open the list</summary>
 
 - [`dig_comments.py`](dig_comments.py): Comment sections as searchable text: where practitioners answer each other, not where they present.
 - [`dig_podcasts.py`](dig_podcasts.py): Practitioner podcasts as searchable text: the people of docs/archive/VIDEO_DIG.md through their shows' RSS feeds.
@@ -675,7 +709,12 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
+</details>
+
 ## Tools and everything else (308)
+
+<details>
+<summary>Open the list</summary>
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -985,3 +1024,5 @@ line is the first line of the script's own docstring.
 - [`xyzns_rule.py`](xyzns_rule.py): R464 xyzns_wknd_v1 rule, frozen in experiments/xyzns_wknd_v1/PREREG.md: R462's weekend fade moved from trade.xyz US-stock perps to its US equity-index, commodity and FX perps.
 - [`xyzwknd_rule.py`](xyzwknd_rule.py): R462 xyzwknd_v1 rule, frozen in experiments/xyzwknd_v1/PREREG.md: trade.xyz (Hyperliquid HIP-3) US-equity perps are priced internally from Friday 20:00 to Sunday 20:05 New York time.
 - [`yieldtri_fetch.py`](yieldtri_fetch.py): Fetch the yield-triangle inputs (YIELDTRI, R884): LST and underlying daily prices and LST staking-yield charts.
+
+</details>
