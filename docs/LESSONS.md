@@ -11,6 +11,12 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L194 (2026-12-31): the good year that chose the rule came after a bad one that I could have read first
+- **What happened.** The push robot was chosen on ten months of Hyperliquid, passed to a page, to 82 fresh days, to the order books (R1448, R1449, R1450). Only then did I replay it, unchanged, on Binance: five years, 606 contracts, half an hour of GitHub's machines ([R1451](../experiments/push_law_v1/FINDINGS.md)). It pays over the five years and loses 1.90 euros a day in the last one.
+- **What surprised me.** The outside story I found convincing (forced selling pays, lonely falls do not) was true to 2024 and false since, on both venues. And the account's worst night was kept small by luck: its forty lines were already full when 504 orders were served at a loss of 12.6%.
+- **What I do differently.** The older years elsewhere are read before the forward page, not after three rounds: the same half hour would have set the forecast. A worst day is given with what would have been served had the lines been free.
+- **Which line it changes.** `CLAUDE.md`, Habits: the public copy is searched for the years before those that chose the rule, too.
+
 ## L193 (2026-12-31): a public page is read by strangers, and a script that copies by itself publishes by itself
 - **Surprise.** The owner: "la façade… beaucoup trop de choses en désordre". Looking at the repository as a visitor: the state page had 545 lines, the
   index 543, my own rules 541, with paragraphs dated November under a title that said "true now". And `scripts/owner_ledger.py`, meant to copy the

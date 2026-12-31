@@ -152,7 +152,7 @@ sample showed) and the jump that can happen, never by the sample's variance, at 
 - **Each action, the best way?** Does a file already answer it? What premise does it rest on? Who reads it before the owner?
 - **Say what was not checked.** Describe a book by what it holds and earns, measured. Numbers before narrative: 90% of my errors were in the
   direction of a cleaner story. A money rule must hold under my prior, half of it, and the base rate.
-- **Before a recorder or a wait, look for a public copy of the whole record** (L191), and read the source's terms before the first call (L184). Every
+- **Before a recorder or a wait, look for a public copy of the whole record** (L191), older years elsewhere included, and replay the rule there unchanged first (L194); read the source's terms before the first call (L184). Every
   list of names and dates first loses what is reserved or sealed (`lab/sealed.py`, L178).
 - **A status word** (answered, killed, closed, alive) follows only the observation the page names as decisive; before it, "leaning". Before
   naming why a rent opened or closed, measure both sides by year (L054, L055).

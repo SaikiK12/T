@@ -13,11 +13,12 @@ Une page, réécrite et jamais allongée. Dernière fois : 31-12-2026. Ce qu'ell
   1,10 € par jour sur l'année, 0,36 d'octobre à décembre.
 - **La dernière trouvée :** un robot qui attend les petites monnaies à 8 % de leur prix quand elles s'emballent
   ([R1449](../experiments/catch_push_v1/FINDINGS.md)). +1,91 € par jour sur 82 jours jamais ouverts, sortie comptée dans les
-  carnets d'ordres ([R1450](../experiments/push_exit_v1/FINDINGS.md)), mais une perte sans ses cinq meilleurs jours. Second contrôle après le 31 mars 2027.
+  carnets d'ordres ([R1450](../experiments/push_exit_v1/FINDINGS.md)), mais une perte sans ses cinq meilleurs jours. La même règle sur
+  Binance, de 2021 à 2025 : +2,79 € par jour en moyenne, **−1,90 € sur la dernière année** ([R1451](../experiments/push_law_v1/FINDINGS.md)). Second
+  contrôle après le 31 mars 2027.
 
 ## Ce que je fais maintenant
-- Essayer la même règle, sans rien y changer, sur une autre plateforme et d'autres années (Binance, 2021 à 2025) : une loi du marché
-  ou une bonne saison ? Et ne paie-t-elle que si plusieurs monnaies tombent ensemble ? ([R1451](../experiments/push_law_v1/PREREG.md))
+- Chercher où, en 2026, quelqu'un est encore obligé d'accepter un mauvais prix : les règles qui servent les gens tiennent mieux que les mouvements de prix.
 - Écrire, avant juin, le programme qui calculerait les ordres du week-end. Il ne les envoie pas.
 - Les autres pistes ouvertes sont dans [le registre des questions](reviews/open_questions.md).
 
@@ -38,7 +39,7 @@ Une page, réécrite et jamais allongée. Dernière fois : 31-12-2026. Ce qu'ell
 
 ## Pour les agents
 
-- **Numéros libres :** R1452, M672, F1240, L194. Mes blocs : R1400 à R1459, F500 et plus. Ceux de Kiro et de Cursor bougent :
+- **Numéros libres :** R1452, M672, F1240, L195. Mes blocs : R1400 à R1459, F500 et plus. Ceux de Kiro et de Cursor bougent :
   chercher un numéro sur toutes les branches distantes avant de le prendre.
 - **Ce qui tourne :** les enregistreurs et les paris sur papier sont des workflows GitHub ; chacun écrit dans sa branche
   `claude/*-data` ou dans son dossier. La liste : `python scripts/lab_board.py`. Si Claude s'arrête :
