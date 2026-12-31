@@ -1,0 +1,44 @@
+name: Heavy calculation (Claude)
+# For a question too long for one machine (CLAUDE.md rule 28): one script of scripts/, one job for each number of the list, sums kept five days. Started by hand.
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "file in scripts/, without .py"
+        required: true
+      command:
+        description: "its first word"
+        default: "week"
+      list:
+        description: "JSON list of numbers"
+        required: true
+permissions:
+  contents: read
+jobs:
+  part:
+    if: github.repository == 'SaikiK12/T'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        k: ${{ fromJSON(inputs.list) }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          sparse-checkout: scripts
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: "3.13"
+      - run: pip install -q pandas==2.2.3 pyarrow==26.0.0 numpy==2.3.5
+      - run: python -W ignore "scripts/$SCRIPT.py" "$COMMAND" "$K" out
+        env:
+          SCRIPT: ${{ inputs.script }}
+          COMMAND: ${{ inputs.command }}
+          K: ${{ matrix.k }}
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: week-${{ matrix.k }}
+          path: out
+          retention-days: 5

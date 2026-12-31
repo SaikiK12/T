@@ -196,7 +196,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (395)
+## Run: one lane's frozen measurement (396)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -244,6 +244,7 @@ line is the first line of the script's own docstring.
 - [`run_carrycrash.py`](run_carrycrash.py): carrycrash_v1 (R207): high market-wide carry as a BTC crash signal, as set out in experiments/carrycrash_v1/PREREG.md.
 - [`run_carryhurdle.py`](run_carryhurdle.py): carryhurdle_v1 (R483, M478/M481, gate 0): do the lab's audited cross-venue carry books beat the passive stablecoin yields that harvest the same payer (Ethena sUSDe) or lend the same dollars (Aave ...
 - [`run_cascmkt.py`](run_cascmkt.py): cascmkt_v1 (R253): buy the equal-weight market for 24 h after an hour in which at least 3 top-50 perps show R252's long-cascade trigger, as set out in experiments/cascmkt_v1/PREREG.md.
+- [`run_catch_push.py`](run_catch_push.py): Catch a push (M669): when a coin has moved 3% from the last price of the hour before, a small robot leaves one order further away; served or not on every real trade of Hyperliquid ...
 - [`run_cbprem.py`](run_cbprem.py): cbprem_v1 (R210): the Coinbase premium as a BTC/ETH signal, as set out in experiments/cbprem_v1/PREREG.md.
 - [`run_cde_carry_screen.py`](run_cde_carry_screen.py): R424 sole offline fixed CDE/Kraken net proxy screen; no native journal or HTTP.
 - [`run_cde_rate_contract.py`](run_cde_rate_contract.py): R423 one-run exact Advanced/MDA field qualification; no return or rate summary.
