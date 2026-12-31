@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-31T08:00:00+00:00",
+ "last_scored_hour": "2026-12-31T09:00:00+00:00",
  "days_ticketed": 91,
  "BIN": {
   "coverage": {
@@ -12,7 +12,7 @@
     "apr": 0.24810996245529776
    }
   ],
-  "market_mean_apr_now": -0.4284279245981233,
+  "market_mean_apr_now": -0.42907611606555535,
   "top_apr_now": [
    {
     "symbol": "MAGMAUSDT",
@@ -117,7 +117,7 @@
     "apr": 0.3252149981138549
    }
   ],
-  "market_mean_apr_now": -0.4359533929662634,
+  "market_mean_apr_now": -0.442579880933622,
   "top_apr_now": [
    {
     "symbol": "MAGMAUSDT",
