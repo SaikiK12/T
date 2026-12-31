@@ -1,5 +1,5 @@
 {
- "last_hour": "2026-12-31T13:00:00+00:00",
+ "last_hour": "2026-12-31T14:00:00+00:00",
  "days_scored": 91,
  "short_now": {
   "tvc": [
@@ -12,19 +12,19 @@
   ],
   "t24": [
    "BTWUSDT",
-   "HOMEUSDT",
    "MAGMAUSDT",
    "RIVERUSDT",
    "SKHYNIXUSDT",
-   "SKYAIUSDT"
+   "SKYAIUSDT",
+   "STRKUSDT"
   ],
   "t4": [
-   "ETHUSDT",
+   "EDENUSDT",
+   "EVAAUSDT",
    "MSTRUSDT",
-   "RIVERUSDT",
-   "SAMSUNGUSDT",
+   "SNDKUSDT",
    "SOLUSDT",
-   "SOXLUSDT"
+   "STRKUSDT"
   ]
  },
  "A": {
