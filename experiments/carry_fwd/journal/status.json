@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-31T07:00:00+00:00",
+ "last_scored_hour": "2026-12-31T08:00:00+00:00",
  "days_ticketed": 91,
  "BIN": {
   "coverage": {
@@ -9,29 +9,29 @@
   "held_now": [
    {
     "symbol": "HOMEUSDT",
-    "apr": 0.24549047927090822
+    "apr": 0.24810996245529776
    }
   ],
-  "market_mean_apr_now": -0.43645123284307774,
+  "market_mean_apr_now": -0.4284279245981233,
   "top_apr_now": [
    {
     "symbol": "MAGMAUSDT",
-    "apr": 4.95937664194571,
+    "apr": 5.210967494852715,
     "spot": false
    },
    {
     "symbol": "POWERUSDT",
-    "apr": 0.45280926939691807,
+    "apr": 0.44230213564029935,
     "spot": false
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.34144168213363935,
+    "apr": 0.32708744856184546,
     "spot": false
    },
    {
     "symbol": "HOMEUSDT",
-    "apr": 0.24549047927090822,
+    "apr": 0.24810996245529776,
     "spot": true
    },
    {
@@ -68,7 +68,7 @@
    "avg_open": 0.046296296296296294,
    "ann": -0.00023708778962636213,
    "sharpe": -0.2793910312117031,
-   "t_nw": -0.2529057418256125,
+   "t_nw": -0.25290574182561254,
    "max_dd": 0.00032947099423616616,
    "go_real_invested": {
     "n": 4,
@@ -98,7 +98,7 @@
   "held_now": [
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.13845666440829518
+    "apr": 0.1496499984326268
    },
    {
     "symbol": "FIGHTUSDT",
@@ -106,32 +106,32 @@
    },
    {
     "symbol": "MAGMAUSDT",
-    "apr": 4.966433365001043
+    "apr": 5.218526698693799
    },
    {
     "symbol": "POWERUSDT",
-    "apr": 0.4512616654028534
+    "apr": 0.4417716652884944
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.3398149977450279
+    "apr": 0.3252149981138549
    }
   ],
-  "market_mean_apr_now": -0.4440094644767525,
+  "market_mean_apr_now": -0.4359533929662634,
   "top_apr_now": [
    {
     "symbol": "MAGMAUSDT",
-    "apr": 4.966433365001043,
+    "apr": 5.218526698693799,
     "spot": true
    },
    {
     "symbol": "POWERUSDT",
-    "apr": 0.4512616654028534,
+    "apr": 0.4417716652884944,
     "spot": true
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.3398149977450279,
+    "apr": 0.3252149981138549,
     "spot": true
    },
    {
@@ -141,7 +141,7 @@
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.13845666440829518,
+    "apr": 0.1496499984326268,
     "spot": true
    }
   ],
