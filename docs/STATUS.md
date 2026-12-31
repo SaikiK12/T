@@ -19,7 +19,8 @@ Une page, réécrite et jamais allongée. Dernière fois : 31-12-2026. Ce qu'ell
 
 ## Ce que je fais maintenant
 - Chercher où, en 2026, quelqu'un est encore obligé d'accepter un mauvais prix : les règles qui servent les gens tiennent mieux que les mouvements de prix.
-- Écrire, avant juin, le programme qui calculerait les ordres du week-end. Il ne les envoie pas.
+- Le programme qui calcule les deux ordres du week-end est écrit ([weekend_orders.py](../scripts/weekend_orders.py)) : il retrouve les 265 ordres du
+  passé. Il n'envoie rien, et ne montre rien tant que le test de juin n'a pas dit « ça paie ».
 - Les autres pistes ouvertes sont dans [le registre des questions](reviews/open_questions.md).
 
 ## Les prochaines réponses
