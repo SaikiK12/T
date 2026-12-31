@@ -1145,3 +1145,6 @@ F1236,resolve,R1451 the rule PAYS,2026-12-31T15:37Z,,,experiments/push_law_v1/FI
 F1237,resolve,R1451 in company PAYS,2026-12-31T15:37Z,,,experiments/push_law_v1/FINDINGS.md,1,t 3.14
 F1238,resolve,R1451 BETTER,2026-12-31T15:37Z,,,experiments/push_law_v1/FINDINGS.md,1,t 3.48 and 2.70
 F1239,resolve,R1451 A SISTER PAGE,2026-12-31T15:37Z,,,experiments/push_law_v1/FINDINGS.md,0,last 365 days -3.27 euros a day
+F1240,forecast,R1452 PAYS,2026-12-31T18:37Z,the rule PAYS on the winter 2025-26,0.3,experiments/resting_futures_v1/PREREG.md,,
+F1241,forecast,R1452 LOSES,2026-12-31T18:37Z,the rule LOSES on the winter 2025-26,0.27,experiments/resting_futures_v1/PREREG.md,,
+F1242,forecast,R1452 oil lowers the mean,2026-12-31T18:37Z,with oil and gas the mean of a week-end is lower than without,0.6,experiments/resting_futures_v1/PREREG.md,,

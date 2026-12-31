@@ -211,7 +211,7 @@ line is the first line of the script's own docstring.
 
 </details>
 
-## Run: one lane's frozen measurement (398)
+## Run: one lane's frozen measurement (399)
 
 <details>
 <summary>Open the list</summary>
@@ -472,6 +472,7 @@ line is the first line of the script's own docstring.
 - [`run_reserved_batch.py`](run_reserved_batch.py): Reserved batch 1 (docs/GATES.md): every candidate the earlier lanes pre-committed, read once on the reserved samples and decided together.
 - [`run_reserved_batch3.py`](run_reserved_batch3.py): R392 reserved batch 3 (docs/GATES.md): three pre-committed candidates, read once, as set out in experiments/reserved_batch3/PREREG.md.
 - [`run_resting_asia.py`](run_resting_asia.py): R1426 (M648), `experiments/resting_asia_v1/PREREG.md`: waiting orders like R1422's, renewed every hour, on eight Asian share contracts of trade.xyz, on the weekday nights their home exchange is shut.
+- [`run_resting_futures.py`](run_resting_futures.py): Orders left waiting 1% away on trade.xyz's index, metal and currency contracts while their own futures market is shut for the week-end (R1452).
 - [`run_resting_fwd.py`](run_resting_fwd.py): R1425 (M647), `experiments/resting_fwd/PREREG.md`: one waiting purchase and one waiting sale at a time while New York is shut, on closures from 1 January 2027 on.
 - [`run_resting_holiday.py`](run_resting_holiday.py): R1424 (M646), `experiments/resting_holiday_v1/PREREG.md`: R1422's waiting orders over the seven long week-ends of 2026 (three closed days instead of two), never read before.
 - [`run_resting_kraken.py`](run_resting_kraken.py): R1427 (M649), `experiments/resting_kraken_v1/PREREG.md`: R1422's waiting orders on Kraken's own share contracts at week-ends, judged on Kraken's real books and raw trades.

@@ -1,0 +1,28 @@
+"""Cost of crossing 1,000 dollars at the way out (last minutes before Sunday 20:00 New York), from the books of week-ends already read. Costs only, in bp of the middle."""
+import sys; sys.path.insert(0,"/home/user/T/scripts"); import fetch_xyz_fills as f,pyarrow as pa,pyarrow.compute as pc,pyarrow.parquet as pq,pandas as pd,numpy as np
+from concurrent.futures import ThreadPoolExecutor
+C=[f"xyz:{c}" for c in "SP500 XYZ100 JP225 GOLD SILVER PLATINUM PALLADIUM COPPER EUR GBP JPY".split()]
+import time; T0=time.time()
+D="2026-04-26 2026-05-24 2026-06-21 2026-07-19 2026-08-16 2026-09-13 2026-10-11 2026-10-25".split()
+def cost(side,mid,s,need=1000.):
+    left,paid,got=need,0.,0.
+    for l in side:
+        p,z=float(l["px"]),float(l["sz"]); u=min(left,p*z); got+=u/p; paid+=u; left-=u
+        if left<=1e-9: return s*(paid/got/mid-1)*1e4
+    return np.nan
+def one(d):
+    try:
+        q=pq.ParquetFile(f.Far(f"orderbooks_perps/orderbooks_perps_{d}.parquet")); n=q.metadata.num_row_groups; i=q.schema_arrow.names.index("time"); R=[]
+        for g in range(n):
+            st=q.metadata.row_group(g).column(i).statistics
+            if st is not None and pd.Timestamp(st.max)<pd.Timestamp(d+" 23:50"): continue
+            t=q.read_row_group(g,columns=["coin","time","bids","asks"]); t=t.filter(pc.and_(pc.is_in(t["coin"],value_set=pa.array(C)),pc.greater_equal(t["time"],pa.scalar(pd.Timestamp(d+" 23:50"),pa.timestamp("us"))))).to_pandas()
+            for r in t.itertuples():
+                if len(r.bids)==0 or len(r.asks)==0: continue
+                m=(float(r.bids[0]["px"])+float(r.asks[0]["px"]))/2; R.append((d,r.coin[4:],cost(r.bids,m,-1),cost(r.asks,m,1)))
+        print(d,len(R),round(time.time()-T0),flush=True); return R
+    except Exception as e: return [(d,"ERR "+str(e)[:60],np.nan,np.nan)]
+with ThreadPoolExecutor(3) as p: R=[r for o in p.map(one,D) for r in o]
+x=pd.DataFrame(R,columns="d coin sell buy".split()); x["c"]=(x.sell+x.buy)/2
+print(x[x.coin.str.startswith("ERR")].coin.tolist()); x=x[~x.coin.str.startswith("ERR")]
+print(x.groupby("coin").c.agg(["size","median","mean","max"]).round(2).join(x.groupby("coin").d.nunique()).to_string())

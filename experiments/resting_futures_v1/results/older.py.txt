@@ -1,0 +1,8 @@
+"""The frozen runner's own play() on Binance's tokenised gold and euro, week-ends 2021 to September 2026 (days already read by R947 for another rule)."""
+import sys,glob; sys.path.insert(0,"/home/user/T/scripts"); import pandas as pd,run_resting_futures as r
+r.KIND.update(PAXGUSDT="metal",EURUSDT="currency")
+for c,cost in (("PAXGUSDT",22.),("EURUSDT",22.)):
+    X=pd.concat([pd.read_parquet(f) for f in sorted(glob.glob(f"/home/user/T/data/paxg_1m/{c}_*.parquet"))]); X["d"]=pd.to_datetime(X.t,unit="s"); X=X.sort_values("d"); r.COST[c]=cost
+    for name,kw in (("the rule",{}),("passed by 20",dict(beyond=20.)),("Friday, open",dict(window=r.open_market))):
+        q,s=r.play(X,**kw); print(r.line(f"{c} {name}, costs {cost:.0f} bp",q,s,None)); e,n=r.book(q,s)
+        if name=="the rule": print("   by year, fills and mean: "+", ".join(f"{y} {len(g)} {g.mean():+.0f}" for y,g in n.groupby(q.s.dt.year)))

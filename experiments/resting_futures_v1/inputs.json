@@ -1,0 +1,11 @@
+{
+ "scripts/run_resting_futures.py": "f2bd3506d6e6c3c85a37f122661580f5ea067e5ee063a3735b453e6dcdb54a90",
+ "scripts/fetch_xyz_fills.py": "4ddb1a627bb873b3f113db230eaaf2ae0adcf73a2b46a326b5dee9f5558af452",
+ "tests/test_run_resting_futures.py": "a1dae2a205f741974693a7937edbcb0b9200d79166403966cfb99118fa790cb5",
+ "experiments/resting_futures_v1/results/older.py.txt": "fd0a42835d7c41c2a570845c8a7986dc5cb8e16bce43efa648ae10d98120ff35",
+ "experiments/resting_futures_v1/results/older.txt": "f4aed13728b66166a01e93249d6d0f4144de660c51a332271df08fecc85facf4",
+ "experiments/resting_futures_v1/results/pilot.txt": "d79d6ea42bc52a552f5af5b79a131b8cc54031edada502259a6638b78aae951a",
+ "experiments/resting_futures_v1/results/power.txt": "44cbdd2196181e37a62934151effc8621777d9928a004807770406c2eaa006cf",
+ "experiments/resting_futures_v1/results/way_out.py.txt": "bf2ad421515d6dae6ef4343f805d3632b769e71ba03b5de2d13a1aad6445ea02",
+ "experiments/resting_futures_v1/results/way_out.txt": "8cd65fc24fd879209b2daccb8542881b2eba7bf9a5320b663f8e61aff165d2ab"
+}
