@@ -1,20 +1,20 @@
 {
  "lane": "xfund_bfx_fwd",
  "rid": "R524",
- "updated": "2026-12-30T06:57:34.763578+00:00",
+ "updated": "2026-12-31T01:24:12.131404+00:00",
  "waiting": false,
  "ready": {
   "binance": 1.0,
-  "bitfinex": 0.409
+  "bitfinex": 1.944
  },
  "data": {
-  "binance": {
+  "bitfinex": {
    "files": 69,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
   },
-  "bitfinex": {
+  "binance": {
    "files": 69,
    "failed": 0,
    "changed_on_overlap": 0,
@@ -77,12 +77,6 @@
     "spread_in": 0.0587
    },
    {
-    "coin": "DOT",
-    "long": "bitfinex",
-    "short": "binance",
-    "spread_in": 0.0674
-   },
-   {
     "coin": "SOL",
     "long": "bitfinex",
     "short": "binance",
@@ -93,18 +87,30 @@
     "long": "bitfinex",
     "short": "binance",
     "spread_in": 0.0534
+   },
+   {
+    "coin": "DOGE",
+    "long": "binance",
+    "short": "bitfinex",
+    "spread_in": 0.0586
+   },
+   {
+    "coin": "LTC",
+    "long": "bitfinex",
+    "short": "binance",
+    "spread_in": 0.0507
    }
   ],
-  "scored_days": 35,
+  "scored_days": 36,
   "late_days": 13,
-  "total": 0.0011401976,
-  "total_2x": 0.0004051975999999998,
-  "total_3x": -0.00032980240000000005,
-  "total_close": 0.0014128921999999999,
-  "nw_t": 1.1158783951230278,
+  "total": 0.0009324544999999998,
+  "total_2x": 0.0001974544999999998,
+  "total_3x": -0.0005375455000000001,
+  "total_close": 0.0012051490999999998,
+  "nw_t": 0.9118045808916727,
   "max_drawdown": -0.0011118181000000001,
   "replay_days": 34,
   "replay_total": 0.0004750859999999998
  },
- "last_day": "2026-12-30"
+ "last_day": "2026-12-31"
 }

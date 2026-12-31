@@ -112,3 +112,7 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-28T01:20:11Z,2026-12-28,A,enter,SAGA,hyperliquid,kraken,0.500660,false,ontime,0.01013,0.01008,0.01012,0.010085
 2026-12-30T01:21:14Z,2026-12-30,A,exit,SAND,kraken,aster,0.447568,false,ontime,0.0275,0.02731,0.027565,0.027555
 2026-12-30T01:21:14Z,2026-12-30,A,enter,LUNA2,aster,kraken,0.517405,false,ontime,0.02682,0.02684,0.026885,0.02685
+2026-12-31T01:19:23Z,2026-12-31,A,exit,YFI,kraken,aster,0.939052,true,ontime,1443,1428,,1495.5
+2026-12-31T01:19:23Z,2026-12-31,A,exit,LUNA2,aster,kraken,0.517405,true,ontime,0.02675,0.02701,0.027765,
+2026-12-31T01:19:23Z,2026-12-31,A,enter,EIGEN,aster,kraken,0.511890,false,ontime,0.06775,0.0674,0.069385,0.0694
+2026-12-31T01:19:23Z,2026-12-31,A,enter,PORTAL,aster,kraken,0.455180,false,ontime,0.01606,0.01602,0.016345,0.01633

@@ -1,29 +1,30 @@
 {
  "lane": "xfund_eea3_fwd",
  "rid": "R512",
- "updated": "2026-12-30T01:22:16.695388+00:00",
+ "updated": "2026-12-31T01:20:24.362728+00:00",
  "waiting": false,
  "ready": {
   "kraken": 1.0,
-  "hyperliquid": 0.99,
-  "aster": 1.016
+  "hyperliquid": 0.98,
+  "aster": 0.985
  },
  "data": {
   "hyperliquid": {
    "files": 101,
-   "failed": 1,
+   "failed": 2,
    "changed_on_overlap": 0,
    "failed_some": [
-    "KAITO"
+    "FIL",
+    "HBAR"
    ]
   },
-  "aster": {
+  "kraken": {
    "files": 132,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
   },
-  "kraken": {
+  "aster": {
    "files": 132,
    "failed": 0,
    "changed_on_overlap": 0,
@@ -72,12 +73,6 @@
     "long": "kraken",
     "short": "hyperliquid",
     "spread_in": 1.131
-   },
-   {
-    "coin": "YFI",
-    "long": "kraken",
-    "short": "aster",
-    "spread_in": 0.9391
    },
    {
     "coin": "BIO",
@@ -152,22 +147,28 @@
     "spread_in": 0.5007
    },
    {
-    "coin": "LUNA2",
+    "coin": "EIGEN",
     "long": "aster",
     "short": "kraken",
-    "spread_in": 0.5174
+    "spread_in": 0.5119
+   },
+   {
+    "coin": "PORTAL",
+    "long": "aster",
+    "short": "kraken",
+    "spread_in": 0.4552
    }
   ],
-  "scored_days": 40,
+  "scored_days": 41,
   "late_days": 1,
-  "total": 0.021299035799999998,
-  "total_2x": 0.0194090358,
-  "total_3x": 0.0175190358,
-  "total_close": 0.0244780959,
-  "nw_t": 3.8702988793817203,
+  "total": 0.0197585372,
+  "total_2x": 0.0177985372,
+  "total_3x": 0.0158385372,
+  "total_close": 0.0231539148,
+  "nw_t": 3.2508368929357983,
   "max_drawdown": -0.005137402499999999,
   "replay_days": 29,
   "replay_total": 0.007991831399999998
  },
- "last_day": "2026-12-30"
+ "last_day": "2026-12-31"
 }
