@@ -2,7 +2,7 @@
 
 > **Si les sessions de Claude s'arrêtent :** ce qui continue seul, le calendrier et comment lire : [PASSATION.fr.md](guides/PASSATION.fr.md). Les verdicts de décembre en français : [LISEZMOI](reviews/december_reads/LISEZMOI.md).
 
-**Rewritten in place, never appended. Last rewrite: 2026-12-30 by Claude, for "En bref" and the dates; sections 1, 2, 4 and 5 are of 2026-11-18 to 11-23.**
+**Rewritten in place, never appended. Last rewrite: 2026-12-31 by Claude, for "En bref" and the dates; sections 1, 2, 4 and 5 are of 2026-11-18 to 11-23.**
 - If this date is more than two weeks old, trust `registry/rounds.csv` and `python scripts/lane_census.py` over this
   page.
 - Why this page exists: [reviews/stepback_20261116.md](reviews/stepback_20261116.md). The plan it follows:
@@ -17,9 +17,13 @@
   - **Sans plateforme de trading :** primes de bienvenue, fonds d'actions du monde dans un PEA, concours de prévision pour robots ([fiches F, G et H](STRATEGY_BOOK.md)).
   - **Pour chaque décision, la meilleure règle mesurée :** [le livre des règles](methods/decision_rules.md). Les questions ouvertes : [le registre](reviews/open_questions.md).
   - **Les entrées d'avant le 22-12** sont dans [l'archive](archive/status_entries_202612.md).
+- **31-12-2026 : « tu recherches mal, avec des mots par défaut ». Vrai sur le fond.** Pas de mise.
+  - **Compté :** 1 573 recherches web dans cette session, aucune dans les mots de ceux qui tradent. Deux lecteurs envoyés chez eux (Japon, Chine, Russie) : seize récits de vrais échanges, et une piste rouverte. [Lieux, mots, récits](METHOD_LIBRARY.md) ; règle 21 de `CLAUDE.md` ; leçon L189.
+  - **La page du compte est figée : [R1444](../experiments/account_v1/PREREG.md).** Les ordres du week-end seuls, lignes au levier 8, pire week-end imaginé 7,5 %. Regards à partir du 8 juin (après R1425) et du 1er octobre 2027. Les ordres réservés aux gens restent dehors : à pertes égales, ils baissent la chance d'une preuve (14 sur 100 contre 20, et non 14 contre 10 comme écrit la veille).
+  - **Piste rouverte, M517 :** les gros ordres découpés d'Hyperliquid sont publics et gratuits à lire. Premier regard sur 212 gros ordres d'octobre à juin : presque tout le gain vient d'un seul compte. L'historique d'autres comptes est en cours de collecte ; aucune conclusion.
 - **30-12-2026, dans la nuit : un compte entier, plus une stratégie à la fois.** Le propriétaire demande une méthode qui tienne malgré les mois rouges, et que je la trouve moi-même. Pas de mise.
   - **Décidé :** [le compte que je ferais tourner](STRATEGY_BOOK.md), jugé en bloc. Une pièce sort quand sa raison disparaît, à sa perte limite ou par sa propre page, jamais après un mois rouge.
-  - **À FAIRE EN PREMIER, avant le 1er janvier 2027 à 00:00 UTC :** écrire et figer la page commune (ordres du week-end au levier 8, ordres réservés aux gens par lots de 1 000 $ ; pire semaine imaginée 13,5 % ; regards le 8 juin après R1425 et le 1er octobre 2027). Les prix restent fermés jusque-là. Identifiants libres : R1444, M664, F1202.
+  - **Fait le 31 :** la page est figée, avec une seule pièce (ci-dessus). Identifiants libres : R1445, M665, F1207, L190.
   - **Lu dehors :** les vrais comptes de Robert Carver, qui gagne vraiment avec un petit compte, et qui prend les ordres en attente (questions TAKER1 et REVFR1 du [registre](reviews/open_questions.md)).
 - **30-12-2026 (soir), « la confiance se construit sur plusieurs bases » et « tu adhères à toutes mes idées ».** Pas de mise.
   - **Plusieurs bases (R1443, [résultat](../experiments/bases_v1/FINDINGS.md)) : indécis trois fois.** Une stratégie publiée sans base solide gagne encore 60 fois sur 100, avec trois bases 84 ; mais choisir sur la somme n'est pas prouvé meilleur que choisir sur le seul passé de la règle, et sur nos 99 tests le compte n'annonce pas clairement le résultat.
@@ -445,11 +449,13 @@
 | **after the week-ends of 2027-04-23, 06-04, 08-27** | R1416, the main week-end bet: read trade.xyz's list of changes, write `opening.csv` if the public can trade shares at week-ends, then `python scripts/run_xyzbal_fwd2.py look` ([PREREG](../experiments/xyzbal_fwd2/PREREG.md)). After its last word: R1420 `python scripts/run_home_shut.py look` |
 | about 2027-03 and end of June (12, then 24 trades) | R1418, copper alone: `python scripts/run_copper_fwd.py count`, then `look 1\|2` |
 | from 2027-06-08, once | R1425, one waiting purchase and one waiting sale at week-ends, after R1416's look of 4 June: `python scripts/run_resting_fwd.py look` |
+| from 2027-06-08, once, after R1425 | R1444 `account_v1`, look 1, the money rule on the same trades at 8x a line: `python scripts/run_weekend_account.py look 1` |
 | from 2027-06-08, once, right after R1425 | R1430, were those orders really served: `python scripts/check_resting_served.py TRADES_DIR` on the content of `claude/xyz-trades-data` ([page](../experiments/resting_served/PREREG.md)) |
 | from 2027-06-08, once, after R1425 and R1430 | R1429, the same rule on OKX Europe: first `mkdir -p data/okx_share_4h && git archive origin/claude/okx-xperp-data share_4h \| tar -x --strip-components=1 -C data/okx_share_4h`, then `python scripts/run_resting_okx.py look` ([page](../experiments/resting_okx_fwd/PREREG.md)) |
 | from 2027-06-01 and 2027-08-31 | R1411, the week-end books added up, only after R1416, R1404 and R1408 have read: `python scripts/run_weekend_pool.py look 1\|2` |
 | at 20, then 45 large events | R1412, large token unlocks: `python scripts/run_unlock_large.py count`, once a month, then `look 1\|2` |
 | 2027-07-05 and 2028-04-05 | R599, four small books on the same money, after R569, R574, R593 and R597: `python scripts/run_four_books.py look 1\|2` |
+| **2027-10-01** | R1444 `account_v1`, look 2 (39 closures), only after GO ON: `python scripts/run_weekend_account.py look 2`; alone if R1425 never spoke |
 | 2027-10-01 | R406 and R413 latest read |
 | 2027-11-13 | R480 and R482 final |
 | count-based | R371/R457 (125, then 500 scored days), weekend lanes R459/R463/R467, R454/R455 (90, then 365 counted days): see each PREREG |

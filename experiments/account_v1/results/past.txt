@@ -1,0 +1,20 @@
+WORD at look 2: PAYS
+money rule, imagined worst closure 7.5%: PASS (t 3.13, 42 closures, worst used 7.5%, stake 1.00)
+THE ACCOUNT, 8x a line: +5.02 $ a day, t +3.87; 74% of 42 closures above zero, worst -66, worst month -36, red months 2 of 12, deepest fall 66, skew +1.4, without its five best +2.30
+  3 of 209 lines lost whole, at most 1 in a closure
+  cash, for comparison: +0.28 $ a day (3-month bill of 18 December 2026)
+  costs twice: +4.69 $ a day, t +3.68; 71% of 42 closures above zero, worst -69, worst month -38, red months 2 of 12, deepest fall 69, skew +1.4, without its five best +2.04; 3 of 209 lines lost whole, at most 1 in a closure
+  5x a line, R1425's own: +5.21 $ a day, t +3.94; 76% of 42 closures above zero, worst -111, worst month -29, red months 1 of 12, deepest fall 111, skew +1.1, without its five best +2.48; 1 of 209 lines lost whole, at most 1 in a closure
+  10x a line: +4.17 $ a day, t +3.14; 69% of 42 closures above zero, worst -76, worst month -51, red months 3 of 12, deepest fall 76, skew +0.9, without its five best +1.66; 10 of 209 lines lost whole, at most 2 in a closure
+  2025-12: +40 $
+  2026-01: +36 $
+  2026-02: +129 $
+  2026-03: +29 $
+  2026-04: +97 $
+  2026-05: -24 $
+  2026-06: +449 $
+  2026-07: +152 $
+  2026-08: +222 $
+  2026-09: +52 $
+  2026-10: +329 $
+  2026-11: -36 $

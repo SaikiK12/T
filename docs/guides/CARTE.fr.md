@@ -33,10 +33,10 @@
 | [Options, volatilité et signaux de marché](#options) | 24 | 0 | 1 | 14 | 0 | 9 |
 | [Très court terme (secondes, minutes)](#micro) | 33 | 0 | 1 | 10 | 1 | 21 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
-| [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 25 | 1 | 3 | 8 | 5 | 8 |
+| [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 26 | 1 | 3 | 8 | 5 | 9 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 44 | 0 | 16 | 1 | 3 | 24 |
-| **Total** | **481** | **17** | **52** | **156** | **87** | **169** |
+| **Total** | **482** | **17** | **52** | **156** | **87** | **170** |
 
 <a id="carry"></a>
 
@@ -580,6 +580,7 @@ Combiner les stratégies, les dimensionner, simuler les règles des challenges d
 | R945 | [`x_conviction_v1`](../../experiments/x_conviction_v1) | Forward monitor (owner 2026-12-26): do stakes proportional to the written, updated probability beat equal sta… | en cours |
 | R946 | [`x_ruleseq_v1`](../../experiments/x_ruleseq_v1) | Is the forward judging rule (NW t >= 2.5 at day 90 or 180) the best one? Five rules and pooling on made-up bo… | confirmé (historique) |
 | R1442 | [`companion_v1`](../../experiments/companion_v1) | Once a strategy pays, which second one is held with it: the most opposite, the best in its bad months, the be… | enregistré |
+| R1444 | [`account_v1`](../../experiments/account_v1) | The account of 2,000 dollars: the week-end orders with each line isolated at 8x, read by the money rule with… | enregistré |
 
 <a id="reserved"></a>
 

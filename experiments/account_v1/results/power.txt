@@ -1,0 +1,14 @@
+42 closures; dollars a closure, mean and swing: 5x 36.5, 60.0; 8x 35.2, 58.8; people-only in the same week 7.5, 12.0
+THIS PAGE, its own words
+  all of the gain  weight 10%: LOSES at look 1 0.1%, NOT YET at look 2 6.8%, PAYS at look 1 48.6%, PAYS at look 2 44.6%
+  70%              weight 20%: LOSES at look 1 1.3%, LOSES at look 2 0.1%, NOT YET at look 2 47.8%, PAYS at look 1 13.5%, PAYS at look 2 37.4%
+  half             weight 30%: LOSES at look 1 6.5%, LOSES at look 2 0.4%, NOT YET at look 2 75.0%, PAYS at look 1 3.4%, PAYS at look 2 14.7%
+  a quarter        weight 20%: LOSES at look 1 24.7%, LOSES at look 2 4.8%, NOT YET at look 2 67.7%, PAYS at look 1 0.5%, PAYS at look 2 2.4%
+  nothing          weight 20%: LOSES at look 1 50.7%, LOSES at look 2 12.6%, NOT YET at look 2 36.4%, PAYS at look 1 0.1%, PAYS at look 2 0.2%
+  weighted: LOSES at look 1 17.3%, LOSES at look 2 3.6%, NOT YET at look 2 53.6%, PAYS at look 1 8.7%, PAYS at look 2 16.9%
+THE CHOICE: chance to pass the money rule by the 39th closure, each account with its own imagined worst
+  week-end orders at 5x (R1425)                    worst 12.0%: 16.8%; mean gain over the scenarios +2.30 $ a day
+  week-end orders at 8x (this page)                worst 7.5%: 25.5%; mean gain over the scenarios +2.21 $ a day
+    the same, the loss counted twice               worst 15.0%: 10.0%; mean gain over the scenarios +2.21 $ a day
+  8x and people-only orders, one lot at a time     worst 13.5%: 18.5%; mean gain over the scenarios +2.56 $ a day
+  8x and people-only orders, two lots at a time    worst 19.5%: 9.0%; mean gain over the scenarios +2.56 $ a day

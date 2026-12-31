@@ -1,0 +1,16 @@
+{
+ "scripts/run_weekend_account.py": "abfad0d36ab6e440c4ad6bde3346bc5cc8a3c290d62b7feb0bb28eede601e74a",
+ "scripts/run_resting_fwd.py": "2bb1ebaf2c08f7b5c32b2ada3560b725596a74f35e4dbb8eac299c365793a558",
+ "scripts/run_resting_holiday.py": "5575f402117f8d7284496e22742a440b9d8e56e96c397f8d98f88432dae4fa98",
+ "scripts/run_resting_weekend.py": "1a0b2c1dbad9c27899c9f243c3971623f02d9829a27fb7cd785e3c453b3d4b14",
+ "scripts/run_busy_weekend.py": "01ce59cd13bbaca8d657170cb0e49b4b0e75ecbb2a1545bfec19056dd8fb583d",
+ "scripts/run_xyzwinter.py": "4674b4a928de8b0c2be2feb366f88b875788afeb138248bf8edb6bb64a8c4ab9",
+ "lab/money.py": "3acc737ed2a0018db082d37deb16b41df56c9658d4da7a92e31561526d544c28",
+ "lab/sessions.py": "831fe1dfa2c794bc0467137bb10f9395895ecddecfffcbc860b2c6273faae18d",
+ "experiments/xyzwknd_v1/universe.csv": "746d69923e55a68a5fefad555afba4647eac8b41d355b460edaaa73c1f611373",
+ "experiments/companion_v1/results/desk_days.csv": "884bb84d31bf7791f4823a6c0bc2b1df4af74e0e23addab98cfb4263e67e91bf",
+ "tests/test_run_weekend_account.py": "ae9da8ea3da2eada286d076c756944b85e42fc0bd68aab403897429be094a3dc",
+ "experiments/account_v1/results/past.txt": "e2f961fa804406a19ff33276b84cb3405769e2184b754e276f59952dcd4bc6ea",
+ "experiments/account_v1/results/power.py": "be10c2c9d2ce2dd405540439228f0d4babb13f59be8f49e7201e641c2afedaba",
+ "experiments/account_v1/results/power.txt": "adbf6cd50bc92c26151d0e96122eac62d4e634f4b44c972cca85b8249a9ed4b9"
+}

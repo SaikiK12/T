@@ -1,7 +1,7 @@
 48 weeks; dollars a week on 2,000, mean and swing: W 30.4, 56.4; P 7.4, 12.1; link 0.19
-  all of the gain  weight 10%: account, 22 weeks 12%, account, by 39 79%, W alone, 22 5%, W alone, by 39 59%, account under zero at 39 0%
-  70%              weight 20%: account, 22 weeks 1%, account, by 39 23%, W alone, 22 1%, W alone, by 39 15%, account under zero at 39 0%
-  half             weight 30%: account, 22 weeks 0%, account, by 39 5%, W alone, 22 0%, W alone, by 39 4%, account under zero at 39 2%
-  a quarter        weight 20%: account, 22 weeks 0%, account, by 39 0%, W alone, 22 0%, W alone, by 39 0%, account under zero at 39 18%
+  all of the gain  weight 10%: account, 22 weeks 12%, account, by 39 79%, W alone, 22 27%, W alone, by 39 83%, account under zero at 39 0%
+  70%              weight 20%: account, 22 weeks 1%, account, by 39 23%, W alone, 22 7%, W alone, by 39 36%, account under zero at 39 0%
+  half             weight 30%: account, 22 weeks 0%, account, by 39 5%, W alone, 22 2%, W alone, by 39 12%, account under zero at 39 2%
+  a quarter        weight 20%: account, 22 weeks 0%, account, by 39 0%, W alone, 22 0%, W alone, by 39 2%, account under zero at 39 18%
   nothing          weight 20%: account, 22 weeks 0%, account, by 39 0%, W alone, 22 0%, W alone, by 39 0%, account under zero at 39 52%
-  weighted            : account, 22 weeks 1.5%, account, by 39 14.1%, W alone, 22 0.8%, W alone, by 39 10.2%, account under zero at 39 14.7%
+  weighted            : account, 22 weeks 1.5%, account, by 39 14.1%, W alone, 22 4.7%, W alone, by 39 19.5%, account under zero at 39 14.7%

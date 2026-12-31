@@ -1,7 +1,8 @@
 """The money rule on the whole account against the same rule on its best piece (description on days already read, results/desk_days.csv).
 W: week-end orders at 8x; P: people-only orders, lots of 1,000. Weeks (Tuesday to Monday) of 9 December 2025 to 9 November 2026 drawn with replacement, whole weeks,
 so that the link between W and P stays; the gain is cut, the swings never change. P leaves after thirteen weeks unless its own page (R1440) says PAYS: its chance to stay is
-that page's power. Worst week imagined: 13.5% for the account (two week-end lines lost whole, 7.5%, and one lot without its hedge in a fall of 12%, 6%), 12% for W alone (R1425).
+that page's power. Worst week imagined: 13.5% for the account (two week-end lines lost whole, 7.5%, and one lot without its hedge in a fall of 12%, 6%), 7.5% for W alone.
+CORRECTED on 31 December 2026: until then W alone, played at 8x, carried the 12% of R1425's page, which is for 5x; it read 10% where it reads 20%, and the comparison went the wrong way (experiments/account_v1/PREREG.md).
 The five scenarios and their weights are my guesses (R1425's), not measures. usage: python experiments/companion_v1/results/whole.py"""
 import pathlib
 import sys
@@ -22,7 +23,7 @@ for name, weight, keep, kept, stay in (("all of the gain", .10, 1, 1, .99), ("70
     for _ in range(N):
         i = rng.integers(0, len(w), 39); x, p = W[i], P[i].copy()
         if rng.random() > stay: p[13:] = 0
-        a = x + p; one, alone = decide(a[:22], .135)["pass"], decide(x[:22], .12)["pass"]
-        r += [one, one or (a[:22].mean() > 0 and decide(a, .135)["pass"]), alone, alone or (x[:22].mean() > 0 and decide(x, .12)["pass"]), a.mean() <= 0]
+        a = x + p; one, alone = decide(a[:22], .135)["pass"], decide(x[:22], .075)["pass"]
+        r += [one, one or (a[:22].mean() > 0 and decide(a, .135)["pass"]), alone, alone or (x[:22].mean() > 0 and decide(x, .075)["pass"]), a.mean() <= 0]
     total = total + weight * r / N; print(f"  {name:16s} weight {weight:.0%}: " + ", ".join(f"{c} {v:.0%}" for c, v in zip(COLS, r / N)))
 print("  weighted            : " + ", ".join(f"{c} {v:.1%}" for c, v in zip(COLS, total)))

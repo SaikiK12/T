@@ -10,16 +10,17 @@
 - **Les journaux scellés des pistes en papier ne sont jamais ouverts avant leur date** : « en cours » veut dire qu'aucun
   résultat n'est lu.
 
-## Le compte que je ferais tourner (décidé le 30-12-2026, la nuit ; `CLAUDE.md` règle 27)
+## Le compte que je ferais tourner (décidé le 30-12-2026, corrigé et figé le 31 ; `CLAUDE.md` règle 27)
 **Aujourd'hui : 2 000 € en cash, 0,24 € par jour.** Rien n'a encore passé la règle d'argent. Voici le compte entier que je prépare, jugé comme un seul bloc.
 
 | Pièce | Part | Ce qu'elle a donné sur des jours déjà vus | Quand elle sort |
 |---|---|---|---|
-| **Ordres du week-end** (fiche B8, trade.xyz) | lignes de 600 $, levier 8, sur 2 000 $ | 4,38 $ par jour, pire semaine −66 ; 1,6 de moins si l'on retranche la file d'attente | R1425 dit LOSES ; la plateforme suit les prix du dehors ; accès français non réglé |
-| **Ordres réservés aux gens** (fiche N, Paradex) | lots de 1 000 $ | 1,07 $ par jour, pire semaine −4 | R1440 ne dit pas PAYS ; règle ou frais changés |
+| **Ordres du week-end** (fiche B8, trade.xyz) | lignes de 600 $, levier 8, sur 2 000 $ | 5,02 $ par jour sur 42 week-ends, pire −66 ; environ un tiers de moins si l'on retranche la file d'attente | R1425 dit LOSES ; la plateforme suit les prix du dehors ; accès français non réglé |
+| **Ordres réservés aux gens** (fiche N, Paradex) | **dehors pour l'instant** ; entre par une page neuve si R1440 dit PAYS et si la preuve du tout y gagne | 1,07 $ par jour par lots de 1 000 $, pire semaine −4 | – |
 | **Le reste** | cash | 0,24 € | – |
 
-- **Chance de passer la règle d'argent** ([calcul](../experiments/companion_v1/results/whole.txt), poids des scénarios choisis par moi) : 1 à 2 sur 100 en juin 2027, **14 sur 100 d'ici octobre** ; le week-end seul, 10. La page commune se fige avant le 1er janvier 2027.
+- **La page est figée : [R1444](../experiments/account_v1/PREREG.md).** Regards à partir du 8 juin (après R1425) et du 1er octobre 2027. Chance de passer la règle d'argent d'ici octobre : **26 sur 100 dans des scénarios que j'ai choisis**, 17 dans ma prévision, qui compte la file d'attente et les rivaux.
+- **Erreur corrigée le 31-12.** J'avais écrit « les deux ensemble 14 sur 100, le week-end seul 10 » : le week-end seul portait une perte imaginée de 12 % au lieu de ses 7,5 %. À armes égales, dans le même calcul, c'est l'inverse : 14 ensemble, 20 seul (19 et 26 par week-ends comptés un à un). La règle d'argent retranche une perte imaginée par pièce ; celle des ordres réservés aux gens vaut seize semaines de leur gain, celle du week-end quatre.
 - **Pourquoi un mélange, et pas la meilleure** ([comparaison](../experiments/companion_v1/results/manage.txt), stratégies publiées, avant frais, jours déjà vus) : quatre tenues ensemble finissent devant la meilleure du passé 63 fois sur 100 après cinq ans, à risque comparable ; 68 si elles ne bougeaient pas ensemble. Mois rouges : 39 sur 100, et 87 à 90 cas sur 100 en gain après cinq ans. Changer chaque mois pour la meilleure des trois derniers fait un peu moins bien ; sortir après un mois rouge, à peu près pareil que ne rien faire.
 - **Repère du dehors :** Robert Carver, qui publie ses [vrais comptes](https://qoppac.blogspot.com/2026/04/annual-performance-update-year-12.html) : 13,8 % par an en moyenne sur douze ans, trois années perdantes, la pire autour de −15 %. Sur 2 000 € : 0,76 € par jour. Viser 3 € par jour, c'est viser quatre fois mieux que lui.
 

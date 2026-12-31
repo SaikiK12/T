@@ -202,6 +202,27 @@ page. Pitfall 1's heading is on p. 3, not p. 4.
   - **Harvey's own example is inconsistent.** His t 2.6 with p 0.014 (p. 1424) does not match the normal two-sided
     p of 0.0093. Do not copy it.
 
+## Among those who do it, in their own words (31 December 2026)
+Why: the owner said that I search « avec des mots qui sont par défaut ». Counted over this session: 1,573 web searches, one in three with an exact title or name, 77 in Korean, 10 in Chinese, none in Japanese or Russian, and none
+in the words of the people who trade for a living. Typed in a search engine, those words bring advertising; so the places themselves are read first.
+**Places that answered:** the Advent calendars of [Qiita](https://qiita.com/advent-calendar) and note.com (Japan: "botter"), the digests of [FMZ](https://www.fmz.com/lang/zh/digest) (China), smart-lab.ru and habr.com (Russia).
+**Their words:** ヒゲ取り (orders for wicks), 刺さる (an order is served), 鞘 (a gap), 両建て (hedged), 逆選択 (adverse selection), 清算ライン (liquidation line), 過疎 (deserted venue), 垢バン・凍結 (account frozen), 養分 (those who feed you), ポロリ (an edge given away);
+接针 / 插针 (catching wicks), 刷返佣 (rebates), 对冲 (hedge); шпилька (wick), сквиз (squeeze), арбитраж связок (gap routes).
+Gains below are what the authors claim; nobody audited them.
+
+| Who, where, when | What they did | What ended it |
+|---|---|---|
+| おーい磯野, [note, 10 Dec 2026](https://note.com/_aaakk_/n/n3b2223a02246) (read whole by me) | followed large visible sliced orders (TWAP) on Hyperliquid's young spot market. "The counterparty you can predict is one with no discretion left": stops, liquidations, orders running by themselves | two or three others hunted its robot, "several tens of thousands of dollars, several times"; stopped |
+| 小草, founder of FMZ, [2023](https://www.fmz.com/lang/zh/digest-topic/10328) | saw a program sell STORJ in slices every few seconds, and sat in front of it | days |
+| Hoheto, [note, 2025](https://note.com/hht/n/n18f711732497) | purchases waiting beyond the liquidation lines of many altcoins; alive because total leverage never passed 2 | April 2024: every order served at once, large loss; stopped after October 2025 |
+| nakaharamisaki, [note, 2022](https://note.com/nakaharamisaki/n/n9c109d4f3d0e) | quoted a small exchange when its market maker "skipped work" | dried up |
+| shin, [note, Dec 2026](https://note.com/shin_botter/n/na8d1564596d2) | a coin 20% dearer in Japan because its transfer went one way only | delisted |
+| xplosionyukichi, [note, Dec 2026](https://note.com/xplosionyukichi/n/n3bc4e2f5840d) | gaps between Hyperliquid's two chains, over 10 million yen in one month | a known trader published it: now under a dollar a day |
+| Aoba Three, [Qiita, Dec 2026](https://qiita.com/aobathree/items/7bb829f5f5b5b453c600) | six strategies measured with real orders: a gap of 5-6 bp vanished at the instant of its own fill | all shelved |
+
+**What they share:** they start from somebody forced to act, not from a pattern; they go by hand first, small; what they count is how long it lasts and who else is there; an edge dies by being told, by the venue's new rule, or by a rival. None describes a page frozen in advance; several lost by unlimited total size.
+**What it changed here the same hour:** the row M517, closed in November as "visible sliced orders are not listed publicly", reopened: they are, free (`api.hypurrscan.io/twap/*`), and the paper we had read says so in a footnote.
+
 ## Next to read (legal copies only; one every fourth cycle)
 1. **Tetlock and Gardner, *Superforecasting*:** the "Ten Commandments for Aspiring Superforecasters". Good Judgment's
    page was behind a Cloudflare challenge on 2026-11-24; a library or publisher copy is needed. Base rates,

@@ -304,6 +304,9 @@ not to add process.
       before the read, against the rival "change nothing", with the choice made on one window and read once on a later one.
     - Every breadth sweep goes to the web for subjects the lab has never done and brings back the authors' full names, the paper, the rule as a formula with units, and the number **after**
       publication. A subject counts as new only after `seen_rounds.py --pages` with both names of the thing.
+    - **Search in the words of those who do it** (owner 2026-12-31: "tu recherches mal… avec des mots qui sont par défaut"; counted: 1,573 searches, none in a trader's words, none in Japanese or Russian). Before a subject's
+      first search: go to the places where they write, read three pieces, write their words down, then search with these words, in their languages; the papers come after. A row "blocked" or "closed" for lack of data is searched
+      again with the new words ([places and words](docs/METHOD_LIBRARY.md); M517 reopened in an hour).
     - Messages to the owner are technical: the formula, the unit, the error, each term said once in plain words beside it.
 
 22. **Stay on the subject the owner is on: trading** (owner 2026-12-23; I had been asked about dynamic strategies and price gaps, and my message was about bank bonuses,
