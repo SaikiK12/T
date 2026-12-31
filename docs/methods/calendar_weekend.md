@@ -89,6 +89,8 @@ a. plain fade at last trades: done. b. against the median: done, R530 on paper. 
 
 **RESTFUT, 31 December 2026:** the same orders at 1% on the venue's index, metal and currency contracts, never asked before: PAYS on twenty unread winter week-ends, narrowly ([R1452](../../experiments/resting_futures_v1/FINDINGS.md)); 38 of 40 orders had 1,000 dollars or more traded past them within the minute, and the push lasted about a second. Forward: [R1453](../../experiments/resting_futures_fwd/PREREG.md).
 
+**RESTASIAWK, 31 December 2026:** the same orders at 2% on eight Asian shares at week-ends: PAYS by its word (t 2.2), t 1.8 when each order must be served by real trades, 0.7 without two thin Hong Kong names ([R1454](../../experiments/resting_asia_weekend_v1/FINDINGS.md)). Chicago's daily hour of rest is too short to serve such orders (register, HOUR17).
+
 **OKXSTEP, 30 December 2026: the lead looked at as if the 2,000 euros were mine.**
 - **No stake now.** On the 26 week-ends that had no part in choosing the first rule, `lab.money.decide` with a worst week-end of 12% says no: t 1.75 on trade.xyz, 1.02 on Lighter, for 2 ([output](../../experiments/resting_weekend_v1/results/money.txt)). R1425's page gives its June read 4 chances in 100 of passing the money rule that day, 19 in September.
 - **The place changes.** Since the [French decision](../reviews/venue_access_fr_20261110.md) published on 3 December, a venue without a licence can close to French residents; OKX Europe has one and 51 of the 76 names.

@@ -1,0 +1,39 @@
+"""R1454 replayed on every public trade of trade.xyz (Hydromancer's copy), week-ends of its single read only: an order is served once enough dollars have traded strictly past its price inside its four hours. Prints gains and dollars, no price.
+usage: python asia_replay.py fetch | play"""
+import sys; sys.path[:0]=["/home/user/T/scripts"]
+import run_resting_asia_weekend as r,asia_served as g,pandas as pd,numpy as np,os
+from concurrent.futures import ProcessPoolExecutor
+OUT="/tmp/claude-0/s/502728273239/scratchpad/wfut/asia_all/"; os.makedirs(OUT,exist_ok=True); g.OUT=OUT; SATS=list(pd.date_range("2026-02-28","2026-11-07",freq="7D")); CASH=700.
+def get(d): return g.get((d,sorted(r.HOME)))
+def trades(s):
+    v=pd.concat([pd.read_parquet(f"{OUT}{s+pd.Timedelta(days=k):%Y-%m-%d}.parquet") for k in (0,1)]); v["coin"]=v.coin.astype(str).str[4:]; ts=v.timestamp
+    v["ts"]=pd.to_datetime(ts,unit="ms") if ts.dtype.kind in "iu" else (ts.dt.tz_localize(None) if ts.dt.tz is not None else ts); v["price"]=v.price.astype(float); v["usd"]=v.price*v["size"].astype(float); return v.sort_values("ts",kind="stable")
+def play(x,T,need,rata=False,away=r.AWAY):
+    out=[]
+    for c,z in x.groupby("coin"):
+        d,close=z.d.to_numpy(),z.close.to_numpy(); at=lambda t: np.searchsorted(d,np.datetime64(t))
+        for s in SATS:
+            a,b,end=r.shut(r.HOME[c])(s)
+            if s<z.d.iloc[0]+pd.Timedelta(days=7) or at(a)==at(a-pd.Timedelta(hours=6)) or not r.calendar.trading_day(r.HOME[c],(s+pd.Timedelta(days=2)).date()): continue
+            v=T[s]; v=v[v.coin==c]; ts,pr,usd=v.ts.to_numpy(),v.price.to_numpy(),v.usd.to_numpy()
+            for side in (1,-1):
+                t=a
+                while t<b:
+                    e=min(t+pd.Timedelta(hours=4),b); p=close[at(t)-1]*(1-side*away/1e4); i,j=(np.searchsorted(ts,np.datetime64(w)) for w in (t+pd.Timedelta(minutes=1),e))
+                    past=np.flatnonzero(pr[i:j]<p*(1-1e-7) if side>0 else pr[i:j]>p*(1+1e-7)); cum=np.cumsum(usd[i:j][past])
+                    if len(past) and (rata or cum[-1]>=need):
+                        k=past[0] if rata else past[np.searchsorted(cum,need)]; out.append((s,c,side,side*(close[at(end)-1]/p-1)*1e4,ts[i+k],min(1.,cum[-1]/need) if rata else 1.)); break
+                    t=e
+    return pd.DataFrame(out,columns="s coin side gross t part".split())
+def line(n,q):
+    q=q.sort_values(["s","t","coin","side"]); q=q[q.groupby("s").cumcount()<8]; net=(q.gross-q.coin.map(r.COST))*q.part; e=(.3*net).groupby(q.s).sum().reindex(SATS,fill_value=0.); h=18
+    print(f"{n:52s} {len(q):4d} orders, {(net>0).mean():.0%} won, a week-end {e.mean():+6.1f} bp t {r.rule.word(e)[1]:+.2f} halves {e.iloc[:h].mean():+.0f} {e.iloc[h:].mean():+.0f} worst {e.min():+.0f}, without 3 best {e.sort_values().iloc[:-3].mean():+.0f}, {e.mean()/1e4*2000/7:+.2f} euros a day"); return net.groupby(q.coin).agg(["size","mean"])
+if __name__=="__main__":
+    if sys.argv[1]=="fetch":
+        with ProcessPoolExecutor(3) as p:
+            for v in p.map(get,[f"{s+pd.Timedelta(days=k):%Y-%m-%d}" for s in SATS for k in (0,1)]): print(*v,flush=True)
+    else:
+        x=r.load(r.HOME); T={s:trades(s) for s in SATS}
+        for n in (1.,700.,1000.,3000.,10000.): k=line(f"served after {n:,.0f} dollars past the price",play(x,T,n))
+        k=line("in part: what really traded past it, up to 700",play(x,T,CASH,True)); print("  by contract:",", ".join(f"{c} {int(v['size'])} {v['mean']:+.0f}" for c,v in k.iterrows()))
+        two=x[~x.coin.isin(["MINIMAX","ZHIPU"])]; line("in part, without MINIMAX and ZHIPU",play(two,T,CASH,True)); line("in part, SKHX and SMSN alone",play(x[x.coin.isin(["SKHX","SMSN"])],T,CASH,True))

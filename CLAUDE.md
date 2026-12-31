@@ -113,7 +113,7 @@ Each was said to me and I failed it at least once. Numbers do not change: other 
   mechanism fixes its size, test that size (L079).
 - **What does each number mean?** Check a field once against the raw trades. Some candles open at the previous close (L088); a thin pair's close
   is one side of the book, so fill at the next opposite trade (L098); a dead contract shows a price nobody could sell at (L124, L176); a candle's fills may be its best inventions
-  (L178) and my own stale order is hidden (L183): both stresses are given, and the dollars really traded past the price decide, never a condition on what follows (L196); units per instrument (L103); clocks and time zones can change midway (L128); a price has an
+  (L178) and my own stale order is hidden (L183): both stresses are given, and the dollars really traded past the price decide, never a condition on what follows (L196); where every trade is public, the page's word is computed on them (L197); units per instrument (L103); clocks and time zones can change midway (L128); a price has an
   age in ms (L182). A table by kind of client is cut at equal distance and hour, or it shows depth (L195). A design gap takes its sign from the design (L093).
 - **Can it answer?** Write the expected t at each look; under about 50% power by the last, change the rule. The simulation calls the runner's
   own code, from day 1, with every charge, and matches one case by hand (L122, L125). Weak books with unlinked weeks are read as one sum (L153).

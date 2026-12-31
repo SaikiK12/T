@@ -1,0 +1,20 @@
+37 week-ends, Saturdays 2026-02-28 to 2026-11-07; 129 orders reached on 8 contracts; bp of the capital, 30% a fill
+THE RULE                                     fills 3.49  a fill   +58.7 (middle   +73.5,  55% won)  a week-end   +59.0 bp  t +2.15  halves  +45.6  +71.8  worst   -495  +1.69 euros a day
+  word: PAYS
+
+costs twice                                  fills 3.49  a fill   +49.3 (middle   +64.1,  52% won)  a week-end   +49.5 bp  t +1.81  halves  +39.8  +58.7  worst   -500  +1.41 euros a day
+costs three times                            fills 3.49  a fill   +39.8 (middle   +54.6,  52% won)  a week-end   +40.0 bp  t +1.46  halves  +34.0  +45.7  worst   -506  +1.14 euros a day
+passed by 20 bp                              fills 3.22  a fill    +7.7 (middle    +7.2,  52% won)  a week-end    +7.2 bp  t +0.20  halves  +39.0  -22.9  worst   -700  +0.21 euros a day
+passed by 50 bp                              fills 2.65  a fill    -0.4 (middle   -23.7,  48% won)  a week-end    -0.3 bp  t -0.01  halves   +1.0   -1.5  worst   -697  -0.01 euros a day
+10,000 dollars in the minutes                fills 3.03  a fill   +35.4 (middle   +65.7,  53% won)  a week-end   +31.6 bp  t +1.15  halves  +23.8  +39.0  worst   -514  +0.90 euros a day
+out at the worst price of the last minute    fills 3.49  a fill   +45.3 (middle   +42.0,  55% won)  a week-end   +45.6 bp  t +1.66  halves  +34.2  +56.3  worst   -527  +1.30 euros a day
+100 bp away                                  fills 6.54  a fill   +26.0 (middle   +21.3,  53% won)  a week-end   +44.7 bp  t +1.25  halves  +11.1  +76.5  worst   -520  +1.28 euros a day
+300 bp away                                  fills 1.84  a fill   +88.8 (middle   +46.1,  54% won)  a week-end   +49.0 bp  t +1.45  halves  +28.2  +68.7  worst   -628  +1.40 euros a day
+distance from Friday's last price            fills 3.65  a fill   +84.0 (middle  +111.2,  57% won)  a week-end   +91.3 bp  t +2.15  halves  +35.0 +144.6  worst   -591  +2.61 euros a day
+CONTROL, Friday, Seoul and Tokyo open        fills 2.95  a fill   -39.4 (middle   -28.0,  48% won)  a week-end   -34.5 bp  t -0.91  halves  -29.7  -39.1  worst  -1191  -0.99 euros a day
+  Seoul and Tokyo alone, week-end            fills 2.57  a fill   +29.2 (middle   +29.6,  53% won)  a week-end   +22.5 bp  t +0.97  halves  +42.8   +3.3  worst   -495  +0.64 euros a day
+without the two best contracts               fills 2.84  a fill   +24.2 (middle   +11.2,  52% won)  a week-end   +20.6 bp  t +0.89  halves  +42.8   -0.4  worst   -495  +0.59 euros a day
+without the three best week-ends +33.9; above zero 59%, at zero 22%; skew -0.9
+the three newer contracts, beside            fills 0.30  a fill  -118.1 (middle   -22.4,  36% won)  a week-end   -10.5 bp  t -1.07  halves   +0.0  -20.5  worst   -243  -0.30 euros a day
+  by contract, fills and mean a fill: GIGADEV 10 -24, HYUNDAI 21 +56, KIOXIA 15 +16, MINIMAX 13 +321, SKHX 24 +6, SMSN 26 -3, SOFTBANK 6 +48, ZHIPU 9 +173
+  by month: 26-02 +0 26-03 -552 26-04 +937 26-05 +332 26-06 +103 26-07 +246 26-08 +656 26-09 -136 26-10 +365 26-11 +232

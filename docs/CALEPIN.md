@@ -54,6 +54,7 @@ Aujourd'hui, rien n'est misé : aucune méthode n'a encore passé la règle d'ar
 ## En réserve
 
 - Les ordres du week-end sur les indices, les métaux et les monnaies : 1,18 € par jour sur 20 week-ends jamais lus, 0,38 € sans les trois meilleurs. Contrôle le 8 juin 2027.
+- Les ordres du week-end sur huit actions d'Asie : 1,38 € par jour sur les vraies transactions passées, 0,49 € sans deux petits titres de Hong Kong. On n'y revient que si les actions américaines paient en juin.
 - Le pari du dimanche soir sur les actions : 0,8 à 1,9 € par jour sur le passé, presque rien depuis mi-septembre. Contrôle le 23 avril 2027. Mêmes week-ends que la première méthode, donc il n'amortit rien.
 - Le cuivre le dimanche : environ 1 € par jour sur le passé, indécis sur des semaines neuves. Contrôle vers mars 2027.
 - Vendre une monnaie juste avant que ses créateurs en reçoivent un gros paquet : 0,6 à 1,2 € par jour sur le passé, par grands coups. Contrôle au printemps 2027 au plus tôt.

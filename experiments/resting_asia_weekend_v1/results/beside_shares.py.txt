@@ -1,0 +1,12 @@
+import sys; sys.path[:0]=["/home/user/T/scripts","/home/user/T"]
+W="/tmp/claude-0/s/502728273239/scratchpad/wfut/"
+import pandas as pd,run_busy_weekend as busy,run_resting_holiday as H,run_resting_fwd as F,run_resting_futures as r,run_resting_asia_weekend as A
+P,days=busy.panel("ask"); L=busy.panel("learn")[1]
+clos=[(pd.Timestamp(f)+pd.Timedelta(days=1),12) for f in list(L)+list(days)]+[(pd.Timestamp(d),18) for d in H.SHUT.values()]; clos.sort()
+a,q=F.account(P,clos); sat=pd.Series(a.to_numpy(),index=[(d if d.dayofweek==5 else d+pd.Timedelta(days=(5-d.dayofweek)%7)) for d in a.index])
+fut=pd.read_csv(W+"e_late_100.csv",index_col=0,parse_dates=True).iloc[:,0]
+k=pd.read_parquet(W+"asia_served.parquet"); S=list(pd.date_range("2026-02-28","2026-11-07",freq="7D")); asia,_=A.book(k,S); srv,_=A.book(k[k.m1>=1000],S)
+j=pd.concat([sat.rename("shares"),fut.rename("futures"),asia.rename("asia"),srv.rename("asia_1000")],axis=1).dropna(); print(len(j),"common week-ends"); print(j.corr().round(2).to_string()); print(j.mean().round(0).to_dict())
+b=j.nsmallest(7,"shares"); print("seven worst week-ends of the shares: asia",b.asia.round().tolist())
+j["all"]=j.shares+j.futures+j.asia_1000; j["two"]=j.shares+j.futures
+for c in ("two","all"): x=j[c]; print(c,"mean",round(x.mean()),"t",round(r.word(x)[1],2),"worst",round(x.min()),"euros a day",round(x.mean()/1e4*2000/7,2))

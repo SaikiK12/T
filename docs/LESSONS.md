@@ -11,6 +11,12 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L197 (2026-12-31): when every trade is free to read, the page's word rests on trades, not on candles
+- **What happened.** The waiting orders passed on Asian shares at week-ends, t 2.15 on one-minute candles ([R1454](../experiments/resting_asia_weekend_v1/FINDINGS.md)). Then the questions came one after the other: 20 bp more (+7), dollars in the first minute (t 1.8), dollars in the whole window (t 1.4), and at last the whole rule replayed on every public trade (+48, t 1.77). Four answers after the read, when one written before would have been the word.
+- **What surprised me.** The replay cost two minutes: 74 days of trades, then 32 seconds. I had kept candles out of habit. Also: my bench first said « 18 planted errors, 18 caught » when every copy, the clean one included, died on a missing file; and an empty file created to hold a folder was pinned by the freeze.
+- **What I will do differently.** For a waiting order on Hyperliquid's venues, the runner reads trades from the first line, an order is served once its own size has traded past its price inside its window, and candles are printed beside. The clean copy runs first in every bench of planted errors. Nothing is created in a lane's folder before its freeze.
+- **Instruction changed.** `CLAUDE.md`, « What does each number mean? »: where every trade is public, the page's word is computed on them.
+
 ## L196 (2026-12-31): a harder test that looks at what happens after the fill is not harder, it is another rule
 - **What happened.** Orders left 1% away on indices, metals and currencies passed their bar on twenty unread week-ends ([R1452](../experiments/resting_futures_v1/FINDINGS.md)). A critic asked that the price stay beyond the order for a second minute: the gain fell from 41 to 7. It looked like proof that the fills were inventions of the candles. Every public trade said the contrary: 146,000 dollars had passed beyond the middle order within the minute, and the push had lasted a second. The short pushes are the ones that pay; asking for a second minute kept the others.
 - **What surprised me.** The gap was in our own list: five pages on that rule, all on shares, and nobody had asked it of the S&P 500 or of silver on the same venue. And I had told the owner that seventeen contracts shut at night had « their whole history »: they have eight weeks of it.
