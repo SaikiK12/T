@@ -1,0 +1,11 @@
+{
+ "scripts/run_announced_big.py": "1e785853e41be23ae8b61d2b68dc67ba9de2c2261ea4b46e9cd694a0d4774752",
+ "scripts/run_announced_orders.py": "e0035c8715c2db3916189a8d52f7c0123f7e39c963ee31cfbe29bc2881467213",
+ "tests/test_run_announced_big.py": "fffbf760c78312f5cb0c88b345e93429a9fbde7f3fe13d72bb605980ff0811bb",
+ "docs/provenance/hl_twap_big_20261231.json": "b54a6398c08f900dc0929f3f246acc75b3248b88d82212af6a871838ed775c60",
+ "experiments/announced_big/fresh_accounts.json": "19790847b6d6ca7d774e3599e359e800205164d4d068e7371710a24aa4a45375",
+ "experiments/announced_big/results/fresh.txt": "7f1b7ee1e84862b4d48b33016462b5cc577b9d077681a801aa8497daf4cd3125",
+ "experiments/announced_big/results/past.txt": "49feae1f70d03a3ac591de99e4c5e029076d4224691fa905147ef866c40b19a9",
+ "experiments/announced_big/results/power.py": "c9eaf9a69214b5dbd73ae090065537cb64b1d234844501dc9eb23670dac6e6d5",
+ "experiments/announced_big/results/power.txt": "09a822b8253dff25ea2f381a6c7219e343a6fe6568a2d3a4e770f83a9767563e"
+}

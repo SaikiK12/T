@@ -104,9 +104,10 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[mexc_fwd](mexc_fwd/)** R215, RUNNING PENDING, 2 trials. R200 forward signals traded on MEXC prices and funding, one bar late (owner venue) ([PREREG](mexc_fwd/PREREG.md), [journal](mexc_fwd/journal/))
 - **[flow72_fwd3](flow72_fwd3/)** R214, RUNNING PENDING, 3 trials. R200 forward books entered one bar after the signal bar (Codex timing finding) ([PREREG](flow72_fwd3/PREREG.md), [journal](flow72_fwd3/journal/))
 
-## Other registered rounds (done, registered or planned) (387)
+## Other registered rounds (done, registered or planned) (388)
 
-- **[announced_v1](announced_v1/)** R1445, REGISTERED PENDING, 12 trials. Follow the large sliced orders (TWAP) that traders announce on Hyperliquid, at Lighter's prices, orders of July to September 2026 ([PREREG](announced_v1/PREREG.md))
+- **[announced_big](announced_big/)** R1446, REGISTERED PENDING, 2 trials. R1445's rule unchanged on Bitcoin, Ether, Solana and HYPE only, orders of 1 October to 27 December 2026 ([PREREG](announced_big/PREREG.md))
+- **[announced_v1](announced_v1/)** R1445, REGISTERED PENDING, 12 trials. Follow the large sliced orders (TWAP) that traders announce on Hyperliquid, at Lighter's prices, orders of July to September 2026 ([PREREG](announced_v1/PREREG.md), [FINDINGS](announced_v1/FINDINGS.md))
 - **[account_v1](account_v1/)** R1444, REGISTERED PENDING, 1 trial. The account of 2,000 dollars: the week-end orders with each line isolated at 8x, read by the money rule with its own imagined worst (7.5%) ([PREREG](account_v1/PREREG.md))
 - **[bases_v1](bases_v1/)** R1443, REGISTERED PENDING, 3 trials. Does a rule that rests on several bases go on winning more often: 153 published strategies outside America, and the lab's own 99 fresh reads coded blind on seven questions ([PREREG](bases_v1/PREREG.md), [FINDINGS](bases_v1/FINDINGS.md))
 - **[companion_v1](companion_v1/)** R1442, REGISTERED PENDING, 1 trial. Once a strategy pays, which second one is held with it: the most opposite, the best in its bad months, the best Sharpe of the two, the best alone or all; stock factors outside America, 60 months known, 36 after, starts 1988 to 2015 ([PREREG](companion_v1/PREREG.md), [FINDINGS](companion_v1/FINDINGS.md))

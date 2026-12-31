@@ -1,0 +1,23 @@
+After the read, descriptive: the lines of July to September at Lighter's average prices (two lines lost whole left out) and at Binance's opening prices; dollars a day by month
+Lighter all      1599   +2.1 bp  +3.63 $ a day t +0.49 | [9.3, 4.6, -3.2]
+Lighter big       450   +9.6 bp  +4.71 $ a day t +3.63 | [5.3, 2.4, 6.5]
+Lighter others   1149   -0.9 bp  -1.08 $ a day t -0.15 | [4.0, 2.1, -9.7]
+Binance all      1680   +7.9 bp +14.47 $ a day t +1.93 | [17.5, 21.2, 4.4]
+Binance big       450  +10.3 bp  +5.02 $ a day t +3.47 | [5.7, 2.7, 6.7]
+Binance others   1230   +7.1 bp  +9.45 $ a day t +1.30 | [11.8, 18.5, -2.3]
+
+The four large coins and the others, learning days (Binance) and read (Lighter)
+learn big, inside all      1259 lines  +14.0 bp  +6.44 $ a day t +6.12 worst -52 | +8.2 +2.9 +15.4 +7.6 +4.8 +6.6 +3.7 +7.5 +0.7 | accounts 74, largest 15%, without it +13.5, without 5 +6.5
+learn big alone            1287 lines  +14.4 bp  +6.78 $ a day t +6.26 worst -52 | +8.2 +5.1 +16.4 +8.0 +4.8 +5.9 +3.8 +7.5 +0.7 | accounts 74, largest 16%, without it +13.2, without 5 +6.1
+   BTC                      264 lines   +4.6 bp  +0.45 $ a day t +2.19 worst -19 | +0.4 +0.0 +0.1 +1.1 +0.3 +0.4 +0.8 +1.1 -0.2 | accounts 29, largest 30%, without it +5.9, without 5 +8.1
+   ETH                      127 lines   +6.4 bp  +0.30 $ a day t +1.86 worst -20 | +0.1 +0.5 +0.5 +0.2 -0.1 +0.1 +0.6 +0.7 -0.1 | accounts 18, largest 34%, without it +9.2, without 5 +3.6
+   SOL                      187 lines  +14.6 bp  +1.00 $ a day t +3.63 worst -21 | +0.6 +1.6 +0.6 +1.2 +1.0 +0.5 +1.2 +1.9 +0.4 | accounts 20, largest 26%, without it +14.4, without 5 +17.1
+   HYPE                     709 lines  +19.4 bp  +5.03 $ a day t +5.42 worst -47 | +7.1 +3.0 +15.2 +5.4 +3.6 +4.8 +1.3 +3.8 +0.6 | accounts 63, largest 25%, without it +11.7, without 5 +3.6
+learn others               2077 lines  +28.8 bp +21.92 $ a day t +8.01 worst -271 | +21.0 +27.1 +17.4 +15.5 +26.0 +10.4 +24.9 +30.7 +25.0 | accounts 95, largest 14%, without it +29.2, without 5 +30.0
+read big, inside all        450 lines   +9.6 bp  +4.71 $ a day t +3.63 worst -33 | +5.3 +2.4 +6.5 | accounts 39, largest 15%, without it +7.7, without 5 +8.2
+read big alone              456 lines   +9.3 bp  +4.59 $ a day t +3.53 worst -33 | +5.3 +2.4 +6.1 | accounts 39, largest 15%, without it +7.3, without 5 +7.6
+   BTC                      120 lines   +3.1 bp  +0.41 $ a day t +1.00 worst -25 | +1.2 -0.6 +0.7 | accounts 17, largest 28%, without it +2.7, without 5 +3.0
+   ETH                       51 lines   +7.1 bp  +0.39 $ a day t +1.11 worst -11 | +1.0 -0.5 +0.7 | accounts 12, largest 29%, without it +6.3, without 5 -21.1
+   SOL                      102 lines  +12.0 bp  +1.33 $ a day t +2.18 worst -18 | +1.6 +1.6 +0.7 | accounts 15, largest 17%, without it +9.9, without 5 +23.7
+   HYPE                     183 lines  +12.3 bp  +2.46 $ a day t +2.28 worst -31 | +1.5 +1.9 +4.1 | accounts 30, largest 19%, without it +17.3, without 5 +12.9
+read others                1149 lines   -0.9 bp  -1.08 $ a day t -0.15 worst -343 | +4.0 +2.1 -9.7 | accounts 72, largest 16%, without it -1.6, without 5 +5.7
