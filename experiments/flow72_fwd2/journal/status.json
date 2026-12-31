@@ -1,14 +1,14 @@
 {
- "last_hour": "2026-12-31T21:00:00+00:00",
+ "last_hour": "2026-12-31T22:00:00+00:00",
  "days_scored": 91,
  "short_now": {
   "tvc": [
+   "1000PEPEUSDT",
    "KORUUSDT",
    "SKHYNIXUSDT",
+   "SOLUSDT",
    "SOXLUSDT",
-   "SOXSUSDT",
-   "TQQQUSDT",
-   "XAGUSDT"
+   "TQQQUSDT"
   ],
   "t24": [
    "BTWUSDT",
@@ -22,9 +22,9 @@
    "BTWUSDT",
    "HOMEUSDT",
    "POWERUSDT",
-   "SAMSUNGUSDT",
    "SKYAIUSDT",
-   "XAGUSDT"
+   "SOLUSDT",
+   "SUIUSDT"
   ]
  },
  "A": {
@@ -50,7 +50,7 @@
   },
   "ann": -2.9371695351890987,
   "sharpe": -1.3814882340177967,
-  "t_nw": -0.6320612421925076,
+  "t_nw": -0.6320612421925077,
   "max_dd": 1.3626505498681154,
   "prereg": {
    "pass_now": false,
