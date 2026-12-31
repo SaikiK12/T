@@ -140,6 +140,7 @@ class Orders(unittest.TestCase):
         self.assertFalse(s.table_a(self.made(50, 0)).held.any())
         f = s.table_a(self.made(-70, -70))                                       # the push goes on: only the follower earns
         self.assertEqual(set(f[f.held].how), {"follows", "follows, hedged"})
+        self.assertEqual(dict(zip(f.how, f.cost)), {"waits": 12., "waits, hedged": 22., "follows": 25., "follows, hedged": 35.})
         lost = self.made(50, 50).assign(served=False)
         self.assertFalse(s.table_a(lost).chosen.any())                           # a level crossed by too few dollars serves nobody
         self.assertTrue(s.table_a(self.made(50, 0)).chosen.any())
@@ -184,7 +185,7 @@ class Orders(unittest.TestCase):
         self.assertAlmostEqual(o.g4, 1e4 * (90 / 98 - 1))
 
     def test_a_week_leaves_the_reserved_names_out(self):
-        rows = [(c, h, 0, 100. + h, 1., True, "a", "b", 0, 0) for c in ("BTC", "MNT") for h in range(3)]
+        rows = [(c, h, 0, 100. + h, 1., True, "a", "b", 2 + h, -5 - h) for c in ("BTC", "MNT") for h in range(3)]      # two pieces held before the week, five sold before it
         old = s.day_fills, s.get, s.LAST, s.len if hasattr(s, "len") else len
         try:
             x = raw(rows)
@@ -196,8 +197,8 @@ class Orders(unittest.TestCase):
             del s.len
         h, w = pd.read_parquet(Path(d) / "hours_00.parquet"), pd.read_parquet(Path(d) / "who_00.parquet").set_index("who")
         self.assertEqual((set(h.coin), h.close.tolist()), ({"BTC"}, [100., 101., 102.]))
-        self.assertAlmostEqual(w.pnl[s.number("a")], 3 * 102 - 303 - 1.5)        # three bought at 100, 101 and 102, valued 102, three fees
-        self.assertAlmostEqual(w.pnl[s.number("b")], -(3 * 102 - 303) - 1.5)
+        self.assertAlmostEqual(w.pnl[s.number("a")], 3 * 102 - 303 - 1.5 + 2 * 2)    # three bought at 100, 101 and 102, valued 102, three fees, and the two held went from 100 to 102
+        self.assertAlmostEqual(w.pnl[s.number("b")], -(3 * 102 - 303) - 1.5 - 5 * 2)
 
 
 class Accounts(unittest.TestCase):

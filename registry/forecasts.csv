@@ -1112,3 +1112,7 @@ F1218,forecast,R1440 above zero,2026-12-31T12:29Z,R1440: the mean a day after co
 F1219,forecast,R509 above zero,2026-12-31T12:29Z,R509: the 90 days' mean net a day is above zero (about 17 February 2027),0.85,docs/CALEPIN.md,,"the lane made 1 to 2 bp a day in October, less than zero 1 to 15 November, 3.4 over R510's days"
 F1220,forecast,R597 above zero,2026-12-31T12:29Z,R597: mean after costs above zero at look 1 (5 July 2027),0.5,docs/CALEPIN.md,,without January 2026 the seen months lose
 F1221,forecast,R1435 above zero,2026-12-31T12:29Z,R1435: the mean a day after costs is above zero at its look (2 April 2027),0.6,docs/CALEPIN.md,,"F1117 PAYS 0.24, LOSES 0.05"
+F1222,forecast,R1448 HELD,2026-12-31T12:44Z,word A is HELD: at least one chosen cell has t 2 or more after costs on the answering half,0.8,experiments/whole_tape_v1/PREREG.md,,
+F1223,forecast,R1448 main,2026-12-31T12:44Z,"the main cell (waits, 800 bp, next fifty coins, every day, four hours) is held",0.6,experiments/whole_tape_v1/PREREG.md,,
+F1224,forecast,R1448 euro,2026-12-31T12:44Z,"a held cell makes 1 euro a day or more on 2,000 in the answering half",0.7,experiments/whole_tape_v1/PREREG.md,,
+F1225,forecast,R1448 A WAY,2026-12-31T12:44Z,word B is A WAY,0.25,experiments/whole_tape_v1/PREREG.md,,
