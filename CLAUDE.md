@@ -350,7 +350,7 @@ not to add process.
 
 28. **One notebook, and GitHub's machines for what is too heavy here** (owner 2026-12-31).
     - The [notebook](docs/CALEPIN.md) holds only the methods that gained: what each made by month, its state by a rule, my dated chances. It opens README.md and the owner's private page (`docs/calepin.html`). After each read of one of its
-      methods: `registry/calepin.csv`, `python scripts/calepin.py`, publish again. A method enters with months already read, and leaves when its page says no.
+      methods: `registry/calepin.csv`, `python scripts/calepin.py`, publish again. A method enters with months already read, and leaves when its page says no. Every month known counts among its red ones, those the drawing leaves out included (L192: twice in a day a red November was missing).
     - Before a question is cut down because it is long to compute, it is asked whole: twenty of GitHub's machines read 130 GB in an hour, for nothing. Each cycle names one such question or says why none is worth it.
 
 ## Principles from the masters (passages in [docs/METHOD_LIBRARY.md](docs/METHOD_LIBRARY.md))

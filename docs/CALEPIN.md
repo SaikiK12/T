@@ -7,6 +7,7 @@ Aujourd'hui, rien n'est misé : aucune méthode n'a encore passé la règle d'ar
 | [Attendre le week-end](../experiments/far_still_v1/FINDINGS.md) | 5,05 | 3,86 | 1 sur 12 | En forme | 8 juin 2027 | 43 sur 100 |
 | [L'ordre réservé aux humains](../experiments/people_patient_v1/FINDINGS.md) | 2,43 | 2,11 | 0 sur 12 | En forme | 16 février 2027 | 30 sur 100 |
 | [Le loyer entre deux plateformes](../experiments/xfund_eea_v1/FINDINGS.md) | 1,10 | 0,95 | 1 sur 13 | S'essouffle | 17 février 2027 | 19 sur 100 |
+| [Attraper la secousse](../experiments/catch_push_v1/FINDINGS.md) | 3,71 | 2,82 | 3 sur 14 | En forme | 2 avril 2027 | 27 sur 100 |
 | [Suivre la grande tendance](../experiments/big_trend_v1/FINDINGS.md) | 1,11 | 0,39 | 6 sur 10 | Par à-coups | 2 avril 2027 | 5 sur 100 |
 | [Vendre l'assurance d'une semaine](../experiments/vrpsell_v2/FINDINGS.md) | 1,07 | 0,81 | 1 sur 10 | En forme | 5 juillet 2027 | 24 sur 100 |
 | [Acheter la peur du week-end](../experiments/vol_weekend_v1/PREREG.md) | 0,80 | −1,09 | 5 sur 10 | Par à-coups | 5 juillet 2027 | 25 sur 100 |
@@ -14,27 +15,28 @@ Aujourd'hui, rien n'est misé : aucune méthode n'a encore passé la règle d'ar
 
 ## Mois par mois, en euros sur 2 000 €
 
-| Mois | Attendre le week-end | L'ordre réservé aux humains | Le loyer entre deux plateformes | Suivre la grande tendance | Vendre l'assurance d'une semaine | Acheter la peur du week-end | Reprendre les positions liquidées |
-|---|---|---|---|---|---|---|---|
-| 2025-12 | 39 | 49 | 40 | −5 | 48 | −23 |  |
-| 2026-01 | 56 | 69 | 87 | −8 | 56 | 522 |  |
-| 2026-02 | 134 | 38 | 50 | 127 | 90 | −108 |  |
-| 2026-03 | 29 | 30 | 44 | −44 | 50 | 21 |  |
-| 2026-04 | 124 | 76 | 31 | −14 | 99 | −157 |  |
-| 2026-05 | −39 | 9 | 29 | 17 | 5 | −102 |  |
-| 2026-06 | 519 | 7 | 47 | 223 | −88 | −205 |  |
-| 2026-07 | 209 | 2 | 19 | −81 | 49 | 31 |  |
-| 2026-08 | 191 | 115 | 25 | 127 | 0 | 40 |  |
-| 2026-09 | 102 |  | 19 | −16 | 5 | 216 |  |
-| 2026-10 | 329 | 134 | 11 |  |  |  | 38 |
-| 2026-11 | 24 | 179 | −4 |  |  |  | 125 |
-| 2026-12 |  | 173 | 20 |  |  |  | 40 |
+| Mois | Attendre le week-end | L'ordre réservé aux humains | Le loyer entre deux plateformes | Attraper la secousse | Suivre la grande tendance | Vendre l'assurance d'une semaine | Acheter la peur du week-end | Reprendre les positions liquidées |
+|---|---|---|---|---|---|---|---|---|
+| 2025-12 | 39 | 49 | 40 | 88 | −5 | 48 | −23 |  |
+| 2026-01 | 56 | 69 | 87 | 442 | −8 | 56 | 522 |  |
+| 2026-02 | 134 | 38 | 50 | 281 | 127 | 90 | −108 |  |
+| 2026-03 | 29 | 30 | 44 | 115 | −44 | 50 | 21 |  |
+| 2026-04 | 124 | 76 | 31 | 89 | −14 | 99 | −157 |  |
+| 2026-05 | −39 | 9 | 29 | 6 | 17 | 5 | −102 |  |
+| 2026-06 | 519 | 7 | 47 | 220 | 223 | −88 | −205 |  |
+| 2026-07 | 209 | 2 | 19 | 117 | −81 | 49 | 31 |  |
+| 2026-08 | 191 | 115 | 25 | 56 | 127 | 0 | 40 |  |
+| 2026-09 | 102 |  | 19 | 17 | −16 | 5 | 216 |  |
+| 2026-10 | 329 | 134 | 11 | −2 |  |  |  | 38 |
+| 2026-11 | 24 | 179 | −4 | 214 |  |  |  | 125 |
+| 2026-12 |  | 173 | 20 | −10 |  |  |  | 40 |
 
 ## Ce que fait chacune
 
 - **Attendre le week-end.** Quand la Bourse est fermée, des gens pressés paient cher. On laisse des ordres loin du prix et on attend. Ce qui l'arrête : la plateforme se ferme aux Français, ou la Bourse ouvre pour de bon le week-end.
 - **L'ordre réservé aux humains.** Sur Paradex, certains ordres ne peuvent être pris que par des gens, pas par des robots. On les sert, puis on se protège aussitôt ailleurs. Ce qui l'arrête : notre robot met plus d'une demi-seconde, ou la plateforme se vide.
 - **Le loyer entre deux plateformes.** Une même monnaie, achetée d'un côté et vendue de l'autre : on encaisse la différence de loyer entre Kraken et Hyperliquid. Ce qui l'arrête : le loyer passe sous 0,35 € par jour, ou une plateforme tombe.
+- **Attraper la secousse.** Sur Hyperliquid, une petite monnaie bouge de 3 % dans l'heure. Un robot pose alors un ordre plus loin, à 8 %, et ressort quatre heures après. Sur 82 jours jamais regardés, d'octobre à décembre 2026 : encore 2,56 € par jour, mais tout vient de novembre, et sans les cinq meilleurs jours il ne reste rien. Novembre 2025, hors du dessin, est compté : −159 €. Ce qui l'arrête : les secousses ne reviennent plus, ou la plateforme se ferme aux Français.
 - **Suivre la grande tendance.** Bitcoin et Ether : on suit doucement le mouvement des dernières semaines. Petites pertes, rares gros gains. Sur les longues années, plutôt 0,50 € par jour ou moins. Ce qui l'arrête : le papier de 2027 finit sous zéro ; un mauvais mois ne suffit pas.
 - **Vendre l'assurance d'une semaine.** Des gens paient pour être protégés d'un gros mouvement des cryptos. On leur vend cette protection quand elle est trop chère. Demande environ 4 000 € pour tenir avec les autres. Ce qui l'arrête : un krach, ou une protection qui coûte trop cher à tenir.
 - **Acheter la peur du week-end.** Un contrat qui monte quand le marché s'agite, acheté samedi et revendu lundi. Un seul gros mois a fait tout le gain. Ce qui l'arrête : l'aller-retour coûte presque 1 %, ou le contrat est retiré.

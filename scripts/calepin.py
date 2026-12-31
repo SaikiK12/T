@@ -11,7 +11,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DAYS = {("weekend", "2025-12"): 27, ("weekend", "2026-11"): 9, ("people", "2026-12"): 27, ("carry", "2026-11"): 15, ("carry", "2026-12"): 30, ("volunteer", "2026-12"): 27} | {(w, m): d for w in ("trend", "insurance", "fear") for m, d in (("2025-12", 24), ("2026-09", 27))}      # days covered in the cut months
+DAYS = {("weekend", "2025-12"): 27, ("weekend", "2026-11"): 9, ("people", "2026-12"): 27, ("carry", "2026-11"): 15, ("carry", "2026-12"): 30, ("volunteer", "2026-12"): 27, ("push", "2026-12"): 20} | {(w, m): d for w in ("trend", "insurance", "fear") for m, d in (("2025-12", 24), ("2026-09", 27))}      # days covered in the cut months
+BEFORE = {"push": [(12, -159, "2025-11")]}                                         # months known before the table begins: not drawn, but counted (days, euros, month)
 COMMON, CASH = 10, 0.24                                                          # December 2025 to September 2026: months that all the methods to mix have; the bill, euros a day on 2,000
 SHORT = "JFMAMJJASOND"
 NAMES = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
@@ -22,6 +23,7 @@ METHODS = [
     ("weekend", "Attendre le week-end", "Quand la Bourse est fermée, des gens pressés paient cher. On laisse des ordres loin du prix et on attend.", ("F881", 43), ("F882", 84), "8 juin 2027", "la plateforme se ferme aux Français, ou la Bourse ouvre pour de bon le week-end", "experiments/far_still_v1/FINDINGS.md"),
     ("people", "L'ordre réservé aux humains", "Sur Paradex, certains ordres ne peuvent être pris que par des gens, pas par des robots. On les sert, puis on se protège aussitôt ailleurs.", ("F1168", 30), ("F1218", 70), "16 février 2027", "notre robot met plus d'une demi-seconde, ou la plateforme se vide", "experiments/people_patient_v1/FINDINGS.md"),
     ("carry", "Le loyer entre deux plateformes", "Une même monnaie, achetée d'un côté et vendue de l'autre : on encaisse la différence de loyer entre Kraken et Hyperliquid.", ("F1060", 19), ("F1219", 85), "17 février 2027", "le loyer passe sous 0,35 € par jour, ou une plateforme tombe", "experiments/xfund_eea_v1/FINDINGS.md"),
+    ("push", "Attraper la secousse", "Sur Hyperliquid, une petite monnaie bouge de 3 % dans l'heure. Un robot pose alors un ordre plus loin, à 8 %, et ressort quatre heures après. Sur 82 jours jamais regardés, d'octobre à décembre 2026 : encore 2,56 € par jour, mais tout vient de novembre, et sans les cinq meilleurs jours il ne reste rien. Novembre 2025, hors du dessin, est compté : −159 €.", ("F1230", 27), ("F1231", 90), "2 avril 2027", "les secousses ne reviennent plus, ou la plateforme se ferme aux Français", "experiments/catch_push_v1/FINDINGS.md"),
     ("trend", "Suivre la grande tendance", "Bitcoin et Ether : on suit doucement le mouvement des dernières semaines. Petites pertes, rares gros gains. Sur les longues années, plutôt 0,50 € par jour ou moins.", ("F579", 5), ("F578", 50), "2 avril 2027", "le papier de 2027 finit sous zéro ; un mauvais mois ne suffit pas", "experiments/big_trend_v1/FINDINGS.md"),
     ("insurance", "Vendre l'assurance d'une semaine", "Des gens paient pour être protégés d'un gros mouvement des cryptos. On leur vend cette protection quand elle est trop chère. Demande environ 4 000 € pour tenir avec les autres.", ("F754", 24), ("F756", 67), "5 juillet 2027", "un krach, ou une protection qui coûte trop cher à tenir", "experiments/vrpsell_v2/FINDINGS.md"),
     ("fear", "Acheter la peur du week-end", "Un contrat qui monte quand le marché s'agite, acheté samedi et revendu lundi. Un seul gros mois a fait tout le gain.", ("F778", 25), ("F1220", 50), "5 juillet 2027", "l'aller-retour coûte presque 1 %, ou le contrat est retiré", "experiments/vol_weekend_v1/PREREG.md"),
@@ -54,7 +56,7 @@ def days(month, who=None):
 
 def state(months, eur, who=None):
     """The last three known months against the whole: (word, tone, euros a day lately, in all, without the best month, first and last of the three months)."""
-    known = [(days(m, who), v, m) for m, v in zip(months, eur) if v is not None]
+    known = BEFORE.get(who, []) + [(days(m, who), v, m) for m, v in zip(months, eur) if v is not None]
     rate = lambda k: sum(x[1] for x in k) / sum(x[0] for x in k)                 # noqa: E731
     last, every, best = rate(known[-3:]), rate(known), max(known, key=lambda x: x[1])
     rest, red = rate([x for x in known if x is not best]), sum(x[1] < 0 for x in known)
@@ -79,7 +81,7 @@ def data(root=ROOT):
     out = []
     for i, name, who, (_, ok), (_, up), when, kills, page in METHODS:
         word, tone, last, every, rest, span = state(months, eur[i], i)
-        known = [v for v in eur[i] if v is not None]
+        known = [v for _, v, _ in BEFORE.get(i, [])] + [v for v in eur[i] if v is not None]
         red, mix = sum(v < 0 for v in known), i != "volunteer"
         out.append(dict(id=i, name=name, who=who, eur=eur[i], state=word, tone=tone, mix=mix, on=i in ON, kills=kills, page=page, last=last, every=every, rest=rest, red=red, known=len(known), ok=ok, up=up, when=when,
                         now=f"{number(every)} € par jour sur le passé, {number(rest)} € sans son meilleur mois, {number(last)} € de {span}.",

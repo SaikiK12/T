@@ -1124,3 +1124,8 @@ F1226,forecast,R1449 look 1 PAYS,2026-12-31T13:05Z,look 1 of catch_push_v1 says 
 F1227,forecast,R1449 look 1 LOSES,2026-12-31T13:05Z,look 1 says LOSES (t -1 or less),0.09,experiments/catch_push_v1/PREREG.md,,
 F1228,forecast,R1449 above zero,2026-12-31T13:05Z,the 82 unread days of look 1 sum above zero,0.7,experiments/catch_push_v1/PREREG.md,,
 F1229,forecast,R1449 ever PAYS,2026-12-31T13:05Z,catch_push_v1 says PAYS at look 1 or look 2,0.36,experiments/catch_push_v1/PREREG.md,,
+F1226,resolve,R1449 look 1 PAYS,2026-12-31T13:08Z,,,experiments/catch_push_v1/results/read.txt,0,"CONTINUE: +2.56 a day, t 0.96"
+F1227,resolve,R1449 look 1 LOSES,2026-12-31T13:08Z,,,experiments/catch_push_v1/results/read.txt,0,CONTINUE
+F1228,resolve,R1449 above zero,2026-12-31T13:08Z,,,experiments/catch_push_v1/results/read.txt,1,+210 euros in 82 days
+F1230,forecast,R1449 look 2 PAYS,2026-12-31T13:08Z,look 2 of catch_push_v1 says PAYS (t 1.75 or more on 183 days to 31 March 2027),0.27,experiments/catch_push_v1/results/then.txt,,
+F1231,forecast,R1449 183 days above zero,2026-12-31T13:08Z,the 183 days of look 2 sum above zero,0.9,experiments/catch_push_v1/results/then.txt,,

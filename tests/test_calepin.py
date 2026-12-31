@@ -27,6 +27,11 @@ class Calepin(unittest.TestCase):
         self.assertEqual(word([500, 1, -300, 1, 1, 40, 40, 40]), "Par à-coups.")  # the best month is the whole gain
         self.assertEqual(c.state(m, [31, 31, 31, None, None, None, None, None])[5], "janvier à mars")
 
+    def test_a_red_month_before_the_table_is_counted(self):
+        m = c.data()["methods"][[x[0] for x in c.METHODS].index("push")]
+        self.assertEqual((m["red"], m["known"]), (3, 14))
+        self.assertAlmostEqual(m["every"], (sum(v for v in m["eur"] if v is not None) - 159) / 397, places=2)
+
     def test_every_page_named_exists(self):
         for m in c.METHODS:
             self.assertTrue((c.ROOT / m[7]).exists(), m[7])

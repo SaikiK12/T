@@ -25,6 +25,17 @@ def people(j):
     return d, c, g.money(w.play(x, b, w.fair(j, x, b, m)), b, m)[0]
 
 
+def push():
+    """R1449's robot: the read year, then the 82 days of its first look."""
+    from scripts import run_catch_push as r
+    s = []
+    for src in ("catch_push_seen", "catch_push"):
+        p, c = r.load(R / "data" / src)
+        d = r.account(r.orders(p, c), (int(c.index[0] // 24), int(c.index[-1] // 24)))[0]
+        s.append(d.set_axis(pd.to_datetime(d.index, unit="D")))
+    return pd.concat(s).groupby(level=0).sum()
+
+
 def weekend():
     """R1425's orders, only those that 700 dollars or more of real trades went through (served.py)."""
     import run_resting_fwd as F
@@ -49,7 +60,7 @@ if __name__ == "__main__":
     k = pd.Series({pd.Period(a): .2 * float(b) * pd.Period(a).days_in_month for a, b in zip(CARRY[::2], CARRY[1::2])})
     k[pd.Period("2026-11")] = .2 * -1.3 * 15                                     # the same line: 1 to 15 November
     k[pd.Period("2026-12")] = .2 * 3.38 * 30                                     # R510's thirty days, 20 November to 19 December, closing paid
-    out = {"weekend": by(W), "people": by(P[P.index < "2026-12-28"]), "carry": k, "trend": by(four.trend), "insurance": by(four.sale), "fear": by(four.vol), "volunteer": by(K["2026-10":])}
+    out = {"weekend": by(W), "people": by(P[P.index < "2026-12-28"]), "carry": k, "push": by(push()), "trend": by(four.trend), "insurance": by(four.sale), "fear": by(four.vol), "volunteer": by(K["2026-10":])}
     t = pd.DataFrame(out).loc["2025-12":"2026-12"].round(0)
     print("month," + ",".join(t))
     for m, r in t.iterrows():

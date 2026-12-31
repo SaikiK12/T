@@ -1,0 +1,184 @@
+{
+"folder": "data/catch_push",
+"source": "same copy, 30 September to 20 December 2026, summed on GitHub run 52969908799 (commit e4cea6b22)",
+"script": "scripts/run_catch_push.py",
+"recorded_utc": "2026-12-31T13:11:14Z",
+"excluded": [],
+"files": 24,
+"bytes": 3510853,
+"combined_sha256": "6b7c8245efe9dac67524c4f54a97dfc318496928f3a2da3811797f2cf5cd4ec6",
+"subfolders": {
+"week-45": {
+"files": 2,
+"bytes": 275948
+},
+"week-46": {
+"files": 2,
+"bytes": 314194
+},
+"week-47": {
+"files": 2,
+"bytes": 293693
+},
+"week-48": {
+"files": 2,
+"bytes": 269404
+},
+"week-49": {
+"files": 2,
+"bytes": 299781
+},
+"week-50": {
+"files": 2,
+"bytes": 288275
+},
+"week-51": {
+"files": 2,
+"bytes": 295222
+},
+"week-52": {
+"files": 2,
+"bytes": 291335
+},
+"week-53": {
+"files": 2,
+"bytes": 295623
+},
+"week-54": {
+"files": 2,
+"bytes": 402477
+},
+"week-55": {
+"files": 2,
+"bytes": 277435
+},
+"week-56": {
+"files": 2,
+"bytes": 207466
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "week-45/close_45.parquet",
+"bytes": 220383,
+"sha256": "96089e25c5067193cde875cd587e84c5d4319ffdd1187edd9e2c0896b6086d9c"
+},
+{
+"path": "week-45/push_45.parquet",
+"bytes": 55565,
+"sha256": "78bd19b661cb87332f5c4cf8c492ba24a3f5ec9137f8ffa4e288e068a22faf5d"
+},
+{
+"path": "week-46/close_46.parquet",
+"bytes": 225295,
+"sha256": "6e370d4d9f499bdeae1abcc6cdaf2a2756d42ba559ed3d3b3dad1ed69ffb8e4a"
+},
+{
+"path": "week-46/push_46.parquet",
+"bytes": 88899,
+"sha256": "d66d8a26b28009fb88bce4b7b7efe6a93eac3c5feb212e8df3e1423ce2fb15b0"
+},
+{
+"path": "week-47/close_47.parquet",
+"bytes": 224226,
+"sha256": "5f6713ed206e75526dcdefc92777ba510e4c868f5a08086792fa321bd5d9e21c"
+},
+{
+"path": "week-47/push_47.parquet",
+"bytes": 69467,
+"sha256": "b3f403357d8d550c4c38d14d3237772ea49545e9cd74bc1cf27b9e12c33e7dcd"
+},
+{
+"path": "week-48/close_48.parquet",
+"bytes": 222993,
+"sha256": "272b61bfde583c0ed1b174f534f30faa675348dfc0f3f92cfaf1eb5e413b27ff"
+},
+{
+"path": "week-48/push_48.parquet",
+"bytes": 46411,
+"sha256": "9c86c25923b2697b04b0f8906b2d339199f2a916c36535ea712ecd74dc70b4cf"
+},
+{
+"path": "week-49/close_49.parquet",
+"bytes": 224487,
+"sha256": "47f605aeab32dc2085f5f01d4bea34e7d6004232126cfcb85da76f13823bdcae"
+},
+{
+"path": "week-49/push_49.parquet",
+"bytes": 75294,
+"sha256": "000955b2467050f480760246baf7221612a790a3304098b10036aa493a0b9b86"
+},
+{
+"path": "week-50/close_50.parquet",
+"bytes": 224289,
+"sha256": "153e9b54383776c932a8b28986f96ee53f33bd00ced5fe277681790ad67b0af7"
+},
+{
+"path": "week-50/push_50.parquet",
+"bytes": 63986,
+"sha256": "1774d01e79132367f4d25a2cd59d916b16778fe17e4558c95a5b58b4fd248c9c"
+},
+{
+"path": "week-51/close_51.parquet",
+"bytes": 222182,
+"sha256": "61383cc7cb0fac3316f8c170fc07c94c7ed19aef1965d19e9ea2aa4af63b2d2e"
+},
+{
+"path": "week-51/push_51.parquet",
+"bytes": 73040,
+"sha256": "0ac3487d05450c5b9cad99ccb9b7c6a8675edcbcdbf3f85da454a1d8fe16c666"
+},
+{
+"path": "week-52/close_52.parquet",
+"bytes": 221941,
+"sha256": "94d8c38f06824633d37c20efaab200bd46f2000484b375cb10818ad7e1afa21d"
+},
+{
+"path": "week-52/push_52.parquet",
+"bytes": 69394,
+"sha256": "2b5f283965b8a19a2b2e69bc5ce43f8142837308d62ab089cf3d00dba8204f0d"
+},
+{
+"path": "week-53/close_53.parquet",
+"bytes": 219676,
+"sha256": "f9ec5322c8d94ec65843a72ace8c3786d54ef2bd447f5ad025342a7d5241edea"
+},
+{
+"path": "week-53/push_53.parquet",
+"bytes": 75947,
+"sha256": "777811be2a3cec07b54500e8dd20376384ce3e8257b6fce068162c1fcfdc023b"
+},
+{
+"path": "week-54/close_54.parquet",
+"bytes": 223317,
+"sha256": "0d2f4ffdba8e376cabb39b33d07d6fa55f78e38601857419ebd996a1f702ea30"
+},
+{
+"path": "week-54/push_54.parquet",
+"bytes": 179160,
+"sha256": "bc3f8d30bbef989b1b45cee81e20e7a67a65615845a1208b0f7e4613a3e23738"
+},
+{
+"path": "week-55/close_55.parquet",
+"bytes": 215837,
+"sha256": "2af93dd6bd5d577a24b6092ef59d70807950d36f0616dd9cbf6c9dde881bb24a"
+},
+{
+"path": "week-55/push_55.parquet",
+"bytes": 61598,
+"sha256": "76ca4d34a201f100681ccc8c62e840de420ead95fb0938a1b88d469e4b143a01"
+},
+{
+"path": "week-56/close_56.parquet",
+"bytes": 160941,
+"sha256": "7b309cd1b1f631c0076ff18bc417e2af70eab5c9617c315ee3884dfe097fbe89"
+},
+{
+"path": "week-56/push_56.parquet",
+"bytes": 46525,
+"sha256": "76abca011544605df0568e8f2349644050dd5cd779b352ee8f8c5209a0c9d2f7"
+}
+]
+}
