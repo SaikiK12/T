@@ -96,7 +96,7 @@ line is the first line of the script's own docstring.
 - [`fetch_xyz_wknd.py`](fetch_xyz_wknd.py): Inputs for R462 xyzwknd_v1 (trade.xyz US-equity perps over the weekend).
 - [`fetch_xyztwin.py`](fetch_xyztwin.py): Inputs for R477 xyztwin_v1: xyz index, ETF and metal perps against a USD UCITS ETF or ETC twin on the LSE. Keyless.
 
-## Record: point-in-time collectors (cannot be backfilled) (51)
+## Record: point-in-time collectors (cannot be backfilled) (50)
 
 - [`record_book_costs.py`](record_book_costs.py): book_costs_v1 (R404): what a taker order costs on dYdX v4, KuCoin futures and MEXC futures for every listed perp, measured from the public order books, as set out in ...
 - [`record_cboe_chain.py`](record_cboe_chain.py): Twice-daily snapshot of the Cboe delayed option chains for QQQ, SPY and SPX: open interest, volume, implied volatility, delta, gamma, bid and ask of every listed option, from Cboe's free public ...
@@ -112,7 +112,6 @@ line is the first line of the script's own docstring.
 - [`record_hft.py`](record_hft.py): High-rate feed recorder (M427-M429 data): BTC and ETH top of book and trades at 100 ms on Binance USDT and USDC perps, Bybit USDT perps and Hyperliquid, into data/hft/. Public websockets only; ...
 - [`record_hl_daily.py`](record_hl_daily.py): Daily recorder of Hyperliquid perps that match an OKX Europe crypto X-Perp: hourly funding prints and closed UTC daily candles.
 - [`record_hl_spot.py`](record_hl_spot.py): Daily recorder for a Hyperliquid spot-against-perp carry (M503): the USDC spot pairs of HYPE and of the Unit-bridged coins whose perp is listed under the same name, with the hourly funding of ...
-- [`record_hl_twap.py`](record_hl_twap.py): Hyperliquid's large sliced orders (TWAP), as they are announced: who asked for how much, over how long, and how it ended (M517).
 - [`record_hl_vaults.py`](record_hl_vaults.py): Recorder for Hyperliquid's vaults, closed ones included (M507): the list of every vault and each vault's whole account-value and pnl history.
 - [`record_hlp_positions.py`](record_hlp_positions.py): Hourly recorder of HLP's inventory on Hyperliquid: the positions of HLP's child vaults (the protocol's market-making and liquidation vaults) and each perp's market context.
 - [`record_kraken_stock_books.py`](record_kraken_stock_books.py): Hourly book costs of Kraken's contracts on shares, funds and pre-listed names (register row KRKWK1): what a small market order costs, week-ends included.

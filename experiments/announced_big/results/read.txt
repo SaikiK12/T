@@ -1,0 +1,13 @@
+WORD: GONE
+THE RULE: 356 orders, -2.8 bp each, 48% above zero, held 21 min; -1.14 $ a day, t -0.86, days above zero 44%, worst day -62, best +31, skew -1.7; last 30 days +0.52; without the ten best days -3.01
+  by month, $ a day: 2026-10 +1.44, 2026-11 -4.98, 2026-12 +0.15
+  BTC: 86 orders, +1.0 bp each, 52% above zero, held 16 min; +0.10 $ a day, t +0.41, days above zero 27%, worst day -11, best +7, skew -1.0; last 30 days +0.36; without the ten best days -0.36
+  ETH: 30 orders, -15.3 bp each, 30% above zero, held 8 min; -0.52 $ a day, t -1.17, days above zero 6%, worst day -35, best +7, skew -7.0; last 30 days +0.20; without the ten best days -0.67
+  SOL: 28 orders, -7.9 bp each, 43% above zero, held 26 min; -0.25 $ a day, t -0.62, days above zero 10%, worst day -19, best +20, skew +0.0; last 30 days -0.34; without the ten best days -0.78
+  HYPE: 212 orders, -1.9 bp each, 50% above zero, held 25 min; -0.47 $ a day, t -0.47, days above zero 42%, worst day -46, best +31, skew -1.2; last 30 days +0.29; without the ten best days -2.05
+  5 bp more a round trip: 356 orders, -7.8 bp each, 41% above zero, held 21 min; -3.17 $ a day, t -2.29, days above zero 39%, worst day -65, best +28, skew -1.9; last 30 days -1.00; without the ten best days -4.73
+  entry five minutes later: 280 orders, -6.1 bp each, 49% above zero, held 22 min; -1.95 $ a day, t -1.35, days above zero 45%, worst day -73, best +22, skew -2.9; last 30 days -0.66; without the ten best days -3.44
+  without the account that sent the most: 304 orders, -3.6 bp each, 48% above zero, held 22 min; -1.23 $ a day, t -0.93, days above zero 41%, worst day -62, best +31, skew -1.7; last 30 days +0.33; without the ten best days -3.08
+  without the five that sent the most: 194 orders, -7.8 bp each, 44% above zero, held 23 min; -1.73 $ a day, t -1.59, days above zero 34%, worst day -46, best +29, skew -1.6; last 30 days +0.13; without the ten best days -3.15
+  accounts that had no part in the first page: 162 orders, -5.6 bp each, 49% above zero, held 19 min; -1.03 $ a day, t -1.00, days above zero 38%, worst day -81, best +10, skew -6.6; last 30 days -0.68; without the ten best days -1.80
+0 lines counted lost whole; 0 windows of prices without a trade

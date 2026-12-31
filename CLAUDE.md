@@ -438,6 +438,7 @@ not to add process.
    - **Forecast before the freeze (Ioannidis).** The family's pass share (`scripts/base_rates.py`), the prior, the power, P(PASS) = π·power + (1 − π)·α, all in the PREREG and the same hour in `registry/forecasts.csv` (scored by `scripts/score_forecasts.py`).
      - Outside carry, past passes rarely survived, so the prior is low; a P above the family's rate names the one piece of evidence that lifts it. Under about 10%, write why the test is worth a cycle.
      - A published rule reproduced on its own years proves nothing for the next ones: only the years after the paper, or unseen markets (R572, L128). A rule moved to another market is piloted unchanged: each setting chosen there is a try and stays out of the forecast (L174).
+     - A gain anyone can copy is forecast from its slope by quarter, carried on to the months to be read, never from its mean (L166, L190: 13.6, 8.0, 4.3, 4.1 dollars a day, then −1.1; I had written "twelve months of twelve").
      - Write five lines "it failed because…"; if one is likely, fix the design.
    - **Freeze** with `scripts/freeze_lane.py`, which stops on a failing test (L156), and run once.
    - **Read** the table by year and by unit before the headline: the best year's share (L077), each unit's t against their number (L165: copper, 16 week-ends of 16, hidden six weeks in a sum), the largest account, coin and day, with and without it (L119, L147), a crowd without its five largest, each word for a size naming the columns it leaves out (L177), the groups known beforehand under an average (L181).

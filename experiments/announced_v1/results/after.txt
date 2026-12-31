@@ -21,3 +21,15 @@ read big alone              456 lines   +9.3 bp  +4.59 $ a day t +3.53 worst -33
    SOL                      102 lines  +12.0 bp  +1.33 $ a day t +2.18 worst -18 | +1.6 +1.6 +0.7 | accounts 15, largest 17%, without it +9.9, without 5 +23.7
    HYPE                     183 lines  +12.3 bp  +2.46 $ a day t +2.28 worst -31 | +1.5 +1.9 +4.1 | accounts 30, largest 19%, without it +17.3, without 5 +12.9
 read others                1149 lines   -0.9 bp  -1.08 $ a day t -0.15 worst -343 | +4.0 +2.1 -9.7 | accounts 72, largest 16%, without it -1.6, without 5 +5.7
+
+The same orders with a price on both venues, July to September, bp before cost: gain at Lighter's average and at Binance's opening prices, how much further the order's way Lighter's entry stood, the same at the exit, minutes waited for an exit
+       lighter  binance  dear_in  rich_out  wait     n
+big                                                   
+False      4.4     10.9      6.6       0.0   1.1  1515
+True      12.4     12.8      0.5       0.1   0.0   572
+    lighter  binance  dear_in  rich_out  wait
+m                                            
+07      9.1     17.4      4.3      -4.0   1.1
+08      7.2     17.1      8.3      -1.6   1.3
+09     -0.7      1.7      6.0       3.6   0.9
+others, exit served in its first minute {'lighter': 6.7, 'binance': 12.5} 1192 | later {'lighter': -4.3, 'binance': 5.0} 323

@@ -1098,3 +1098,7 @@ F1211,forecast,R1446 PAYS,2026-12-31T02:06Z,the read says PAYS,0.27,experiments/
 F1212,forecast,R1446 UNDECIDED,2026-12-31T02:06Z,the read says UNDECIDED,0.51,experiments/announced_big/PREREG.md,,
 F1213,forecast,R1446 GONE,2026-12-31T02:06Z,the read says GONE,0.21,experiments/announced_big/PREREG.md,,
 F1214,forecast,R1446 LOSES,2026-12-31T02:06Z,the read says LOSES,0.01,experiments/announced_big/PREREG.md,,
+F1211,resolve,R1446 PAYS,2026-12-31T02:09Z,,,experiments/announced_big/FINDINGS.md,0,
+F1212,resolve,R1446 UNDECIDED,2026-12-31T02:09Z,,,experiments/announced_big/FINDINGS.md,0,
+F1213,resolve,R1446 GONE,2026-12-31T02:09Z,,,experiments/announced_big/FINDINGS.md,1,
+F1214,resolve,R1446 LOSES,2026-12-31T02:09Z,,,experiments/announced_big/FINDINGS.md,0,
