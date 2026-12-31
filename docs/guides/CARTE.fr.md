@@ -29,14 +29,14 @@
 | [Flux d'ordres et positionnement des traders](#flow) | 32 | 1 | 0 | 16 | 9 | 6 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 43 | 3 | 4 | 25 | 0 | 11 |
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
-| [Week-ends, sessions et calendrier](#calendar) | 51 | 0 | 5 | 10 | 9 | 27 |
+| [Week-ends, sessions et calendrier](#calendar) | 52 | 0 | 5 | 10 | 9 | 28 |
 | [Options, volatilité et signaux de marché](#options) | 24 | 0 | 1 | 14 | 0 | 9 |
 | [Très court terme (secondes, minutes)](#micro) | 37 | 0 | 1 | 10 | 1 | 25 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 26 | 1 | 3 | 8 | 5 | 9 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 44 | 0 | 16 | 1 | 3 | 24 |
-| **Total** | **491** | **17** | **52** | **156** | **87** | **179** |
+| **Total** | **492** | **17** | **52** | **156** | **87** | **180** |
 
 <a id="carry"></a>
 
@@ -449,6 +449,7 @@ Effets de week-end, d'ouverture de séance, de clôture asiatique, de fin de moi
 | R1447 | [`far_still_v1`](../../experiments/far_still_v1) | On three week-ends nobody here had read (14, 21, 28 November 2026), were those who wait 200 bp from the fair… | enregistré |
 | R1452 | [`resting_futures_v1`](../../experiments/resting_futures_v1) | Orders left waiting 1% away on trade.xyz's index, metal and currency contracts from Friday 17:00 to Sunday 18… | enregistré |
 | R1453 | [`resting_futures_fwd`](../../experiments/resting_futures_fwd) | R1452's waiting orders, 1% from the last trade on trade.xyz's index, metal and currency contracts, on the 23… | enregistré |
+| R1454 | [`resting_asia_weekend_v1`](../../experiments/resting_asia_weekend_v1) | R1452's waiting orders, 2% from the last trade, on trade.xyz's eight Asian share contracts, week-ends of 21 F… | enregistré |
 
 <a id="options"></a>
 

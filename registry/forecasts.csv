@@ -1153,3 +1153,5 @@ F1244,forecast,R1453 LOSES,2026-12-31T18:46Z,the rule LOSES on the week-ends of 
 F1240,resolve,R1452 PAYS,2026-12-31T18:46Z,,,experiments/resting_futures_v1/FINDINGS.md,1,t 2.22 against a bar of 1.73
 F1241,resolve,R1452 LOSES,2026-12-31T18:46Z,,,experiments/resting_futures_v1/FINDINGS.md,0,mean +41 bp
 F1242,resolve,R1452 oil lowers the mean,2026-12-31T18:46Z,,,experiments/resting_futures_v1/FINDINGS.md,1,"+39.5 with, +41.4 without"
+F1245,forecast,R1454 PAYS,2026-12-31T19:08Z,t at Student's one-sided 5% bar,0.32,experiments/resting_asia_weekend_v1/PREREG.md,,critic 0.3
+F1246,forecast,R1454 LOSES,2026-12-31T19:08Z,mean zero or less,0.3,experiments/resting_asia_weekend_v1/PREREG.md,,critic 0.3

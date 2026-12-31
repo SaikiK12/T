@@ -1,0 +1,8 @@
+{
+ "scripts/run_resting_asia_weekend.py": "e01d3a66ab0b9d69c36a1a71fbfda00ccaa4c32c80465decad331738c2f07586",
+ "scripts/run_resting_futures.py": "f2bd3506d6e6c3c85a37f122661580f5ea067e5ee063a3735b453e6dcdb54a90",
+ "scripts/asiaclose_rule.py": "f45911db2ea7cedbdf9b751de5177cdaa8f4f6395e2eca43fc253c6049727672",
+ "scripts/fetch_xyz_fills.py": "4ddb1a627bb873b3f113db230eaaf2ae0adcf73a2b46a326b5dee9f5558af452",
+ "tests/test_run_resting_asia_weekend.py": "e11c943ef68630765843590f7b80937b4d40f5f787bae5d0dd21bda3f23b6de0",
+ "experiments/resting_asia_weekend_v1/results/.keep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

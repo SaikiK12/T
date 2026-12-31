@@ -211,7 +211,7 @@ line is the first line of the script's own docstring.
 
 </details>
 
-## Run: one lane's frozen measurement (400)
+## Run: one lane's frozen measurement (401)
 
 <details>
 <summary>Open the list</summary>
@@ -472,6 +472,7 @@ line is the first line of the script's own docstring.
 - [`run_reserved_batch.py`](run_reserved_batch.py): Reserved batch 1 (docs/GATES.md): every candidate the earlier lanes pre-committed, read once on the reserved samples and decided together.
 - [`run_reserved_batch3.py`](run_reserved_batch3.py): R392 reserved batch 3 (docs/GATES.md): three pre-committed candidates, read once, as set out in experiments/reserved_batch3/PREREG.md.
 - [`run_resting_asia.py`](run_resting_asia.py): R1426 (M648), `experiments/resting_asia_v1/PREREG.md`: waiting orders like R1422's, renewed every hour, on eight Asian share contracts of trade.xyz, on the weekday nights their home exchange is shut.
+- [`run_resting_asia_weekend.py`](run_resting_asia_weekend.py): R1454: orders left 2% from the last trade on trade.xyz's shares of Seoul, Tokyo, Hong Kong and Shanghai at week-ends, when their exchange and New York are both shut.
 - [`run_resting_futures.py`](run_resting_futures.py): Orders left waiting 1% away on trade.xyz's index, metal and currency contracts while their own futures market is shut for the week-end (R1452).
 - [`run_resting_futures_fwd.py`](run_resting_futures_fwd.py): R1453: R1452's orders, 1% from the last trade on trade.xyz's index, metal and currency contracts, on the week-ends of January to June 2027.
 - [`run_resting_fwd.py`](run_resting_fwd.py): R1425 (M647), `experiments/resting_fwd/PREREG.md`: one waiting purchase and one waiting sale at a time while New York is shut, on closures from 1 January 2027 on.
