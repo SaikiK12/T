@@ -17,7 +17,7 @@ Une page, réécrite et jamais allongée. Dernière fois : 31-12-2026. Ce qu'ell
 
 ## Ce que je fais maintenant
 - Essayer la même règle, sans rien y changer, sur une autre plateforme et d'autres années (Binance, 2021 à 2025) : une loi du marché
-  ou une bonne saison ?
+  ou une bonne saison ? Et ne paie-t-elle que si plusieurs monnaies tombent ensemble ? ([R1451](../experiments/push_law_v1/PREREG.md))
 - Écrire, avant juin, le programme qui calculerait les ordres du week-end. Il ne les envoie pas.
 - Les autres pistes ouvertes sont dans [le registre des questions](reviews/open_questions.md).
 
@@ -38,7 +38,7 @@ Une page, réécrite et jamais allongée. Dernière fois : 31-12-2026. Ce qu'ell
 
 ## Pour les agents
 
-- **Numéros libres :** R1451, M671, F1236, L194. Mes blocs : R1400 à R1459, F500 et plus. Ceux de Kiro et de Cursor bougent :
+- **Numéros libres :** R1452, M672, F1240, L194. Mes blocs : R1400 à R1459, F500 et plus. Ceux de Kiro et de Cursor bougent :
   chercher un numéro sur toutes les branches distantes avant de le prendre.
 - **Ce qui tourne :** les enregistreurs et les paris sur papier sont des workflows GitHub ; chacun écrit dans sa branche
   `claude/*-data` ou dans son dossier. La liste : `python scripts/lab_board.py`. Si Claude s'arrête :

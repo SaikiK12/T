@@ -59,7 +59,7 @@ docs/                                948  reading guides, rules, method dossiers
   provenance/                        201  one provenance record per data folder
   reviews/                           564  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        5744  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+experiments/                        5748  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 186  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             19  rounds, methods, forecasts, lane families, data manifest (append-only journals)
@@ -71,9 +71,9 @@ research/                            512  received sources, research designs and
   intake/                            408  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
   portfolio/                           2  the living portfolio's board (board.csv), rendered to docs/guides/PORTEFEUILLE.fr.md
-scripts/                             957  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             958  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               730  unittest suite, one module per script or lab module
+tests/                               731  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 opencode.jsonc                            opencode agent config (free-tier providers)

@@ -31,12 +31,12 @@
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
 | [Week-ends, sessions et calendrier](#calendar) | 49 | 0 | 5 | 10 | 9 | 25 |
 | [Options, volatilité et signaux de marché](#options) | 24 | 0 | 1 | 14 | 0 | 9 |
-| [Très court terme (secondes, minutes)](#micro) | 36 | 0 | 1 | 10 | 1 | 24 |
+| [Très court terme (secondes, minutes)](#micro) | 37 | 0 | 1 | 10 | 1 | 25 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 26 | 1 | 3 | 8 | 5 | 9 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 44 | 0 | 16 | 1 | 3 | 24 |
-| **Total** | **488** | **17** | **52** | **156** | **87** | **176** |
+| **Total** | **489** | **17** | **52** | **156** | **87** | **177** |
 
 <a id="carry"></a>
 
@@ -525,6 +525,7 @@ Aller plus vite que le carnet d'ordres. Presque tout est nul : le délai de cett
 | R1448 | [`whole_tape_v1`](../../experiments/whole_tape_v1) | On every trade of Hyperliquid's own contracts for ten months: when a coin is pushed 1 to 8% within an hour, i… | enregistré |
 | R1449 | [`catch_push_v1`](../../experiments/catch_push_v1) | A small robot on Hyperliquid: when a coin has moved 3% from the last price of the hour before, one order thre… | enregistré |
 | R1450 | [`push_exit_v1`](../../experiments/push_exit_v1) | What it really costs R1449's robot to get out: every order it was served since 15 December 2025, closed again… | enregistré |
+| R1451 | [`push_law_v1`](../../experiments/push_law_v1) | R1449's push robot, unchanged, on every USDT perpetual of Binance from 2021 to October 2025, dead ones includ… | enregistré |
 
 <a id="vaults"></a>
 

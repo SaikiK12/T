@@ -211,7 +211,7 @@ line is the first line of the script's own docstring.
 
 </details>
 
-## Run: one lane's frozen measurement (397)
+## Run: one lane's frozen measurement (398)
 
 <details>
 <summary>Open the list</summary>
@@ -463,6 +463,7 @@ line is the first line of the script's own docstring.
 - [`run_prize_quoters.py`](run_prize_quoters.py): What a small account paid by Lighter's Liquidity Partner Program really earns (R1432): the weekly prize in LIT plus everything its trading made or lost, over the money it had on the platform.
 - [`run_propfirm.py`](run_propfirm.py): propfirm_v1 (R202): the lab's return streams under prop-firm rule sets, as set out in experiments/propfirm_v1/PREREG.md.
 - [`run_push_exit.py`](run_push_exit.py): R1450: what it really costs R1449's robot to get out.
+- [`run_push_law.py`](run_push_law.py): R1451: R1449's robot, unchanged, on another venue and other years, and one question: is a push paid when other coins fall (or rise) with it, or when the coin is alone? Every USDT perpetual of ...
 - [`run_qbasis.py`](run_qbasis.py): qbasis_v1 (R301): the dated-futures basis as a cross-sectional signal on Binance perps (M170, from Chi, Hao, Hu and Ran, J. Futures Markets 2023).
 - [`run_rawlead.py`](run_rawlead.py): R431 rawlead_v1 (M430 + M431): the sub-second lead of Binance's USDT perp book over its USDC perp book on the raw event tape, and what is left of it after this machine's latency and the taker fee.
 - [`run_rebalancing.py`](run_rebalancing.py): R232: fixed equal-weight rebalance cadences versus unchanged buy-and-hold units.
