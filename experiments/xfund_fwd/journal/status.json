@@ -1,21 +1,15 @@
 {
  "lane": "xfund_fwd",
  "rid": "R278",
- "updated": "2026-12-30T00:40:52.666596+00:00",
+ "updated": "2026-12-31T00:40:51.766563+00:00",
  "waiting": false,
  "ready": {
-  "binance": 0.997,
-  "gate": 0.938,
+  "binance": 1.001,
+  "gate": 1.044,
   "hyperliquid": 0.988,
   "mexc": 1.0
  },
  "data": {
-  "gate": {
-   "files": 860,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
   "binance": {
    "files": 867,
    "failed": 3,
@@ -34,12 +28,20 @@
   },
   "hyperliquid": {
    "files": 216,
-   "failed": 2,
+   "failed": 4,
    "changed_on_overlap": 0,
    "failed_some": [
-    "SKR",
-    "SOL"
+    "MEME",
+    "MERL",
+    "TON",
+    "VINE"
    ]
+  },
+  "gate": {
+   "files": 860,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
   }
  },
  "A": {
@@ -170,13 +172,13 @@
     "spread_in": 0.2669
    }
   ],
-  "scored_days": 69,
+  "scored_days": 70,
   "late_days": 17,
-  "total": 0.023085495499999997,
-  "total_2x": 0.0192354955,
-  "total_3x": 0.015385495499999999,
-  "total_close": 0.026918846399999998,
-  "nw_t": 1.8344062019738938,
+  "total": 0.022718405799999997,
+  "total_2x": 0.0188684058,
+  "total_3x": 0.015018405799999999,
+  "total_close": 0.026551756699999998,
+  "nw_t": 1.836928684844858,
   "max_drawdown": -0.005410314100000001,
   "replay_days": 61,
   "replay_total": 0.0053871618999999996
@@ -243,13 +245,13 @@
     "spread_in": 0.1174
    }
   ],
-  "scored_days": 69,
+  "scored_days": 70,
   "late_days": 17,
-  "total": 0.020043136999999992,
-  "total_2x": 0.018328137,
-  "total_3x": 0.016613137000000004,
-  "total_close": 0.029172369,
-  "nw_t": 1.6430810244183884,
+  "total": 0.020284930999999992,
+  "total_2x": 0.018569931,
+  "total_3x": 0.016854931000000004,
+  "total_close": 0.029414163,
+  "nw_t": 1.661246560046489,
   "max_drawdown": -0.008930811,
   "replay_days": 61,
   "replay_total": 0.0087474903
@@ -382,16 +384,16 @@
     "spread_in": 0.7353
    }
   ],
-  "scored_days": 69,
+  "scored_days": 70,
   "late_days": 17,
-  "total": 0.0220366798,
-  "total_2x": 0.0156666798,
-  "total_3x": 0.009296679799999999,
-  "total_close": 0.026902126999999998,
-  "nw_t": 2.158741280200418,
+  "total": 0.0206442098,
+  "total_2x": 0.0142742098,
+  "total_3x": 0.007904209799999999,
+  "total_close": 0.025509656999999998,
+  "nw_t": 1.947657651159919,
   "max_drawdown": -0.0059386307,
   "replay_days": 61,
   "replay_total": 0.014154120300000003
  },
- "last_day": "2026-12-30"
+ "last_day": "2026-12-31"
 }

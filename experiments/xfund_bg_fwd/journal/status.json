@@ -1,19 +1,13 @@
 {
  "lane": "xfund_bg_fwd",
  "rid": "R390",
- "updated": "2026-12-30T01:10:56.348278+00:00",
+ "updated": "2026-12-31T01:09:45.807228+00:00",
  "waiting": false,
  "ready": {
-  "binance": 0.997,
-  "gate": 0.938
+  "binance": 1.001,
+  "gate": 1.044
  },
  "data": {
-  "gate": {
-   "files": 860,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
   "binance": {
    "files": 867,
    "failed": 3,
@@ -23,6 +17,12 @@
     "BDXNUSDT",
     "SXPUSDT"
    ]
+  },
+  "gate": {
+   "files": 860,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
   }
  },
  "A": {
@@ -81,22 +81,10 @@
     "spread_in": 0.9619
    },
    {
-    "coin": "FIGHTUSDT",
-    "long": "gate",
-    "short": "binance",
-    "spread_in": 0.7529
-   },
-   {
     "coin": "RPLUSDT",
     "long": "gate",
     "short": "binance",
     "spread_in": 0.6746
-   },
-   {
-    "coin": "ZETAUSDT",
-    "long": "binance",
-    "short": "gate",
-    "spread_in": 0.5381
    },
    {
     "coin": "POWERUSDT",
@@ -151,18 +139,30 @@
     "long": "gate",
     "short": "binance",
     "spread_in": 0.7481
+   },
+   {
+    "coin": "MAGMAUSDT",
+    "long": "gate",
+    "short": "binance",
+    "spread_in": 0.9068
+   },
+   {
+    "coin": "B2USDT",
+    "long": "gate",
+    "short": "binance",
+    "spread_in": 0.7725
    }
   ],
-  "scored_days": 56,
+  "scored_days": 57,
   "late_days": 8,
-  "total": 0.0173033256,
-  "total_2x": 0.0140833256,
-  "total_3x": 0.010863325600000001,
-  "total_close": 0.0172849072,
-  "nw_t": 2.9080525357277383,
+  "total": 0.017014623099999997,
+  "total_2x": 0.0136546231,
+  "total_3x": 0.0102946231,
+  "total_close": 0.0170256059,
+  "nw_t": 2.9156940091370025,
   "max_drawdown": -0.0027531094,
   "replay_days": 74,
   "replay_total": 0.012552786799999998
  },
- "last_day": "2026-12-30"
+ "last_day": "2026-12-31"
 }
