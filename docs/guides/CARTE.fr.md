@@ -29,14 +29,14 @@
 | [Flux d'ordres et positionnement des traders](#flow) | 32 | 1 | 0 | 16 | 9 | 6 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 43 | 3 | 4 | 25 | 0 | 11 |
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
-| [Week-ends, sessions et calendrier](#calendar) | 48 | 0 | 5 | 10 | 9 | 24 |
+| [Week-ends, sessions et calendrier](#calendar) | 49 | 0 | 5 | 10 | 9 | 25 |
 | [Options, volatilité et signaux de marché](#options) | 24 | 0 | 1 | 14 | 0 | 9 |
 | [Très court terme (secondes, minutes)](#micro) | 33 | 0 | 1 | 10 | 1 | 21 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 26 | 1 | 3 | 8 | 5 | 9 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 44 | 0 | 16 | 1 | 3 | 24 |
-| **Total** | **484** | **17** | **52** | **156** | **87** | **172** |
+| **Total** | **485** | **17** | **52** | **156** | **87** | **173** |
 
 <a id="carry"></a>
 
@@ -446,6 +446,7 @@ Effets de week-end, d'ouverture de séance, de clôture asiatique, de fin de moi
 | R1426 | [`resting_asia_v1`](../../experiments/resting_asia_v1) | RESTASIA: orders left waiting 200 bp away on eight Asian share contracts, weekday nights, one read of 41 nigh… | enregistré |
 | R1427 | [`resting_kraken_v1`](../../experiments/resting_kraken_v1) | RESTKRK: R1422's waiting orders on Kraken's own share contracts at week-ends, served by real trades and close… | enregistré |
 | R1429 | [`resting_okx_fwd`](../../experiments/resting_okx_fwd) | RESTOKX: R1425's single waiting purchase and sale on OKX Europe's 51 share contracts, 49 closures from 3 July… | enregistré |
+| R1447 | [`far_still_v1`](../../experiments/far_still_v1) | On three week-ends nobody here had read (14, 21, 28 November 2026), were those who wait 200 bp from the fair… | enregistré |
 
 <a id="options"></a>
 

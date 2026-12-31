@@ -7,7 +7,7 @@ Source: tracked and staged Git-index metadata; untracked files and unstaged edit
 Everything here is run from the repository root, e.g. `python scripts/<name>.py --help`. Each
 line is the first line of the script's own docstring.
 
-## Fetch: download archives and public history (86)
+## Fetch: download archives and public history (87)
 
 - [`fetch_adlstress.py`](fetch_adlstress.py): Inputs for adlstress_v1 (R487, M534): public daily candles (and 1h candles of 2025-10-09/10) for every (venue, coin) leg of the carry pairs open on 2025-10-10.
 - [`fetch_allvenue_funding.py`](fetch_allvenue_funding.py): All-venue funding and price panel for the Track A carry lanes (edge campaign 1, R600-R602).
@@ -91,6 +91,7 @@ line is the first line of the script's own docstring.
 - [`fetch_vault_nav.py`](fetch_vault_nav.py): Public NAV and return history of house vaults and LP tokens, cut at the last unreserved date (VAULTS unit, 2026-12-22).
 - [`fetch_venue_history.py`](fetch_venue_history.py): Funding and candle history from two more perp venues, public APIs, no keys.
 - [`fetch_xvfund.py`](fetch_xvfund.py): Inputs for R470 xvfund_v1 (cross-venue funding carry on the same US stock perp, trade.xyz against Lighter).
+- [`fetch_xyz_fills.py`](fetch_xyz_fills.py): Every fill of trade.xyz's 76 share contracts on closed days, with both sides, read from afar in the free copy that Hydromancer publishes (Hugging Face, CC BY 4.0).
 - [`fetch_xyz_ns.py`](fetch_xyz_ns.py): Inputs for R464 xyzns_wknd_v1 (trade.xyz index, commodity and FX perps over the weekend).
 - [`fetch_xyz_premium.py`](fetch_xyz_premium.py): Hourly funding rate and premium of the trade.xyz (HIP-3) equity perps that shared a Binance dividend atom in 2026-05..09 (docs/reviews/d1_dividend_audit_20261201.md).
 - [`fetch_xyz_wknd.py`](fetch_xyz_wknd.py): Inputs for R462 xyzwknd_v1 (trade.xyz US-equity perps over the weekend).
@@ -195,7 +196,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (394)
+## Run: one lane's frozen measurement (395)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -297,6 +298,7 @@ line is the first line of the script's own docstring.
 - [`run_eventdrift.py`](run_eventdrift.py): R368 eventdrift_v1 runner, frozen in experiments/eventdrift_v1/PREREG.md: do Binance's crude-oil and natural-gas perpetuals keep moving the way their first minute after an EIA release moved, far ...
 - [`run_eventlag.py`](run_eventlag.py): R369 eventlag_fwd runner, frozen in experiments/eventlag_fwd/PREREG.md: at each EIA release, does Lighter still show the old price after Binance or Hyperliquid has moved, long enough that a taker ...
 - [`run_famswitch.py`](run_famswitch.py): R414 famswitch_v1: can a blind switch between the lab's strategy streams beat holding them all equally? As set out in experiments/famswitch_v1/PREREG.md.
+- [`run_far_still.py`](run_far_still.py): R1447 (M667), experiments/far_still_v1/PREREG.md: on three week-ends nobody here has read, were those who waited far from the fair price still paid? Real trades of trade.xyz, read in the free copy ...
 - [`run_flow72.py`](run_flow72.py): flow72_v1 (R196): short the coins with heavy taker selling / top traders short vs the crowd, 72 h, universe-hedged, as set out in experiments/flow72_v1/PREREG.md.
 - [`run_flow72_holdout.py`](run_flow72_holdout.py): flow72_holdout (R198): one shot of the frozen 72 h flow slice book on 2025-07-01..2026-09-30, as set out in experiments/flow72_holdout/PREREG.md.
 - [`run_flow72_slices.py`](run_flow72_slices.py): flow72_v2 (R197): the three 72 h flow cells as overlapping slices, as set out in experiments/flow72_v2/PREREG.md.

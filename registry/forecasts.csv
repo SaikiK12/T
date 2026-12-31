@@ -1102,3 +1102,6 @@ F1211,resolve,R1446 PAYS,2026-12-31T02:09Z,,,experiments/announced_big/FINDINGS.
 F1212,resolve,R1446 UNDECIDED,2026-12-31T02:09Z,,,experiments/announced_big/FINDINGS.md,0,
 F1213,resolve,R1446 GONE,2026-12-31T02:09Z,,,experiments/announced_big/FINDINGS.md,1,
 F1214,resolve,R1446 LOSES,2026-12-31T02:09Z,,,experiments/announced_big/FINDINGS.md,0,
+F1215,forecast,R1447 STILL PAID,2026-12-31T11:19Z,STILL PAID,0.55,experiments/far_still_v1/PREREG.md,,
+F1216,forecast,R1447 LESS,2026-12-31T11:19Z,LESS,0.28,experiments/far_still_v1/PREREG.md,,
+F1217,forecast,R1447 GONE,2026-12-31T11:19Z,GONE,0.17,experiments/far_still_v1/PREREG.md,,

@@ -1,0 +1,10 @@
+{
+ "scripts/run_far_still.py": "fab3a633969c18ff744e29fed5b44de7ea4adc4dcd14eeee58964e4378b09352",
+ "scripts/fetch_xyz_fills.py": "4ddb1a627bb873b3f113db230eaaf2ae0adcf73a2b46a326b5dee9f5558af452",
+ "experiments/xyzwknd_v1/universe.csv": "746d69923e55a68a5fefad555afba4647eac8b41d355b460edaaa73c1f611373",
+ "docs/provenance/xyz_fills_20261231.json": "092613c56ecf6f1b2ca9e23cb0607c010142ba34f3934b545975422f3f7018b8",
+ "tests/test_run_far_still.py": "d813f97b7a22c2c383fef461f3e18a897d357ec84826efc0561a24e4d903e09d",
+ "experiments/far_still_v1/results/past.txt": "d52a0fa29f0f54341f6465b3d2a78113868de08424d3b4bf90cf9973b1301bfc",
+ "experiments/far_still_v1/results/served.py": "b21bf43fb8a382664b1c7ea835c59721830cf2095135cde12a16e7fa84478e5f",
+ "experiments/far_still_v1/results/served.txt": "3099ab5a5d2400f3ba20e8039d8b31aab2d631b57b1f7780421d19fad2f92837"
+}
