@@ -1108,3 +1108,7 @@ F1217,forecast,R1447 GONE,2026-12-31T11:19Z,GONE,0.17,experiments/far_still_v1/P
 F1215,resolve,R1447 STILL PAID,2026-12-31T11:23Z,,,experiments/far_still_v1/FINDINGS.md,1,
 F1216,resolve,R1447 LESS,2026-12-31T11:23Z,,,experiments/far_still_v1/FINDINGS.md,0,
 F1217,resolve,R1447 GONE,2026-12-31T11:23Z,,,experiments/far_still_v1/FINDINGS.md,0,
+F1218,forecast,R1440 above zero,2026-12-31T12:29Z,R1440: the mean a day after costs is above zero at its first look (16 February 2027),0.7,docs/CALEPIN.md,,F1170 gives LOSES 0.10; written for the notebook
+F1219,forecast,R509 above zero,2026-12-31T12:29Z,R509: the 90 days' mean net a day is above zero (about 17 February 2027),0.85,docs/CALEPIN.md,,"the lane made 1 to 2 bp a day in October, less than zero 1 to 15 November, 3.4 over R510's days"
+F1220,forecast,R597 above zero,2026-12-31T12:29Z,R597: mean after costs above zero at look 1 (5 July 2027),0.5,docs/CALEPIN.md,,without January 2026 the seen months lose
+F1221,forecast,R1435 above zero,2026-12-31T12:29Z,R1435: the mean a day after costs is above zero at its look (2 April 2027),0.6,docs/CALEPIN.md,,"F1117 PAYS 0.24, LOSES 0.05"

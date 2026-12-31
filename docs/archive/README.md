@@ -238,6 +238,7 @@
 | `docs/ROOM.md` | `docs/guides/ROOM.md` |
 | `docs/WEB_SEARCH.md` | `docs/guides/WEB_SEARCH.md` |
 | `docs/DATA_SOURCES.md` | `docs/guides/DATA_SOURCES.md` |
+| `docs/guides/carte_du_lab.html` | `docs/archive/carte_du_lab.html` |
 | `docs/reviews/answers_20261124.md` | `docs/archive/answers_20261124.md` |
 | `docs/reviews/best_edge_proved_and_live_paper_20261207.md` | `docs/archive/best_edge_proved_and_live_paper_20261207.md` |
 | `docs/reviews/breadth_sweep_20261209.md` | `docs/archive/breadth_sweep_20261209.md` |

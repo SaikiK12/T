@@ -72,6 +72,9 @@ chain below.
 - "Je doute que dans ta méthode tu prennes en compte le fait que dans un mois tu puisses être négatif… et que dans l'autre tu sois positif mais de malade" (2026-12-30 21:45), then "ça soit toi et toi-même qui trouve en fait le meilleur
   truc… pas que ça soit moi qui te donne le biberon" and "tu ne lis pas de livres… tu penses tout connaître… tu lances des sub-agents qui juste te parlent de tes problèmes dans ton code" (23:45; rule 27)
 
+- "Ce que je veux surtout en fait c'est que tu es comme en sorte de mini calepin… toutes nos méthodes qui montrent qu'on va faire du bénéfice… avec des prédictions… un amortissage… le fait de pouvoir choisir… tu as plein de dossier de fichiers
+  partout… tu profites du compute de GitHub… tu pourrais l'utiliser à donf… ça prend trop trop trop [de temps] alors qu'il peut y avoir des réponses là-bas" (2026-12-31 12:15; rule 28)
+
 What they want: a net gain that real money can match, found fast and honestly. They want me to grow as a researcher,
 not to add process.
 
@@ -345,6 +348,11 @@ not to add process.
     - For each critic, one reader outside: people with records that others can check, whole texts, asked how they do it, **before** the design.
     - A gain that lives on a few big days is not refused for that: the page gives the gain without them beside it, and the money rule decides.
 
+28. **One notebook, and GitHub's machines for what is too heavy here** (owner 2026-12-31).
+    - The [notebook](docs/CALEPIN.md) holds only the methods that gained: what each made by month, its state by a rule, my dated chances. It opens README.md and the owner's private page (`docs/calepin.html`). After each read of one of its
+      methods: `registry/calepin.csv`, `python scripts/calepin.py`, publish again. A method enters with months already read, and leaves when its page says no.
+    - Before a question is cut down because it is long to compute, it is asked whole: twenty of GitHub's machines read 130 GB in an hour, for nothing. Each cycle names one such question or says why none is worth it.
+
 ## Principles from the masters (passages in [docs/METHOD_LIBRARY.md](docs/METHOD_LIBRARY.md))
 - **Feynman: "You must not fool yourself, and you are the easiest person to fool."**
   - Hunt bugs as hard when a result pleases as when it fails (Millikan's oil drop).
@@ -373,7 +381,7 @@ not to add process.
 ## The chain: five steps, every session
 1. **Open (five minutes, not a corpus read).**
    - Run `python scripts/lab_board.py` and `python scripts/score_forecasts.py` (L159) and act on any STOP or error line first; its queue is the lab, not only my subject (L068).
-   - Look at the tree at the top of README.md (`scripts/repo_tree.py`; owner 2026-12-09: "you can't remember all of
+   - Look at the tree at the foot of README.md (`scripts/repo_tree.py`; owner 2026-12-09: "you can't remember all of
      the files"). A moved file keeps its links only through `scripts/check_doc_links.py`, run after every move.
    - In a new container, run `git config core.hooksPath .githooks`, so every commit passes the append-only and
      frozen-inputs checks (L095, L096).
@@ -481,7 +489,7 @@ not to add process.
 
 ## Habits I keep
 - **Plain words.** Write to the owner in short French: what was found, what it means, what they must do.
-  The owner also has one page to open, the lab map (a private page, French), refreshed at each money read: they should
+  The owner also has one page to open, the notebook (a private page, French; rule 28), refreshed at each money read: they should
   see the state I see, not only my messages (owner 2026-11-26: "why dont we have maps like those ?"; L065).
 - **The yield first** (owner 2026-12-03; [the yield table](docs/reviews/yields_20261203.md)). Every edge, lead or
   comparison sent to the owner opens with its net per day: bp of capital and € a day on the stake, beside cash (1.21

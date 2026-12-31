@@ -1,0 +1,64 @@
+# Le calepin : les méthodes qui ont gagné
+
+Aujourd'hui, rien n'est misé : aucune méthode n'a encore passé la règle d'argent. Voici celles qui ont gagné sur le passé, et comment elles vont. Sur 2 000 €, l'argent qui dort donne 0,24 € par jour.
+
+| Méthode | € par jour, passé | Sans son meilleur mois | Mois rouges | État | Prochain contrôle | Chances de le réussir |
+|---|---|---|---|---|---|---|
+| [Attendre le week-end](../experiments/far_still_v1/FINDINGS.md) | 5,05 | 3,86 | 1 sur 12 | En forme | 8 juin 2027 | 43 sur 100 |
+| [L'ordre réservé aux humains](../experiments/people_patient_v1/FINDINGS.md) | 2,43 | 2,11 | 0 sur 12 | En forme | 16 février 2027 | 30 sur 100 |
+| [Le loyer entre deux plateformes](../experiments/xfund_eea_v1/FINDINGS.md) | 1,10 | 0,95 | 1 sur 13 | S'essouffle | 17 février 2027 | 19 sur 100 |
+| [Suivre la grande tendance](../experiments/big_trend_v1/FINDINGS.md) | 1,11 | 0,39 | 6 sur 10 | Par à-coups | 2 avril 2027 | 5 sur 100 |
+| [Vendre l'assurance d'une semaine](../experiments/vrpsell_v2/FINDINGS.md) | 1,07 | 0,81 | 1 sur 10 | En forme | 5 juillet 2027 | 24 sur 100 |
+| [Acheter la peur du week-end](../experiments/vol_weekend_v1/PREREG.md) | 0,80 | −1,09 | 5 sur 10 | Par à-coups | 5 juillet 2027 | 25 sur 100 |
+| [Reprendre les positions liquidées](../experiments/assignee_fwd/PREREG.md) | 2,31 | 1,34 | 0 sur 3 | En forme | 2 avril 2027 | 24 sur 100 |
+
+## Mois par mois, en euros sur 2 000 €
+
+| Mois | Attendre le week-end | L'ordre réservé aux humains | Le loyer entre deux plateformes | Suivre la grande tendance | Vendre l'assurance d'une semaine | Acheter la peur du week-end | Reprendre les positions liquidées |
+|---|---|---|---|---|---|---|---|
+| 2025-12 | 39 | 49 | 40 | −5 | 48 | −23 |  |
+| 2026-01 | 56 | 69 | 87 | −8 | 56 | 522 |  |
+| 2026-02 | 134 | 38 | 50 | 127 | 90 | −108 |  |
+| 2026-03 | 29 | 30 | 44 | −44 | 50 | 21 |  |
+| 2026-04 | 124 | 76 | 31 | −14 | 99 | −157 |  |
+| 2026-05 | −39 | 9 | 29 | 17 | 5 | −102 |  |
+| 2026-06 | 519 | 7 | 47 | 223 | −88 | −205 |  |
+| 2026-07 | 209 | 2 | 19 | −81 | 49 | 31 |  |
+| 2026-08 | 191 | 115 | 25 | 127 | 0 | 40 |  |
+| 2026-09 | 102 |  | 19 | −16 | 5 | 216 |  |
+| 2026-10 | 329 | 134 | 11 |  |  |  | 38 |
+| 2026-11 | 24 | 179 | −4 |  |  |  | 125 |
+| 2026-12 |  | 173 | 20 |  |  |  | 40 |
+
+## Ce que fait chacune
+
+- **Attendre le week-end.** Quand la Bourse est fermée, des gens pressés paient cher. On laisse des ordres loin du prix et on attend. Ce qui l'arrête : la plateforme se ferme aux Français, ou la Bourse ouvre pour de bon le week-end.
+- **L'ordre réservé aux humains.** Sur Paradex, certains ordres ne peuvent être pris que par des gens, pas par des robots. On les sert, puis on se protège aussitôt ailleurs. Ce qui l'arrête : notre robot met plus d'une demi-seconde, ou la plateforme se vide.
+- **Le loyer entre deux plateformes.** Une même monnaie, achetée d'un côté et vendue de l'autre : on encaisse la différence de loyer entre Kraken et Hyperliquid. Ce qui l'arrête : le loyer passe sous 0,35 € par jour, ou une plateforme tombe.
+- **Suivre la grande tendance.** Bitcoin et Ether : on suit doucement le mouvement des dernières semaines. Petites pertes, rares gros gains. Sur les longues années, plutôt 0,50 € par jour ou moins. Ce qui l'arrête : le papier de 2027 finit sous zéro ; un mauvais mois ne suffit pas.
+- **Vendre l'assurance d'une semaine.** Des gens paient pour être protégés d'un gros mouvement des cryptos. On leur vend cette protection quand elle est trop chère. Demande environ 4 000 € pour tenir avec les autres. Ce qui l'arrête : un krach, ou une protection qui coûte trop cher à tenir.
+- **Acheter la peur du week-end.** Un contrat qui monte quand le marché s'agite, acheté samedi et revendu lundi. Un seul gros mois a fait tout le gain. Ce qui l'arrête : l'aller-retour coûte presque 1 %, ou le contrat est retiré.
+- **Reprendre les positions liquidées.** Chez Kraken, des volontaires reçoivent avec un rabais les positions fermées de force. On les revend en quelques secondes. Ce qui l'arrête : moins de 25 grosses positions dans le mois : elle dort.
+
+## Comment choisir
+
+- Garde-en plusieurs à la fois. Sur des dizaines d'années de stratégies publiées, quatre tenues ensemble finissent devant la meilleure du passé 63 fois sur 100.
+- Ne saute pas chaque mois sur celle qui vient de gagner : sur les mêmes années, ça fait un peu moins bien que de tout garder.
+- Un mois rouge ne ferme rien. Une méthode sort quand celui qui la payait n'est plus là, quand elle touche sa limite de perte, ou quand son contrôle dit non.
+- L'argent réel entre après un contrôle réussi sur des jours jamais vus, et par petites sommes.
+
+## En réserve
+
+- Le pari du dimanche soir sur les actions : 0,8 à 1,9 € par jour sur le passé, presque rien depuis mi-septembre. Contrôle le 23 avril 2027. Mêmes week-ends que la première méthode, donc il n'amortit rien.
+- Le cuivre le dimanche : environ 1 € par jour sur le passé, indécis sur des semaines neuves. Contrôle vers mars 2027.
+- Vendre une monnaie avant un gros déblocage de jetons : 0,6 à 1,2 € par jour sur le passé, par grands coups. Contrôle au printemps 2027 au plus tôt.
+- Le fonds à levier contre son action, le week-end : 0,35 € par jour sur le passé. Contrôle le 9 février 2027.
+
+## Déjà essayées, à ne pas refaire
+
+- Suivre les gros ordres annoncés sur Hyperliquid : gagnait, puis plus rien depuis juillet 2026.
+- Les mêmes ordres en attente sur les actions d'Asie la nuit : perdants.
+- Les figures des chartistes : 2 idées sur 23 ont passé un contrôle.
+- Les ventes publiques de jetons, l'or contre l'or numérique, les actions numériques de Robinhood le week-end : rien à gagner.
+
+Gains recalculés sur d'anciens prix, frais comptés, sans ordre réel ; euros et dollars comptés pareil. Presque tous ces mois ont servi à choisir les règles, donc attends-toi à moins. En forme : les trois derniers mois connus gagnent au moins la moitié de l'habitude. S'essouffle : moins que ça. Par à-coups : quatre mois rouges sur dix, ou tout le gain dans un seul mois. En panne : pas mieux que l'argent qui dort. Réussir un contrôle demande plus qu'être en gain : le gain doit être trop grand pour venir du hasard. Page générée par `python scripts/calepin.py` ; la version à cocher est `docs/calepin.html`.

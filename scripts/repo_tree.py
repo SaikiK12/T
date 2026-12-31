@@ -22,7 +22,7 @@ UNTRACKED = {"data": "local market inputs and recordings (untracked; provenance 
 WHAT = {
     "AGENTS.md": "the rules (money, frozen files, journals); wins every conflict",
     "CLAUDE.md": "how Claude works here: the improvement chain",
-    "README.md": "this page: the index",
+    "README.md": "the front page: the notebook of the methods that gained, and six doors",
     ".github": "GitHub workflows (forward lanes, recorders, December reads, CI), the PR template and the hygiene allow list",
     ".claude": "Claude Code subagents for the repo hygiene pipeline (docs/guides/REPO_HYGIENE.md)",
     ".essaim": "settings and roles of the owner's team tool, Essaim (CLAUDE.md rule 22)",

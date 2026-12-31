@@ -674,7 +674,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (306)
+## Tools and everything else (307)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -707,6 +707,7 @@ line is the first line of the script's own docstring.
 - [`c_run_leadlag.py`](c_run_leadlag.py): R701 c_leadlag_v1: does Binance USD-M lead Bybit linear (and OKX swap) for SOL/DOGE/LINK by enough that an actor with latency L can act on the lagger, as a taker on the lagger's book or as a gate ...
 - [`c_run_maker_lat.py`](c_run_maker_lat.py): R700 c_maker_lat_v1: a passive order joined at Binance USD-M's touch, posted and cancelled with latency L, gated by L1 queue imbalance and signed aggTrade flow, scored net of the maker fee on ...
 - [`c_run_zerofee.py`](c_run_zerofee.py): R702 c_zerofee_hedge_v1: a passive touch quote on a zero or near-zero maker-fee venue (Lighter Standard, MEXC USDT-M), filled only by public trades strictly through the limit, held to a markout or ...
+- [`calepin.py`](calepin.py): The owner's notebook: the few methods that gained, their months, their state now and the day they are checked next (owner, 2026-12-31).
 - [`calib_settlelit_fwd.py`](calib_settlelit_fwd.py): R364 settlelit_fwd: the look bounds' size and power, from R363's frozen hops, before the freeze.
 - [`capture_mexc_funding_forecasts.py`](capture_mexc_funding_forecasts.py): One-shot public MEXC next-funding capture.
 - [`carry_audit.py`](carry_audit.py): Engine against clean room on pre-forward data (CARRYAUDIT, 2026-12-22; docs/reviews/carry_audit_20261222.md).

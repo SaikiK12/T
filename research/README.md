@@ -1,6 +1,6 @@
 # Research sources, designs and reviews
 
-[Repository home](../README.md) · [Complete topic index](../README.md#docs) · [Live methods](../registry/methods.csv)
+[Repository home](../README.md) · [Complete topic index](../docs/README.md#every-document-by-role) · [Live methods](../registry/methods.csv)
 
 This folder connects source reading and proposed mechanisms to the existing
 methods queue. A source claim or prototype is not a measured new trading edge.
