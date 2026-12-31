@@ -23,3 +23,6 @@
 
 ## Forecast
 F1226 look 1 PAYS 0.17 no; F1227 LOSES 0.09 no; F1228 above zero 0.70 yes. F1229 (ever PAYS, 0.36) stays open; now 0.27 (F1230).
+
+## Added the same day
+[R1450](../push_exit_v1/FINDINGS.md) closed every order in the photographed book instead of at the last trade: **1.91 euros a day on the 82 days (t 0.73), −0.39 without its five best days**, 21.7 bp in and out on average against 12.

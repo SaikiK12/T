@@ -12,7 +12,7 @@ Aujourd'hui, rien n'est misé : aucune méthode n'a encore passé la règle d'ar
 | [Attendre le week-end](experiments/far_still_v1/FINDINGS.md) | 5,05 | 3,86 | 1 sur 12 | En forme | 8 juin 2027 | 43 sur 100 |
 | [L'ordre réservé aux humains](experiments/people_patient_v1/FINDINGS.md) | 2,43 | 2,11 | 0 sur 12 | En forme | 16 février 2027 | 30 sur 100 |
 | [Le loyer entre deux plateformes](experiments/xfund_eea_v1/FINDINGS.md) | 1,10 | 0,95 | 1 sur 13 | S'essouffle | 17 février 2027 | 19 sur 100 |
-| [Attraper la secousse](experiments/catch_push_v1/FINDINGS.md) | 3,71 | 2,82 | 3 sur 14 | En forme | 2 avril 2027 | 27 sur 100 |
+| [Attraper la secousse](experiments/catch_push_v1/FINDINGS.md) | 3,44 | 2,56 | 3 sur 14 | En forme | 2 avril 2027 | 27 sur 100 |
 | [Suivre la grande tendance](experiments/big_trend_v1/FINDINGS.md) | 1,11 | 0,39 | 6 sur 10 | Par à-coups | 2 avril 2027 | 5 sur 100 |
 | [Vendre l'assurance d'une semaine](experiments/vrpsell_v2/FINDINGS.md) | 1,07 | 0,81 | 1 sur 10 | En forme | 5 juillet 2027 | 24 sur 100 |
 | [Acheter la peur du week-end](experiments/vol_weekend_v1/PREREG.md) | 0,80 | −1,09 | 5 sur 10 | Par à-coups | 5 juillet 2027 | 25 sur 100 |
@@ -59,7 +59,7 @@ docs/                                948  reading guides, rules, method dossiers
   provenance/                        201  one provenance record per data folder
   reviews/                           564  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        5742  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+experiments/                        5744  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 186  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             19  rounds, methods, forecasts, lane families, data manifest (append-only journals)

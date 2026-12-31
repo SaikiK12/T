@@ -1133,3 +1133,7 @@ F1232,forecast,R1450 AS COUNTED,2026-12-31T14:42Z,the read says AS COUNTED,0.2,e
 F1233,forecast,R1450 DEARER,2026-12-31T14:42Z,the read says DEARER,0.7,experiments/push_exit_v1/PREREG.md,,
 F1234,forecast,R1450 TOO DEAR,2026-12-31T14:42Z,the read says TOO DEAR,0.1,experiments/push_exit_v1/PREREG.md,,
 F1235,forecast,R1450 82 days at the book,2026-12-31T14:42Z,the 82 days earn 2.00 euros a day or more when closed at the book,0.6,experiments/push_exit_v1/PREREG.md,,
+F1232,resolve,R1450 AS COUNTED,2026-12-31T14:51Z,,,experiments/push_exit_v1/results/first.txt,0,
+F1233,resolve,R1450 DEARER,2026-12-31T14:51Z,,,experiments/push_exit_v1/results/first.txt,1,
+F1234,resolve,R1450 TOO DEAR,2026-12-31T14:51Z,,,experiments/push_exit_v1/results/first.txt,0,
+F1235,resolve,R1450 82 days at the book,2026-12-31T14:51Z,,,experiments/push_exit_v1/results/first.txt,0,

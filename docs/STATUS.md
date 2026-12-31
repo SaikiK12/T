@@ -12,13 +12,12 @@ Une page, réécrite et jamais allongée. Dernière fois : 31-12-2026. Ce qu'ell
 - **La seule qui a réussi trente jours de papier, écrits au fil de l'eau,** est le loyer entre Kraken et Hyperliquid (R510), et son gain fond :
   1,10 € par jour sur l'année, 0,36 d'octobre à décembre.
 - **La dernière trouvée :** un robot qui attend les petites monnaies à 8 % de leur prix quand elles s'emballent
-  ([R1449](../experiments/catch_push_v1/FINDINGS.md)). +2,56 € par jour sur 82 jours jamais ouverts, mais rien sans ses cinq
-  meilleurs jours. Second contrôle après le 31 mars 2027.
+  ([R1449](../experiments/catch_push_v1/FINDINGS.md)). +1,91 € par jour sur 82 jours jamais ouverts, sortie comptée dans les
+  carnets d'ordres ([R1450](../experiments/push_exit_v1/FINDINGS.md)), mais une perte sans ses cinq meilleurs jours. Second contrôle après le 31 mars 2027.
 
 ## Ce que je fais maintenant
-- Mesurer ce que coûte vraiment la sortie de ce robot, dans les carnets d'ordres du passé et non au dernier prix
-  ([R1450](../experiments/push_exit_v1/PREREG.md)).
-- Regarder les fermetures d'un seul jour de la Bourse, jamais ouvertes, dans la copie gratuite de tous les échanges.
+- Essayer la même règle, sans rien y changer, sur une autre plateforme et d'autres années (Binance, 2021 à 2025) : une loi du marché
+  ou une bonne saison ?
 - Écrire, avant juin, le programme qui calculerait les ordres du week-end. Il ne les envoie pas.
 - Les autres pistes ouvertes sont dans [le registre des questions](reviews/open_questions.md).
 
