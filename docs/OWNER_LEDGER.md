@@ -1056,3 +1056,7 @@
 
 > Ok bah vas-y fais tout ça mais n'oublie pas que ton ripeau est justement public aussi et que« genre la façade que tu lui donnes des trucs et cetera genre il y a des choses qui sont dans des heures. En fait, il y a beaucoup trop de choses en désordre, tout ce qui explique« des choses sur des ondes de fou et voilà
 
+## 2026-12-31 16:23 UTC
+
+> Mon depot G c'était pour l'essaim universel et ducoup tiens https://www.instagram.com/reel/Dhk7IXBB1Jh/?avpt=YXhuMjdqeWt2cnZs transcript écoute
+

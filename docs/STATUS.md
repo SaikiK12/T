@@ -40,7 +40,7 @@ Une page, réécrite et jamais allongée. Dernière fois : 31-12-2026. Ce qu'ell
 
 ## Pour les agents
 
-- **Numéros libres :** R1452, M672, F1240, L195. Mes blocs : R1400 à R1459, F500 et plus. Ceux de Kiro et de Cursor bougent :
+- **Numéros libres :** R1452, M672, F1240, L196. Mes blocs : R1400 à R1459, F500 et plus. Ceux de Kiro et de Cursor bougent :
   chercher un numéro sur toutes les branches distantes avant de le prendre.
 - **Ce qui tourne :** les enregistreurs et les paris sur papier sont des workflows GitHub ; chacun écrit dans sa branche
   `claude/*-data` ou dans son dossier. La liste : `python scripts/lab_board.py`. Si Claude s'arrête :

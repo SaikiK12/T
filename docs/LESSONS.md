@@ -11,6 +11,12 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L195 (2026-12-31): a table of "who" that also held "where", and counters read while they were turning
+- **What happened.** The owner's reel says that large orders hurt the one who waits. My table on trade.xyz said the contrary, with a t of 7. A critic cut it again at the best price only: large orders cost 5.1 bp in a second there, small ones leave 2.1 ([Reel 35](REELS_TRANSCRIPT.md)). A large order sweeps many levels, and the far ones pay whoever comes: my line "large" was mostly a line "far". The same hour, three figures I had read on the video's frames were wrong: its counters were still turning.
+- **What surprised me.** The higher the t, the less I looked for what else changed with the size of the order.
+- **What I do differently.** Before a table by kind of client, the one question: what else changes with it? Distance, hour and contract are held equal first. A number shown on a video is read on the frame where it no longer moves.
+- **Which line it changes.** `CLAUDE.md`, "What does each number mean?".
+
 ## L194 (2026-12-31): the good year that chose the rule came after a bad one that I could have read first
 - **What happened.** The push robot was chosen on ten months of Hyperliquid, passed to a page, to 82 fresh days, to the order books (R1448, R1449, R1450). Only then did I replay it, unchanged, on Binance: five years, 606 contracts, half an hour of GitHub's machines ([R1451](../experiments/push_law_v1/FINDINGS.md)). It pays over the five years and loses 1.90 euros a day in the last one.
 - **What surprised me.** The outside story I found convincing (forced selling pays, lonely falls do not) was true to 2024 and false since, on both venues. And the account's worst night was kept small by luck: its forty lines were already full when 504 orders were served at a loss of 12.6%.
