@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-31T19:00:00+00:00",
+ "last_scored_hour": "2026-12-31T20:00:00+00:00",
  "days_ticketed": 91,
  "BIN": {
   "coverage": {
@@ -9,19 +9,19 @@
   "held_now": [
    {
     "symbol": "HOMEUSDT",
-    "apr": 0.2537297460003174
+    "apr": 0.2696121122365488
    }
   ],
-  "market_mean_apr_now": -0.358584834548345,
+  "market_mean_apr_now": -0.34999278326357725,
   "top_apr_now": [
    {
     "symbol": "MAGMAUSDT",
-    "apr": 5.517503004345296,
+    "apr": 5.474106938939562,
     "spot": false
    },
    {
     "symbol": "POWERUSDT",
-    "apr": 0.4526243353636043,
+    "apr": 0.4507153855229262,
     "spot": false
    },
    {
@@ -31,12 +31,12 @@
    },
    {
     "symbol": "HOMEUSDT",
-    "apr": 0.2537297460003174,
+    "apr": 0.2696121122365488,
     "spot": true
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.21674429552755708,
+    "apr": 0.19692844539652773,
     "spot": false
    }
   ],
@@ -68,7 +68,7 @@
    "avg_open": 0.046296296296296294,
    "ann": -0.00023708778962636213,
    "sharpe": -0.2793910312117031,
-   "t_nw": -0.25290574182561254,
+   "t_nw": -0.2529057418256125,
    "max_dd": 0.00032947099423616616,
    "go_real_invested": {
     "n": 4,
@@ -102,31 +102,31 @@
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.21717499916121596
+    "apr": 0.1962483320494357
    },
    {
     "symbol": "MAGMAUSDT",
-    "apr": 5.528776709003675
+    "apr": 5.485950041559894
    },
    {
     "symbol": "POWERUSDT",
-    "apr": 0.4525999991892604
+    "apr": 0.44980166535121197
    },
    {
     "symbol": "RIVERUSDT",
     "apr": 0.2822666644048392
    }
   ],
-  "market_mean_apr_now": -0.4153613093722206,
+  "market_mean_apr_now": -0.4154221427725839,
   "top_apr_now": [
    {
     "symbol": "MAGMAUSDT",
-    "apr": 5.528776709003675,
+    "apr": 5.485950041559894,
     "spot": true
    },
    {
     "symbol": "POWERUSDT",
-    "apr": 0.4525999991892604,
+    "apr": 0.44980166535121197,
     "spot": true
    },
    {
@@ -136,7 +136,7 @@
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.21717499916121596,
+    "apr": 0.1962483320494357,
     "spot": true
    },
    {
