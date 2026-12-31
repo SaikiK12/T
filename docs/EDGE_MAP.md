@@ -69,7 +69,7 @@ The map is refined one family at a time, cheapest informative test first, each a
 | B2 | Momentum and trend | 33 (8) | 13 | 0 to 0.51 € (bitcoin and ether, one to eight weeks: card E, R573, R574) | Sharp turns and flat years: many small losses | B1 and P5 sold: they gain when price goes nowhere |
 | B3 | Calendar and session clocks | 15 (4) | 8 | Nothing after costs | The habit moves or everybody knows it | None: a clock has no contrary, only the same clock with nobody in a hurry |
 | B4 | Technical indicators and chart-rule mining | 22 (8) | 9 | 2 ideas passed of 23 | Same as B1 or B2 | The rule of the other camp: breaks (B2) against bounces (B1) |
-| F1 | Taker order flow and book imbalance | 17 (8) | 5 | Nothing kept: the only confirmed signal failed on its reserve (R198) | The flow was one big order, now finished | P4: the one who waits takes the other side of that flow |
+| F1 | Taker order flow and book imbalance | 18 (8) | 5 | Nothing kept: the only confirmed signal failed on its reserve (R198) | The flow was one big order, now finished | P4: the one who waits takes the other side of that flow |
 | F2 | Positioning and crowding | 20 (6) | 8 | Nothing kept | The crowd was right | B2 |
 | F3 | Options flow and dealer positioning | 13 (6) | 8 | Nothing kept in three tests of the cheap version | Dealers are long of options: they hold price still | P5: sold when dealers hold price still, bought when they push it |
 | F4 | Skill transfer: leaders, vaults, wallets | 25 (9) | 6 | Nothing kept | The gain was luck, or the copy comes too late | Being the house: Lighter's and Hyperliquid's vaults gain when the crowd loses (V1) |
@@ -276,9 +276,9 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 - **Equation:** `r(t, t+h) = beta x OFI_t + e, OFI = (buy - sell notional) / total`
 - **Binding constraint:** Signal half-life vs our decision delay; turnover.
 - **Fake-edge checks:** Late-computed hours (audit F9); archive vs live rebuild; entry delay (R213).
-- **Methods (17):** BLOCKED 5, PARTIAL 1, QUEUED 2, TESTED 8, UNTESTED 1. M016, M055, M081, M082, M084, M085, M086, M116, M119, M126, M152, M179, M238, M264, M306, M517, M567
+- **Methods (18):** BLOCKED 5, PARTIAL 1, QUEUED 2, REGISTERED 1, TESTED 8, UNTESTED 1. M016, M055, M081, M082, M084, M085, M086, M116, M119, M126, M152, M179, M238, M264, M306, M517, M567, M665
 - **In the book of 151 strategies:** none
-- **Rounds:** confirmed R185, R197; partial R349, R448; null R196, R198, R226, R291, R559; running R200, R214, R215, R218, R221, R458; other R199, R534, R558
+- **Rounds:** confirmed R185, R197; partial R349, R448; null R196, R198, R226, R291, R559; running R200, R214, R215, R218, R221, R458, R1445; other R199, R534, R558
 - **Reading:** The best directional lead: R197 flow book confirmed in sample, but its holdout R198 did not (+104% over 457 days, t 1.22). Forward lanes R199, R214, R215, R218, R221 running.
 - **Gaps:** Flow on zero-fee venues as the maker's skew (P4).
 - **Next:** Read the forward lanes with late hours split out (M473).

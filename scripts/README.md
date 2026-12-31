@@ -196,7 +196,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (392)
+## Run: one lane's frozen measurement (393)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -207,6 +207,7 @@ line is the first line of the script's own docstring.
 - [`run_adlstress.py`](run_adlstress.py): adlstress_v1 (R487, M534, gate 0): a worst-case auto-deleveraging (ADL) stress bound on 2025-10-10 for the audited cross-venue carry books.
 - [`run_allocation.py`](run_allocation.py): R228: a frozen, descriptive allocation diagnostic on previously seen books.
 - [`run_amihud.py`](run_amihud.py): amihud_v1 (R236): 30-day Amihud illiquidity as one-week spread books, as set out in experiments/amihud_v1/PREREG.md.
+- [`run_announced_orders.py`](run_announced_orders.py): R1445 (M665), `experiments/announced_v1/PREREG.md`: follow the large sliced orders that Hyperliquid's traders announce, at Lighter's prices.
 - [`run_asiaclose.py`](run_asiaclose.py): R468 asiaclose_v1 runner, frozen in experiments/asiaclose_v1/PREREG.md: Asian single-stock perps on trade.xyz and Lighter across the daily closure of their local exchange (M526).
 - [`run_asiaclose_c.py`](run_asiaclose_c.py): R469 asiaclose_c, frozen in experiments/asiaclose_c/PREREG.md: R468's frozen rule (scripts/asiaclose_rule.py) and universe (experiments/asiaclose_v1/universe.csv) read once on openings that no ...
 - [`run_assignee.py`](run_assignee.py): R1434 `assignee_v1`: what one small member of Kraken's Assignment Program earns when it is present only while the mark is honest.

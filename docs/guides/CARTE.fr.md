@@ -26,7 +26,7 @@
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
 | [Autour de l'heure de paiement du financement](#settle) | 14 | 0 | 3 | 5 | 3 | 3 |
 | [Événements et annonces](#events) | 34 | 1 | 3 | 14 | 4 | 12 |
-| [Flux d'ordres et positionnement des traders](#flow) | 30 | 1 | 0 | 16 | 9 | 4 |
+| [Flux d'ordres et positionnement des traders](#flow) | 31 | 1 | 0 | 16 | 9 | 5 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 43 | 3 | 4 | 25 | 0 | 11 |
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
 | [Week-ends, sessions et calendrier](#calendar) | 48 | 0 | 5 | 10 | 9 | 24 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 26 | 1 | 3 | 8 | 5 | 9 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 44 | 0 | 16 | 1 | 3 | 24 |
-| **Total** | **482** | **17** | **52** | **156** | **87** | **170** |
+| **Total** | **483** | **17** | **52** | **156** | **87** | **171** |
 
 <a id="carry"></a>
 
@@ -293,6 +293,7 @@ Suivre ou contrer les gros comptes et le flux acheteur ou vendeur. Un livre a pa
 | R652 | [`b_liqlag_v1`](../../experiments/b_liqlag_v1) | M952 gate 0/1: after R650's liquidation burst on venue A (imported detector; Tardis free first-of-month files… | nul |
 | R863 | [`x_attention_v1`](../../experiments/x_attention_v1) | Gate-0 (seen prices < 2026-10-01, 2020 reserved) of investor attention from Wikipedia pageviews (M937, Liu-Ts… | nul |
 | R1410 | [`letf_close_v1`](../../experiments/letf_close_v1/) | LETF1: Samsung and SK Hynix bet against last night's New York move from Seoul's close to the next one, 4 Augu… | enregistré |
+| R1445 | [`announced_v1`](../../experiments/announced_v1) | Follow the large sliced orders (TWAP) that traders announce on Hyperliquid, at Lighter's prices, orders of Ju… | enregistré |
 
 <a id="xsec"></a>
 

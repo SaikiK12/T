@@ -1086,3 +1086,7 @@ F1203,forecast,R1444 PAYS AT LOOK 1,2026-12-31T01:16Z,the word at look 1 is PAYS
 F1204,forecast,R1444 LOSES,2026-12-31T01:16Z,the word is LOSES at look 1 or look 2,0.24,experiments/account_v1/PREREG.md,,
 F1205,forecast,R1444 NOT YET,2026-12-31T01:16Z,the last word is NOT YET,0.53,experiments/account_v1/PREREG.md,,
 F1206,forecast,R1444 NO WORD,2026-12-31T01:16Z,no word by the end of 2027,0.06,experiments/account_v1/PREREG.md,,
+F1207,forecast,R1445 PAYS,2026-12-31T01:48Z,the read says PAYS,0.47,experiments/announced_v1/PREREG.md,,
+F1208,forecast,R1445 UNDECIDED,2026-12-31T01:48Z,the read says UNDECIDED,0.32,experiments/announced_v1/PREREG.md,,
+F1209,forecast,R1445 GONE,2026-12-31T01:48Z,the read says GONE,0.17,experiments/announced_v1/PREREG.md,,
+F1210,forecast,R1445 LOSES,2026-12-31T01:48Z,the read says LOSES,0.04,experiments/announced_v1/PREREG.md,,

@@ -1,0 +1,42 @@
+{
+"folder": "data/hl_twap",
+"source": "Hyperliquid public API twapHistory (announced orders by account, no address kept), data.binance.vision (daily and one-minute candles of USDT perpetuals), Lighter public API (books of 31 December 2026 for the costs). The candles of Lighter in lighter/ are fetched by the script.",
+"script": "scripts/run_announced_orders.py",
+"recorded_utc": "2026-12-31T01:48:01Z",
+"excluded": [
+"lighter"
+],
+"files": 4,
+"bytes": 71781839,
+"combined_sha256": "8a67e8fbf6517eeac2689243cf9fdcbb302f3bb5bcffa695c5af33efd37acbc9",
+"subfolders": {
+".": {
+"files": 4,
+"bytes": 71781839
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "binance_minutes.parquet",
+"bytes": 69577651,
+"sha256": "997be87b3e9ba4198f0726ed2500e3ce005105abf9f5a69005533d5327a60417"
+},
+{
+"path": "costs.csv",
+"bytes": 1160,
+"sha256": "1d24c04df217f08fc10e67e0cef85d1dbc46770cf769da0141206e34131b6e5d"
+},
+{
+"path": "daily.parquet",
+"bytes": 934955,
+"sha256": "8b983f8d3c043495999db60da0d2e0043b0fcbea2b810372fef35cb7ce081b20"
+},
+{
+"path": "orders.parquet",
+"bytes": 1268073,
+"sha256": "1193aa9d1c3f8c2ae4bbe5f0b1b978c9d35cecdd33b60f6b91835b01b015f804"
+}
+]
+}
