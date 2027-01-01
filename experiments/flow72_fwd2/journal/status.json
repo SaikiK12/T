@@ -1,5 +1,5 @@
 {
- "last_hour": "2027-01-01T18:00:00+00:00",
+ "last_hour": "2027-01-01T19:00:00+00:00",
  "days_scored": 92,
  "short_now": {
   "tvc": [
@@ -11,19 +11,19 @@
    "XAGUSDT"
   ],
   "t24": [
+   "BTWUSDT",
    "HOMEUSDT",
    "MAGMAUSDT",
-   "POWERUSDT",
-   "RIVERUSDT",
+   "SKYAIUSDT",
    "SUIUSDT",
    "XRPUSDT"
   ],
   "t4": [
-   "ADAUSDT",
+   "BNBUSDT",
+   "BTWUSDT",
+   "MAGMAUSDT",
    "NEARUSDT",
    "SKYAIUSDT",
-   "SOLUSDT",
-   "SUIUSDT",
    "XRPUSDT"
   ]
  },
