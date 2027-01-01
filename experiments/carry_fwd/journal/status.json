@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2027-01-01T11:00:00+00:00",
+ "last_scored_hour": "2027-01-01T14:00:00+00:00",
  "days_ticketed": 92,
  "BIN": {
   "coverage": {
@@ -12,16 +12,16 @@
     "apr": 0.2577447460316762
    }
   ],
-  "market_mean_apr_now": -0.04778129899704884,
+  "market_mean_apr_now": -0.017691259138489596,
   "top_apr_now": [
    {
     "symbol": "MAGMAUSDT",
-    "apr": 5.417208306031777,
+    "apr": 5.389474390200728,
     "spot": false
    },
    {
     "symbol": "POWERUSDT",
-    "apr": 0.41186600106811966,
+    "apr": 0.385283051461253,
     "spot": false
    },
    {
@@ -102,31 +102,31 @@
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.1429583295005917
+    "apr": 0.11339333055730094
    },
    {
     "symbol": "MAGMAUSDT",
-    "apr": 5.431078374464657
+    "apr": 5.405163374986539
    },
    {
     "symbol": "POWERUSDT",
-    "apr": 0.4115983310354447
+    "apr": 0.38470999789448496
    },
    {
     "symbol": "RIVERUSDT",
     "apr": 0.2822666644048392
    }
   ],
-  "market_mean_apr_now": -0.1262856575507954,
+  "market_mean_apr_now": -0.07177464456151351,
   "top_apr_now": [
    {
     "symbol": "MAGMAUSDT",
-    "apr": 5.431078374464657,
+    "apr": 5.405163374986539,
     "spot": true
    },
    {
     "symbol": "POWERUSDT",
-    "apr": 0.4115983310354447,
+    "apr": 0.38470999789448496,
     "spot": true
    },
    {
@@ -141,7 +141,7 @@
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.1429583295005917,
+    "apr": 0.11339333055730094,
     "spot": true
    }
   ],
