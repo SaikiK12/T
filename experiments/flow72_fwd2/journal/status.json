@@ -1,9 +1,9 @@
 {
- "last_hour": "2027-01-01T07:00:00+00:00",
+ "last_hour": "2027-01-01T08:00:00+00:00",
  "days_scored": 92,
  "short_now": {
   "tvc": [
-   "BNBUSDT",
+   "1000PEPEUSDT",
    "KORUUSDT",
    "SKHYNIXUSDT",
    "SOXLUSDT",
@@ -20,11 +20,11 @@
   ],
   "t4": [
    "1000PEPEUSDT",
-   "BNBUSDT",
+   "BTWUSDT",
+   "EVAAUSDT",
+   "MAGMAUSDT",
    "POWERUSDT",
-   "RIVERUSDT",
-   "SOXSUSDT",
-   "XRPUSDT"
+   "RIVERUSDT"
   ]
  },
  "A": {
