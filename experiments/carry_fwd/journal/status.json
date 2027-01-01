@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2027-01-01T07:00:00+00:00",
+ "last_scored_hour": "2027-01-01T08:00:00+00:00",
  "days_ticketed": 92,
  "BIN": {
   "coverage": {
@@ -9,19 +9,19 @@
   "held_now": [
    {
     "symbol": "HOMEUSDT",
-    "apr": 0.25947971271913656
+    "apr": 0.2577447460316762
    }
   ],
-  "market_mean_apr_now": -0.15371566255440808,
+  "market_mean_apr_now": -0.12960098940841833,
   "top_apr_now": [
    {
     "symbol": "MAGMAUSDT",
-    "apr": 5.4020401225473815,
+    "apr": 5.417208306031777,
     "spot": false
    },
    {
     "symbol": "POWERUSDT",
-    "apr": 0.4399162513133585,
+    "apr": 0.41186600106811966,
     "spot": false
    },
    {
@@ -31,12 +31,12 @@
    },
    {
     "symbol": "HOMEUSDT",
-    "apr": 0.25947971271913656,
+    "apr": 0.2577447460316762,
     "spot": true
    },
    {
-    "symbol": "FIGHTUSDT",
-    "apr": 0.18094874552843976,
+    "symbol": "MUUSDT",
+    "apr": 0.174983434517344,
     "spot": false
    }
   ],
@@ -102,31 +102,31 @@
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.18030999774661421
+    "apr": 0.1429583295005917
    },
    {
     "symbol": "MAGMAUSDT",
-    "apr": 5.414410041242567
+    "apr": 5.431078374464657
    },
    {
     "symbol": "POWERUSDT",
-    "apr": 0.4398249984054322
+    "apr": 0.4115983310354447
    },
    {
     "symbol": "RIVERUSDT",
     "apr": 0.2822666644048392
    }
   ],
-  "market_mean_apr_now": -0.312596428801807,
+  "market_mean_apr_now": -0.27368047801591705,
   "top_apr_now": [
    {
     "symbol": "MAGMAUSDT",
-    "apr": 5.414410041242567,
+    "apr": 5.431078374464657,
     "spot": true
    },
    {
     "symbol": "POWERUSDT",
-    "apr": 0.4398249984054322,
+    "apr": 0.4115983310354447,
     "spot": true
    },
    {
@@ -135,13 +135,13 @@
     "spot": true
    },
    {
-    "symbol": "FIGHTUSDT",
-    "apr": 0.18030999774661421,
+    "symbol": "EVAAUSDT",
+    "apr": 0.1496499984326268,
     "spot": true
    },
    {
-    "symbol": "EVAAUSDT",
-    "apr": 0.1496499984326268,
+    "symbol": "FIGHTUSDT",
+    "apr": 0.1429583295005917,
     "spot": true
    }
   ],
