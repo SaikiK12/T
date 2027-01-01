@@ -623,3 +623,6 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-29T00:41:03Z,2026-12-29,C,enter,GALAUSDT,mexc,gate,1.036428,false,ontime,0.000822,0.000819,0.0008225,0.000819
 2026-12-29T00:41:03Z,2026-12-29,C,enter,BTRUSDT,gate,mexc,0.783254,false,ontime,0.04414,0.04407,0.04411,0.04412
 2026-12-29T00:41:03Z,2026-12-29,C,enter,RAVEUSDT,mexc,gate,0.735277,false,ontime,0.05481,0.0547,0.054415,0.05435
+2027-01-01T00:31:40Z,2027-01-01,A,exit,BANANAUSDT,gate,hyperliquid,0.371025,false,ontime,4.576,4.5602,4.664,4.67675
+2027-01-01T00:31:40Z,2027-01-01,A,enter,NOTUSDT,hyperliquid,gate,0.375653,false,ontime,0.000282,0.0002832,0.000283,0.00028335
+2027-01-01T00:31:40Z,2027-01-01,B,enter,RAVEUSDT,mexc,binance,0.100773,false,ontime,0.05088,0.05087,0.051475,0.05148

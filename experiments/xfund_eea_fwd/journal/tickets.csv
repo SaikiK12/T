@@ -118,3 +118,9 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-29T01:29:14Z,2026-12-29,A,enter,AXS,kraken,hyperliquid,0.301949,false,ontime,0.5318,0.52923,0.52635,0.52524
 2026-12-31T01:18:47Z,2026-12-31,A,exit,SUPER,kraken,hyperliquid,0.557222,false,ontime,0.10065,0.10036,0.10162,0.101325
 2026-12-31T01:18:47Z,2026-12-31,A,enter,EIGEN,hyperliquid,kraken,0.395989,false,ontime,0.0676,0.0674,0.0694,0.0694
+2027-01-01T01:18:26Z,2027-01-01,A,exit,BIO,kraken,hyperliquid,0.464023,false,ontime,0.01335,0.013367,0.01331,0.01334
+2027-01-01T01:18:26Z,2027-01-01,A,exit,FLOKI,kraken,hyperliquid,0.684899,false,ontime,1.453e-05,0.014458,1.4445e-05,0.014433
+2027-01-01T01:18:26Z,2027-01-01,A,exit,NOT,hyperliquid,kraken,0.561457,false,ontime,0.000282,0.0002835,0.000283,0.0002833
+2027-01-01T01:18:26Z,2027-01-01,A,enter,MON,kraken,hyperliquid,0.359331,false,ontime,0.00865,0.008647,0.00857,0.00857
+2027-01-01T01:18:26Z,2027-01-01,A,enter,GRASS,kraken,hyperliquid,0.330551,false,ontime,0.3364,0.33576,0.3345,0.33422
+2027-01-01T01:18:26Z,2027-01-01,A,enter,BONK,hyperliquid,kraken,0.306568,false,ontime,0.001892,1.891e-06,0.001893,1.894e-06

@@ -1,25 +1,22 @@
 {
  "lane": "xfund_eea3_fwd",
  "rid": "R512",
- "updated": "2026-12-31T01:20:24.362728+00:00",
+ "updated": "2027-01-01T01:20:14.974059+00:00",
  "waiting": false,
  "ready": {
-  "kraken": 1.0,
-  "hyperliquid": 0.98,
-  "aster": 0.985
+  "kraken": 0.976,
+  "hyperliquid": 1.0,
+  "aster": 1.016
  },
  "data": {
-  "hyperliquid": {
-   "files": 101,
-   "failed": 2,
-   "changed_on_overlap": 0,
-   "failed_some": [
-    "FIL",
-    "HBAR"
-   ]
-  },
   "kraken": {
    "files": 132,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
+  },
+  "hyperliquid": {
+   "files": 101,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
@@ -38,12 +35,6 @@
   "slots": 20,
   "why": "R511's three-venue book (+25.04%/yr, NW t 6.23)",
   "held_now": [
-   {
-    "coin": "FLOKI",
-    "long": "kraken",
-    "short": "hyperliquid",
-    "spread_in": 1.3807
-   },
    {
     "coin": "ALICE",
     "long": "kraken",
@@ -73,18 +64,6 @@
     "long": "kraken",
     "short": "hyperliquid",
     "spread_in": 1.131
-   },
-   {
-    "coin": "BIO",
-    "long": "kraken",
-    "short": "hyperliquid",
-    "spread_in": 0.8676
-   },
-   {
-    "coin": "BAT",
-    "long": "kraken",
-    "short": "aster",
-    "spread_in": 0.9356
    },
    {
     "coin": "ENS",
@@ -157,18 +136,36 @@
     "long": "aster",
     "short": "kraken",
     "spread_in": 0.4552
+   },
+   {
+    "coin": "BICO",
+    "long": "aster",
+    "short": "kraken",
+    "spread_in": 0.4305
+   },
+   {
+    "coin": "SPK",
+    "long": "aster",
+    "short": "kraken",
+    "spread_in": 0.3999
+   },
+   {
+    "coin": "AXS",
+    "long": "kraken",
+    "short": "aster",
+    "spread_in": 0.3651
    }
   ],
-  "scored_days": 41,
+  "scored_days": 42,
   "late_days": 1,
-  "total": 0.0197585372,
-  "total_2x": 0.0177985372,
-  "total_3x": 0.0158385372,
-  "total_close": 0.0231539148,
-  "nw_t": 3.2508368929357983,
+  "total": 0.0183797279,
+  "total_2x": 0.0162797279,
+  "total_3x": 0.0141797279,
+  "total_close": 0.0216050752,
+  "nw_t": 2.6303929727919373,
   "max_drawdown": -0.005137402499999999,
   "replay_days": 29,
   "replay_total": 0.007991831399999998
  },
- "last_day": "2026-12-31"
+ "last_day": "2027-01-01"
 }
