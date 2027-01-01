@@ -46,3 +46,4 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-31T01:21:21Z,2026-12-31,A,exit,DOT,bitfinex,binance,0.067424,false,ontime,0.53739,0.5394,0.553595,0.55375
 2026-12-31T01:21:21Z,2026-12-31,A,enter,DOGE,binance,bitfinex,0.058566,false,ontime,0.04702,0.046974,0.048235,0.0481855
 2026-12-31T01:21:21Z,2026-12-31,A,enter,LTC,bitfinex,binance,0.050733,false,ontime,40.136,40.14,41.2345,41.235
+2027-01-01T07:22:04Z,2027-01-01,A,exit,ZEC,bitfinex,binance,0.366785,false,late,1012.6,1012.08,,

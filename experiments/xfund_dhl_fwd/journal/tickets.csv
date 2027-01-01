@@ -117,3 +117,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-29T01:31:15Z,2026-12-29,A,enter,MON,deribit,hyperliquid,0.208248,false,ontime,0.009192,0.009187,0.009177,0.00918
 2026-12-30T01:22:19Z,2026-12-30,A,exit,DASH,hyperliquid,deribit,0.336363,false,ontime,29.264,29.14,29.0765,29.08
 2026-12-30T01:22:19Z,2026-12-30,A,enter,1000SHIB,deribit,hyperliquid,0.168716,false,ontime,0.003051,0.003056,0.003061,0.003064
+2027-01-01T07:21:19Z,2027-01-01,A,exit,ZEC,deribit,hyperliquid,0.074767,false,late,1012.24,1011.9,,
+2027-01-01T07:21:19Z,2027-01-01,A,enter,XPL,deribit,hyperliquid,0.145902,false,late,0.02411,0.024123,,
