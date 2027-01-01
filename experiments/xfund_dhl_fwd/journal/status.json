@@ -1,28 +1,25 @@
 {
  "lane": "xfund_dhl_fwd",
  "rid": "R520",
- "updated": "2027-01-01T01:21:11.812408+00:00",
+ "updated": "2027-01-01T02:32:23.861292+00:00",
  "waiting": true,
  "ready": {
   "deribit": 0.882,
-  "hyperliquid": 0.977
+  "hyperliquid": 1.0
  },
  "data": {
+  "hyperliquid": {
+   "files": 89,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
+  },
   "deribit": {
    "files": 89,
    "failed": 1,
    "changed_on_overlap": 0,
    "failed_some": [
     "PNUT"
-   ]
-  },
-  "hyperliquid": {
-   "files": 89,
-   "failed": 2,
-   "changed_on_overlap": 0,
-   "failed_some": [
-    "DYDX",
-    "EIGEN"
    ]
   }
  }
