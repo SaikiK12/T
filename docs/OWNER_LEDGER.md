@@ -1064,3 +1064,7 @@
 
 > Vasy continue à chercher les autres marchés fermés
 
+## 2027-01-01 06:11 UTC
+
+> Tu peux mais jsuis recrache au nv tokens alors si juste les nouvelles plateformes nous donnes de la rentabilité c inutilisable
+

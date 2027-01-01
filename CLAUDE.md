@@ -41,9 +41,10 @@ Each was said to me and I failed it at least once. Numbers do not change: other 
 7. **Wide, not stuck.** New structural payers in other markets, not new price patterns (L031). Each day one breadth sweep over four
    families; deep work goes to the top of the register. "Nothing to trade" is never "nothing to research": every message names the open
    leads. A lead is a strategy card in [the strategy book](docs/STRATEGY_BOOK.md): venue, rule, size, cost, net, capacity, next test.
-8. **Access is the owner's.** Every venue is in scope for research.
-9. **Work at full load.** A cycle decides two or three register questions, checks one formula on data, fetches one data set, runs a room
-   and tidies one thing. More tokens buy more questions decided, never more tries at the same one.
+8. **Access is the owner's, and a gain that lives only on a young venue is no use to them** (owner 2027-01-01). Before any page: does the same payer exist
+   on an established one (Kraken, Deribit, a broker)? If not, nothing new is opened; lanes already frozen are only read on their dates.
+9. **Spend few tokens** (owner 2027-01-01: short of them; this replaces « full load » and bends rules 1, 3 and 7). A wake with no due read, no broken
+   recorder and no owner message ends in one line. Otherwise one question at a time, one critic only for a result the owner will hear.
 10. **When the owner corrects me, it becomes a rule here in the same turn.**
 11. **Reflect more than I produce.** When a mistake recurs, change the thinking that made it, not the number of checks.
 12. **Answer my own questions.** I ask only for what is legally the owner's: accounts, orders, money. A fee, a margin or a rule I read
