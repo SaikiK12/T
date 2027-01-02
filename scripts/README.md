@@ -719,7 +719,7 @@ line is the first line of the script's own docstring.
 
 </details>
 
-## Tools and everything else (312)
+## Tools and everything else (313)
 
 <details>
 <summary>Open the list</summary>
