@@ -112,11 +112,13 @@ batch or a measurement; this heading does not turn them into forward paper evide
 
 </details>
 
-## Other registered rounds (done, registered or planned) (396)
+## Other registered rounds (done, registered or planned) (398)
 
 <details>
 <summary>Open the list</summary>
 
+- **[resting_1x_fwd](resting_1x_fwd/)** R1458, ABANDONED PENDING, 0 trials. R1425 forward read with gross notional capped at 2,000 EUR; one look from 8 June 2027
+- **[resting_1x_v1](resting_1x_v1/)** R1457, REGISTERED PENDING, 1 trial. R1425 served weekend book with gross notional capped at 2,000 EUR; in-sample recompute on 49 already-opened weekends, not a test ([PREREG](resting_1x_v1/PREREG.md), [FINDINGS](resting_1x_v1/FINDINGS.md))
 - **[resting_asia_weekend_v1](resting_asia_weekend_v1/)** R1454, REGISTERED PENDING, 1 trial. R1452's waiting orders, 2% from the last trade, on trade.xyz's eight Asian share contracts, week-ends of 21 February to 9 November 2026 ([PREREG](resting_asia_weekend_v1/PREREG.md), [FINDINGS](resting_asia_weekend_v1/FINDINGS.md))
 - **[resting_futures_fwd](resting_futures_fwd/)** R1453, REGISTERED PENDING, 1 trial. R1452's waiting orders, 1% from the last trade on trade.xyz's index, metal and currency contracts, on the 23 week-ends of 2 January to 5 June 2027 ([PREREG](resting_futures_fwd/PREREG.md))
 - **[resting_futures_v1](resting_futures_v1/)** R1452, REGISTERED PENDING, 1 trial. Orders left waiting 1% away on trade.xyz's index, metal and currency contracts from Friday 17:00 to Sunday 18:00 New York, while their futures market is shut: the winter of 2025-26, never read for this ([PREREG](resting_futures_v1/PREREG.md), [FINDINGS](resting_futures_v1/FINDINGS.md))

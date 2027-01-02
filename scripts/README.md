@@ -212,7 +212,7 @@ line is the first line of the script's own docstring.
 
 </details>
 
-## Run: one lane's frozen measurement (401)
+## Run: one lane's frozen measurement (403)
 
 <details>
 <summary>Open the list</summary>
@@ -472,6 +472,8 @@ line is the first line of the script's own docstring.
 - [`run_regime.py`](run_regime.py): regime_v1 (R233): flow books A, B and X2 traded only in some trend x volatility regimes, and a regime-wise choice among them (MacroHFT's sub-agents and hyper-agent), against constant size, as set ...
 - [`run_reserved_batch.py`](run_reserved_batch.py): Reserved batch 1 (docs/GATES.md): every candidate the earlier lanes pre-committed, read once on the reserved samples and decided together.
 - [`run_reserved_batch3.py`](run_reserved_batch3.py): R392 reserved batch 3 (docs/GATES.md): three pre-committed candidates, read once, as set out in experiments/reserved_batch3/PREREG.md.
+- [`run_resting_1x.py`](run_resting_1x.py): R1457, `experiments/resting_1x_v1/PREREG.md`: R1425's served weekend book with gross notional capped at 2,000 EUR.
+- [`run_resting_1x_ordered.py`](run_resting_1x_ordered.py): Corrected time order for R1457.
 - [`run_resting_asia.py`](run_resting_asia.py): R1426 (M648), `experiments/resting_asia_v1/PREREG.md`: waiting orders like R1422's, renewed every hour, on eight Asian share contracts of trade.xyz, on the weekday nights their home exchange is shut.
 - [`run_resting_asia_weekend.py`](run_resting_asia_weekend.py): R1454: orders left 2% from the last trade on trade.xyz's shares of Seoul, Tokyo, Hong Kong and Shanghai at week-ends, when their exchange and New York are both shut.
 - [`run_resting_futures.py`](run_resting_futures.py): Orders left waiting 1% away on trade.xyz's index, metal and currency contracts while their own futures market is shut for the week-end (R1452).

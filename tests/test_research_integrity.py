@@ -188,6 +188,28 @@ class PreregMetadataTests(Fixture, unittest.TestCase):
             self.assertIn(("error", "SIDECAR_MISSING"),
                           [(i["severity"], i["code"]) for i in audit(root)["issues"]])
 
+    def test_abandoned_lane_with_no_prereg_is_info_and_a_registered_one_is_not(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "registry").mkdir()
+            lane = root / "experiments" / "withdrawn"
+            lane.mkdir(parents=True)
+            (lane / "README.md").write_text("# withdrawn\n", encoding="utf-8")
+            register = root / "registry" / "rounds.csv"
+            registry.append(register, id="R1458", lane="withdrawn", title="withdrawn",
+                            status="ABANDONED", verdict="PENDING", trials=0,
+                            prereg_sha="a" * 64, path="experiments/withdrawn")
+            report = audit(root)
+            self.assertEqual([(i["severity"], i["code"]) for i in report["issues"]],
+                             [("info", "ABANDONED_NO_PREREG")])
+            with register.open(encoding="utf-8") as handle:
+                rows = list(csv.reader(handle))
+            rows[1][4] = "REGISTERED"
+            with register.open("w", encoding="utf-8", newline="") as handle:
+                csv.writer(handle, lineterminator="\n").writerows(rows)
+            self.assertIn(("error", "PREREG_MISSING"),
+                          [(i["severity"], i["code"]) for i in audit(root)["issues"]])
+
     def test_empty_declaration_cannot_consume_next_line(self):
         self.assertEqual(self.codes("Registry id:\nR233"), ["REGISTRY_ID_INVALID"])
         self.assertEqual(self.codes("Registry id:\nRegistry id: R233"), ["REGISTRY_ID_INVALID"])
