@@ -20,11 +20,12 @@ def main():
     lines = [
         "R1422 replayed on its 26 week-ends, fetched again from public 4-hour candles to 9 November 2026",
         "fills 319, week-ends 26",
-        charged.split("|")[0].rstrip(),
-        median.split("|")[0].rstrip() + " | mean cost of a fill 7.8",
-        quartile.split("|")[0].rstrip() + " | mean cost of a fill 9.7",
+        charged.split("|")[0].rstrip() + " | not leverage 1",
+        median.split("|")[0].rstrip() + " | mean cost of a fill 7.8 | not leverage 1",
+        quartile.split("|")[0].rstrip() + " | mean cost of a fill 9.7 | not leverage 1",
         "source of the own-contract lines: experiments/resting_weekend_v1/results/own_cost.txt",
-        "withdrawn: a first recost applied the pooled median 4.25 bp to every fill and printed +173.7 bp, 4.28 euros a day; that median is not the cost of the contracts R1422 filled",
+        "withdrawn: a first recost applied the pooled median 4.25 bp to every fill and printed +173.7 bp, 4.28 euros a day (not leverage 1); that median is not the cost of the contracts R1422 filled",
+        "EUR/day figures above are not leverage 1: resting lanes run 30-50% of capital per fill at 5x",
         "word at the charged cost: PAYS; at each contract's own median: PAYS",
     ]
     text = "\n".join(lines) + "\n"

@@ -153,3 +153,8 @@ jobs:
           if git diff --cached --quiet; then echo "no confidence change"; exit 0; fi
           git commit -q -m "Kiro radar: confidence updates ${GITHUB_RUN_ID}"
           git push -q origin "HEAD:$BR"
+      - name: Fail the run when a radar step failed
+        if: always() && (steps.radar.outcome == 'failure' || steps.announce.outcome == 'failure' || steps.health.outcome == 'failure' || steps.machinery.outcome == 'failure' || steps.edge.outcome == 'failure' || steps.lane.outcome == 'failure' || steps.allocator.outcome == 'failure')
+        run: |
+          echo "radar=${{ steps.radar.outcome }} announce=${{ steps.announce.outcome }} health=${{ steps.health.outcome }} machinery=${{ steps.machinery.outcome }} edge=${{ steps.edge.outcome }} lane=${{ steps.lane.outcome }} allocator=${{ steps.allocator.outcome }}"
+          exit 1

@@ -5,12 +5,12 @@ The page was frozen as R1426 on 2026-12-28. While this read was running, the wor
 [Page](PREREG.md) frozen on 2026-12-28, read once the same day ([output](results/read.txt)). Week-ends from 13 November 2026 were not opened.
 
 ## Résumé pour le propriétaire
-- **Par jour, sur 2 000 €, après frais :** 0,31 € sur 24 week-ends déjà ouverts par R464 (cash 0,24 €). Erreur trop grande : ce n'est pas établi. Sans le meilleur week-end, 0,12 €, sous le cash.
+- **Par jour, sur 2 000 €, après frais :** 0,31 € (not leverage 1) sur 24 week-ends déjà ouverts par R464 (cash 0,24 €). Erreur trop grande : ce n'est pas établi. Sans le meilleur week-end, 0,12 € (not leverage 1), sous le cash.
 - **Ce qui s'est passé :** l'euro, la livre, le yen, le S&P 500 et le Nasdaq n'ont jamais été servis à 2 %. Les 70 remplissages sont tous sur le pétrole, le gaz, les métaux. Le pétrole brut et le Brent perdent.
-- **Pas de mise.** La règle qui attend reste celle des actions (R1422, 4,16 € par jour sur ses 26 week-ends).
+- **Pas de mise.** La règle qui attend reste celle des actions (R1422, 4,16 € par jour sur ses 26 week-ends, not leverage 1).
 
-## Numbers (2,000 euros, after 7.85 bp a fill)
-| | bp of capital a week-end | t | € a day |
+## Numbers (2,000 euros, after 7.85 bp a fill; € a day figures are not leverage 1)
+| | bp of capital a week-end | t | € a day (not leverage 1) |
 |---|---|---|---|
 | **24 week-ends R464 had opened** | **+12.5** | **0.76** | **0.31** |
 | without the best week-end | +5.0 | | 0.12 |

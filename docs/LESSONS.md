@@ -11,6 +11,12 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L199 (2027-01-02): the resting-lane euros a day are not leverage 1
+- **What happened.** L198 quotes 4.14 € and 4.07 € a day, and R1422's frozen read is 4.16 €. Those figures use the resting account, which runs above leverage 1: Auditor found 30-50% of capital per fill at 5x. Every EUR/day figure of this pull request is labelled not leverage 1.
+- **What surprised me.** The cost correction from 4.28 to 4.14 left the leverage unstated, so the euro figure still read as a cash account.
+- **What I will do differently.** Beside every resting-lane euro a day, write not leverage 1, and name the fill share and the leverage the page actually used.
+- **Which line it changes.** None yet. This entry labels the figures of L198; it does not rewrite them.
+
 ## L198 (2027-01-02): a pooled median cost is not the cost of the fills an account actually gets
 - **What happened.** After R1422 the waiting-order cost was first charged at the pooled median maker-in taker-out figure, 4.25 bp a fill, and the book was written as 4.28 € a day against 4.16. Charging each of R1422's 319 fills with its own contract's recorded cost gives 4.14 € a day at the own median and 4.07 € at the own third quartile, because the contracts that fill are costlier than the pooled median ([own cost](../experiments/resting_weekend_v1/results/own_cost.txt)). The 7.85 charged by R1422 sits next to the 7.8 bp mean of those fills. The same 200 bp wait on the 14 markets whose exchange also shuts at the week-end is UNDECIDED, 0.31 € a day, and the euro, the yen, the pound, the S&P and the Nasdaq never filled at 200 bp ([R1428](../experiments/resting_ns_v1/FINDINGS.md)). A later unread winter at 1% on indices, metals and currencies said PAYS narrowly ([R1452](../experiments/resting_futures_v1/FINDINGS.md)).
 - **What surprised me.** The median of all names and hours looked like a saving. The fills landed on the thin names, so the account paid about what it had already been charged. Copying 200 bp onto quieter markets emptied half the list; asking 1% on a later unread winter was a different rung, with its own id.
