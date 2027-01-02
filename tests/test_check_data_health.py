@@ -1,6 +1,7 @@
 """Known-answer tests for scripts/check_data_health.py on synthetic fixtures."""
 import csv
 import gzip
+import io
 import json
 import sys
 import tempfile
@@ -361,6 +362,45 @@ class Share4h(unittest.TestCase):
                 h.okx_instrument_states = old
             self.assertTrue(any(p["kind"] == "GAP" and p["detail"].startswith("AAA:") for p in found))
             self.assertTrue(any(p["kind"] == "GAP" and "instruments endpoint failed" in p["detail"] for p in found))
+            self.assertFalse(any(p["kind"] == "STOPPED" for p in found))
+
+    def listing_response(self, payload):
+        class Resp(io.BytesIO):
+            def __enter__(self):
+                return self
+            def __exit__(self, *args):
+                return False
+        return Resp(json.dumps(payload).encode())
+
+    def test_empty_listing_is_a_gap_with_a_note(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            uni = self.trailing_fixture(root)
+            old = h.urllib.request.urlopen
+            h.urllib.request.urlopen = lambda req, timeout=30: self.listing_response({"code": "0", "data": []})
+            try:
+                found = h.check_okx_share_4h("okx-share-4h", self.rec(uni), root, NOW, root)
+            finally:
+                h.urllib.request.urlopen = old
+            self.assertTrue(any(p["kind"] == "GAP" and p["detail"].startswith("AAA:") for p in found))
+            self.assertTrue(any(p["kind"] == "GAP" and "instruments endpoint failed" in p["detail"] and "empty listing" in p["detail"] for p in found))
+            self.assertFalse(any(p["kind"] == "STOPPED" for p in found))
+
+    def test_listing_without_xperp_ids_is_a_gap(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            uni = self.trailing_fixture(root)
+            old = h.urllib.request.urlopen
+            h.urllib.request.urlopen = lambda req, timeout=30: self.listing_response({
+                "code": "0",
+                "data": [{"instId": "BTC-USDT", "state": "live"}],
+            })
+            try:
+                found = h.check_okx_share_4h("okx-share-4h", self.rec(uni), root, NOW, root)
+            finally:
+                h.urllib.request.urlopen = old
+            self.assertTrue(any(p["kind"] == "GAP" and p["detail"].startswith("AAA:") for p in found))
+            self.assertTrue(any(p["kind"] == "GAP" and "empty listing" in p["detail"] for p in found))
             self.assertFalse(any(p["kind"] == "STOPPED" for p in found))
 
     def test_clean_series_passes(self):

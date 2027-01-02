@@ -771,6 +771,10 @@ def okx_instrument_states():
         inst = item.get("instId")
         if inst:
             states[inst] = item.get("state")
+    # An empty page, or a page with no X-Perp ids, is a failed read. A real delisting
+    # removes some ids; it does not empty the X-Perp listing.
+    if not states or not any("XPERP" in inst for inst in states):
+        raise RuntimeError("empty listing")
     return states
 
 
@@ -818,7 +822,7 @@ def check_okx_share_4h(rid, rec, root, now, repo):
             try:
                 listing = okx_instrument_states()
             except (RuntimeError, urllib.error.URLError, OSError, ValueError, TimeoutError) as e:
-                listing_error = type(e).__name__
+                listing_error = str(e) or type(e).__name__
                 listing = {}
         return listing
 
