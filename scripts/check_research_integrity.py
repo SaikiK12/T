@@ -284,7 +284,7 @@ def audit(root: Path) -> dict:
                 if row["status"] == "PLANNED":
                     add("info", "PLANNED_DRAFT", "PLANNED lane has no preregistration yet.",
                         spec, row["id"])
-                elif row["status"] == "ABANDONED" and not side_exists:
+                elif row["status"] == "ABANDONED" and row["trials"] == "0" and not side_exists:
                     add("info", "ABANDONED_NO_PREREG",
                         "ABANDONED lane was withdrawn with no PREREG to read.",
                         spec, row["id"])

@@ -210,6 +210,19 @@ class PreregMetadataTests(Fixture, unittest.TestCase):
             self.assertIn(("error", "PREREG_MISSING"),
                           [(i["severity"], i["code"]) for i in audit(root)["issues"]])
 
+    def test_abandoned_lane_with_trials_and_no_prereg_is_still_missing(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "registry").mkdir()
+            lane = root / "experiments" / "withdrawn"
+            lane.mkdir(parents=True)
+            (lane / "README.md").write_text("# withdrawn\n", encoding="utf-8")
+            registry.append(root / "registry" / "rounds.csv", id="R1458", lane="withdrawn",
+                            title="withdrawn", status="ABANDONED", verdict="PENDING", trials=1,
+                            prereg_sha="a" * 64, path="experiments/withdrawn")
+            self.assertIn(("error", "PREREG_MISSING"),
+                          [(i["severity"], i["code"]) for i in audit(root)["issues"]])
+
     def test_empty_declaration_cannot_consume_next_line(self):
         self.assertEqual(self.codes("Registry id:\nR233"), ["REGISTRY_ID_INVALID"])
         self.assertEqual(self.codes("Registry id:\nRegistry id: R233"), ["REGISTRY_ID_INVALID"])
