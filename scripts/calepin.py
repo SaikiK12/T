@@ -12,6 +12,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DAYS = {("weekend", "2025-12"): 27, ("weekend", "2026-11"): 9, ("people", "2026-12"): 27, ("carry", "2026-11"): 15, ("carry", "2026-12"): 30, ("volunteer", "2026-12"): 27, ("push", "2026-12"): 20} | {(w, m): d for w in ("trend", "insurance", "fear") for m, d in (("2025-12", 24), ("2026-09", 27))}      # days covered in the cut months
+WEEKENDS = {"2025-12": 4, "2026-01": 5, "2026-02": 4, "2026-03": 4, "2026-04": 4, "2026-05": 5, "2026-06": 4, "2026-07": 5, "2026-08": 4, "2026-09": 4, "2026-10": 5, "2026-11": 1}  # Fridays 2025-12-05..2026-11-06, the 49 of served.txt
+YEAR_WEEKENDS = 45                                                               # run_resting_weekend.YEAR: euros a day = mean a week-end * 45/365 * 0.2
 BEFORE = {"push": [(12, -159, "2025-11")]}                                         # months known before the table begins: not drawn, but counted (days, euros, month)
 COMMON, CASH = 10, 0.24                                                          # December 2025 to September 2026: months that all the methods to mix have; the bill, euros a day on 2,000
 SHORT = "JFMAMJJASOND"
@@ -20,12 +22,12 @@ START, END = "<!-- calepin:start (scripts/calepin.py) -->", "<!-- calepin:end --
 
 # id, name, who pays, chance in 100 of passing its next check and of being above zero that day (rows of registry/forecasts.csv, a test compares them), day of that check, what stops it, page
 METHODS = [
-    ("weekend", "Attendre le week-end", "Quand la Bourse est fermée, des gens pressés paient cher. On laisse des ordres loin du prix et on attend.", ("F881", 43), ("F882", 84), "8 juin 2027", "la plateforme se ferme aux Français, ou la Bourse ouvre pour de bon le week-end", "experiments/far_still_v1/FINDINGS.md"),
-    ("people", "L'ordre réservé aux humains", "Sur Paradex, certains ordres ne peuvent être pris que par des gens, pas par des robots. On laisse un ordre pour eux ; dès qu'ils le prennent, on fait l'inverse sur une autre plateforme pour ne rien risquer sur le prix.", ("F1168", 30), ("F1218", 70), "16 février 2027", "notre robot met plus d'une demi-seconde, ou la plateforme se vide", "experiments/people_patient_v1/FINDINGS.md"),
+    ("weekend", "Attendre le week-end", "Quand la Bourse est fermée, des gens pressés paient cher. On laisse des ordres loin du prix et on attend. Le rejeu servi à 700 dollars imprime 4,32 € par jour sur 45 week-ends l'an (served.txt) ; 5,05 venait de diviser les mêmes euros par les jours civils des mois coupés.", ("F881", 43), ("F882", 84), "8 juin 2027", "la plateforme se ferme aux Français, ou la Bourse ouvre pour de bon le week-end", "experiments/far_still_v1/FINDINGS.md"),
+    ("people", "L'ordre réservé aux humains", "Sur Paradex, certains ordres ne peuvent être pris que par des gens, pas par des robots. On laisse un ordre pour eux ; dès qu'ils le prennent, on fait l'inverse sur une autre plateforme pour ne rien risquer sur le prix. La lecture figée de R1439 donne 1,91 $ par jour (prix vieux de 0 à 1 s, mars 2026 −14). Les mois du carnet sont le rejeu à 300 ms de R1440, choisi après cette lecture.", ("F1168", 30), ("F1218", 70), "16 février 2027", "notre robot met plus d'une demi-seconde, ou la plateforme se vide", "experiments/people_patient_v1/FINDINGS.md"),
     ("carry", "Le loyer entre deux plateformes", "Une même monnaie, achetée d'un côté et vendue de l'autre : on encaisse la différence de loyer entre Kraken et Hyperliquid.", ("F1060", 19), ("F1219", 85), "17 février 2027", "le loyer passe sous 0,35 € par jour, ou une plateforme tombe", "experiments/xfund_eea_v1/FINDINGS.md"),
     ("push", "Attraper la secousse", "Sur Hyperliquid, une petite monnaie bouge de 3 % dans l'heure. Un robot pose alors un ordre plus loin, à 8 %, et ressort quatre heures après. Du 30 septembre au 20 décembre 2026, 82 jours jamais regardés : encore 1,91 € par jour, sortie comptée dans les vrais carnets d'ordres, mais tout vient de novembre, et sans les cinq meilleurs jours c'est négatif. La même règle sur Binance de 2021 à 2025 : +2,79 € par jour en moyenne, mais −1,90 € sur la dernière année. Novembre 2025, hors du dessin, est compté : −159 €.", ("F1230", 27), ("F1231", 90), "2 avril 2027", "les secousses ne reviennent plus, ou la plateforme se ferme aux Français", "experiments/catch_push_v1/FINDINGS.md"),
-    ("trend", "Suivre la grande tendance", "Bitcoin et Ether : on suit doucement le mouvement des dernières semaines. Petites pertes, rares gros gains. Sur les longues années, plutôt 0,50 € par jour ou moins.", ("F579", 5), ("F578", 50), "2 avril 2027", "le papier de 2027 finit sous zéro ; un mauvais mois ne suffit pas", "experiments/big_trend_v1/FINDINGS.md"),
-    ("insurance", "Vendre l'assurance d'une semaine", "Des gens paient pour être protégés d'un gros mouvement des cryptos. On leur vend cette protection quand elle est trop chère. Demande environ 4 000 € pour tenir avec les autres.", ("F754", 24), ("F756", 67), "5 juillet 2027", "un krach, ou une protection qui coûte trop cher à tenir", "experiments/vrpsell_v2/FINDINGS.md"),
+    ("trend", "Suivre la grande tendance", "Bitcoin et Ether : on suit doucement le mouvement des dernières semaines. Petites pertes, rares gros gains. Depuis 2025 la page des résultats dit 0,44 à 0,55 € par jour ; 1,11 est la moyenne des seuls mois dessinés ici, juin 2026 compris.", ("F579", 5), ("F578", 50), "2 avril 2027", "le papier de 2027 finit sous zéro ; un mauvais mois ne suffit pas", "experiments/big_trend_v1/FINDINGS.md"),
+    ("insurance", "Vendre l'assurance d'une semaine", "Des gens paient pour être protégés d'un gros mouvement des cryptos. On leur vend cette protection quand elle est trop chère. Les mois viennent du livre à quatre monnaies de R592/R593, pas de vrpsell_v2 (NULL). Demande environ 4 000 € pour tenir avec les autres. Les 25 dernières semaines lues : presque rien.", ("F754", 24), ("F756", 67), "5 juillet 2027", "un krach, ou une protection qui coûte trop cher à tenir", "experiments/vol_sale_v1/FINDINGS.md"),
     ("fear", "Acheter la peur du week-end", "Un contrat qui monte quand le marché s'agite, acheté samedi et revendu lundi. Un seul gros mois a fait tout le gain.", ("F778", 25), ("F1220", 50), "5 juillet 2027", "l'aller-retour coûte presque 1 %, ou le contrat est retiré", "experiments/vol_weekend_v1/PREREG.md"),
     ("volunteer", "Reprendre les positions liquidées", "Chez Kraken, des volontaires reçoivent avec un rabais les positions des clients qui n'ont plus assez d'argent pour les tenir. On les revend en quelques secondes.", ("F1117", 24), ("F1221", 60), "2 avril 2027", "moins de 25 grosses positions de ce genre dans le mois : elle dort", "experiments/assignee_fwd/PREREG.md"),
 ]
@@ -35,7 +37,7 @@ RULES = ["Garde-en plusieurs à la fois. Sur des dizaines d'années de stratégi
          "Un mois rouge ne ferme rien. Une méthode sort quand celui qui la payait n'est plus là, quand elle touche sa limite de perte, ou quand son contrôle dit non.",
          "L'argent réel entre après un contrôle réussi sur des jours jamais vus, et par petites sommes."]
 BENCH = ["Les ordres du week-end sur les indices, les métaux et les monnaies : 1,18 € par jour sur 20 week-ends jamais lus, 0,38 € sans les trois meilleurs. Contrôle le 8 juin 2027.",
-         "Les ordres du week-end sur huit actions d'Asie : 1,38 € par jour sur les vraies transactions passées, 0,49 € sans deux petits titres de Hong Kong. On n'y revient que si les actions américaines paient en juin.",
+         "Les ordres du week-end sur huit actions d'Asie : la page figée sert un ordre après 1 000 dollars ; ce rejeu donne 0,85 € par jour, t 0,94, sous la barre. 1,38 € est le seuil de 700 dollars choisi après la lecture. On n'y revient que si les actions américaines paient en juin.",
          "Le pari du dimanche soir sur les actions : 0,8 à 1,9 € par jour sur le passé, presque rien depuis mi-septembre. Contrôle le 23 avril 2027. Mêmes week-ends que la première méthode, donc il n'amortit rien.",
          "Le cuivre le dimanche : environ 1 € par jour sur le passé, indécis sur des semaines neuves. Contrôle vers mars 2027.",
          "Vendre une monnaie juste avant que ses créateurs en reçoivent un gros paquet : 0,6 à 1,2 € par jour sur le passé, par grands coups. Contrôle au printemps 2027 au plus tôt.",
@@ -53,13 +55,16 @@ def read(root=ROOT):
 
 def days(month, who=None):
     y, m = map(int, month.split("-"))
+    if who == "weekend":
+        return WEEKENDS[month]
     return DAYS.get((who, month), calendar.monthrange(y, m)[1])
 
 
 def state(months, eur, who=None):
     """The last three known months against the whole: (word, tone, euros a day lately, in all, without the best month, first and last of the three months)."""
     known = BEFORE.get(who, []) + [(days(m, who), v, m) for m, v in zip(months, eur) if v is not None]
-    rate = lambda k: sum(x[1] for x in k) / sum(x[0] for x in k)                 # noqa: E731
+    scale = YEAR_WEEKENDS / 365 if who == "weekend" else 1                       # same euros-a-day rule as served.txt
+    rate = lambda k: scale * sum(x[1] for x in k) / sum(x[0] for x in k)         # noqa: E731
     last, every, best = rate(known[-3:]), rate(known), max(known, key=lambda x: x[1])
     rest, red = rate([x for x in known if x is not best]), sum(x[1] < 0 for x in known)
     when = " à ".join(NAMES[int(known[z][2][5:]) - 1] for z in (-3, -1))
@@ -94,8 +99,8 @@ def data(root=ROOT):
                 foot="Gains recalculés sur d'anciens prix, frais comptés, sans ordre réel ; euros et dollars comptés pareil. Presque tous ces mois ont servi à choisir les règles, donc attends-toi à moins. En forme : les trois derniers mois connus gagnent au moins la moitié de l'habitude. S'essouffle : moins que ça. Par à-coups : quatre mois rouges sur dix, ou tout le gain dans un seul mois. En panne : pas mieux que l'argent qui dort. Réussir un contrôle demande plus qu'être en gain : le gain doit être trop grand pour venir du hasard.")
 
 
-HOW = ("**Comment lire.** Ce sont des calculs sur d'anciens prix, frais comptés, sans ordre réel. Presque tous ces mois ont servi à choisir les règles : attends-toi à moins. *En forme* : les trois derniers mois connus "
-       "gagnent au moins la moitié de l'habitude ; *s'essouffle* : moins que ça ; *par à-coups* : beaucoup de mois rouges, ou un seul mois fait tout. *Chances* : l'estimation, écrite d'avance, que le prochain contrôle, sur des "
+HOW = ("**Comment lire.** Ce sont des calculs sur d'anciens prix, frais comptés, sans ordre réel. Presque tous ces mois ont servi à choisir les règles : attends-toi à moins. Le week-end compte comme le rejeu : euros d'un week-end × 45/365. "
+       "*En forme* : les trois derniers mois connus gagnent au moins la moitié de l'habitude ; *s'essouffle* : moins que ça ; *par à-coups* : beaucoup de mois rouges, ou un seul mois fait tout. *Chances* : l'estimation, écrite d'avance, que le prochain contrôle, sur des "
        "jours que personne n'a encore vus, dise oui.")
 
 
@@ -129,5 +134,5 @@ if __name__ == "__main__":
     if "--check" in sys.argv:
         sys.exit(f"stale: {stale}; run python scripts/calepin.py" if stale else 0)
     for p in stale:
-        (ROOT / p).write_text(want[p], encoding="utf-8")
+        (ROOT / p).write_text(want[p], encoding="utf-8", newline="\n")
     print("written:", stale or "nothing, already up to date")

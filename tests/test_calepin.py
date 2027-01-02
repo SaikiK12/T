@@ -35,6 +35,16 @@ class Calepin(unittest.TestCase):
     def test_every_page_named_exists(self):
         for m in c.METHODS:
             self.assertTrue((c.ROOT / m[7]).exists(), m[7])
+        pages = {m[0]: m[7] for m in c.METHODS}
+        self.assertEqual(pages["insurance"], "experiments/vol_sale_v1/FINDINGS.md")
+        self.assertNotIn("vrpsell_v2", pages["insurance"])
+
+    def test_weekend_euros_a_day_match_the_served_replay(self):
+        m = c.data()["methods"][[x[0] for x in c.METHODS].index("weekend")]
+        self.assertAlmostEqual(m["every"], 1717 / 49 * 45 / 365, places=2)
+        self.assertAlmostEqual(m["every"], 4.32, places=2)
+        served = (c.ROOT / "experiments/far_still_v1/results/served.txt").read_text(encoding="utf-8")
+        self.assertIn("+4.32 euros a day on 2,000", served)
 
 
 if __name__ == "__main__":
