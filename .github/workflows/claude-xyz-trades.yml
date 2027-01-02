@@ -20,6 +20,9 @@ on:
         default: false
 permissions:
   contents: write
+concurrency:
+  group: claude-xyz-trades-single-writer
+  cancel-in-progress: false
 jobs:
   listen:
     if: github.repository == 'SaikiK12/T'

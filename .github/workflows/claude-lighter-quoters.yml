@@ -16,6 +16,9 @@ on:
 permissions:
   contents: write
   actions: write      # only to start the next run of this same workflow
+concurrency:
+  group: claude-lighter-quoters-single-writer
+  cancel-in-progress: false
 jobs:
   listen:
     if: github.repository == 'SaikiK12/T'

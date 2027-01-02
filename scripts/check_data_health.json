@@ -11,7 +11,7 @@
   "paris_minutes_deadline": "10:30",
   "xyz_holidays": ["2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31", "2027-06-18", "2027-07-05", "2027-09-06", "2027-12-24"],
   "notes": {
-    "deribit_options_oi": "No live hourly Deribit chain is on a data branch. Last digest is deribit_chain/2026-11-06/14.parquet. The check looks for hourly snapshots under deribit_chain/ on claude/deribit-chain-data or the default branch data tree, and passes once they appear.",
+    "deribit_options_oi": "Hourly BTC and ETH chains are written by claude-deribit-chain.yml to claude/deribit-chain-data as <day>/<HH>.parquet. The check passes once those files are fresh.",
     "kraken_liquidations": "Kraken liquidation prints are fetched at the assignee_fwd look, not by a live recorder.",
     "paradex": "No scheduled Paradex recorder writes committed data.",
     "workflow_run": "Not used: clock dispatches with GITHUB_TOKEN do not emit workflow_run (kiro-hl-passive.yml)."
@@ -168,11 +168,11 @@
       "id": "deribit-chain",
       "venue": "Deribit",
       "hourly": true,
-      "workflow_file": "",
-      "workflow_name": "",
+      "workflow_file": "claude-deribit-chain.yml",
+      "workflow_name": "Deribit chain recorder (Claude)",
+      "timeout_minutes": 10,
       "branch": "claude/deribit-chain-data",
       "optional_branch": true,
-      "extract": ["deribit_chain"],
       "fallback_repo_glob": "data/recorders/deribit_chain/*/*",
       "digest_path": "experiments/recorders/journal/digests.csv",
       "check": "deribit_chain",
@@ -290,6 +290,16 @@
       "check": "carry",
       "lane": "experiments/xfund_dhl_fwd",
       "cadence_min": 1440
+    }
+  ],
+  "watch_workflows": [
+    {
+      "id": "data-health",
+      "venue": "watchdog",
+      "workflow_file": "data-health.yml",
+      "workflow_name": "Data health watchdog",
+      "timeout_minutes": 10,
+      "infrastructure_failures_only": true
     }
   ]
 }
