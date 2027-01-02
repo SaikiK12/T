@@ -686,6 +686,158 @@ def check_xyz_minutes(rid, rec, root, now, cfg):
     return []
 
 
+SHARE_BAR_MS = 4 * 3_600_000
+SHARE_WINDOW_START = "2026-11-11"
+
+
+def read_share_header(path):
+    """Read only the header line, to learn column names. No data row is read here."""
+    with Path(path).open(newline="", encoding="utf-8") as f:
+        line = f.readline()
+    if not line:
+        return []
+    return next(csv.reader([line]))
+
+
+def read_share_id_ts(path):
+    """Yield (instId, ts_ms) only. Price, volume and dollar fields are discarded and never returned."""
+    header = read_share_header(path)
+    if "instId" not in header or "ts" not in header:
+        return None
+    i_id, i_ts = header.index("instId"), header.index("ts")
+    out = []
+    with Path(path).open(newline="", encoding="utf-8") as f:
+        f.readline()
+        for row in csv.reader(f):
+            if len(row) <= max(i_id, i_ts):
+                continue
+            inst, raw_ts = row[i_id], row[i_ts]
+            del row
+            try:
+                ts = int(float(raw_ts))
+            except (TypeError, ValueError):
+                continue
+            if ts < 10**12:
+                ts *= 1000
+            out.append((inst, ts))
+    return out
+
+
+def read_share_universe(path):
+    """Universe rows: coin, instId and first only."""
+    rows = []
+    with Path(path).open(newline="", encoding="utf-8") as f:
+        for rec in csv.DictReader(f):
+            rows.append({"coin": rec["coin"], "instId": rec["instId"], "first": rec["first"]})
+    return rows
+
+
+def last_share_recorder_run(now, slots, grace_min):
+    """Latest twice-daily recorder slot whose grace has elapsed."""
+    found = []
+    for day_back in (0, 1, 2):
+        day = (now - timedelta(days=day_back)).date()
+        for slot in slots:
+            hh, mm = (int(x) for x in slot.split(":"))
+            t = datetime(day.year, day.month, day.day, hh, mm, tzinfo=timezone.utc)
+            if t + timedelta(minutes=grace_min) <= now:
+                found.append(t)
+    return max(found) if found else None
+
+
+def last_complete_share_bar(run_at, bar_ms=SHARE_BAR_MS):
+    """Open time of the last 4h bar that had closed before the recorder run."""
+    run_ms = int(run_at.timestamp() * 1000)
+    return ((run_ms - bar_ms) // bar_ms) * bar_ms
+
+
+def share_window_start_ms(first, floor_day):
+    start = max(first, floor_day)
+    day = datetime.fromisoformat(start).replace(tzinfo=timezone.utc)
+    return int(day.timestamp() * 1000)
+
+
+def check_okx_share_4h(rid, rec, root, now, repo):
+    """Per-contract 4h gap counts for R1429. Reads only instId and ts from share_4h. Never a price."""
+    venue = rec.get("venue", "")
+    folder = Path(root) / rec.get("dir", "share_4h")
+    universe_path = Path(repo) / rec.get("universe", "experiments/resting_okx_fwd/universe.csv")
+    if not universe_path.is_file():
+        return [problem(rid, "MISSING", "universe list is missing", venue)]
+    if not folder.is_dir():
+        return [problem(rid, "MISSING", "share_4h folder is missing", venue)]
+    files = sorted(folder.glob("*.csv"))
+    if not files:
+        return [problem(rid, "MISSING", "share_4h has no monthly csv", venue)]
+
+    slots = rec.get("recorder_slots_utc") or ["02:37", "14:37"]
+    grace = int(rec.get("recorder_grace_min", 120))
+    run_at = last_share_recorder_run(now, slots, grace)
+    if run_at is None:
+        return [problem(rid, "MISSING", "no completed share recorder slot yet", venue)]
+    last_open = last_complete_share_bar(run_at)
+    floor_day = rec.get("window_start", SHARE_WINDOW_START)
+
+    seen = {}
+    for path in files:
+        got = read_share_id_ts(path)
+        if got is None:
+            return [problem(rid, "HEADER", f"{path.name} header has no instId or ts", venue)]
+        for inst, ts in got:
+            seen.setdefault(inst, set()).add(ts)
+
+    universe = read_share_universe(universe_path)
+    latest_any = max((max(ts) for ts in seen.values()), default=None)
+    problems = []
+    absent = []
+    gap_contracts = 0
+    missing_bars = 0
+    stopped = 0
+    for row in universe:
+        inst, coin = row["instId"], row["coin"]
+        have = seen.get(inst) or set()
+        if not have:
+            absent.append(coin)
+            continue
+        start_ms = share_window_start_ms(row["first"], floor_day)
+        expected = []
+        t = start_ms
+        if t % SHARE_BAR_MS:
+            t = ((t + SHARE_BAR_MS - 1) // SHARE_BAR_MS) * SHARE_BAR_MS
+        while t <= last_open:
+            expected.append(t)
+            t += SHARE_BAR_MS
+        missing = [t for t in expected if t not in have]
+        if not missing:
+            continue
+        last_have = max(have)
+        trailing = [t for t in missing if t > last_have]
+        interior = [t for t in missing if t <= last_have]
+        # A contract OKX has closed may stop. That is info when other contracts kept printing.
+        if trailing and not interior and latest_any is not None and latest_any > last_have:
+            stopped += 1
+            since = datetime.fromtimestamp(trailing[0] / 1000.0, timezone.utc)
+            problems.append(problem(rid, "STOPPED", f"{coin}: stopped since {since:%Y-%m-%d}", venue))
+            continue
+        gap_contracts += 1
+        missing_bars += len(missing)
+        problems.append(problem(
+            rid, "GAP",
+            f"{coin}: {len(missing)} missing 4h bars since {datetime.fromtimestamp(start_ms / 1000.0, timezone.utc):%Y-%m-%d}",
+            venue,
+        ))
+    if absent:
+        problems.append(problem(rid, "MISSING", f"{len(absent)} contracts absent entirely: {', '.join(absent)}", venue))
+    # Counts only. No price, return, high, low or volume.
+    summary = (
+        f"{len(universe)} contracts, {len(absent)} absent, {gap_contracts} with gaps, "
+        f"{missing_bars} missing bars, {stopped} stopped"
+    )
+    if problems:
+        problems.insert(0, problem(rid, "GAP" if (absent or gap_contracts) else "STOPPED", summary, venue))
+    return problems
+
+
 def check_bundle(rid, rec, root, now, lookback, cfg, repo, roots):
     out = []
     for sub in rec.get("checks", []):
@@ -726,6 +878,8 @@ def run_check(rid, rec, root, now, lookback, cfg, repo, roots):
         return check_deribit_chain(rid, rec, roots, repo, now)
     if kind == "xyz_minutes":
         return check_xyz_minutes(rid, rec, root, now, cfg)
+    if kind == "okx_share_4h":
+        return check_okx_share_4h(rid, rec, root, now, repo)
     if kind == "bundle":
         return check_bundle(rid, rec, root, now, lookback, cfg, repo, roots)
     return [problem(rid, "MISSING", f"unknown check {kind}", rec.get("venue", ""))]
@@ -951,15 +1105,16 @@ def main(argv=None):
         Path(summary).write_text(report, encoding="utf-8")
     if a.json:
         Path(a.json).write_text(json.dumps({"problems": problems, "reports": reports}, indent=2), encoding="utf-8")
+    actionable = [p for p in problems if p.get("kind") != "STOPPED"]
     if a.github and token:
         try:
-            sync_issue(cfg, problems, report, token, gh_repo)
+            sync_issue(cfg, actionable, report, token, gh_repo)
         except RuntimeError as e:
             sys.stderr.write(str(e) + "\n")
             return 1
     if tmp:
         tmp.cleanup()
-    return 1 if problems else 0
+    return 1 if actionable else 0
 
 
 if __name__ == "__main__":

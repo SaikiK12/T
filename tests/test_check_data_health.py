@@ -220,6 +220,119 @@ class Runs(unittest.TestCase):
         self.assertTrue(any(p["kind"] == "STUCK" and "data-health" in p["id"] or "Data health" in p["detail"] for p in found))
 
 
+def write_share_month(path, rows):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    lines = ["instId,ts,o,h,l,c,dollars"]
+    for inst, ts in rows:
+        lines.append(f"{inst},{ts},POISON_O,POISON_H,POISON_L,POISON_C,POISON_V")
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def share_bars(inst, start, end, skip=()):
+    out = []
+    t = start
+    while t <= end:
+        if t not in skip:
+            out.append((inst, t))
+        t += 4 * 3_600_000
+    return out
+
+
+class Share4h(unittest.TestCase):
+    START = int(datetime(2026, 11, 11, tzinfo=timezone.utc).timestamp() * 1000)
+    # Full check at 2027-01-02 10:40 UTC: last recorder slot 02:37, last complete bar opens 2027-01-01 20:00.
+    END = int(datetime(2027, 1, 1, 20, tzinfo=timezone.utc).timestamp() * 1000)
+
+    def rec(self, universe):
+        return {
+            "dir": "share_4h",
+            "universe": str(universe),
+            "window_start": "2026-11-11",
+            "recorder_slots_utc": ["02:37", "14:37"],
+            "recorder_grace_min": 120,
+            "venue": "OKX",
+        }
+
+    def universe(self, root, rows):
+        path = root / "universe.csv"
+        path.write_text("coin,instId,first\n" + "".join(f"{c},{i},{f}\n" for c, i, f in rows), encoding="utf-8")
+        return path
+
+    def test_poison_price_columns_are_never_touched(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            uni = self.universe(root, [("AAA", "AAA-X", "2026-11-11")])
+            write_share_month(root / "share_4h" / "2026-11.csv", share_bars("AAA-X", self.START, self.END))
+            seen_idx = []
+            real_reader = csv.reader
+
+            class Guard(list):
+                def __getitem__(self, i):
+                    if list.__getitem__(self, 0) != "instId" and isinstance(i, int):
+                        seen_idx.append(i)
+                        if i not in (0, 1):
+                            raise AssertionError(f"price column {i} was touched")
+                    return list.__getitem__(self, i)
+
+            def guarded(f, *args, **kwargs):
+                reader = real_reader(f, *args, **kwargs)
+                name = str(getattr(f, "name", "")).replace("\\", "/")
+                if "share_4h" not in name:
+                    return reader
+                def rows():
+                    for row in reader:
+                        yield Guard(row)
+                return rows()
+
+            old = h.csv.reader
+            h.csv.reader = guarded
+            try:
+                found = h.check_okx_share_4h("okx-share-4h", self.rec(uni), root, NOW, root)
+            finally:
+                h.csv.reader = old
+            text = " ".join(p["detail"] for p in found)
+            self.assertNotIn("POISON", text)
+            self.assertEqual(found, [])
+            self.assertTrue(seen_idx)
+            self.assertTrue(set(seen_idx) <= {0, 1})
+
+    def test_gap_is_counted(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            uni = self.universe(root, [("AAA", "AAA-X", "2026-11-11"), ("BBB", "BBB-X", "2026-11-11")])
+            hole = self.START + 4 * 3_600_000
+            rows = share_bars("AAA-X", self.START, self.END, skip={hole})
+            rows += share_bars("BBB-X", self.START, self.END)
+            write_share_month(root / "share_4h" / "2026-11.csv", rows)
+            found = h.check_okx_share_4h("okx-share-4h", self.rec(uni), root, NOW, root)
+            text = " ".join(p["detail"] for p in found)
+            self.assertTrue(any(p["kind"] == "GAP" and "AAA: 1 missing" in p["detail"] for p in found))
+            self.assertIn("1 with gaps", text)
+            self.assertNotIn("POISON", text)
+            self.assertNotIn("BBB:", text)
+
+    def test_delisted_contract_is_info_not_an_error(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            uni = self.universe(root, [("AAA", "AAA-X", "2026-11-11"), ("BBB", "BBB-X", "2026-11-11")])
+            stop = int(datetime(2026, 12, 1, tzinfo=timezone.utc).timestamp() * 1000)
+            rows = share_bars("AAA-X", self.START, stop)
+            rows += share_bars("BBB-X", self.START, self.END)
+            write_share_month(root / "share_4h" / "2026-12.csv", rows)
+            found = h.check_okx_share_4h("okx-share-4h", self.rec(uni), root, NOW, root)
+            self.assertTrue(any(p["kind"] == "STOPPED" and "AAA: stopped since 2026-12-01" in p["detail"] for p in found))
+            self.assertFalse(any(p["kind"] == "GAP" and p["detail"].startswith("AAA:") for p in found))
+            self.assertFalse(any(p["kind"] in {"GAP", "MISSING"} and "AAA" in p["detail"] and "stopped" not in p["detail"] for p in found))
+
+    def test_clean_series_passes(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            uni = self.universe(root, [("AAA", "AAA-X", "2026-11-11")])
+            write_share_month(root / "share_4h" / "2026-11.csv", share_bars("AAA-X", self.START, self.END))
+            found = h.check_okx_share_4h("okx-share-4h", self.rec(uni), root, NOW, root)
+            self.assertEqual(found, [])
+
+
 class Report(unittest.TestCase):
     def test_report_lists_each_problem(self):
         text = h.format_report(
