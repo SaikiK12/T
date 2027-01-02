@@ -620,7 +620,7 @@ line is the first line of the script's own docstring.
 
 </details>
 
-## Check: parity, audits and integrity (54)
+## Check: parity, audits and integrity (55)
 
 <details>
 <summary>Open the list</summary>
@@ -640,6 +640,7 @@ line is the first line of the script's own docstring.
 - [`check_cde_carry_screen.py`](check_cde_carry_screen.py): Independent Decimal identities on R424 serialized accounts, not a second strategy run.
 - [`check_confidence.py`](check_confidence.py): Independent R331 OHLC-feature/logit/calibration/selection/Fraction cash audit.
 - [`check_continuation_control.py`](check_continuation_control.py): Independent rational policy enumeration and saved-account audit for R323.
+- [`check_data_health.py`](check_data_health.py): Read-only recorder watchdog: freshness from timestamps inside the data, empty or thin files, gaps, carry holes, late R200 hours, failed or stuck workflow runs.
 - [`check_dated_carry.py`](check_dated_carry.py): Independent stdlib/Fraction audit of every R327 value and packed cash row.
 - [`check_dated_carry_v2.py`](check_dated_carry_v2.py): R328 label/lineage wrapper around the frozen independent R327 raw oracle.
 - [`check_dependent_null.py`](check_dependent_null.py): Independent literal R321 binomial/OBM/selected-bootstrap arithmetic audit.

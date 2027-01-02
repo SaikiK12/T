@@ -1,0 +1,51 @@
+name: Data health watchdog
+# Read-only. Hourly check of live streams, and a full check at 08:08 UTC.
+# Independent crons: workflow_run does not fire after a clock dispatch with GITHUB_TOKEN
+# (see kiro-hl-passive.yml). Deadlines include a grace period because GitHub starts crons late.
+# Never writes data, journals, or frozen files. On a problem the job fails and one data-health issue is opened or updated.
+on:
+  schedule:
+    - cron: '12 * * * *'
+    - cron: '8 8 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'hourly (live streams) or full'
+        type: choice
+        options: [hourly, full]
+        default: full
+permissions:
+  contents: read
+  actions: read
+  issues: write
+concurrency:
+  group: data-health-watchdog
+  cancel-in-progress: true
+jobs:
+  check:
+    if: github.repository == 'SaikiK12/T'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version-file: .python-version
+      - name: Check recorders
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          MODE: ${{ github.event.inputs.mode || (github.event.schedule == '8 8 * * *' && 'full' || 'hourly') }}
+        run: |
+          set -eu
+          mode="$MODE"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            mode="${{ inputs.mode }}"
+          elif [ "${{ github.event.schedule }}" = "8 8 * * *" ]; then
+            mode=full
+          else
+            mode=hourly
+          fi
+          echo "mode=$mode"
+          python scripts/check_data_health.py --mode "$mode" --fetch --github
