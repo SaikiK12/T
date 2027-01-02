@@ -1,8 +1,8 @@
-# FINDINGS: `cb_list_v1` (R1455). Fading a Coinbase spot listing on the Binance perp loses after costs
+# FINDINGS: `cb_list_v1` (R1460). Fading a Coinbase spot listing on the Binance perp loses after costs
 
 **Verdict: LOSES** by the frozen rule. Mean net at 1x is **−1.26% an event** (Student t −0.81, n 145). Costs at 3x: −1.74%. Without the three best events: −2.22%.
 
-- **Registry:** R1455, 1 trial. PREREG sha `ecd5f5fc…cd87`, frozen before any event return.
+- **Registry:** R1460, 1 trial. The frozen page still declares R1455 and M675; those ids are PR #219's. Reassignment: [REGISTRY_REASSIGNMENT.json](REGISTRY_REASSIGNMENT.json). PREREG sha `ecd5f5fc…cd87`, frozen before any event return. Not provable by git: PREREG and results in the same commit ea06e0ae2.
 - **Reproduce:** `python scripts/run_cb_list.py fetch` then `python scripts/run_cb_list.py read`. One read, 2027-01-02.
 - **Sidecar:** `freeze_lane.py` first wrote `digest  PREREG.md`; the frozen runner calls `lab.prereg.verify()`, which wants the digest alone. The sidecar was rewritten to the digest only. The PREREG hash did not change.
 
@@ -23,6 +23,7 @@
 | CoinDesk 20 reconstitution | M494 blocked, then calendar found | not opened: about 8 add/delete events a year, Fermi under 1 EUR a day on 2,000 |
 
 ## Sample
+Coverage: of 397 first notices, 207 had no perp and 45 had no data (145 priced); the word is unchanged.
 397 first notices kept (2021-03-09 to 2026-09-29). 145 priced. 207 had no Binance USD-M file. 42 missed an hourly open. 3 perps were too new.
 
 Catalog: CryptoMarkets yearly pages, dated by Coinbase Exchange status-page start. Partial by the archive's own note.
@@ -49,4 +50,4 @@ One pair at a time, skip an entry while the previous pair is open: 113 events, 3
 The catalog is not Coinbase's own full history. Half-spread of 1 bp is assumed. Missing hourly opens drop 42 names. No stake.
 
 ## Forecast
-F1247 P(PAYS) 0.08. Outcome: no.
+F1258 P(PAYS) 0.08, written 2027-01-02T11:52Z. Original 12:00Z was a placeholder; post-hoc, excluded from calibration. Outcome: no. F1259 keeps the original resolve time 11:45Z. See [ERRATA.md](ERRATA.md).

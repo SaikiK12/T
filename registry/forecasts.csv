@@ -1159,3 +1159,6 @@ F1245,resolve,R1454 PAYS,2026-12-31T19:16Z,,,experiments/resting_asia_weekend_v1
 F1246,resolve,R1454 LOSES,2026-12-31T19:16Z,,,experiments/resting_asia_weekend_v1/FINDINGS.md,0,mean +59 bp
 F1247,forecast,R1455-pays,2027-01-02T12:00Z,R1455 cb_list_v1 PAYS by its frozen rule,0.08,experiments/cb_list_v1/PREREG.md,,
 F1248,resolve,R1455-pays,2027-01-02T11:45Z,,,experiments/cb_list_v1/FINDINGS.md,0,LOSES mean -1.26% t -0.81
+F1258,forecast,R1460-pays,2027-01-02T11:52Z,R1460 cb_list_v1 PAYS by its frozen rule,0.08,experiments/cb_list_v1/PREREG.md,,original 12:00Z was a placeholder; post-hoc, excluded from calibration
+F1259,resolve,R1460-pays,2027-01-02T11:45Z,,,experiments/cb_list_v1/FINDINGS.md,0,LOSES mean -1.26% t -0.81
+F1260,void,R1460-pays,2027-01-02T11:52Z,,,experiments/cb_list_v1/FINDINGS.md,,post-hoc: forecast, PREREG and results share commit ea06e0ae2; excluded from calibration
