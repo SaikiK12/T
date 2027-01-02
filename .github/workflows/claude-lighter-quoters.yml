@@ -16,9 +16,9 @@ on:
 permissions:
   contents: write
   actions: write      # only to start the next run of this same workflow
-concurrency:
-  group: claude-lighter-quoters-single-writer
-  cancel-in-progress: false
+# No workflow concurrency group: listens overlap by about one hour on purpose. GitHub keeps only one
+# pending run per group, so a queued listen can be cancelled and lose that hour.
+# The push loop below re-fetches the data branch and copies with --update=none, then retries.
 jobs:
   listen:
     if: github.repository == 'SaikiK12/T'
@@ -76,6 +76,12 @@ jobs:
             git commit -q -m "Lighter quoters ${GITHUB_RUN_ID}"
             if git push -q origin HEAD:claude/lighter-quoters-data; then
               echo "pushed"
+              [ "${{ steps.listen.outcome }}" = "success" ] && exit 0
+              echo "listen failed after hours were kept"; exit 1
+            fi
+            git pull -q --rebase origin claude/lighter-quoters-data || true
+            if git push -q origin HEAD:claude/lighter-quoters-data; then
+              echo "pushed after rebase"
               [ "${{ steps.listen.outcome }}" = "success" ] && exit 0
               echo "listen failed after hours were kept"; exit 1
             fi

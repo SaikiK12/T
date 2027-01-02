@@ -43,15 +43,18 @@ class DeribitNoDuplicate(unittest.TestCase):
 
 
 class ConcurrencyAndCuho(unittest.TestCase):
-    def test_recorder_concurrency_groups_do_not_cancel(self):
-        for name, group in (
-            ("claude-lighter-best.yml", "claude-lighter-best-single-writer"),
-            ("claude-lighter-quoters.yml", "claude-lighter-quoters-single-writer"),
-            ("claude-xyz-trades.yml", "claude-xyz-trades-single-writer"),
+    def test_overlapping_listens_are_not_serialized(self):
+        # A workflow concurrency group keeps only one pending run. A cancelled listen loses coverage
+        # that cannot be fetched later. Races are handled only at push: rebase and retry.
+        for name, branch in (
+            ("claude-lighter-best.yml", "claude/lighter-best-data"),
+            ("claude-lighter-quoters.yml", "claude/lighter-quoters-data"),
+            ("claude-xyz-trades.yml", "claude/xyz-trades-data"),
         ):
             wf = text(name)
-            self.assertIn(f"group: {group}", wf)
-            self.assertIn("cancel-in-progress: false", wf)
+            self.assertNotIn("concurrency:", wf)
+            self.assertIn(f"git pull -q --rebase origin {branch}", wf)
+            self.assertIn("pushed after rebase", wf)
 
     def test_cuho_orphans_only_when_the_branch_is_absent(self):
         wf = text("claude-cuho-recorder.yml")
