@@ -245,9 +245,10 @@ Tous les documents, rangés par rôle. Chaque liste s'ouvre d'un clic.
 ### 7. Audits and reviews
 
 <details>
-<summary>Audits et relectures (218 liens)</summary>
+<summary>Audits et relectures (220 liens)</summary>
 
 - **Dated reviews in `docs/reviews/`, newest first:**
+  - [Capital time-sharing, venue haircut, and verification shrink, 2027-01-02](reviews/capital_time_haircut_20270102.md): headline weekend 4.32 raw and 4.18 after platform haircut, both not leverage 1; losing Asian nights excluded.
   - [Kraken carry cost: 7 bp against the measured 23 bp, 2027-01-02](reviews/kraken_cost_20270102.md):
     frozen 7 bp constants stay; R508 and R920 recosted from committed daily files; other Kraken lanes left unrecosted where the files cannot split the legs.
   - [Track A campaign summary: cross-venue funding, basis and carry, 2026-12-21](reviews/track_a_carry_campaign_20261221.md):
