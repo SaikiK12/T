@@ -97,7 +97,8 @@ Lu une fois, le 2026-12-27 à 19:34 UTC. Fichiers :
 **Par jour, sur 2 000 €.** Cash 0,24 €. Ce regard n'est pas un net.
 Si le brut de 2026 de R595 (+45 pb par semaine après 55 pb, [FINDINGS](../../experiments/vol_week_v1/FINDINGS.md), ligne 13)
 tenait sur ce contrat, l'écart de coût 55 − 46,33 = 8,67 pb par côté rendrait 34,7 pb par semaine de plus,
-soit environ 2,28 € par jour. C'est un transfert assumé : le prix de ce contrat n'a pas été lu.
+soit environ 0,99 € par jour de plus. Avec le 1,29 € de 2026, le total serait environ 2,28 € par jour.
+C'est un transfert assumé : le prix de ce contrat n'a pas été lu.
 Sur les 26 dernières semaines du week-end déjà lues, brut 76 pb, deux côtés à 46,33 pb font 92,66 pb :
 le net serait encore sous zéro.
 
