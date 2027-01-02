@@ -71,3 +71,4 @@ run,day,book,kind,exits,entries,held,ready
 2026-12-30T01:22:19Z,2026-12-30,A,ontime,1,1,20,"{""deribit"": 0.916, ""hyperliquid"": 0.977}"
 2026-12-31T01:20:28Z,2026-12-31,A,ontime,0,0,20,"{""deribit"": 1.0, ""hyperliquid"": 0.989}"
 2027-01-01T07:21:19Z,2027-01-01,A,late,1,1,20,"{""deribit"": 0.882, ""hyperliquid"": 1.0}"
+2027-01-02T01:22:23Z,2027-01-02,A,ontime,0,0,20,"{""deribit"": 1.119, ""hyperliquid"": 0.989}"

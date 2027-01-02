@@ -1,11 +1,11 @@
 {
  "lane": "xfund_eea_fwd",
  "rid": "R509",
- "updated": "2027-01-01T01:19:10.025982+00:00",
+ "updated": "2027-01-02T01:21:14.938635+00:00",
  "waiting": false,
  "ready": {
-  "kraken": 0.981,
-  "hyperliquid": 1.0
+  "kraken": 1.0,
+  "hyperliquid": 0.991
  },
  "data": {
   "kraken": {
@@ -16,9 +16,11 @@
   },
   "hyperliquid": {
    "files": 111,
-   "failed": 0,
+   "failed": 1,
    "changed_on_overlap": 0,
-   "failed_some": []
+   "failed_some": [
+    "SNX"
+   ]
   }
  },
  "A": {
@@ -149,16 +151,16 @@
     "spread_in": 0.3066
    }
   ],
-  "scored_days": 43,
+  "scored_days": 44,
   "late_days": 1,
-  "total": 0.016397724300000003,
-  "total_2x": 0.0145777243,
-  "total_3x": 0.0127577243,
-  "total_close": 0.018084653700000005,
-  "nw_t": 3.2986267186126152,
+  "total": 0.016728315400000002,
+  "total_2x": 0.0146983154,
+  "total_3x": 0.0126683154,
+  "total_close": 0.018374431900000005,
+  "nw_t": 3.3599661893241115,
   "max_drawdown": -0.0029268430999999998,
   "replay_days": 28,
   "replay_total": 0.0007422842
  },
- "last_day": "2027-01-01"
+ "last_day": "2027-01-02"
 }

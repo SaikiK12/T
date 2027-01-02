@@ -626,3 +626,7 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2027-01-01T00:31:40Z,2027-01-01,A,exit,BANANAUSDT,gate,hyperliquid,0.371025,false,ontime,4.576,4.5602,4.664,4.67675
 2027-01-01T00:31:40Z,2027-01-01,A,enter,NOTUSDT,hyperliquid,gate,0.375653,false,ontime,0.000282,0.0002832,0.000283,0.00028335
 2027-01-01T00:31:40Z,2027-01-01,B,enter,RAVEUSDT,mexc,binance,0.100773,false,ontime,0.05088,0.05087,0.051475,0.05148
+2027-01-02T00:31:44Z,2027-01-02,A,exit,WLFIUSDT,hyperliquid,gate,0.393943,false,ontime,0.006351,0.00636,0.006228,0.006225
+2027-01-02T00:31:44Z,2027-01-02,A,enter,PROVEUSDT,hyperliquid,gate,0.319351,false,ontime,0.099423,0.0993,0.095144,0.09515
+2027-01-02T00:31:44Z,2027-01-02,C,exit,INITUSDT,gate,mexc,2.353807,false,ontime,0.19144,0.18547,0.18994,0.18288
+2027-01-02T00:31:44Z,2027-01-02,C,enter,MAGMAUSDT,gate,mexc,2.044109,false,ontime,3.50986,3.50852,3.46925,3.46903

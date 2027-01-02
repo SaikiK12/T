@@ -122,3 +122,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2027-01-01T01:19:12Z,2027-01-01,A,enter,BICO,aster,kraken,0.430482,false,ontime,0.006839,0.00682,0.00694,0.00694
 2027-01-01T01:19:12Z,2027-01-01,A,enter,SPK,aster,kraken,0.399856,false,ontime,0.01473,0.0149,0.01494,0.01496
 2027-01-01T01:19:12Z,2027-01-01,A,enter,AXS,kraken,aster,0.365106,false,ontime,0.5401,0.5335,0.54185,0.542
+2027-01-02T01:21:15Z,2027-01-02,A,exit,RIVER,kraken,aster,1.166200,false,ontime,1.0786,1.0733,1.0328,1.032
+2027-01-02T01:21:15Z,2027-01-02,A,enter,MON,kraken,hyperliquid,0.340295,false,ontime,0.00884,0.008825,0.008725,0.008727

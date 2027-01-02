@@ -1,36 +1,21 @@
 {
  "lane": "xfund5_fwd",
  "rid": "R440",
- "updated": "2027-01-01T01:18:25.904260+00:00",
+ "updated": "2027-01-02T01:20:15.219051+00:00",
  "waiting": false,
  "ready": {
   "binance": 1.0,
-  "gate": 1.151,
-  "hyperliquid": 1.0,
-  "mexc": 0.98,
-  "kucoin": 1.0
+  "gate": 0.994,
+  "hyperliquid": 0.988,
+  "mexc": 1.0,
+  "kucoin": 0.998
  },
  "data": {
-  "kucoin": {
-   "files": 633,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
   "gate": {
    "files": 860,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
-  },
-  "hyperliquid": {
-   "files": 216,
-   "failed": 2,
-   "changed_on_overlap": 0,
-   "failed_some": [
-    "SAGA",
-    "SCR"
-   ]
   },
   "binance": {
    "files": 867,
@@ -42,22 +27,26 @@
     "SXPUSDT"
    ]
   },
-  "mexc": {
-   "files": 520,
-   "failed": 11,
+  "hyperliquid": {
+   "files": 216,
+   "failed": 2,
    "changed_on_overlap": 0,
    "failed_some": [
-    "B3_USDT",
-    "BABY_USDT",
-    "BANANAS31_USDT",
-    "BASED_USDT",
-    "CFG_USDT",
-    "CFX_USDT",
-    "CHEEMS_USDT",
-    "COLLECT_USDT",
-    "GTC_USDT",
-    "POWR_USDT"
+    "HYPE",
+    "HYPER"
    ]
+  },
+  "kucoin": {
+   "files": 633,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
+  },
+  "mexc": {
+   "files": 520,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
   }
  },
  "A": {
@@ -188,16 +177,16 @@
     "spread_in": 1.8123
    }
   ],
-  "scored_days": 51,
+  "scored_days": 52,
   "late_days": 2,
-  "total": 0.04105471040000001,
-  "total_2x": 0.03811471040000001,
-  "total_3x": 0.0351747104,
-  "total_close": 0.0357119622,
-  "nw_t": 2.9873838632392196,
+  "total": 0.04190698880000001,
+  "total_2x": 0.03896698880000001,
+  "total_3x": 0.03602698880000001,
+  "total_close": 0.036564240600000006,
+  "nw_t": 3.0511820645310666,
   "max_drawdown": -0.0051489981,
   "replay_days": 81,
   "replay_total": 0.0322341922
  },
- "last_day": "2027-01-01"
+ "last_day": "2027-01-02"
 }

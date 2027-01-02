@@ -388,3 +388,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-30T00:40:52Z,2026-12-30,B,enter,SOPHUSDT,binance,kucoin,2.283271,false,ontime,0.0005356,0.000534,0.00053735,0.0005345
 2026-12-31T00:40:52Z,2026-12-31,A,exit,TAKEUSDT,gate,kucoin,0.525626,false,ontime,0.05137,0.05134,0.051055,0.05225
 2026-12-31T00:40:52Z,2026-12-31,A,enter,MUSDT,gate,kucoin,1.244780,false,ontime,0.4917,0.4953,0.49345,0.496105
+2027-01-02T00:40:57Z,2027-01-02,A,exit,PIEVERSEUSDT,gate,kucoin,1.157087,false,ontime,4.2922,4.28526,4.21945,4.2193
+2027-01-02T00:40:57Z,2027-01-02,A,enter,AUSDT,kucoin,gate,1.505025,false,ontime,0.05162,0.05216,0.05128,0.05167
