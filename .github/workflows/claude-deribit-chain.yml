@@ -1,0 +1,87 @@
+name: Deribit chain recorder (Claude)
+# Single writer of the data branch claude/deribit-chain-data: hourly BTC and ETH option-chain snapshots (open
+# interest, mark IV, mark price, underlying, timestamp) from Deribit's public API, no key
+# (scripts/record_deribit_hourly.py). Files are <YYYY-MM-DD>/<HH>.parquet, the layout and schema R1456 reads
+# (scripts/run_oi_absorb_deribit.py). Deribit serves only the current chain, so a missed hour is lost. The older
+# local recorder scripts/record_deribit_chain.py is frozen and is not run here.
+# A snapshot is complete only when both currencies answered. If one fails, the other's rows are still committed as
+# <HH>.parquet.partial, the sidecar marks the hour partial, and this run ends red. GitHub drops or delays some
+# scheduled runs, so the cron also fires at :41; a complete hour is not rewritten. Public data only: no key, no order.
+on:
+  schedule:
+    - cron: '11,41 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: claude-deribit-chain-single-writer
+  cancel-in-progress: false
+jobs:
+  record:
+    if: github.repository == 'SaikiK12/T'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Checkout the code that triggered this run
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+      - name: Check out the data branch, or start it
+        run: |
+          set -eu
+          rc=0; git ls-remote --exit-code --heads origin claude/deribit-chain-data > /dev/null || rc=$?
+          if [ "$rc" -eq 0 ]; then
+            git fetch -q --depth 1 origin claude/deribit-chain-data
+            git worktree add -q -B claude/deribit-chain-data .deribit-data FETCH_HEAD
+          elif [ "$rc" -eq 2 ]; then
+            git worktree add -q --orphan -b claude/deribit-chain-data .deribit-data
+          else
+            echo "::error::cannot read origin's branches (exit $rc)"; exit 1
+          fi
+      - name: Install pyarrow
+        run: python3 -m pip install -q pyarrow==26.0.0
+      - name: Skip an hour already complete on the data branch
+        id: have
+        run: |
+          set -eu
+          day=$(date -u +%Y-%m-%d); hh=$(date -u +%H)
+          echo "day=$day" >> "$GITHUB_OUTPUT"
+          echo "hh=$hh" >> "$GITHUB_OUTPUT"
+          if [ -f ".deribit-data/$day/$hh.parquet" ]; then
+            echo "complete hour already on the data branch: $day/$hh.parquet"
+            echo "skip=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=0" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Record
+        id: rec
+        if: steps.have.outputs.skip != '1'
+        run: python3 scripts/record_deribit_hourly.py --out .deribit-data
+      - name: Commit recordings
+        if: always() && steps.rec.outcome != 'skipped'
+        run: |
+          set -eu
+          day="${{ steps.have.outputs.day }}"; hh="${{ steps.have.outputs.hh }}"
+          git fetch -q --depth 1 origin claude/deribit-chain-data || true
+          if git cat-file -e "FETCH_HEAD:${day}/${hh}.parquet" 2>/dev/null; then
+            echo "origin already has ${day}/${hh}.parquet; not rewriting"
+            exit 0
+          fi
+          cd .deribit-data
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          find . -name '*.part' -delete
+          git add -A
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -q -m "Deribit BTC ETH chain ${GITHUB_RUN_ID}"
+          for i in 1 2 3; do
+            if git push -q origin HEAD:claude/deribit-chain-data; then echo "pushed"; exit 0; fi
+            git pull -q --rebase origin claude/deribit-chain-data || { git rebase --abort 2>/dev/null || true; }
+            sleep $((i * 10))
+          done
+          echo "push failed"; exit 1
+      - name: Fail the run when the snapshot is partial or missing
+        if: steps.rec.outcome == 'failure'
+        run: |
+          echo "deribit chain recorder failed or wrote a partial hour"
+          exit 1

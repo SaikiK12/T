@@ -53,6 +53,34 @@ class Minutes(unittest.TestCase):
             self.assertEqual(self.run_(d), 0)
             self.assertEqual(f.read_bytes(), b"x")
 
+    def test_backup_cutoff_and_byte_identical_file(self):
+        # Monday 4 Jan 2027: 09:11 Paris is 08:11 UTC; 10:30 Paris is 09:30 UTC. The frozen recorder refuses after that.
+        self.assertIsNotNone(r.window(at(2027, 1, 4, 8, 11)))
+        self.assertIsNone(r.window(at(2027, 1, 4, 9, 31)))
+        self.assertIsNotNone(r.window(at(2027, 3, 29, 8, 11)))  # Monday after Good Friday
+        self.assertIsNone(r.window(at(2027, 3, 29, 9, 31)))
+        now, t0 = at(2027, 1, 4, 8, 11), int(at(2026, 12, 31, 23).timestamp() * 1000)
+
+        def ask(body):
+            if body["type"] == "meta":
+                return {"universe": [{"name": "xyz:A"}]}
+            c = {"o": "1", "h": "2", "l": "1", "c": "2", "v": "5"}
+            return [{"t": t0, "n": 3, **c}]
+
+        with tempfile.TemporaryDirectory() as a, tempfile.TemporaryDirectory() as b:
+            with redirect_stdout(StringIO()):
+                self.assertEqual(r.record(a, now, ask, 0), 0)
+                self.assertEqual(r.record(b, now, ask, 0), 0)
+            fa, fb = Path(a) / "minutes/2027-01-02.csv.gz", Path(b) / "minutes/2027-01-02.csv.gz"
+            self.assertEqual(fa.read_bytes(), fb.read_bytes())
+            before = fa.read_bytes()
+            with redirect_stdout(StringIO()):
+                self.assertEqual(r.record(a, now, ask, 0), 0)
+            self.assertEqual(fa.read_bytes(), before)
+            with redirect_stdout(StringIO()):
+                self.assertEqual(r.record(a, at(2027, 1, 4, 9, 31), ask, 0), 0)
+            self.assertEqual(fa.read_bytes(), before)
+
     def test_a_run_that_misses_contracts_writes_nothing_and_says_so(self):
         with tempfile.TemporaryDirectory() as d:
             self.assertEqual(self.run_(d, broken=("xyz:A",)), 1)

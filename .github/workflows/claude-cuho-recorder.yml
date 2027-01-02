@@ -27,10 +27,14 @@ jobs:
       - name: Check out the data branch, or start it
         run: |
           set -eu
-          if git fetch -q --depth 1 origin claude/cuho-data; then
+          rc=0; git ls-remote --exit-code --heads origin claude/cuho-data > /dev/null || rc=$?
+          if [ "$rc" -eq 0 ]; then
+            git fetch -q --depth 1 origin claude/cuho-data
             git worktree add -q -B claude/cuho-data .cuho-data FETCH_HEAD
-          else
+          elif [ "$rc" -eq 2 ]; then
             git worktree add -q --orphan -b claude/cuho-data .cuho-data
+          else
+            echo "::error::cannot read origin's branches (exit $rc)"; exit 1
           fi
       - name: Record
         id: rec
@@ -48,7 +52,7 @@ jobs:
           git commit -q -m "xyz COPPER and HO contracts ${GITHUB_RUN_ID}"
           for i in 1 2 3; do
             if git push -q origin HEAD:claude/cuho-data; then echo "pushed"; exit 0; fi
-            git pull -q --rebase origin claude/cuho-data || true
+            git pull -q --rebase origin claude/cuho-data || { git rebase --abort 2>/dev/null || true; }
             sleep $((i * 10))
           done
           echo "push failed"; exit 1

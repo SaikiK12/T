@@ -1,0 +1,206 @@
+{
+  "fetched_utc": "2026-12-27T19:34:18Z",
+  "request": {
+    "type": "orderbook",
+    "symbol": "PERP_BVIV_USDC_mythos",
+    "max_level": 100
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "symbol": "PERP_BVIV_USDC_mythos",
+      "mid_price": "66.217",
+      "spread": "0.554",
+      "asks": [
+        {
+          "price": "66.494",
+          "quantity": "24.074"
+        },
+        {
+          "price": "66.567",
+          "quantity": "24.334"
+        },
+        {
+          "price": "66.683",
+          "quantity": "24.023"
+        },
+        {
+          "price": "66.853",
+          "quantity": "24.484"
+        },
+        {
+          "price": "66.974",
+          "quantity": "24.597"
+        },
+        {
+          "price": "67.124",
+          "quantity": "24.687"
+        },
+        {
+          "price": "67.196",
+          "quantity": "24.784"
+        },
+        {
+          "price": "67.331",
+          "quantity": "23.329"
+        },
+        {
+          "price": "67.427",
+          "quantity": "23.369"
+        },
+        {
+          "price": "67.559",
+          "quantity": "24.514"
+        },
+        {
+          "price": "67.783",
+          "quantity": "23.219"
+        },
+        {
+          "price": "67.869",
+          "quantity": "25.253"
+        },
+        {
+          "price": "67.983",
+          "quantity": "23.7"
+        },
+        {
+          "price": "68.124",
+          "quantity": "23.645"
+        },
+        {
+          "price": "68.22",
+          "quantity": "24.408"
+        },
+        {
+          "price": "68.446",
+          "quantity": "24.276"
+        },
+        {
+          "price": "68.532",
+          "quantity": "23.989"
+        },
+        {
+          "price": "68.672",
+          "quantity": "23.068"
+        },
+        {
+          "price": "68.784",
+          "quantity": "24.53"
+        },
+        {
+          "price": "68.88",
+          "quantity": "23.065"
+        },
+        {
+          "price": "69.07",
+          "quantity": "22.786"
+        },
+        {
+          "price": "69.245",
+          "quantity": "22.859"
+        },
+        {
+          "price": "69.332",
+          "quantity": "24.523"
+        }
+      ],
+      "bids": [
+        {
+          "price": "65.94",
+          "quantity": "25.373"
+        },
+        {
+          "price": "65.771",
+          "quantity": "26.158"
+        },
+        {
+          "price": "65.679",
+          "quantity": "24.854"
+        },
+        {
+          "price": "65.547",
+          "quantity": "25.352"
+        },
+        {
+          "price": "65.454",
+          "quantity": "24.579"
+        },
+        {
+          "price": "65.262",
+          "quantity": "24.884"
+        },
+        {
+          "price": "65.172",
+          "quantity": "24.638"
+        },
+        {
+          "price": "65.036",
+          "quantity": "24.482"
+        },
+        {
+          "price": "64.857",
+          "quantity": "25.439"
+        },
+        {
+          "price": "64.689",
+          "quantity": "25.086"
+        },
+        {
+          "price": "64.556",
+          "quantity": "25.446"
+        },
+        {
+          "price": "64.486",
+          "quantity": "25.521"
+        },
+        {
+          "price": "64.331",
+          "quantity": "26.573"
+        },
+        {
+          "price": "64.261",
+          "quantity": "26.782"
+        },
+        {
+          "price": "64.032",
+          "quantity": "25.638"
+        },
+        {
+          "price": "63.897",
+          "quantity": "26.16"
+        },
+        {
+          "price": "63.799",
+          "quantity": "26.943"
+        },
+        {
+          "price": "63.706",
+          "quantity": "26.823"
+        },
+        {
+          "price": "63.546",
+          "quantity": "26.71"
+        },
+        {
+          "price": "63.406",
+          "quantity": "26.605"
+        },
+        {
+          "price": "63.318",
+          "quantity": "26.457"
+        },
+        {
+          "price": "63.093",
+          "quantity": "25.236"
+        },
+        {
+          "price": "63.01",
+          "quantity": "27.149"
+        }
+      ],
+      "ts": 1798399910427
+    },
+    "ts": 1798400058795
+  }
+}

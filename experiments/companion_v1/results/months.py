@@ -13,6 +13,23 @@ sys.path[:0] = [str(R), str(R / "scripts"), str(R / "experiments/far_still_v1/re
 CARRY = "2025-12 6.5 2026-01 14.0 2026-02 8.9 2026-03 7.1 2026-04 5.2 2026-05 4.7 2026-06 7.9 2026-07 3.1 2026-08 4.1 2026-09 3.1 2026-10 1.8".split()     # bp a day at 3 times the costs, docs/reviews/yields_20261203.md:28
 
 
+def verified_months():
+    """Frozen or book months that a rerun must not overwrite: R1439 winter, R1450 book exits."""
+    import ast
+    import re
+    people = {}
+    line = (R / "experiments/people_patient_v1/results/read.txt").read_text(encoding="utf-8").splitlines()[5]
+    for month, value in re.findall(r"(20\d\d-\d\d) ([+-]\d+)", line):
+        people[month] = int(value)
+    text = (R / "experiments/push_exit_v1/results/first.txt").read_text(encoding="utf-8").splitlines()
+    chosen = ast.literal_eval(re.search(r"months (\{.*\})", text[4]).group(1))
+    fresh = ast.literal_eval(re.search(r"months (\{.*\})", text[16]).group(1))
+    push = {m: int(v) for m, v in chosen.items()}
+    for m, v in fresh.items():
+        push[m] = push.get(m, 0) + int(v) if m in chosen else int(v)
+    return people, push
+
+
 def people(j):
     """R1440's rule at Paradex, lots of 2,000, our price 300 ms old."""
     import run_people_fwd as w
@@ -62,6 +79,15 @@ if __name__ == "__main__":
     k[pd.Period("2026-12")] = .2 * 3.38 * 30                                     # R510's thirty days, 20 November to 19 December, closing paid
     out = {"weekend": by(W), "people": by(P[P.index < "2026-12-28"]), "carry": k, "push": by(push()), "trend": by(four.trend), "insurance": by(four.sale), "fear": by(four.vol), "volunteer": by(K["2026-10":])}
     t = pd.DataFrame(out).loc["2025-12":"2026-12"].round(0)
+    people_m, push_m = verified_months()
+    for month, value in people_m.items():
+        key = pd.Period(month)
+        if key in t.index:
+            t.loc[key, "people"] = value
+    for month, value in push_m.items():
+        key = pd.Period(month)
+        if key in t.index:
+            t.loc[key, "push"] = value
     print("month," + ",".join(t))
     for m, r in t.iterrows():
         print(f"{m}," + ",".join("" if pd.isna(v) else f"{v + 0.:.0f}" for v in r))

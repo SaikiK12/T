@@ -40,10 +40,12 @@ class Best:
         self.rows.setdefault(h, []).append((s % 3600, coin, f"{bid:.10g}", f"{ask:.10g}", *deep))
 
 
-async def listen(B, ids, until):
-    """Returns the stretches heard without a break, in ms of the venue's clock."""
+async def listen(B, ids, until, out=None):
+    """Returns the stretches heard without a break, in ms of the venue's clock.
+    Whole hours are flushed to `out` as they close, so a killed run still keeps them."""
     import websockets
     heard, names = [], {v: k for k, v in ids.items()}
+    flushed, last_hour = 0, None
     while time.time() < until:
         since = last = None
         try:
@@ -64,12 +66,25 @@ async def listen(B, ids, until):
                     B.quote(names[i], float(b["price"] or 0), float(a["price"] or 0), float(b["price"] or 0) * float(b["size"] or 0), float(a["price"] or 0) * float(a["size"] or 0), x["timestamp"])
                     waiting.discard(i)
                     since = since or (None if waiting else last)
+                    hour = last // HOUR if last else None
+                    if out is not None and since and last and hour != last_hour:
+                        n = write(out, B, heard + [(since, last)])
+                        last_hour = hour
+                        if n:
+                            flushed += n
+                            print("flushed", n, "whole hours", flush=True)
         except (OSError, ValueError, KeyError, TypeError, asyncio.TimeoutError, websockets.WebSocketException) as e:
             print("line lost:", type(e).__name__, flush=True)
             await asyncio.sleep(5)
         finally:
             if since and last:
                 heard.append((since, last))
+            if out is not None:
+                n = write(out, B, heard)
+                if n:
+                    flushed += n
+                    print("flushed", n, "whole hours", flush=True)
+    listen.flushed = flushed
     return heard
 
 
@@ -97,8 +112,13 @@ def main(argv=None):
     if set(ids) != set(COINS):
         raise SystemExit(f"markets found: {sorted(ids)}")
     B = Best()
-    heard = asyncio.run(listen(B, ids, time.time() + 60 * a.minutes))
-    print("stretches heard, minutes:", [round((b - s) / 60000) for s, b in heard], "| rows an hour:", [len(v) for v in B.rows.values()], "| whole hours:", write(a.out, B, heard), flush=True)
+    a.out.mkdir(parents=True, exist_ok=True)
+    heard = asyncio.run(listen(B, ids, time.time() + 60 * a.minutes, a.out))
+    kept = write(a.out, B, heard)
+    print("stretches heard, minutes:", [round((b - s) / 60000) for s, b in heard], "| rows an hour:", [len(v) for v in B.rows.values()], "| whole hours:", kept, flush=True)
+    if a.minutes >= 60 and kept == 0 and getattr(listen, "flushed", 0) == 0:
+        print("no whole hour written")
+        return 1
     return 0
 
 

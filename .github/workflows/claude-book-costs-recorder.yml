@@ -146,7 +146,7 @@ jobs:
           git commit -q -m "R404 book_costs_v1: snapshot ${GITHUB_RUN_ID}"
           for i in 1 2 3; do
             if git push -q origin HEAD:claude/book-costs-data; then echo "pushed"; exit 0; fi
-            git pull -q --rebase origin claude/book-costs-data || true
+            git pull -q --rebase origin claude/book-costs-data || { git rebase --abort 2>/dev/null || true; }
             sleep $((i * 10))
           done
           echo "push failed"; exit 1

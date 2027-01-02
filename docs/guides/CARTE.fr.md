@@ -29,7 +29,7 @@
 | [Flux d'ordres et positionnement des traders](#flow) | 32 | 1 | 0 | 16 | 9 | 6 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 43 | 3 | 4 | 25 | 0 | 11 |
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
-| [Week-ends, sessions et calendrier](#calendar) | 52 | 0 | 5 | 10 | 9 | 28 |
+| [Week-ends, sessions et calendrier](#calendar) | 53 | 0 | 5 | 10 | 9 | 29 |
 | [Options, volatilité et signaux de marché](#options) | 24 | 0 | 1 | 14 | 0 | 9 |
 | [Très court terme (secondes, minutes)](#micro) | 37 | 0 | 1 | 10 | 1 | 25 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
@@ -446,6 +446,7 @@ Effets de week-end, d'ouverture de séance, de clôture asiatique, de fin de moi
 | R1425 | [`resting_fwd`](../../experiments/resting_fwd) | RESTFWD: one waiting purchase and one waiting sale at a time while New York is shut, trade.xyz, 23 closures f… | enregistré |
 | R1426 | [`resting_asia_v1`](../../experiments/resting_asia_v1) | RESTASIA: orders left waiting 200 bp away on eight Asian share contracts, weekday nights, one read of 41 nigh… | enregistré |
 | R1427 | [`resting_kraken_v1`](../../experiments/resting_kraken_v1) | RESTKRK: R1422's waiting orders on Kraken's own share contracts at week-ends, served by real trades and close… | enregistré |
+| R1428 | [`resting_ns_v1`](../../experiments/resting_ns_v1) | RESTNS: R1422 waiting orders on trade.xyz 14 index, commodity and FX contracts, 24 week-ends R464 already ope… | enregistré |
 | R1429 | [`resting_okx_fwd`](../../experiments/resting_okx_fwd) | RESTOKX: R1425's single waiting purchase and sale on OKX Europe's 51 share contracts, 49 closures from 3 July… | enregistré |
 | R1447 | [`far_still_v1`](../../experiments/far_still_v1) | On three week-ends nobody here had read (14, 21, 28 November 2026), were those who wait 200 bp from the fair… | enregistré |
 | R1452 | [`resting_futures_v1`](../../experiments/resting_futures_v1) | Orders left waiting 1% away on trade.xyz's index, metal and currency contracts from Friday 17:00 to Sunday 18… | enregistré |

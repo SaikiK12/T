@@ -28,8 +28,8 @@ HEADER = [
     "  - Secrets are redacted (an API key the owner pasted on 2026-11-17 is kept only in "
     "`/root/.config/databento/env`).",
     "  - Notifications, hooks and subagent reports are excluded.",
-    "- **Earlier messages** (before 2026-11-17) live in `CLAUDE.md` (\"The owner, in their words\") and "
-    "`docs/STATUS.md`.",
+    "- **Earlier messages** (before 2026-11-17) live in `docs/archive/claude_rules_20261231.md` "
+    "(\"The owner, in their words\") and `docs/STATUS.md`.",
     "- **The open step reads the newest entries every cycle.** The standing instructions they produced are in "
     "`CLAUDE.md`.", ""]
 SKIP_START = ("<task-notification", "This session is being continued", "This session's worker process was restarted",
@@ -61,7 +61,7 @@ def redact(s):
 
 def messages(path):
     out, seen = [], set()
-    with open(path) as f:
+    with open(path, encoding="utf-8") as f:
         for line in f:
             try:
                 d = json.loads(line)
@@ -118,9 +118,17 @@ def main():
         msgs += messages(p)
     msgs.sort()
     out = Path(a.out)
-    old = out.read_text() if out.exists() else "\n".join(HEADER) + "\n"
+    old = out.read_text(encoding="utf-8") if out.exists() else "\n".join(HEADER) + "\n"
     new = missing(old, msgs)
-    out.write_text(old.rstrip("\n") + "\n\n" + entries(new) if new else old)
+    if new:                                                                      # append only: a no-op must not rewrite the public ledger
+        piece = entries(new)
+        if out.exists():
+            with out.open("a", encoding="utf-8", newline="\n") as f:
+                if old and not old.endswith("\n"):
+                    f.write("\n")
+                f.write(("\n" if old.rstrip("\n") else "") + piece)
+        else:
+            out.write_text(old.rstrip("\n") + "\n\n" + piece, encoding="utf-8", newline="\n")
     print(len(new), "new owner messages appended to", a.out)
 
 
