@@ -715,6 +715,8 @@ def report():
     p(f"  headline_raw {figs['weekend_us']:.2f} in_sample not_leverage_1 served_700usd 244_of_265")
     p(f"  headline_after_haircut {honest_keep['haircut_day']:.2f} in_sample not_leverage_1")
     p("  headline_weaknesses in_sample not_leverage_1")
+    p("  headline_rule8 young venue (trade.xyz): out of the real-money ranking under rule 8. At leverage 1 (gross capped at 2,000 EUR, time order) the figure is 2.23 EUR/day in-sample, pending verification (PR #226), not a new lane. Verified/announced shrink for young venues: median 0.08 (docs/reviews/shrink_20270102/).")
+    p("  established_real_money_shared_total not_established: no lane on an established venue passes")
     p("  headline_in_sample same 49 closures chose the 200 bp rule resting_fwd/PREREG.md:24")
     p("  headline_sizing R1425 30pct_a_line 5x isolated 14_lines margin_6pct risk_6pct gross_up_to_4.2x")
     p("  headline_700_frozen resting_served/PREREG.md:11 commit 4e89fda33 2026-12-28 before replay 1fe886ac1 2026-12-31")
@@ -757,7 +759,7 @@ def report():
     p(f"  cash {CASH}")
     p("pending_elsewhere")
     p("  r1435_leverage_1_and_weekend_overlap bc-e44bc9c8")
-    p("  weekend_leverage_1_replay bc-6089b360")
+    p("  weekend_leverage_1 2.23 EUR/day in-sample, pending verification (PR #226)")
     return "\n".join(lines) + "\n"
 
 
