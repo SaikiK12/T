@@ -1,0 +1,18 @@
+Post-read account lines. Not the frozen word. Computed from results/events.csv clocks and nets.
+
+Independent frozen euro line (every priced event, 1000 EUR coin leg):
+  peak concurrent events 3
+  peak gross EUR 6000
+  average gross EUR 138.16
+  EUR/day -0.8717
+
+One pair at a time, skip entry while previous pair open (gross <= 2000):
+  n 113
+  skipped overlap 32
+  mean 1x -0.00910172
+  mean 3x -0.01390172
+  without best 3 -0.01995018
+  peak gross EUR 2000
+  average gross EUR 107.67
+  EUR/day -0.48999
+  trade-fill n 111 mean -0.00950131
