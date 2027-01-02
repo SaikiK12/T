@@ -1157,7 +1157,7 @@ F1245,forecast,R1454 PAYS,2026-12-31T19:08Z,t at Student's one-sided 5% bar,0.32
 F1246,forecast,R1454 LOSES,2026-12-31T19:08Z,mean zero or less,0.3,experiments/resting_asia_weekend_v1/PREREG.md,,critic 0.3
 F1245,resolve,R1454 PAYS,2026-12-31T19:16Z,,,experiments/resting_asia_weekend_v1/FINDINGS.md,1,t 2.15; 1.77 on real trades
 F1246,resolve,R1454 LOSES,2026-12-31T19:16Z,,,experiments/resting_asia_weekend_v1/FINDINGS.md,0,mean +59 bp
-F1251,forecast,R1458 PAYS,2027-01-02T12:00Z,the capped forward book PAYS on the look from 8 June 2027,0.21,experiments/resting_1x_fwd/PREREG.md,,P(PASS)=0.22*0.78+0.78*0.05
-F1252,forecast,R1458 LOSES,2027-01-02T12:00Z,the capped forward book LOSES on the look from 8 June 2027,0.15,experiments/resting_1x_fwd/PREREG.md,,
-F1251,void,R1458 PAYS,2027-01-02T12:03:47Z,,,experiments/resting_1x_v1/ERRATA.md,,"RETIRED: withdrawn before any read, CLAUDE.md rule 8, young venue, 2027-01-02. The original 2027-01-02T12:00Z timestamp was a placeholder later than the commit time; the real write time is the commit author time 2027-01-02T11:43:44Z (5d505f368)."
-F1252,void,R1458 LOSES,2027-01-02T12:03:47Z,,,experiments/resting_1x_v1/ERRATA.md,,"RETIRED: withdrawn before any read, CLAUDE.md rule 8, young venue, 2027-01-02. The original 2027-01-02T12:00Z timestamp was a placeholder later than the commit time; the real write time is the commit author time 2027-01-02T11:43:44Z (5d505f368)."
+F1251,forecast,R1458 PAYS,2027-01-02T11:43:44Z,the capped forward book PAYS on the look from 8 June 2027,0.21,experiments/resting_1x_fwd/PREREG.md,,P(PASS)=0.22*0.78+0.78*0.05
+F1252,forecast,R1458 LOSES,2027-01-02T11:43:44Z,the capped forward book LOSES on the look from 8 June 2027,0.15,experiments/resting_1x_fwd/PREREG.md,,
+F1261,void,R1458 PAYS,2027-01-02T12:03:47Z,,,experiments/resting_1x_v1/ERRATA.md,,"withdrawn before any read, CLAUDE.md rule 8, young venue; original timestamp was a 12:00Z placeholder corrected to commit time"
+F1262,void,R1458 LOSES,2027-01-02T12:03:47Z,,,experiments/resting_1x_v1/ERRATA.md,,"withdrawn before any read, CLAUDE.md rule 8, young venue; original timestamp was a 12:00Z placeholder corrected to commit time"
