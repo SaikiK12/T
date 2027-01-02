@@ -212,7 +212,7 @@ line is the first line of the script's own docstring.
 
 </details>
 
-## Run: one lane's frozen measurement (402)
+## Run: one lane's frozen measurement (403)
 
 <details>
 <summary>Open the list</summary>
@@ -232,6 +232,7 @@ line is the first line of the script's own docstring.
 - [`run_asiaclose_c.py`](run_asiaclose_c.py): R469 asiaclose_c, frozen in experiments/asiaclose_c/PREREG.md: R468's frozen rule (scripts/asiaclose_rule.py) and universe (experiments/asiaclose_v1/universe.csv) read once on openings that no ...
 - [`run_assignee.py`](run_assignee.py): R1434 `assignee_v1`: what one small member of Kraken's Assignment Program earns when it is present only while the mark is honest.
 - [`run_assignee_fwd.py`](run_assignee_fwd.py): R1435, forward: R1434's volunteer on BTC and ETH alone, with an ask that follows the competition.
+- [`run_assignee_fwd_1x.py`](run_assignee_fwd_1x.py): R1459, forward companion of R1435: the same volunteer, never more than 2,000 dollars held.
 - [`run_atlas.py`](run_atlas.py): atlas_v1 (R185): the gross-edge atlas, as set out in experiments/atlas_v1/PREREG.md.
 - [`run_atlas_tape.py`](run_atlas_tape.py): R386 atlas_tape_v1: one large gate-0 screen of short-horizon conditional forward returns on the recorded tape-scale data.
 - [`run_auction.py`](run_auction.py): auction_v1 (R290): auction-market levels on 1-minute bars of the BTC, ETH and SOL perps, from real session anchors and from placebo clocks, as set out in experiments/auction_v1/PREREG.md (M305, ...
@@ -718,7 +719,7 @@ line is the first line of the script's own docstring.
 
 </details>
 
-## Tools and everything else (311)
+## Tools and everything else (312)
 
 <details>
 <summary>Open the list</summary>
@@ -732,6 +733,7 @@ line is the first line of the script's own docstring.
 - [`announce_events.py`](announce_events.py): Legs for the announcement-family scan (R271) from Binance's three notice catalogs (data/recorders/notices/binance_{news,delisting,listing}.csv, scripts/record_notices.py).
 - [`append_only_check.py`](append_only_check.py): Refuse a change that removes lines from the lab's append-only files (L094, L095; repo audit plan P0-1).
 - [`asiaclose_rule.py`](asiaclose_rule.py): R468 asiaclose_v1 rule, frozen in experiments/asiaclose_v1/PREREG.md: Asian single-stock perps on trade.xyz and Lighter trade every hour, but their reference exchange (KRX, TSE, HKEX, SSE) is shut ...
+- [`assignee_fwd_1x_insample.py`](assignee_fwd_1x_insample.py): In-sample only: R1434 autumn (1 October to 27 December 2026), already read.
 - [`atlas_checks.py`](atlas_checks.py): Method atlas, mathematical schools (2026-12-22): independent checks of the material equations read at the source.
 - [`atlas_econ_checks.py`](atlas_econ_checks.py): Independent checks of material equations and claims from the economic / market-structure / practitioner schools (ATLAS-E unit, 2026-12-22).
 - [`atlas_replication.py`](atlas_replication.py): atlas_v1 (R185): score the frozen discovery lists on validation (same sign and |t| >= 2), as the PREREG says.
