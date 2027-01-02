@@ -531,7 +531,7 @@ Aller plus vite que le carnet d'ordres. Presque tout est nul : le délai de cett
 | R1449 | [`catch_push_v1`](../../experiments/catch_push_v1) | A small robot on Hyperliquid: when a coin has moved 3% from the last price of the hour before, one order thre… | enregistré |
 | R1450 | [`push_exit_v1`](../../experiments/push_exit_v1) | What it really costs R1449's robot to get out: every order it was served since 15 December 2025, closed again… | enregistré |
 | R1451 | [`push_law_v1`](../../experiments/push_law_v1) | R1449's push robot, unchanged, on every USDT perpetual of Binance from 2021 to October 2025, dead ones includ… | enregistré |
-| R1455 | [`oi_absorb_v1`](../../experiments/oi_absorb_v1) | Reel 36: buy BTC after sellers fail inside an outsized option-OI strike zone; ETH beside | enregistré |
+| R1455 | [`oi_absorb_v1`](../../experiments/oi_absorb_v1) | Reel 36: buy BTC after sellers fail inside an outsized option-OI strike zone; ETH beside | abandonné |
 | R1456 | [`oi_absorb_deribit_v1`](../../experiments/oi_absorb_deribit_v1) | Reel 36 on Deribit hourly OI: buy BTC after sellers fail inside a big-OI strike; look from 2027-03-27 | enregistré |
 
 <a id="vaults"></a>

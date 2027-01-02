@@ -1161,10 +1161,12 @@ F1245,forecast,R1454 PAYS,2026-12-31T19:08Z,t at Student's one-sided 5% bar,0.32
 F1246,forecast,R1454 LOSES,2026-12-31T19:08Z,mean zero or less,0.3,experiments/resting_asia_weekend_v1/PREREG.md,,critic 0.3
 F1245,resolve,R1454 PAYS,2026-12-31T19:16Z,,,experiments/resting_asia_weekend_v1/FINDINGS.md,1,t 2.15; 1.77 on real trades
 F1246,resolve,R1454 LOSES,2026-12-31T19:16Z,,,experiments/resting_asia_weekend_v1/FINDINGS.md,0,mean +59 bp
-F1247,forecast,R1455 PAYS,2027-01-02T11:00Z,R1455 PAYS on the frozen rule,0.08,experiments/oi_absorb_v1/PREREG.md,,
-F1248,forecast,R1455 LOSES,2027-01-02T11:00Z,R1455 LOSES on the frozen rule,0.55,experiments/oi_absorb_v1/PREREG.md,,
-F1249,forecast,R1456 PAYS,2027-01-02T12:00Z,R1456 PAYS on the frozen forward rule,0.07,experiments/oi_absorb_deribit_v1/PREREG.md,,
-F1250,forecast,R1456 LOSES,2027-01-02T12:00Z,R1456 LOSES on the frozen forward rule,0.50,experiments/oi_absorb_deribit_v1/PREREG.md,,
+F1247,forecast,R1455 PAYS,2027-01-02T10:44:13Z,R1455 PAYS on the frozen rule,0.08,experiments/oi_absorb_v1/PREREG.md,,placeholder corrected to commit time
+F1248,forecast,R1455 LOSES,2027-01-02T10:44:13Z,R1455 LOSES on the frozen rule,0.55,experiments/oi_absorb_v1/PREREG.md,,placeholder corrected to commit time
+F1249,forecast,R1456 PAYS,2027-01-02T10:44:13Z,R1456 PAYS on the frozen forward rule,0.07,experiments/oi_absorb_deribit_v1/PREREG.md,,placeholder corrected to commit time
+F1250,forecast,R1456 LOSES,2027-01-02T10:44:13Z,R1456 LOSES on the frozen forward rule,0.50,experiments/oi_absorb_deribit_v1/PREREG.md,,placeholder corrected to commit time
 F1258,forecast,R1460-pays,2027-01-02T11:52Z,R1460 cb_list_v1 PAYS by its frozen rule,0.08,experiments/cb_list_v1/PREREG.md,,original 12:00Z was a placeholder; post-hoc, excluded from calibration
 F1259,resolve,R1460-pays,2027-01-02T11:45Z,,,experiments/cb_list_v1/FINDINGS.md,0,LOSES mean -1.26% t -0.81
 F1260,void,R1460-pays,2027-01-02T11:52Z,,,experiments/cb_list_v1/FINDINGS.md,,post-hoc: forecast, PREREG and results share commit ea06e0ae2; excluded from calibration
+F1263,void,R1455 PAYS,2027-01-02T13:10:00Z,,,experiments/oi_absorb_v1/FINDINGS.md,,withdrawn before any read; superseded by R1456
+F1264,void,R1455 LOSES,2027-01-02T13:10:00Z,,,experiments/oi_absorb_v1/FINDINGS.md,,withdrawn before any read; superseded by R1456
