@@ -11,6 +11,12 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L200 (2027-01-02): a euro a day that uses leverage is not the cash account
+- **What happened.** The served weekend replay printed 4.32 EUR a day on 2,000 EUR ([served.txt:4](../experiments/far_still_v1/results/served.txt)). R1425 sizes each fill at 30% of capital, 5x, up to 14 fills ([PREREG](../experiments/resting_fwd/PREREG.md), scripts/run_resting_fwd.py:25). Net stays one line one way; gross can reach 4.2x until the reopening. With the same fills, the same 30% size, and gross capped at 2,000 EUR, first come first served, the opened weekends print 1.76 EUR a day ([R1457](../experiments/resting_1x_v1/FINDINGS.md)). The uncapped line was reproduced exactly before the cap was applied.
+- **What surprised me.** The 4.32 already charges 30% of capital a fill. The missing piece was not a smaller share. It was the sum of the shares still held.
+- **What I will do differently.** Before quoting a weekend euro a day, I write the frozen fill share, the leverage, and the gross held at the reopening. A cap skips the later fill; it does not pick the best one.
+- **Which line it changes.** None. The notebook already said these figures were not leverage 1.
+
 ## L197 (2026-12-31): when every trade is free to read, the page's word rests on trades, not on candles
 - **What happened.** The waiting orders passed on Asian shares at week-ends, t 2.15 on one-minute candles ([R1454](../experiments/resting_asia_weekend_v1/FINDINGS.md)). Then the questions came one after the other: 20 bp more (+7), dollars in the first minute (t 1.8), dollars in the whole window (t 1.4), and at last the whole rule replayed on every public trade (+48, t 1.77). Four answers after the read, when one written before would have been the word.
 - **What surprised me.** The replay cost two minutes: 74 days of trades, then 32 seconds. I had kept candles out of habit. Also: my bench first said « 18 planted errors, 18 caught » when every copy, the clean one included, died on a missing file; and an empty file created to hold a folder was pinned by the freeze.
