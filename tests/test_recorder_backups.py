@@ -8,8 +8,32 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 WF = ROOT / ".github" / "workflows"
-UNSAFE_REBASE = re.compile(r"git pull\b[^\n]*--rebase\b[^\n]*\|\|\s*true")
-SAFE_REBASE = "|| { git rebase --abort; false; }"
+# Bare `|| true` right after pull --rebase. The retry form ends with
+# `git rebase --abort 2>/dev/null || true`, which is not this pattern.
+UNSAFE_REBASE = re.compile(r"git pull\b[^\n]*--rebase\b(?:(?!git rebase --abort)[^\n])*?\|\|\s*true")
+SAFE_REBASE = "|| { git rebase --abort 2>/dev/null || true; }"
+FIXED_LOOPS = (
+    "claude-book-costs-recorder.yml",
+    "claude-cuho-recorder.yml",
+    "claude-deribit-chain.yml",
+    "claude-futroll-recorder.yml",
+    "claude-hlvaults-recorder.yml",
+    "claude-lighter-best.yml",
+    "claude-lighter-quoters.yml",
+    "claude-pendle-recorder.yml",
+    "claude-vol-books.yml",
+    "claude-xyz-books.yml",
+    "claude-xyz-minutes.yml",
+    "claude-xyz-trades.yml",
+)
+PUSH_LOOP = r"""
+set -eu
+for i in 1 2 3; do
+  if git push -q origin HEAD:main; then echo "pushed"; exit 0; fi
+  git pull -q --rebase origin main || { git rebase --abort 2>/dev/null || true; }
+done
+echo "push failed"; exit 1
+"""
 sys.path.insert(0, str(ROOT / "scripts"))
 import frozen_inputs_check as frozen  # noqa: E402
 
@@ -39,6 +63,41 @@ def rebase_in_progress(repo):
     if not git_dir.is_absolute():
         git_dir = Path(repo) / git_dir
     return (git_dir / "rebase-merge").exists() or (git_dir / "rebase-apply").exists()
+
+
+def bash_exe():
+    for candidate in ("bash", r"C:\Program Files\Git\bin\bash.exe"):
+        try:
+            probe = subprocess.run([candidate, "-lc", "echo ok"], capture_output=True, text=True)
+        except FileNotFoundError:
+            continue
+        if probe.returncode == 0 and "ok" in probe.stdout:
+            return candidate
+    raise unittest.SkipTest("bash is required to run the workflow push loop")
+
+
+def bash_path(path):
+    bash = bash_exe()
+    converted = subprocess.run(
+        [bash, "-lc", 'cygpath -u "$1"', "bash", str(path)],
+        capture_output=True,
+        text=True,
+    )
+    if converted.returncode == 0 and converted.stdout.strip():
+        return converted.stdout.strip()
+    return str(path).replace("\\", "/")
+
+
+def run_push_loop(repo, path_prefix=None):
+    script = Path(repo) / "push-loop.sh"
+    script.write_text(PUSH_LOOP, encoding="utf-8", newline="\n")
+    prefix = f'export PATH="{bash_path(path_prefix)}:$PATH"; ' if path_prefix else ""
+    return subprocess.run(
+        [bash_exe(), "-lc", prefix + 'bash "$1"', "bash", bash_path(script)],
+        cwd=repo,
+        capture_output=True,
+        text=True,
+    )
 
 
 class ClockBackup(unittest.TestCase):
@@ -101,24 +160,20 @@ class RebaseConflict(unittest.TestCase):
             for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
                 if UNSAFE_REBASE.search(line):
                     hits.append(f"{path.name}:{n}:{line.strip()}")
-        self.assertEqual(hits, [], "unsafe rebase || true remains:\n" + "\n".join(hits))
+        self.assertEqual(hits, [], "bare pull --rebase || true remains:\n" + "\n".join(hits))
+        self.assertIsNotNone(UNSAFE_REBASE.search("git pull -q --rebase origin data || true"))
+        self.assertIsNone(
+            UNSAFE_REBASE.search(
+                "git pull -q --rebase origin data || { git rebase --abort 2>/dev/null || true; }"
+            )
+        )
 
     def test_fixed_recorders_abort_a_failed_rebase(self):
-        for name in (
-            "claude-book-costs-recorder.yml",
-            "claude-cuho-recorder.yml",
-            "claude-deribit-chain.yml",
-            "claude-futroll-recorder.yml",
-            "claude-hlvaults-recorder.yml",
-            "claude-lighter-best.yml",
-            "claude-lighter-quoters.yml",
-            "claude-pendle-recorder.yml",
-            "claude-vol-books.yml",
-            "claude-xyz-books.yml",
-            "claude-xyz-minutes.yml",
-            "claude-xyz-trades.yml",
-        ):
-            self.assertIn(SAFE_REBASE, text(name), name)
+        for name in FIXED_LOOPS:
+            wf = text(name)
+            self.assertIn(SAFE_REBASE, wf, name)
+            self.assertIn('echo "push failed"; exit 1', wf, name)
+            self.assertNotIn("git rebase --abort; false;", wf, name)
         books = text("claude-book-costs-recorder.yml")
         self.assertIn('if git pull -q --rebase --autostash origin "$br" && git push -q origin "HEAD:$br"', books)
 
@@ -200,6 +255,73 @@ class RebaseConflict(unittest.TestCase):
             git(other, "pull", "-q", "--rebase", "origin", "main")
             self.assertEqual((other / "local-hour.txt").read_text(encoding="utf-8"), "kept\n")
             self.assertEqual((other / "other-hour.txt").read_text(encoding="utf-8"), "sibling\n")
+
+    def test_conflict_retries_then_fails_loudly(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            origin, local, other = self._diverged(root, conflict=True)
+            result = run_push_loop(local)
+            self.assertNotEqual(result.returncode, 0, result.stdout + result.stderr)
+            self.assertIn("push failed", result.stdout)
+            self.assertNotIn("pushed", result.stdout)
+            self.assertFalse(rebase_in_progress(local))
+            self.assertEqual((local / "hour.txt").read_text(encoding="utf-8"), "from local\n")
+            self.assertNotIn("local hour", git(origin, "log", "--format=%s", "main").stdout)
+            self.assertIn("other hour", git(origin, "log", "--format=%s", "main").stdout)
+
+    def test_transient_pull_failure_retries_then_succeeds(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            origin, local, other = self._diverged(root, conflict=False)
+            real_git = subprocess.check_output([bash_exe(), "-lc", "command -v git"], text=True).strip()
+            wrapper_dir = root / "bin"
+            wrapper_dir.mkdir()
+            flag = root / "fail-once"
+            flag.write_text("1", encoding="utf-8")
+            wrapper = wrapper_dir / "git"
+            wrapper.write_text(
+                "#!/bin/bash\n"
+                f"real={real_git!r}\n"
+                f"flag={bash_path(flag)!r}\n"
+                'if [ "$1" = "pull" ] && [ -f "$flag" ]; then rm -f "$flag"; echo "transient pull failure" >&2; exit 1; fi\n'
+                'exec "$real" "$@"\n',
+                encoding="utf-8",
+                newline="\n",
+            )
+            wrapper.chmod(0o755)
+            result = run_push_loop(local, path_prefix=wrapper_dir)
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            self.assertIn("pushed", result.stdout)
+            self.assertNotIn("push failed", result.stdout)
+            self.assertFalse(flag.exists())
+            git(other, "pull", "-q", "--rebase", "origin", "main")
+            self.assertEqual((other / "local-hour.txt").read_text(encoding="utf-8"), "kept\n")
+            self.assertEqual((other / "other-hour.txt").read_text(encoding="utf-8"), "sibling\n")
+            self.assertIn("local sibling", git(origin, "log", "--format=%s", "main").stdout)
+
+    def _diverged(self, root, conflict):
+        origin = root / "origin.git"
+        local = root / "local"
+        other = root / "other"
+        git(root, "init", "-q", "--bare", str(origin))
+        git(root, "clone", "-q", str(origin), str(local))
+        git(local, "config", "user.name", "recorder")
+        git(local, "config", "user.email", "recorder@test")
+        git(local, "checkout", "-q", "-b", "main")
+        write_commit(local, "hour.txt", "base\n", "base")
+        git(local, "push", "-q", "origin", "HEAD:main")
+        git(root, "clone", "-q", "-b", "main", str(origin), str(other))
+        git(other, "config", "user.name", "other")
+        git(other, "config", "user.email", "other@test")
+        if conflict:
+            write_commit(other, "hour.txt", "from other\n", "other hour")
+            git(other, "push", "-q", "origin", "HEAD:main")
+            write_commit(local, "hour.txt", "from local\n", "local hour")
+        else:
+            write_commit(other, "other-hour.txt", "sibling\n", "other hour")
+            git(other, "push", "-q", "origin", "HEAD:main")
+            write_commit(local, "local-hour.txt", "kept\n", "local sibling")
+        return origin, local, other
 
 
 if __name__ == "__main__":
