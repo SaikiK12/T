@@ -46,6 +46,42 @@ class Calepin(unittest.TestCase):
         served = (c.ROOT / "experiments/far_still_v1/results/served.txt").read_text(encoding="utf-8")
         self.assertIn("+4.32 euros a day on 2,000", served)
 
+    def test_headlines_are_the_frozen_or_verified_figures(self):
+        page = (c.ROOT / "docs/CALEPIN.md").read_text(encoding="utf-8")
+        people = (c.ROOT / "experiments/people_patient_v1/FINDINGS.md").read_text(encoding="utf-8")
+        push = (c.ROOT / "experiments/push_exit_v1/FINDINGS.md").read_text(encoding="utf-8")
+        trend = (c.ROOT / "experiments/big_trend_v1/FINDINGS.md").read_text(encoding="utf-8")
+        self.assertIn("+1.91 dollars a day on 2,000 (9.6 bp), t 3.02", people.splitlines()[2])
+        self.assertIn("**1.91** (t 0.73)", push.splitlines()[9])
+        self.assertIn("0.44 to 0.55 € a day", trend.splitlines()[17])
+        self.assertIn("| 1,91 |", page)
+        self.assertIn("| 0,44–0,55 |", page)
+        self.assertNotIn("| 2,43 |", page.split("## Mois par mois")[0])
+        self.assertNotIn("| 3,44 |", page.split("## Mois par mois")[0])
+        self.assertNotIn("| 1,11 |", page.split("## Mois par mois")[0])
+        shown = {m["id"]: m["shown"] for m in c.data()["methods"]}
+        self.assertEqual(shown["people"], "1,91")
+        self.assertEqual(shown["push"], "1,91")
+        self.assertEqual(shown["trend"], "0,44–0,55")
+
+    def test_notebook_months_match_the_frozen_reads(self):
+        rows = {r["month"]: r for r in csv.DictReader(open(c.ROOT / "registry/calepin.csv", encoding="utf-8"))}
+        read = (c.ROOT / "experiments/people_patient_v1/results/read.txt").read_text(encoding="utf-8").splitlines()[5]
+        self.assertIn("2025-12 +52", read)
+        self.assertIn("2026-01 +40", read)
+        self.assertIn("2026-02 +24", read)
+        self.assertIn("2026-03 -14", read)
+        self.assertEqual(rows["2025-12"]["people"], "52")
+        self.assertEqual(rows["2026-01"]["people"], "40")
+        self.assertEqual(rows["2026-02"]["people"], "24")
+        self.assertEqual(rows["2026-03"]["people"], "-14")
+        book = (c.ROOT / "experiments/push_exit_v1/results/first.txt").read_text(encoding="utf-8").splitlines()[4]
+        self.assertIn("'2025-12': 91", book)
+        self.assertEqual(rows["2025-12"]["push"], "91")
+        fresh = (c.ROOT / "experiments/push_exit_v1/results/first.txt").read_text(encoding="utf-8").splitlines()[16]
+        self.assertIn("'2026-12': -53", fresh)
+        self.assertEqual(rows["2026-12"]["push"], "-53")
+
 
 if __name__ == "__main__":
     unittest.main()

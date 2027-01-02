@@ -29,3 +29,5 @@ F1245 PAYS 0.32 **yes**; F1246 LOSES 0.30 **no**.
 
 ## Correction (2027-01-02): the frozen serve rule is 1,000 dollars, not 700
 The PREREG serves an order once the minutes that go more than 5 bp past it have traded **1,000 dollars** (`PREREG.md` line 13; same NEED as R1452). The frozen read used that rule on minute candles and said PAYS (t 2.15). The later replay on every public trade ([replay.txt](results/replay.txt)) at **1,000 dollars** gives **+29.9 bp a week-end, t 0.94, +0.85 € a day**: under the bar of 1.69, so **UNDECIDED**, not PAYS. The +48 bp / t 1.77 / 1.38 € line uses **700 dollars**, a threshold chosen after the read (L197). 1.38 € is not the frozen word. No stake.
+
+Erratum (2027-01-02): the 1,000-dollar serve rule is `PREREG.md` line 12, not line 13.
