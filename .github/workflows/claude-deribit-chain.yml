@@ -40,13 +40,33 @@ jobs:
           fi
       - name: Install pyarrow
         run: python3 -m pip install -q pyarrow==26.0.0
+      - name: Skip an hour already complete on the data branch
+        id: have
+        run: |
+          set -eu
+          day=$(date -u +%Y-%m-%d); hh=$(date -u +%H)
+          echo "day=$day" >> "$GITHUB_OUTPUT"
+          echo "hh=$hh" >> "$GITHUB_OUTPUT"
+          if [ -f ".deribit-data/$day/$hh.parquet" ]; then
+            echo "complete hour already on the data branch: $day/$hh.parquet"
+            echo "skip=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=0" >> "$GITHUB_OUTPUT"
+          fi
       - name: Record
         id: rec
+        if: steps.have.outputs.skip != '1'
         run: python3 scripts/record_deribit_hourly.py --out .deribit-data
       - name: Commit recordings
         if: always() && steps.rec.outcome != 'skipped'
         run: |
           set -eu
+          day="${{ steps.have.outputs.day }}"; hh="${{ steps.have.outputs.hh }}"
+          git fetch -q --depth 1 origin claude/deribit-chain-data || true
+          if git cat-file -e "FETCH_HEAD:${day}/${hh}.parquet" 2>/dev/null; then
+            echo "origin already has ${day}/${hh}.parquet; not rewriting"
+            exit 0
+          fi
           cd .deribit-data
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -56,7 +76,7 @@ jobs:
           git commit -q -m "Deribit BTC ETH chain ${GITHUB_RUN_ID}"
           for i in 1 2 3; do
             if git push -q origin HEAD:claude/deribit-chain-data; then echo "pushed"; exit 0; fi
-            git pull -q --rebase origin claude/deribit-chain-data || true
+            git pull -q --rebase origin claude/deribit-chain-data || { git rebase --abort 2>/dev/null || true; }
             sleep $((i * 10))
           done
           echo "push failed"; exit 1

@@ -782,7 +782,10 @@ def check_runs(cfg, now, token, repo):
     queued_h = float(cfg.get("queued_hours", 6))
     lookback_h = float(cfg.get("failure_lookback_hours", 48))
     seen = set()
-    for rec in cfg["recorders"]:
+    current_run = os.environ.get("GITHUB_RUN_ID", "")
+    watched = list(cfg["recorders"]) + list(cfg.get("watch_workflows") or [])
+    infra = {"timed_out", "startup_failure"}
+    for rec in watched:
         wf = rec.get("workflow_file")
         if not wf or wf in seen:
             continue
@@ -791,24 +794,26 @@ def check_runs(cfg, now, token, repo):
         timeout = int(rec.get("timeout_minutes", 60))
         data = gh_api(f"/repos/{repo}/actions/workflows/{wf}/runs?per_page=100", token)
         runs = data.get("workflow_runs") or []
+        fail_set = infra if rec.get("infrastructure_failures_only") else FAILED
         for run in runs:
+            if current_run and str(run.get("id")) == str(current_run):
+                continue
             created = parse_iso(run.get("created_at"))
             status = run.get("status")
-            conclusion = run.get("conclusion")
             rid = rec["id"]
             venue = rec.get("venue", "")
             url = run.get("html_url", "")
             if status == "in_progress" and created and age_min(created, now) > timeout + 30:
                 problems.append(problem(rid, "STUCK", f"{name} run {run.get('id')} in progress {age_min(created, now):.0f} min {url}", venue))
-        finished = [r for r in runs if r.get("status") == "completed" and r.get("conclusion") not in ("cancelled", "skipped")]
+        finished = [r for r in runs if r.get("status") == "completed" and r.get("conclusion") not in ("cancelled", "skipped")
+                    and not (current_run and str(r.get("id")) == str(current_run))]
         if finished:
             last = finished[0]
-            created = parse_iso(last.get("created_at"))
-            if last.get("conclusion") in FAILED:
+            if last.get("conclusion") in fail_set:
                 problems.append(problem(rec["id"], "FAILED", f"{name} last run {last.get('conclusion')} {last.get('html_url')}", rec.get("venue", "")))
             for run in finished:
                 created = parse_iso(run.get("created_at"))
-                if created and created >= now - timedelta(hours=lookback_h) and run.get("conclusion") in FAILED:
+                if created and created >= now - timedelta(hours=lookback_h) and run.get("conclusion") in fail_set:
                     if run is last:
                         continue
                     problems.append(problem(rec["id"], "FAILED", f"{name} failed {run.get('created_at')} {run.get('html_url')}", rec.get("venue", "")))
