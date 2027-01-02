@@ -54,15 +54,17 @@ class Calepin(unittest.TestCase):
         self.assertIn("+1.91 dollars a day on 2,000 (9.6 bp), t 3.02", people.splitlines()[2])
         self.assertIn("**1.91** (t 0.73)", push.splitlines()[9])
         self.assertIn("0.44 to 0.55 € a day", trend.splitlines()[17])
-        self.assertIn("| 1,91 |", page)
+        self.assertIn("| 1,91 $ |", page)
         self.assertIn("| 0,44–0,55 |", page)
         self.assertNotIn("| 2,43 |", page.split("## Mois par mois")[0])
         self.assertNotIn("| 3,44 |", page.split("## Mois par mois")[0])
         self.assertNotIn("| 1,11 |", page.split("## Mois par mois")[0])
         shown = {m["id"]: m["shown"] for m in c.data()["methods"]}
-        self.assertEqual(shown["people"], "1,91")
+        self.assertEqual(shown["people"], "1,91 $")
         self.assertEqual(shown["push"], "1,91")
         self.assertEqual(shown["trend"], "0,44–0,55")
+        self.assertIn("PREREG.md:13", page)
+        self.assertIn("levier 1", page)
 
     def test_notebook_months_match_the_frozen_reads(self):
         rows = {r["month"]: r for r in csv.DictReader(open(c.ROOT / "registry/calepin.csv", encoding="utf-8"))}
@@ -81,6 +83,29 @@ class Calepin(unittest.TestCase):
         fresh = (c.ROOT / "experiments/push_exit_v1/results/first.txt").read_text(encoding="utf-8").splitlines()[16]
         self.assertIn("'2026-12': -53", fresh)
         self.assertEqual(rows["2026-12"]["push"], "-53")
+
+    def test_rest_and_red_months_share_the_headline_basis(self):
+        methods = {m["id"]: m for m in c.data()["methods"]}
+        people = (c.ROOT / "experiments/people_patient_v1/FINDINGS.md").read_text(encoding="utf-8")
+        self.assertIn("Without October 2025 | +1.19", people)
+        self.assertEqual(methods["people"]["shown_rest"], "1,19 $")
+        self.assertEqual(methods["people"]["shown_red"], "1 sur 6")
+        push_months = (c.ROOT / "experiments/push_exit_v1/FINDINGS.md").read_text(encoding="utf-8").splitlines()[11]
+        self.assertIn("+7, +3, +200, −53", push_months)
+        self.assertEqual(methods["push"]["shown_rest"], "−0,83 €")
+        self.assertEqual(methods["push"]["shown_red"], "1 sur 4")
+        trend = (c.ROOT / "experiments/big_trend_v1/FINDINGS.md").read_text(encoding="utf-8")
+        self.assertIn("0.5 a day without it", trend.splitlines()[16])
+        self.assertEqual(methods["trend"]["shown_rest"], "0,10 €")
+        self.assertEqual(methods["trend"]["shown_red"], "—")
+        for m in methods.values():
+            if m["id"] in c.BASIS:
+                self.assertLessEqual(c.BASIS[m["id"]]["rest_v"], c.BASIS[m["id"]]["head_v"], m["id"])
+            else:
+                self.assertLessEqual(m["rest"], m["every"] + 1e-9, m["id"])
+        page = (c.ROOT / "docs/CALEPIN.md").read_text(encoding="utf-8").split("## Mois par mois")[0]
+        self.assertNotIn("| 2,62 |", page)
+        self.assertNotIn("| 1,86 |", page)
 
 
 if __name__ == "__main__":
