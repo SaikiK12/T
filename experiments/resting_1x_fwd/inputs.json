@@ -1,0 +1,11 @@
+{
+ "scripts/run_resting_1x_fwd.py": "9acb804020ec4f1dc88f4cee2d49cf9059c25abc891d2c74c0e3389d9dad7cad",
+ "scripts/run_resting_1x.py": "b738c1df74ff23c3448b3a35c7aa8e2db768b51fa075ba0a090a8a77deaa70c3",
+ "scripts/run_resting_fwd.py": "2bb1ebaf2c08f7b5c32b2ada3560b725596a74f35e4dbb8eac299c365793a558",
+ "scripts/check_resting_served.py": "83daccac6f15a0b1c3f7eb042781e4b2ce49d617d37c1c91a2486dc580e5d256",
+ "tests/test_run_resting_1x_fwd.py": "ddc39ba5a86e3f7ae790436f4d5f56512be0b226b6f3796d60048617d840c603",
+ "tests/test_run_resting_1x.py": "cdee01439e75171e0d46cf69aa5618f1ce1e156288bfbecdc95f18d2eba17fa3",
+ "experiments/resting_1x_v1/PREREG.md": "b3e9c313aba3284657a42fd890d5f8eea8bee88f53d7bad5b4e8752c41af9f6b",
+ "experiments/far_still_v1/results/served.txt": "3099ab5a5d2400f3ba20e8039d8b31aab2d631b57b1f7780421d19fad2f92837",
+ "experiments/resting_1x_fwd/results/power.txt": "6cac9db072a815e565adabd970301ab663b53162f3d984b3d21fbcc5c9db8a4f"
+}

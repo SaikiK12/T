@@ -1,0 +1,15 @@
+in-sample, already-opened data, not a test
+opened weekends: 49, 2025-12-06 to 2026-11-07
+frozen size: SHARE 0.30 of capital a fill (scripts/run_resting_fwd.py:25); notional 600 EUR; gross cap 2000 EUR
+700 $ served 244 of 265 92% 49 week-ends: +175.2 bp (t +4.38, deviation 280), above zero 78%, worst -656, best +1097, without the best +156.0; +4.32 euros a day on 2,000
+served fills: 244 of 265; taken under the cap: 114
+no cap, 700 $ served (must match served.txt:4): 49 week-ends: +175.2 bp (t +4.38, deviation 280), above zero 78%, worst -656, best +1097, without the best +156.0; +4.32 euros a day on 2,000 | in-sample, already-opened data, not a test
+gross cap 2,000 EUR, first come first served: 49 week-ends:  +71.6 bp (t +3.08, deviation 162), above zero 73%, worst -706, best +549, without the best +61.6; +1.76 euros a day on 2,000 | in-sample, already-opened data, not a test
+capped beside 4.32: +1.76 EUR a day against +4.32 with no cap | in-sample, already-opened data, not a test
+  without the five best weekends: 44 week-ends:  +44.3 bp (t +2.06, deviation 143), above zero 70%, worst -706, best +196, without the best +40.8; +1.09 euros a day on 2,000 | in-sample, already-opened data, not a test
+  without the largest coin (COIN): 49 week-ends:  +65.3 bp (t +2.82, deviation 162), above zero 71%, worst -706, best +549, without the best +55.2; +1.61 euros a day on 2,000 | in-sample, already-opened data, not a test
+  costs x1: 49 week-ends:  +71.6 bp (t +3.08, deviation 162), above zero 73%, worst -706, best +549, without the best +61.6; +1.76 euros a day on 2,000 | in-sample, already-opened data, not a test
+  costs x2: 49 week-ends:  +66.1 bp (t +2.86, deviation 162), above zero 71%, worst -713, best +542, without the best +56.2; +1.63 euros a day on 2,000 | in-sample, already-opened data, not a test
+  costs x3: 49 week-ends:  +60.6 bp (t +2.62, deviation 162), above zero 69%, worst -720, best +535, without the best +50.7; +1.49 euros a day on 2,000 | in-sample, already-opened data, not a test
+cash: 0.24 EUR a day on 2,000 | capped +1.76 | no cap +4.32
+peak fills taken on one weekend: 3
