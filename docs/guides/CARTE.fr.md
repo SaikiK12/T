@@ -29,14 +29,14 @@
 | [Flux d'ordres et positionnement des traders](#flow) | 32 | 1 | 0 | 16 | 9 | 6 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 43 | 3 | 4 | 25 | 0 | 11 |
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
-| [Week-ends, sessions et calendrier](#calendar) | 53 | 0 | 5 | 10 | 9 | 29 |
+| [Week-ends, sessions et calendrier](#calendar) | 55 | 0 | 5 | 10 | 9 | 31 |
 | [Options, volatilité et signaux de marché](#options) | 24 | 0 | 1 | 14 | 0 | 9 |
 | [Très court terme (secondes, minutes)](#micro) | 37 | 0 | 1 | 10 | 1 | 25 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 26 | 1 | 3 | 8 | 5 | 9 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 44 | 0 | 16 | 1 | 3 | 24 |
-| **Total** | **493** | **17** | **52** | **156** | **87** | **181** |
+| **Total** | **495** | **17** | **52** | **156** | **87** | **183** |
 
 <a id="carry"></a>
 
@@ -451,6 +451,8 @@ Effets de week-end, d'ouverture de séance, de clôture asiatique, de fin de moi
 | R1452 | [`resting_futures_v1`](../../experiments/resting_futures_v1) | Orders left waiting 1% away on trade.xyz's index, metal and currency contracts from Friday 17:00 to Sunday 18… | enregistré |
 | R1453 | [`resting_futures_fwd`](../../experiments/resting_futures_fwd) | R1452's waiting orders, 1% from the last trade on trade.xyz's index, metal and currency contracts, on the 23… | enregistré |
 | R1454 | [`resting_asia_weekend_v1`](../../experiments/resting_asia_weekend_v1) | R1452's waiting orders, 2% from the last trade, on trade.xyz's eight Asian share contracts, week-ends of 21 F… | enregistré |
+| R1457 | [`resting_1x_v1`](../../experiments/resting_1x_v1) | R1425 served weekend book with gross notional capped at 2,000 EUR; in-sample recompute on 49 already-opened w… | enregistré |
+| R1458 | [`resting_1x_fwd`](../../experiments/resting_1x_fwd) | R1425 forward read with gross notional capped at 2,000 EUR; one look from 8 June 2027 | abandonné |
 
 <a id="options"></a>
 

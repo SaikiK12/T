@@ -11,6 +11,11 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L200 (2027-01-02): a euro a day that uses leverage is not the cash account
+- **What happened.** The served weekend replay printed 4.32 EUR a day on 2,000 EUR ([served.txt:4](../experiments/far_still_v1/results/served.txt)). R1425 sizes each fill at 30% of capital, 5x, up to 14 fills ([PREREG](../experiments/resting_fwd/PREREG.md), scripts/run_resting_fwd.py:25). Net stays one line one way; gross can reach 4.2x until the reopening. With the same fills, the same 30% size, and gross capped at 2,000 EUR, first come first served, the opened weekends print 1.76 EUR a day ([R1457](../experiments/resting_1x_v1/FINDINGS.md)). The uncapped line was reproduced exactly before the cap was applied.
+- **What surprised me.** The 4.32 already charges 30% of capital a fill. The missing piece was not a smaller share. It was the sum of the shares still held.
+- **What I will do differently.** Before quoting a weekend euro a day, I write the frozen fill share, the leverage, and the gross held at the reopening. A cap skips the later fill; it does not pick the best one.
+- **Which line it changes.** None. The notebook already said these figures were not leverage 1.
 ## L199 (2027-01-02): the resting account is 15% a fill, at most 19 fills, up to 2.85x gross
 - **What happened.** L198 said the resting lanes run 30-50% of capital per fill at 5x. The frozen pages say otherwise: 15% of the capital in each fill, the first 19 of a week-end, 2.85 of contracts per euro ([R1422](../experiments/resting_weekend_v1/PREREG.md), [R1428](../experiments/resting_ns_v1/PREREG.md), `scripts/run_resting_weekend.py`). 5x is the suggested margin setting of the later forward page, not the fill share of these reads. Every EUR/day figure of this pull request stays labelled not leverage 1.
 - **What surprised me.** A leverage label can still misstate the size even after the euro figures are marked not leverage 1.
