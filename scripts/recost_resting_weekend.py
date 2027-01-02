@@ -25,7 +25,7 @@ def main():
         quartile.split("|")[0].rstrip() + " | mean cost of a fill 9.7 | not leverage 1",
         "source of the own-contract lines: experiments/resting_weekend_v1/results/own_cost.txt",
         "withdrawn: a first recost applied the pooled median 4.25 bp to every fill and printed +173.7 bp, 4.28 euros a day (not leverage 1); that median is not the cost of the contracts R1422 filled",
-        "EUR/day figures above are not leverage 1: resting lanes run 30-50% of capital per fill at 5x",
+        "EUR/day figures above are not leverage 1: resting lanes place 15% of capital per fill on at most 19 fills (up to 2.85x capital gross)",
         "word at the charged cost: PAYS; at each contract's own median: PAYS",
     ]
     text = "\n".join(lines) + "\n"

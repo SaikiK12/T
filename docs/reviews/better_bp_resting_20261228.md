@@ -2,7 +2,7 @@
 
 The owner asked to keep looking for better BP, methods, strategies or dynamic strategies. Cash is 1.21 bp a day, 0.24 € on 2,000 € ([yields](yields_20261203.md)). Stake stays cash. No order. Hyperliquid `mkts:BVIV` is delisted and is not used.
 
-The resting lanes run above leverage 1: Auditor found 30-50% of capital per fill at 5x. Every EUR/day figure below is **not leverage 1**.
+The resting lanes put 15% of capital per fill, on at most the first 19 fills (up to 2.85x capital gross); 5x is the suggested margin setting. Every EUR/day figure below is **not leverage 1**.
 
 The strongest measured book is R1422: waiting 200 bp from the fair price while New York is shut, **+168.8 bp of capital a week-end, 4.16 € a day on 2,000 € (not leverage 1)** on 26 week-ends the rule had not seen ([FINDINGS](../../experiments/resting_weekend_v1/FINDINGS.md)). The Sunday share fade on the same week-ends made 0.68 €. R1425 is the forward page, unread until June 2027. Week-ends from 13 November 2026 stay shut for prices (R1416).
 
