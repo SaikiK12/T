@@ -17,8 +17,8 @@ Une page, réécrite et jamais allongée. Dernière fois : 31-12-2026. Ce qu'ell
   Binance, de 2021 à 2025 : +2,79 € par jour en moyenne, **−1,90 € sur la dernière année** ([R1451](../experiments/push_law_v1/FINDINGS.md)). Second
   contrôle après le 31 mars 2027.
 - **La plus récente, le 31 décembre :** les ordres du week-end marchent aussi, de justesse, sur les indices, les métaux et les monnaies : 1,18 € par jour sur
-  20 week-ends jamais lus, 0,38 sans les trois meilleurs ([R1452](../experiments/resting_futures_v1/FINDINGS.md)). Pas de mise ; suite sur 2027. Sur huit actions d'Asie, 1,38 € rejoués sur
-  les vraies transactions, 0,49 sans deux petits titres ([R1454](../experiments/resting_asia_weekend_v1/FINDINGS.md)) : rien d'ouvert avant le 8 juin.
+  20 week-ends jamais lus, 0,38 sans les trois meilleurs ([R1452](../experiments/resting_futures_v1/FINDINGS.md)). Pas de mise ; suite sur 2027. Sur huit actions d'Asie, la règle figée (1 000 dollars) donne
+  0,85 € rejoués sur les vraies transactions, t 0,94 ; 1,38 € était le seuil de 700 dollars après la lecture ([R1454](../experiments/resting_asia_weekend_v1/FINDINGS.md)) : rien d'ouvert avant le 8 juin.
 
 ## Ce que je fais maintenant
 - Chercher où, en 2026, quelqu'un est encore obligé d'accepter un mauvais prix : les règles qui servent les gens tiennent mieux que les mouvements de prix.

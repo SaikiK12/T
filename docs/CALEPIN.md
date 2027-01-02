@@ -4,16 +4,16 @@ Aujourd'hui, rien n'est misé : aucune méthode n'a encore passé la règle d'ar
 
 | Méthode | € par jour, passé | Sans son meilleur mois | Mois rouges | État | Prochain contrôle | Chances de le réussir |
 |---|---|---|---|---|---|---|
-| [Attendre le week-end](../experiments/far_still_v1/FINDINGS.md) | 5,05 | 3,86 | 1 sur 12 | En forme | 8 juin 2027 | 43 sur 100 |
+| [Attendre le week-end](../experiments/far_still_v1/FINDINGS.md) | 4,32 | 3,28 | 1 sur 12 | En forme | 8 juin 2027 | 43 sur 100 |
 | [L'ordre réservé aux humains](../experiments/people_patient_v1/FINDINGS.md) | 2,43 | 2,11 | 0 sur 12 | En forme | 16 février 2027 | 30 sur 100 |
 | [Le loyer entre deux plateformes](../experiments/xfund_eea_v1/FINDINGS.md) | 1,10 | 0,95 | 1 sur 13 | S'essouffle | 17 février 2027 | 19 sur 100 |
 | [Attraper la secousse](../experiments/catch_push_v1/FINDINGS.md) | 3,44 | 2,56 | 3 sur 14 | En forme | 2 avril 2027 | 27 sur 100 |
 | [Suivre la grande tendance](../experiments/big_trend_v1/FINDINGS.md) | 1,11 | 0,39 | 6 sur 10 | Par à-coups | 2 avril 2027 | 5 sur 100 |
-| [Vendre l'assurance d'une semaine](../experiments/vrpsell_v2/FINDINGS.md) | 1,07 | 0,81 | 1 sur 10 | En forme | 5 juillet 2027 | 24 sur 100 |
+| [Vendre l'assurance d'une semaine](../experiments/vol_sale_v1/FINDINGS.md) | 1,07 | 0,81 | 1 sur 10 | En forme | 5 juillet 2027 | 24 sur 100 |
 | [Acheter la peur du week-end](../experiments/vol_weekend_v1/PREREG.md) | 0,80 | −1,09 | 5 sur 10 | Par à-coups | 5 juillet 2027 | 25 sur 100 |
 | [Reprendre les positions liquidées](../experiments/assignee_fwd/PREREG.md) | 2,31 | 1,34 | 0 sur 3 | En forme | 2 avril 2027 | 24 sur 100 |
 
-**Comment lire.** Ce sont des calculs sur d'anciens prix, frais comptés, sans ordre réel. Presque tous ces mois ont servi à choisir les règles : attends-toi à moins. *En forme* : les trois derniers mois connus gagnent au moins la moitié de l'habitude ; *s'essouffle* : moins que ça ; *par à-coups* : beaucoup de mois rouges, ou un seul mois fait tout. *Chances* : l'estimation, écrite d'avance, que le prochain contrôle, sur des jours que personne n'a encore vus, dise oui.
+**Comment lire.** Ce sont des calculs sur d'anciens prix, frais comptés, sans ordre réel. Presque tous ces mois ont servi à choisir les règles : attends-toi à moins. Le week-end compte comme le rejeu : euros d'un week-end × 45/365. *En forme* : les trois derniers mois connus gagnent au moins la moitié de l'habitude ; *s'essouffle* : moins que ça ; *par à-coups* : beaucoup de mois rouges, ou un seul mois fait tout. *Chances* : l'estimation, écrite d'avance, que le prochain contrôle, sur des jours que personne n'a encore vus, dise oui.
 
 ## Mois par mois, en euros sur 2 000 €
 
@@ -35,12 +35,12 @@ Aujourd'hui, rien n'est misé : aucune méthode n'a encore passé la règle d'ar
 
 ## Ce que fait chacune
 
-- **Attendre le week-end.** Quand la Bourse est fermée, des gens pressés paient cher. On laisse des ordres loin du prix et on attend. Ce qui l'arrête : la plateforme se ferme aux Français, ou la Bourse ouvre pour de bon le week-end.
-- **L'ordre réservé aux humains.** Sur Paradex, certains ordres ne peuvent être pris que par des gens, pas par des robots. On laisse un ordre pour eux ; dès qu'ils le prennent, on fait l'inverse sur une autre plateforme pour ne rien risquer sur le prix. Ce qui l'arrête : notre robot met plus d'une demi-seconde, ou la plateforme se vide.
+- **Attendre le week-end.** Quand la Bourse est fermée, des gens pressés paient cher. On laisse des ordres loin du prix et on attend. Le rejeu servi à 700 dollars imprime 4,32 € par jour sur 45 week-ends l'an (served.txt) ; 5,05 venait de diviser les mêmes euros par les jours civils des mois coupés. Ce qui l'arrête : la plateforme se ferme aux Français, ou la Bourse ouvre pour de bon le week-end.
+- **L'ordre réservé aux humains.** Sur Paradex, certains ordres ne peuvent être pris que par des gens, pas par des robots. On laisse un ordre pour eux ; dès qu'ils le prennent, on fait l'inverse sur une autre plateforme pour ne rien risquer sur le prix. La lecture figée de R1439 donne 1,91 $ par jour (prix vieux de 0 à 1 s, mars 2026 −14). Les mois du carnet sont le rejeu à 300 ms de R1440, choisi après cette lecture. Ce qui l'arrête : notre robot met plus d'une demi-seconde, ou la plateforme se vide.
 - **Le loyer entre deux plateformes.** Une même monnaie, achetée d'un côté et vendue de l'autre : on encaisse la différence de loyer entre Kraken et Hyperliquid. Ce qui l'arrête : le loyer passe sous 0,35 € par jour, ou une plateforme tombe.
 - **Attraper la secousse.** Sur Hyperliquid, une petite monnaie bouge de 3 % dans l'heure. Un robot pose alors un ordre plus loin, à 8 %, et ressort quatre heures après. Du 30 septembre au 20 décembre 2026, 82 jours jamais regardés : encore 1,91 € par jour, sortie comptée dans les vrais carnets d'ordres, mais tout vient de novembre, et sans les cinq meilleurs jours c'est négatif. La même règle sur Binance de 2021 à 2025 : +2,79 € par jour en moyenne, mais −1,90 € sur la dernière année. Novembre 2025, hors du dessin, est compté : −159 €. Ce qui l'arrête : les secousses ne reviennent plus, ou la plateforme se ferme aux Français.
-- **Suivre la grande tendance.** Bitcoin et Ether : on suit doucement le mouvement des dernières semaines. Petites pertes, rares gros gains. Sur les longues années, plutôt 0,50 € par jour ou moins. Ce qui l'arrête : le papier de 2027 finit sous zéro ; un mauvais mois ne suffit pas.
-- **Vendre l'assurance d'une semaine.** Des gens paient pour être protégés d'un gros mouvement des cryptos. On leur vend cette protection quand elle est trop chère. Demande environ 4 000 € pour tenir avec les autres. Ce qui l'arrête : un krach, ou une protection qui coûte trop cher à tenir.
+- **Suivre la grande tendance.** Bitcoin et Ether : on suit doucement le mouvement des dernières semaines. Petites pertes, rares gros gains. Depuis 2025 la page des résultats dit 0,44 à 0,55 € par jour ; 1,11 est la moyenne des seuls mois dessinés ici, juin 2026 compris. Ce qui l'arrête : le papier de 2027 finit sous zéro ; un mauvais mois ne suffit pas.
+- **Vendre l'assurance d'une semaine.** Des gens paient pour être protégés d'un gros mouvement des cryptos. On leur vend cette protection quand elle est trop chère. Les mois viennent du livre à quatre monnaies de R592/R593, pas de vrpsell_v2 (NULL). Demande environ 4 000 € pour tenir avec les autres. Les 25 dernières semaines lues : presque rien. Ce qui l'arrête : un krach, ou une protection qui coûte trop cher à tenir.
 - **Acheter la peur du week-end.** Un contrat qui monte quand le marché s'agite, acheté samedi et revendu lundi. Un seul gros mois a fait tout le gain. Ce qui l'arrête : l'aller-retour coûte presque 1 %, ou le contrat est retiré.
 - **Reprendre les positions liquidées.** Chez Kraken, des volontaires reçoivent avec un rabais les positions des clients qui n'ont plus assez d'argent pour les tenir. On les revend en quelques secondes. Ce qui l'arrête : moins de 25 grosses positions de ce genre dans le mois : elle dort.
 
@@ -54,7 +54,7 @@ Aujourd'hui, rien n'est misé : aucune méthode n'a encore passé la règle d'ar
 ## En réserve
 
 - Les ordres du week-end sur les indices, les métaux et les monnaies : 1,18 € par jour sur 20 week-ends jamais lus, 0,38 € sans les trois meilleurs. Contrôle le 8 juin 2027.
-- Les ordres du week-end sur huit actions d'Asie : 1,38 € par jour sur les vraies transactions passées, 0,49 € sans deux petits titres de Hong Kong. On n'y revient que si les actions américaines paient en juin.
+- Les ordres du week-end sur huit actions d'Asie : la page figée sert un ordre après 1 000 dollars ; ce rejeu donne 0,85 € par jour, t 0,94, sous la barre. 1,38 € est le seuil de 700 dollars choisi après la lecture. On n'y revient que si les actions américaines paient en juin.
 - Le pari du dimanche soir sur les actions : 0,8 à 1,9 € par jour sur le passé, presque rien depuis mi-septembre. Contrôle le 23 avril 2027. Mêmes week-ends que la première méthode, donc il n'amortit rien.
 - Le cuivre le dimanche : environ 1 € par jour sur le passé, indécis sur des semaines neuves. Contrôle vers mars 2027.
 - Vendre une monnaie juste avant que ses créateurs en reçoivent un gros paquet : 0,6 à 1,2 € par jour sur le passé, par grands coups. Contrôle au printemps 2027 au plus tôt.

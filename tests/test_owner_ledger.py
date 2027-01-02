@@ -18,10 +18,10 @@ def row(ts, text, queued=False):
 class AppendOnly(unittest.TestCase):
     def run_on(self, d, rows):
         t = Path(d) / "t.jsonl"
-        t.write_text("\n".join(json.dumps(r) for r in rows))
+        t.write_text("\n".join(json.dumps(r) for r in rows), encoding="utf-8")
         with mock.patch("sys.argv", ["x", "--transcript", str(t), "--out", str(Path(d) / "L.md")]):
             ol.main()
-        return (Path(d) / "L.md").read_text()
+        return (Path(d) / "L.md").read_text(encoding="utf-8")
 
     def test_short_transcript_keeps_old_entries_and_adds_new_ones_once(self):
         with tempfile.TemporaryDirectory() as d:
@@ -42,6 +42,21 @@ class AppendOnly(unittest.TestCase):
             self.assertEqual(c, b)                                               # my own summary is not the owner
             again = self.run_on(d, [row("2026-01-04T10:00:00Z", "kiro", True)])
             self.assertEqual(again, b)
+
+    def test_utf8_ledger_is_read_and_a_noop_does_not_rewrite(self):
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d) / "L.md"
+            out.write_text("# ledger\n\n> déjà dit, 2 000 €\n", encoding="utf-8")
+            before = out.read_bytes()
+            t = Path(d) / "t.jsonl"
+            t.write_text("", encoding="utf-8")
+            with mock.patch("sys.argv", ["x", "--transcript", str(t), "--out", str(out)]):
+                ol.main()
+            self.assertEqual(out.read_bytes(), before)
+            self.run_on(d, [row("2026-01-06T10:00:00Z", "encore 2 000 €")])
+            text = out.read_text(encoding="utf-8")
+            self.assertIn("déjà dit, 2 000 €", text)
+            self.assertIn("encore 2 000 €", text)
 
 
 if __name__ == "__main__":
