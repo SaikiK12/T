@@ -67,7 +67,7 @@ def hours_always():
 
 LANES = {
     "weekend_us": {
-        "ids": "R1422/R1425/R1447",
+        "ids": "R1425/R1447",
         "venue": "trade.xyz",
         "hours": hours_weekend_us,
         "eur_day": 4.32,
@@ -76,7 +76,19 @@ LANES = {
         "lev1": False,
         "peak_gross": 4.20,
         "avg_gross": 244 / 49 * 0.30,
-        "exposure": "R1425: 30% of capital a fill, 5x isolated, at most 14 fills; 244/49 x 30% is cumulative notional a weekend, not simultaneous exposure",
+        "margin_line": 0.06,
+        "exposure": (
+            "R1425 replayed by far_still_v1/results/served.py:7,25 through run_resting_fwd; "
+            "resting_fwd/PREREG.md:13 and run_resting_fwd.py:25: 30% of capital a line, 5x isolated, "
+            "at most 14 lines; each line locks 6% of capital and risks at most 6%; "
+            "gross notional up to 14 x 30% = 4.2x capital; "
+            "4.32 is the 700 USD served replay, 244 of 265 fills, in-sample: "
+            "the same 49 closures chose the 200 bp rule (resting_fwd/PREREG.md:24); "
+            "700 USD frozen in resting_served/PREREG.md:11, commit 4e89fda33 on 2026-12-28, "
+            "before the served replay 1fe886ac1 on 2026-12-31; "
+            "R1422 resting_weekend_v1/PREREG.md:20 is 15% a fill, first 19, a different lane; "
+            "244/49 x 30% is cumulative notional a weekend, not simultaneous exposure"
+        ),
     },
     "weekend_fut": {
         "ids": "R1452/R1453",
@@ -675,6 +687,8 @@ def report():
         peak = "unknown" if lane["peak_gross"] is None else f"{lane['peak_gross']:.2f}"
         avg = "unknown" if lane["avg_gross"] is None else f"{lane['avg_gross']:.2f}"
         p(f"  {name} {lane['ids']} {lane['venue']} hours_week {h} eur_day {lane['eur_day']} {flag} peak_gross {peak} avg_gross {avg} {lane['source']}")
+        if name == "weekend_us":
+            p(f"  weekend_us_sizing {lane['exposure']}")
     p("overlaps_hours")
     names = list(LANES)
     for i, a in enumerate(names):
@@ -698,8 +712,13 @@ def report():
     for line in ALLOCATION:
         p(f"  {line}")
     p("sums")
-    p(f"  headline_raw {figs['weekend_us']:.2f} not_leverage_1")
-    p(f"  headline_after_haircut {honest_keep['haircut_day']:.2f} not_leverage_1")
+    p(f"  headline_raw {figs['weekend_us']:.2f} in_sample not_leverage_1 served_700usd 244_of_265")
+    p(f"  headline_after_haircut {honest_keep['haircut_day']:.2f} in_sample not_leverage_1")
+    p("  headline_weaknesses in_sample not_leverage_1")
+    p("  headline_in_sample same 49 closures chose the 200 bp rule resting_fwd/PREREG.md:24")
+    p("  headline_sizing R1425 30pct_a_line 5x isolated 14_lines margin_6pct risk_6pct gross_up_to_4.2x")
+    p("  headline_700_frozen resting_served/PREREG.md:11 commit 4e89fda33 2026-12-28 before replay 1fe886ac1 2026-12-31")
+    p("  other_resting_rule R1422 15pct_a_fill first_19 not_this_headline")
     p(f"  honest_without_drops {honest_keep['eur_day']:.2f} fees_day {honest_keep['fees_day']} added {','.join(honest_keep['added'])} excluded {','.join(honest_keep['excluded'])}")
     p(f"  honest_with_drops {honest_drop['eur_day']:.2f} fees_day {honest_drop['fees_day']} added {','.join(honest_drop['added'])} excluded {','.join(honest_drop['excluded'])}")
     p("  naive_1454 lanes weekend_us,people,carry,push,assignee,weekend_fut,asia_weekend; no fee; overlapping; not one account")

@@ -248,7 +248,7 @@ Tous les documents, rangés par rôle. Chaque liste s'ouvre d'un clic.
 <summary>Audits et relectures (221 liens)</summary>
 
 - **Dated reviews in `docs/reviews/`, newest first:**
-  - [Capital time-sharing, venue haircut, and verification shrink, 2027-01-02](reviews/capital_time_haircut_20270102.md): headline weekend 4.32 raw and 4.18 after platform haircut, both not leverage 1; losing Asian nights excluded.
+  - [Capital time-sharing, venue haircut, and verification shrink, 2027-01-02](reviews/capital_time_haircut_20270102.md): headline weekend 4.32 raw and 4.18 after platform haircut, in-sample and not leverage 1; R1425 sizing 30% a line, 6% margin, gross up to 4.2x; 700 USD frozen in 4e89fda33 before replay 1fe886ac1.
   - [Forward ranking rule for later lanes, 2027-01-02](reviews/capital_rank_fwd_20270102.md): the retrospective ranking stays labelled as such; this page is the rule for lanes not yet read.
   - [Kraken carry cost: 7 bp against the measured 23 bp, 2027-01-02](reviews/kraken_cost_20270102.md):
     frozen 7 bp constants stay; R508 and R920 recosted from committed daily files; other Kraken lanes left unrecosted where the files cannot split the legs.
