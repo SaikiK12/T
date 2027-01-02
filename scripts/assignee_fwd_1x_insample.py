@@ -122,20 +122,18 @@ def report():
     lines = [
         "IN-SAMPLE, R1434 autumn already read, BTC and ETH, present lots. Not a read of R1435.",
         f"lots with dollars left after presence: {len(q)} of {n} queued; window {first.date()} to {last.date()}",
-        f"frozen 4,000 cut: {len(frozen)} lots, {mean_fr:+.2f} $ a day (t {t_fr:+.2f})",
-        f"2,000 cut (frozen rule, smaller cap): {len(cut2)} lots, {a.score(cut2.day, a.money(cut2), first, last)[1]:+.2f} $ a day",
-        f"2,000 skip (this page): {len(skip2)} lots, {mean_skip:+.2f} $ a day (t {t_skip:+.2f})",
+        f"frozen 4,000 cut: {len(frozen)} lots, {mean_fr:+.2f} USD a day (t {t_fr:+.2f})",
+        f"2,000 cut (frozen rule, smaller cap): {len(cut2)} lots, {a.score(cut2.day, a.money(cut2), first, last)[1]:+.2f} USD a day",
+        f"2,000 skip (this page): {len(skip2)} lots, {mean_skip:+.2f} USD a day (t {t_skip:+.2f})",
         f"overlap frequency, cap bound: {len(bound)} of {len(frozen)} lots kept by the 4,000 cut are skipped at 2,000 ({(len(bound) / len(frozen) if len(frozen) else 0):.1%})",
         f"concurrent hold: {concurrent} of {len(frozen)} lots of the 4,000 cut started while another lot was still unsold ({(concurrent / len(frozen) if len(frozen) else 0):.1%})",
         f"weekend windows opened and overlapping R1434: {len(windows)} (R1422 {len(R1422_FRIDAYS)}, R1447 {len(R1447_SATURDAYS)})",
         "December weekends of R1434 (5, 12, 19, 26 December 2026) have no opened R1422/R1447 fill: those date ranges do not overlap an opened weekend read.",
         f"R1434 lots of the 2,000 skip book held during an opened weekend window: {lot_overlap} of {len(skip2)} ({(lot_overlap / len(skip2) if len(skip2) else 0):.1%})",
         "Fill timestamps of those weekends are not in the committed read files; overlap uses the weekend hold window Saturday 00:00 to Monday 04:00 UTC.",
-        f"assignee 1x skip book alone: {mean_skip:+.2f} EUR a day (1 $ = 1 EUR, assumed) beside cash {CASH:.2f}",
-        "Pairing at leverage 1 needs one shared 2,000 EUR gross cap across both lanes.",
-        "R1422's published weekend account is not leverage 1: 15% a fill, up to 19 fills, up to 2.85x gross.",
-        "The leverage-1 weekend figure is in PR #226: +2.23 EUR/day in-sample, R1425 program with the 700 $ served filter.",
-        "The joint capped figure is not computed.",
+        f"assignee 1x skip book alone: {mean_skip:+.2f} USD a day, {mean_skip / 1.0585:+.2f} EUR a day beside cash {CASH:.2f} EUR",
+        "EUR conversion: ECB euro reference rate, 31 December 2026, 1.0585 USD per EUR.",
+        "Weekend overlap frequency: 12 of 77 lots, window-level. The joint capped figure is not computed.",
     ]
     text = "\n".join(lines)
     out = R / "experiments/assignee_fwd_1x/results/insample_overlap.txt"

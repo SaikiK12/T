@@ -1,16 +1,14 @@
 IN-SAMPLE, R1434 autumn already read, BTC and ETH, present lots. Not a read of R1435.
 lots with dollars left after presence: 92 of 1195 queued; window 2026-10-01 to 2026-12-27
-frozen 4,000 cut: 90 lots, +2.81 $ a day (t +2.19)
-2,000 cut (frozen rule, smaller cap): 77 lots, +2.61 $ a day
-2,000 skip (this page): 77 lots, +2.61 $ a day (t +1.97)
+frozen 4,000 cut: 90 lots, +2.81 USD a day (t +2.19)
+2,000 cut (frozen rule, smaller cap): 77 lots, +2.61 USD a day
+2,000 skip (this page): 77 lots, +2.61 USD a day (t +1.97)
 overlap frequency, cap bound: 13 of 90 lots kept by the 4,000 cut are skipped at 2,000 (14.4%)
 concurrent hold: 16 of 90 lots of the 4,000 cut started while another lot was still unsold (17.8%)
 weekend windows opened and overlapping R1434: 9 (R1422 6, R1447 3)
 December weekends of R1434 (5, 12, 19, 26 December 2026) have no opened R1422/R1447 fill: those date ranges do not overlap an opened weekend read.
-R1434 lots of the 2,000 skip book held during an opened weekend window: 12 of 77 (15.6%)
+R1434 lots of the 2,000 skip book held during an opened weekend window: 12 of 77 (15.6%), window-level
 Fill timestamps of those weekends are not in the committed read files; overlap uses the weekend hold window Saturday 00:00 to Monday 04:00 UTC.
-assignee 1x skip book alone: +2.61 EUR a day (1 $ = 1 EUR, assumed) beside cash 0.24
-Pairing at leverage 1 needs one shared 2,000 EUR gross cap across both lanes.
-R1422's published weekend account is not leverage 1: 15% a fill, up to 19 fills, up to 2.85x gross.
-The leverage-1 weekend figure is in PR #226: +2.23 EUR/day in-sample, R1425 program with the 700 $ served filter.
-The joint capped figure is not computed.
+assignee 1x skip book alone: +2.61 USD a day, +2.47 EUR a day beside cash 0.24 EUR
+EUR conversion: ECB euro reference rate, 31 December 2026, 1.0585 USD per EUR.
+Weekend overlap frequency: 12 of 77 lots, window-level. The joint capped figure is not computed.

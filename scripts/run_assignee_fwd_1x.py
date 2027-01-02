@@ -1,4 +1,4 @@
-"""R1457, forward companion of R1435: the same volunteer, never more than 2,000 dollars held.
+"""R1459, forward companion of R1435: the same volunteer, never more than 2,000 dollars held.
 
 R1435's program is imported unchanged. The only change is the hold: 2,000 dollars, first come first served,
 a lot skipped when it would take the dollars still unsold over the cap. At a hold of 4,000 with the frozen
@@ -26,7 +26,9 @@ import run_assignee_fwd as f  # noqa: E402
 
 LANE = R / "experiments/assignee_fwd_1x"
 HOLD, FROZEN_HOLD = 2000.0, 4000.0
-CASH_EUR, FX = 0.24, 1.0                                          # 1 dollar = 1 euro, assumed
+CASH_EUR = 0.24
+USD_PER_EUR = 1.0585                                             # ECB euro reference rate, 31 December 2026
+FX_SOURCE = "ECB euro reference rate, 31 December 2026, 1.0585 USD per EUR"
 FEE_SIDE_23 = 46.0                                               # 23 bp a side, in and out
 DAY = 86400
 
@@ -103,8 +105,8 @@ def side_costs(x, d, first, last):
                       ("23 bp a side (46 bp in and out)", FEE_SIDE_23)):
         m = money_at(x, fee)
         _, mean, t = a.score(x.day, m, pd.Timestamp(first), pd.Timestamp(last))
-        eur = mean * FX
-        out.append(f"{name}: {mean:+.2f} $ a day (t {t:+.2f}); {eur:+.2f} EUR a day beside cash {CASH_EUR:.2f} EUR")
+        eur = mean / USD_PER_EUR
+        out.append(f"{name}: {mean:+.2f} USD a day (t {t:+.2f}); {eur:+.2f} EUR a day beside cash {CASH_EUR:.2f} EUR ({FX_SOURCE})")
     return out
 
 
@@ -122,7 +124,7 @@ def answer(folders, first, last, limit=HOLD, policy="skip"):
         if packed:
             x, m, d, mean, t, wo = packed
             extra = side_costs(x, d, start, stop)
-            extra.append(f"beside cash: {mean * FX:+.2f} EUR a day against {CASH_EUR:.2f} EUR (FX {FX:.2f}, assumed)")
+            extra.append(f"beside cash: {mean:+.2f} USD a day, {mean / USD_PER_EUR:+.2f} EUR a day against {CASH_EUR:.2f} EUR ({FX_SOURCE})")
         head = (f"== hold {limit:,.0f} dollars, {policy}, up to {a.CAP:,.0f} dollars a lot\n"
                 f"asks: " + " ".join(f"{w[5:]}:{k:.0f}" for w, k in asks.items()))
         return head + "\n" + "\n".join(lines + extra)

@@ -1,6 +1,6 @@
-# PREREG: `assignee_fwd_1x` (R1457). R1435's volunteer at leverage 1: never more than 2,000 dollars held
+# PREREG: `assignee_fwd_1x` (R1459). R1435's volunteer at leverage 1: never more than 2,000 dollars held
 
-- **Registry id:** R1457. **Family:** infra. **Method:** M656 (parents M656; rounds R1435, R1434).
+- **Registry id:** R1459. **Family:** infra. **Method:** M656 (parents M656; rounds R1435, R1434).
 
 **What it is for (rule 24).** If true, 0 to 1 euro a day on 2,000 euros from April 2027, on Kraken's derivatives account, at leverage 1. R1435 holds up to 4,000 dollars on a 2,000 stake (`scripts/run_assignee.py:24`, `OPEN = 4000`). This page asks the same rule with the hold capped at the stake. Cash on 2,000 euros is 0.24 euro a day.
 
@@ -22,7 +22,7 @@ When the same wrapper is given a hold of 4,000 dollars and the frozen cut (`cap_
 - **PAYS:** 1.2 dollars a day or more, t ≥ 2, above zero without the five best lots and without the best day. **TOO SMALL:** the same under 1.2. **LOSES:** t ≤ −2, or one day that loses 400 dollars. **TOO FEW:** under 20 lots. **UNDECIDED:** the rest.
 - Beside, no word:
   - costs ×1, ×2, ×3 of the frozen 10 bp (10, 20, 30 bp);
-  - the same book beside cash at 0.24 euro a day on 2,000 euros (1 dollar taken as 1 euro, assumed);
+  - the same book in USD a day, and beside cash at 0.24 euro a day on 2,000 euros. EUR figures use the ECB euro reference rate of 31 December 2026, 1.0585 USD per EUR ([ECB](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html));
   - without the five best lots, and without the best day;
   - a companion cost line at the measured 23 bp a side (`experiments/xfund_eea_fast/FINDINGS.md:45`) against the frozen 10 bp for both sides: 46 bp in and out.
 - **PAYS leads to `lab.money.decide`**, and only with the same two yeses as R1435: the program is open to the owner's account, and a robot has shown on paper that it answers in under 5 seconds. Otherwise the money stays in cash. No order from the lab.
