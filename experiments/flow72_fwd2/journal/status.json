@@ -1,30 +1,30 @@
 {
- "last_hour": "2027-01-02T12:00:00+00:00",
+ "last_hour": "2027-01-02T13:00:00+00:00",
  "days_scored": 93,
  "short_now": {
   "tvc": [
    "KORUUSDT",
-   "MSTRUSDT",
    "QQQUSDT",
    "SAMSUNGUSDT",
    "SKHYNIXUSDT",
-   "SOXLUSDT"
+   "SOXLUSDT",
+   "TQQQUSDT"
   ],
   "t24": [
    "BTWUSDT",
    "EVAAUSDT",
    "MAGMAUSDT",
    "NEARUSDT",
-   "SKYAIUSDT",
-   "STRKUSDT"
+   "NVDAUSDT",
+   "SKYAIUSDT"
   ],
   "t4": [
    "ANTUSDT",
    "BTWUSDT",
-   "INITUSDT",
-   "MAGMAUSDT",
+   "BZUSDT",
+   "SKHYNIXUSDT",
    "SKYAIUSDT",
-   "SOXLUSDT"
+   "SUIUSDT"
   ]
  },
  "A": {
@@ -82,7 +82,7 @@
   },
   "ann": -2.5066209011235268,
   "sharpe": -1.725153546324884,
-  "t_nw": -0.8514086708073242,
+  "t_nw": -0.8514086708073241,
   "max_dd": 0.8646517775786027,
   "prereg": {
    "pass_now": false,
