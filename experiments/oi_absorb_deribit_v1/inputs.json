@@ -1,0 +1,5 @@
+{
+ "tests/test_oi_absorb_deribit.py": "ae58c0e7004ec8e999dc6042351a08e47530c218f4b70b434b1f1cda415d3513",
+ "scripts/run_oi_absorb_deribit.py": "1e872db4eaab719b83a741fec1149abbb7103a316ac7d8d5f1a5e0328f046c85",
+ "scripts/run_oi_absorb.py": "c1fc3068361a23587a33c6239718a0e2af3398d453083a76ce1afbc8a9f427ca"
+}
