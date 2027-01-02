@@ -2,6 +2,8 @@
 
 **Label: in-sample, already-opened data, not a test.** No sealed weekend was read. No verdict word.
 
+**Label for the published 4.32: leverage 1, in-sample only, young venue (trade.xyz), excluded from real-money ranking; not a new lane.** The shrink study gives 0.08 for young venues (`docs/reviews/shrink_20270102/README.md:11`). R1425 is read on 8 June 2027 with its own frozen runner. R1458 is withdrawn before any read.
+
 The uncapped served line is reproduced exactly ([served.txt:4](../far_still_v1/results/served.txt), [insample.txt](results/insample.txt)): 244 of 265 fills, +175.2 bp, t +4.38, **+4.32 EUR a day** on 2,000 EUR. That book uses R1425's frozen size, `SHARE .30`, `LEVERAGE 5`, `MOST 14` (`scripts/run_resting_fwd.py:25`), and the frozen 700 dollar served filter (`experiments/resting_served/PREREG.md:11`, `scripts/check_resting_served.py:21`). Net exposure stays at most one line one way (`experiments/resting_fwd/PREREG.md:12`); gross can still accumulate to 14 × 30% = 4.2× until the reopening.
 
 The cap keeps the 30% size and takes served fills in time order. A fill that would push gross above 2,000 EUR is skipped. Peak taken on one weekend: 3 fills, 1,800 EUR.

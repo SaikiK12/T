@@ -68,7 +68,8 @@ def report(p, days):
     new_fills, new, new_best, new_coin, new_without = robustness(served, panels, days, walk)
     touched = int(((raw.beyond > 0) & (raw.beyond < frozen.SERVED)).sum())
     text = [
-        "in-sample, already-opened data, not a test",
+        "label for the published 4.32: leverage 1, in-sample only, young venue (trade.xyz), excluded from real-money ranking; not a new lane",
+        "shrink study young-venue median 0.08 (docs/reviews/shrink_20270102/README.md:11)",
         f"opened weekends: {len(days)}, {days[0][0].date()} to {days[-1][0].date()}",
         f"frozen size: SHARE {frozen.SHARE:.2f} of capital a fill (scripts/run_resting_fwd.py:25); notional {frozen.SHARE * frozen.CAPITAL:.0f} EUR; gross cap {frozen.CAPITAL:.0f} EUR",
         f"700 $ served {len(served)} of {len(raw)} {len(served) / max(len(raw), 1):.0%} {frozen.rest.line('', uncapped).strip()}",

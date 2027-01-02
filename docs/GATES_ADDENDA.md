@@ -122,3 +122,7 @@ right choices). Kiro adopted it. He can reverse it by saying so.
 ## 2027-01-02: R1458 look uses the corrected runner
 The 8 June 2027 look of R1458 experiments/resting_1x_fwd runs python scripts/run_resting_1x_fwd_fixed.py look, not the frozen runner scripts/run_resting_1x_fwd.py. The frozen runner is superseded: it omits lines the page promises, and both runners write 
 esults/look.txt. docs/GATES.md is a frozen input of 83 PREREGs, so this note is appended here.
+
+## 2027-01-02: R1458 withdrawn before any read
+The note above, that the 8 June 2027 look of R1458 runs the corrected runner, is withdrawn. R1458 is retired before any read: CLAUDE.md rule 8, young venue. R1425 is read on 8 June 2027 with its own frozen runner. Nothing is added to that read.
+Correction of the 2027-01-02 look note: the path was results/look.txt. A carriage return split that word when the note was appended. The note itself is withdrawn with R1458.

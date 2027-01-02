@@ -1159,3 +1159,5 @@ F1245,resolve,R1454 PAYS,2026-12-31T19:16Z,,,experiments/resting_asia_weekend_v1
 F1246,resolve,R1454 LOSES,2026-12-31T19:16Z,,,experiments/resting_asia_weekend_v1/FINDINGS.md,0,mean +59 bp
 F1251,forecast,R1458 PAYS,2027-01-02T12:00Z,the capped forward book PAYS on the look from 8 June 2027,0.21,experiments/resting_1x_fwd/PREREG.md,,P(PASS)=0.22*0.78+0.78*0.05
 F1252,forecast,R1458 LOSES,2027-01-02T12:00Z,the capped forward book LOSES on the look from 8 June 2027,0.15,experiments/resting_1x_fwd/PREREG.md,,
+F1251,void,R1458 PAYS,2027-01-02T13:00Z,,,experiments/resting_1x_v1/ERRATA.md,,RETIRED: withdrawn before any read, CLAUDE.md rule 8, young venue, 2027-01-02
+F1252,void,R1458 LOSES,2027-01-02T13:00Z,,,experiments/resting_1x_v1/ERRATA.md,,RETIRED: withdrawn before any read, CLAUDE.md rule 8, young venue, 2027-01-02

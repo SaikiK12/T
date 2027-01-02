@@ -35,8 +35,6 @@ class FrozenInputs(unittest.TestCase):
         self.assertEqual({p: dict(h) for p, h in m.items()}, {"scripts/run_x.py": {H1: 1}})
         real = f.load_map()["scripts/record_vol_books.py"]
         self.assertIn("c2f82ed1b5a8efd06f6a225e844eeabb78a5ca2822001181987838a1ab19c1b4", real)
-        fixed = f.load_map().get("scripts/run_resting_1x_fwd_fixed.py", {})
-        self.assertIn("e73efff02c1299ba094a4d64da388258557af46ab6ae50c92c6a04733f743372", fixed)
 
     def test_allow_and_deletion(self):
         m = f.frozen_map([PREREG_A], TRACKED)
