@@ -1,4 +1,4 @@
-"""Read-only recorder watchdog: freshness from timestamps inside the data, empty or thin files, gaps, carry holes, late R200 hours, failed or stuck workflow runs.
+"""Read-only recorder watchdog: freshness from timestamps inside the data, empty or thin files, gaps, carry holes, late R200 hours, failed or stuck workflow runs, and R1429 share-candle gaps from contract id and timestamp only.
 
 Cadence thresholds follow lab.freshness.state: FRESH at most 1.5x cadence, LATE at most 4.5x, else STALE.
 R200 lateness uses the same 60-minute rule as scripts/forward_lag.py and docs/GATES.md (a day counts only when every hour is computed within 60 minutes of its close). This script does not import forward_lag.py, which writes a report.
