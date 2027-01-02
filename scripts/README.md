@@ -718,7 +718,7 @@ line is the first line of the script's own docstring.
 
 </details>
 
-## Tools and everything else (311)
+## Tools and everything else (312)
 
 <details>
 <summary>Open the list</summary>
@@ -756,6 +756,7 @@ line is the first line of the script's own docstring.
 - [`c_run_zerofee.py`](c_run_zerofee.py): R702 c_zerofee_hedge_v1: a passive touch quote on a zero or near-zero maker-fee venue (Lighter Standard, MEXC USDT-M), filled only by public trades strictly through the limit, held to a markout or ...
 - [`calepin.py`](calepin.py): The owner's notebook: the few methods that gained, their months, their state now and the day they are checked next (owner, 2026-12-31).
 - [`calib_settlelit_fwd.py`](calib_settlelit_fwd.py): R364 settlelit_fwd: the look bounds' size and power, from R363's frozen hops, before the freeze.
+- [`capital_share.py`](capital_share.py): Capital time-sharing and venue haircut on one 2,000 EUR account.
 - [`capture_mexc_funding_forecasts.py`](capture_mexc_funding_forecasts.py): One-shot public MEXC next-funding capture.
 - [`carry_audit.py`](carry_audit.py): Engine against clean room on pre-forward data (CARRYAUDIT, 2026-12-22; docs/reviews/carry_audit_20261222.md).
 - [`carry_cleanroom.py`](carry_cleanroom.py): Clean-room funding cash for one carry pair-leg, rebuilt from raw settlements and daily prices (CARRYAUDIT, 2026-12-22).
