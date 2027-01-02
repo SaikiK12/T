@@ -1,0 +1,34 @@
+word (decides): UNDECIDED
+24 week-ends, 12 to 14 contracts, 70 fills
+account, no hedge, after costs, bp of capital               24 week-ends:  +12.5 bp (t +0.76, deviation 80), above zero 54%, worst -178, best +183, without the best +5.0; +0.31 euros a day on 2,000
+  costs twice                                               24 week-ends:   +9.0 bp (t +0.55, deviation 80), above zero 54%, worst -183, best +179, without the best +1.7; +0.22 euros a day on 2,000
+  filled only when traded 20 bp beyond                      24 week-ends:   +9.4 bp (t +0.59, deviation 78), above zero 50%, worst -178, best +165, without the best +2.6; +0.23 euros a day on 2,000
+  orders at 50 bp                                           24 week-ends:   -9.1 bp (t -0.50, deviation 90), above zero 54%, worst -251, best +119, without the best -14.7; -0.23 euros a day on 2,000
+  orders at 100 bp                                          24 week-ends:   +3.9 bp (t +0.19, deviation 102), above zero 58%, worst -199, best +154, without the best -2.6; +0.10 euros a day on 2,000
+fills: 59% above zero, middle +41, worst -706, best +574
+  by contract, fills and mean bp before costs: CL 17 -43, BRENTOIL 15 -30, PLATINUM 2 +23, SILVER 6 +66, GOLD 2 +79, PALLADIUM 4 +79, NATGAS 15 +87, COPPER 3 +144, HO 6 +180
+  without GOLD                                              24 week-ends:  +11.6 bp (t +0.71, deviation 79), above zero 50%, worst -178, best +183, without the best +4.1; +0.29 euros a day on 2,000
+  2026-05-01 12 contracts,  2 fills, account   +29
+  2026-05-08 12 contracts,  4 fills, account   -72
+  2026-05-15 12 contracts,  1 fills, account   +30
+  2026-05-29 13 contracts,  3 fills, account   +84
+  2026-06-05 13 contracts,  5 fills, account   +90
+  2026-06-12 13 contracts,  7 fills, account  -118
+  2026-06-26 13 contracts,  3 fills, account  +107
+  2026-07-10 13 contracts,  4 fills, account   -21
+  2026-07-17 13 contracts,  2 fills, account    +7
+  2026-07-24 13 contracts,  5 fills, account  -108
+  2026-07-31 13 contracts,  4 fills, account  -178
+  2026-08-07 13 contracts,  3 fills, account   -14
+  2026-08-14 13 contracts,  3 fills, account   +42
+  2026-08-21 13 contracts,  0 fills, account    +0
+  2026-08-28 13 contracts,  3 fills, account   +41
+  2026-09-11 13 contracts,  3 fills, account   -31
+  2026-09-18 13 contracts,  0 fills, account    +0
+  2026-09-25 13 contracts,  4 fills, account   +74
+  2026-10-02 13 contracts,  0 fills, account    +0
+  2026-10-09 14 contracts,  4 fills, account  +113
+  2026-10-16 14 contracts,  4 fills, account  +183
+  2026-10-23 14 contracts,  3 fills, account   -30
+  2026-10-30 14 contracts,  1 fills, account   +27
+  2026-11-06 14 contracts,  2 fills, account   +44

@@ -47,7 +47,7 @@ jobs:
           git commit -q -m "NYMEX contracts and xyz commodity perps ${GITHUB_RUN_ID}"
           for i in 1 2 3; do
             if git push -q origin HEAD:claude/futroll-data; then echo "pushed"; exit 0; fi
-            git pull -q --rebase origin claude/futroll-data || true
+            git pull -q --rebase origin claude/futroll-data || { git rebase --abort 2>/dev/null || true; }
             sleep $((i * 10))
           done
           echo "push failed"; exit 1

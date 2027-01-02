@@ -20,6 +20,10 @@ on:
         default: false
 permissions:
   contents: write
+# No workflow concurrency group: a run listens five and a half hours and the next starts every two hours,
+# and an hourly backup cron can start another listen. Those runs overlap on purpose. A concurrency group
+# would keep only one pending run, and a cancelled listen loses minutes that cannot be fetched later.
+# The push loop re-fetches, merges with --add, and retries pull --rebase and push.
 jobs:
   listen:
     if: github.repository == 'SaikiK12/T'
@@ -65,6 +69,12 @@ jobs:
             git commit -q -m "Week-end trades ${GITHUB_RUN_ID}"
             if git push -q origin HEAD:claude/xyz-trades-data; then
               echo "pushed"
+              [ "${{ steps.listen.outcome }}" = "success" ] && exit 0
+              echo "listen failed after trades were kept"; exit 1
+            fi
+            git pull -q --rebase origin claude/xyz-trades-data || { git rebase --abort 2>/dev/null || true; }
+            if git push -q origin HEAD:claude/xyz-trades-data; then
+              echo "pushed after rebase"
               [ "${{ steps.listen.outcome }}" = "success" ] && exit 0
               echo "listen failed after trades were kept"; exit 1
             fi

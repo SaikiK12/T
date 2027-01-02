@@ -245,7 +245,7 @@ Tous les documents, rangés par rôle. Chaque liste s'ouvre d'un clic.
 ### 7. Audits and reviews
 
 <details>
-<summary>Audits et relectures (227 liens)</summary>
+<summary>Audits et relectures (228 liens)</summary>
 
 - **Dated reviews in `docs/reviews/`, newest first:**
   - [Capital time-sharing, venue haircut, and verification shrink, 2027-01-02](reviews/capital_time_haircut_20270102.md): headline weekend 4.32 raw and 4.18 after platform haircut, in-sample and not leverage 1; young venue (trade.xyz): out of the real-money ranking under rule 8. At leverage 1 (gross capped at 2,000 EUR, time order) the figure is 2.23 EUR/day in-sample, pending verification (PR #226), not a new lane. Verified/announced shrink for young venues: median 0.08 (docs/reviews/shrink_20270102/). Honest real-money shared total on established venues is currently not established: no lane on an established venue passes.
@@ -336,6 +336,7 @@ Tous les documents, rangés par rôle. Chaque liste s'ouvre d'un clic.
   - [Empirical Proof Ledger: All 26 Previously UNTESTED Methods (M001–M046)](archive/untested_26_empirical_proof_20261208.md)
   - [Self-review 5, 2026-11-30 night: thirteen cycles, three NULLs, and a lab that does not read its own pages](reviews/self_review_20261130.md)
   - [Self-review 7, 2026-12-29: two of the four leads near a real stake came from a venue's guide, and first gains shrink to a tenth](reviews/self_review_20261229.md)
+  - [Waiting-order cost of R1422, charged contract by contract, 2026-12-28](reviews/better_bp_resting_20261228.md): the pooled median 4.25 bp is not the account's cost; own-contract median 4.14 € a day, third quartile 4.07 € (not leverage 1). R1428 on the 14 non-stock markets at 200 bp is UNDECIDED.
   - [Self-review 6, 2026-12-09: fifteen decided rounds, no money pass, and most of the yield was in finding my own artefacts](reviews/self_review_20261209.md)
   - [Self-review 4, 2026-11-26: nine cycles, 102 accepted errors, and which way they leaned](reviews/self_review_20261126.md)
   - [Self-review 3, 2026-11-25: the first ten cycles under rule 11 ("reflect more than I produce")](reviews/self_review_20261125.md)

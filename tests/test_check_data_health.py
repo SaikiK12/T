@@ -184,6 +184,41 @@ class Runs(unittest.TestCase):
             h.gh_api = old
         self.assertTrue(any(p["kind"] == "STUCK" and "53001391115" in p["detail"] for p in found))
 
+    def test_deribit_and_watchdog_runs_are_watched(self):
+        cfg = {"queued_hours": 6, "failure_lookback_hours": 48, "recorders": [
+            {"id": "deribit-chain", "workflow_file": "claude-deribit-chain.yml",
+             "workflow_name": "Deribit chain recorder (Claude)", "timeout_minutes": 10, "venue": "Deribit"}
+        ], "watch_workflows": [
+            {"id": "data-health", "workflow_file": "data-health.yml", "workflow_name": "Data health watchdog",
+             "timeout_minutes": 10, "venue": "watchdog", "infrastructure_failures_only": True}
+        ]}
+        failed_at = (NOW - timedelta(hours=1)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        stuck_at = (NOW - timedelta(minutes=50)).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+        def fake(path, token, method="GET", body=None):
+            if "claude-deribit-chain.yml" in path:
+                return {"workflow_runs": [{"id": 11, "status": "completed", "conclusion": "failure",
+                                           "created_at": failed_at, "html_url": "http://d"}]}
+            if "data-health.yml" in path:
+                return {"workflow_runs": [
+                    {"id": 99, "status": "in_progress", "conclusion": None, "created_at": stuck_at, "html_url": "http://h"},
+                    {"id": 22, "status": "completed", "conclusion": "timed_out", "created_at": failed_at, "html_url": "http://t"},
+                ]}
+            if "status=queued" in path:
+                return {"workflow_runs": []}
+            return {"workflow_runs": []}
+
+        old = h.gh_api
+        h.gh_api = fake
+        try:
+            found = h.check_runs(cfg, NOW, "token", "SaikiK12/T")
+        finally:
+            h.gh_api = old
+        text = " ".join(p["detail"] for p in found)
+        self.assertIn("Deribit chain recorder", text)
+        self.assertIn("timed_out", text)
+        self.assertTrue(any(p["kind"] == "STUCK" and "data-health" in p["id"] or "Data health" in p["detail"] for p in found))
+
 
 class Report(unittest.TestCase):
     def test_report_lists_each_problem(self):
