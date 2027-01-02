@@ -47,6 +47,13 @@ class T(unittest.TestCase):
             self.assertEqual(r.write(Path(d), b, [(H, H + 7_200_000)]), 1)
             self.assertEqual(r.write(Path(d), b, [(H, H + 7_200_000)]), 0)
 
+    def test_flush_during_listen_keeps_a_closed_hour(self):
+        b = self.feed((0, 100, 101, 5000, 5000), (5, 200, 201, 5000, 5000), (3600, 300, 301, 5000, 5000), (3605, 400, 401, 5000, 5000))
+        with tempfile.TemporaryDirectory() as d:
+            live = [(H, H + 3_605_000)]
+            self.assertEqual(r.write(Path(d), b, live), 1)
+            self.assertTrue(list(Path(d).glob("*/*.csv.gz")))
+
 
 if __name__ == "__main__":
     unittest.main()
