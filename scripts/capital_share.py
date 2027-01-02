@@ -95,7 +95,7 @@ LANES = {
         "venue": "trade.xyz",
         "hours": hours_weekend_fut,
         "eur_day": 1.18,
-        "source": "experiments/resting_futures_v1/results/read.txt:3",
+        "source": "experiments/resting_futures_v1/results/read.txt:2",
         "hold": "Friday 17:00 to Sunday 20:00 New York",
         "lev1": False,
         "peak_gross": 4.00,

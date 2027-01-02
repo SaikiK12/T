@@ -245,13 +245,25 @@ Tous les documents, rangés par rôle. Chaque liste s'ouvre d'un clic.
 ### 7. Audits and reviews
 
 <details>
-<summary>Audits et relectures (221 liens)</summary>
+<summary>Audits et relectures (227 liens)</summary>
 
 - **Dated reviews in `docs/reviews/`, newest first:**
   - [Capital time-sharing, venue haircut, and verification shrink, 2027-01-02](reviews/capital_time_haircut_20270102.md): headline weekend 4.32 raw and 4.18 after platform haircut, in-sample and not leverage 1; R1425 sizing 30% a line, 6% margin, gross up to 4.2x; 700 USD frozen in 4e89fda33 before replay 1fe886ac1.
   - [Forward ranking rule for later lanes, 2027-01-02](reviews/capital_rank_fwd_20270102.md): the retrospective ranking stays labelled as such; this page is the rule for lanes not yet read.
   - [Kraken carry cost: 7 bp against the measured 23 bp, 2027-01-02](reviews/kraken_cost_20270102.md):
     frozen 7 bp constants stay; R508 and R920 recosted from committed daily files; other Kraken lanes left unrecosted where the files cannot split the legs.
+  - [What is still open for better basis points, 2026-12-27](reviews/open_leads_20261227.md):
+    Orderly's BVIV book, one look, 46 bp a side. Under the full-week bar, above the recent week-end bar. Not a net. Stake stays cash.
+  - [Where better basis points can come from, 2026-12-27](reviews/better_bp_20261227.md):
+    net = G − n·c. On the last 26 week-end weeks already read, a side must cost under about 34 bp to beat cash. Stake stays cash.
+  - [Leverage multiplies a net that is already small, 2026-12-27](reviews/leverage_equation_20261227.md):
+    at 2x the expected carry of 1.33 bp would be 0.53 € a day on 2,000 €. Stake stays cash, leverage 1.
+  - [The owner's words turned into formulas, 2026-12-27](reviews/owner_words_technical_20261227.md):
+    more information raises confidence only through independent observations; a new datum must beat the cost after the payer already held.
+  - [Why the carry does not make more basis points: $50 books, five slots, price gaps, 2026-12-27](reviews/gap_cost_latest_20261227.md):
+    a cause read, not a book net. Liquid coins do not repay the round trip; the five widest names are the old SLOT1 shape.
+  - [Live Kraken-Hyperliquid funding, leverage pages, and names left out of the carry table, 2026-12-27](reviews/live_carry_cause_20261227.md):
+    a cause read, not a book net. Liquid coins sit under cash; the wide gaps are still the thin Kraken tail.
   - [Track A campaign summary: cross-venue funding, basis and carry, 2026-12-21](reviews/track_a_carry_campaign_20261221.md):
     R600-R602 all fail on the sealed window 2026-09-01..11-30 (NULL, NULL, LEVER_NONE), so no forward lane; the EEA
     subset is below the T-bill everywhere; next is a forward paper lane on R600's never-tested L14 K10 book.

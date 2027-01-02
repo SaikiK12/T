@@ -16,7 +16,7 @@
 | R1454, barre 1 000 $ | 0,85, t 0,94 | pas levier 1 : 30 % a fill, 8 fills | 240 % | la lecture figée dit 3,49 fills ; le rejeu à 1 000 $ ne redonne pas le compte | `resting_asia_weekend_v1/results/replay.txt:3` |
 | Humains, lecture gelée | 1,91, t 3,02 | pas levier 1 : lot = 2 fois l'argent d'un côté | 200 % | inconnu | `people_patient_v1/results/read.txt:2` |
 | Secousse, sortie au carnet | 1,91, t 0,73 | 40 lignes de 50 | 100 % | inconnu | `push_exit_v1/results/first.txt:17` |
-| R1452 | 1,18 | pas levier 1 : 50 % a fill, 8 fills | 400 % | 2,00 fills × 50 % = 100 % du capital par week-end, simultané inconnu | `resting_futures_v1/results/read.txt:3` |
+| R1452 | 1,18 | pas levier 1 : 50 % a fill, 8 fills | 400 % | 2,00 fills × 50 % = 100 % du capital par week-end, simultané inconnu | `resting_futures_v1/results/read.txt:2` |
 | Loyer R509/R510 | 1,10 | 1x du capital des deux jambes | 100 % | 100 % | `docs/STATUS.md` |
 | Volontaire R1434 | 3,27 | pas levier 1 : 4 000 $ tenus | 200 % | inconnu | `assignee_v1/results/read.txt:2` |
 | Tendance, depuis 2025 | **0,44 à 0,55** | les positions prennent un sixième du capital | inconnu | ~17 % | `big_trend_v1/FINDINGS.md:18` |

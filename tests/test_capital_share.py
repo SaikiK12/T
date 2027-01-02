@@ -15,6 +15,8 @@ class Figures(unittest.TestCase):
         self.assertAlmostEqual(f["push"], 1.91)
         self.assertAlmostEqual(f["push_t"], 0.73)
         self.assertAlmostEqual(f["weekend_fut"], 1.18)
+        self.assertEqual(cs.LANES["weekend_fut"]["source"], "experiments/resting_futures_v1/results/read.txt:2")
+        self.assertIn("+1.18 euros a day", (cs.ROOT / "experiments/resting_futures_v1/results/read.txt").read_text(encoding="utf-8").splitlines()[1])
         self.assertAlmostEqual(f["asia_nights"], -0.69)
         self.assertAlmostEqual(f["assignee"], 3.27)
 
