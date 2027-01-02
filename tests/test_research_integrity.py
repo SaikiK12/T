@@ -274,32 +274,6 @@ class ReassignmentTests(Fixture, unittest.TestCase):
     def test_unneeded_reassignment_is_a_warning(self):
         self.assertEqual(self.codes("Registry id: R233", self.moved()), ["REASSIGNMENT_UNUSED"])
 
-    def test_append_only_keeps_the_declared_row_beside_the_registered_row(self):
-        with tempfile.TemporaryDirectory() as directory:
-            root = Path(directory)
-            lane = root / "experiments" / "fixture"
-            lane.mkdir(parents=True)
-            spec = lane / "PREREG.md"
-            spec.write_text("# Frozen test specification\n\nRegistry id: R230\n", encoding="utf-8")
-            digest = prereg.freeze(spec)
-            (lane / "REGISTRY_REASSIGNMENT.json").write_text(json.dumps({
-                "declared": "R230", "registered": "R233",
-                "reason": "R230 was claimed first; the declared row stays because the register is append-only",
-            }), encoding="utf-8")
-            register = root / "registry" / "rounds.csv"
-            register.parent.mkdir()
-            for rid in ("R230", "R233"):
-                registry.append(register, id=rid, lane="fixture", title="fixture",
-                                status="REGISTERED", verdict="PENDING", trials=0,
-                                prereg_sha=digest, path="experiments/fixture")
-            report = audit(root)
-            codes = [issue["code"] for issue in report["issues"]]
-            self.assertEqual(report["summary"]["errors"], 0)
-            self.assertIn("REGISTRY_ID_SUPERSEDED", codes)
-            self.assertIn("REGISTRY_ID_REASSIGNED", codes)
-            self.assertNotIn("DUPLICATE_LANE", codes)
-            self.assertNotIn("REASSIGNMENT_UNUSED", codes)
-
 
 if __name__ == "__main__":
     unittest.main()

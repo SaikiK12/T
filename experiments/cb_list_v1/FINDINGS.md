@@ -2,7 +2,7 @@
 
 **Verdict: LOSES** by the frozen rule. Mean net at 1x is **−1.26% an event** (Student t −0.81, n 145). Costs at 3x: −1.74%. Without the three best events: −2.22%.
 
-- **Registry:** R1460, 1 trial. The frozen page still declares R1455 and M675; those ids are PR #219's. Reassignment: [REGISTRY_REASSIGNMENT.json](REGISTRY_REASSIGNMENT.json). The R1455 registry row stays, because `registry/rounds.csv` is append-only; R1460 is the registered id. PREREG sha `ecd5f5fc…cd87`, frozen before any event return. Not provable by git: PREREG and results in the same commit ea06e0ae2.
+- **Registry:** R1460, 1 trial. The frozen page still declares R1455 and M675; those ids are PR #219's. Reassignment: [REGISTRY_REASSIGNMENT.json](REGISTRY_REASSIGNMENT.json). PREREG sha `ecd5f5fc…cd87`, frozen before any event return. Not provable by git: PREREG and results in the same commit ea06e0ae2.
 - **Reproduce:** `python scripts/run_cb_list.py fetch` then `python scripts/run_cb_list.py read`. One read, 2027-01-02.
 - **Sidecar:** `freeze_lane.py` first wrote `digest  PREREG.md`; the frozen runner calls `lab.prereg.verify()`, which wants the digest alone. The sidecar was rewritten to the digest only. The PREREG hash did not change.
 
