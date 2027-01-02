@@ -76,7 +76,7 @@ The map is refined one family at a time, cheapest informative test first, each a
 | E1 | Funding settlement mechanics | 9 (4) | 7 | Nothing after costs | Price has already given it back | None: too short |
 | E2 | Liquidations, cascades and squeezes | 16 (3) | 8 | Taking over Kraken's forced sales: see P4 (R1434); catching falls in the book: nothing | The fall has only begun | Follow the fall instead of catching it: B2 on short time, P5 bought |
 | E3 | Supply events (unlocks, airdrops) | 9 (3) | 3 | +3.2% an event in sample, on a calendar not always known at the time (R265); 20% of chance on paper (R1412) | The whole market rises, or everybody has sold before | H1: hold bitcoin of the same size, which the rule already does |
-| E4 | Venue announcements and listings | 16 (8) | 6 | Nothing after costs | Everybody reads the notice at the same second | None |
+| E4 | Venue announcements and listings | 17 (8) | 6 | Nothing after costs | Everybody reads the notice at the same second | None |
 | E5 | Expiries, fixings, index rolls | 17 (9) | 5 | Nothing kept | It was done early | The one who sells to them before: same event, other side |
 | E6 | Macro and scheduled releases | 9 (4) | 2 | Nothing kept | Price jumps in one step and stops | P5 bought before the hour, sold after it |
 | L1 | Cross-venue and cross-asset lead-lag | 9 (4) | 4 | Nothing after costs | It is as fast as we are | P4: the slow quote that is hit is the loser of this bet |
@@ -395,9 +395,9 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 - **Equation:** `E[r(tau, tau+h) | notice type], tau = first-seen time`
 - **Binding constraint:** Our notice latency; MEXC fees by order route.
 - **Fake-edge checks:** Web vs API fee in forward lanes (audit F8); notice time vs publication time.
-- **Methods (16):** BLOCKED 6, PARTIAL 3, TESTED 5, UNTESTED 2. M015, M060, M061, M062, M155, M190, M260, M280, M282, M294, M400, M465, M1224, M1225, M1226, M1245
+- **Methods (17):** BLOCKED 6, PARTIAL 3, TESTED 6, UNTESTED 2. M015, M060, M061, M062, M155, M190, M260, M280, M282, M294, M400, M465, M1224, M1225, M1226, M1245, M679
 - **In the book of 151 strategies:** none
-- **Rounds:** confirmed none; partial none; null R188, R189, R267, R269, R271, R876; running R268, R270, R272
+- **Rounds:** confirmed none; partial none; null R188, R189, R267, R269, R271, R876; running R268, R270, R272, R1460
 - **Reading:** Rules NULL (R188, R189, R267, R269, R271 family failed its reality check); forward lanes R268, R270, R272 running.
 - **Gaps:** Other venues' notices (M280); wallet suspensions (M294); Korean caution flags (M465).
 - **Next:** Add the API-fee column to the forward lanes (M473).
