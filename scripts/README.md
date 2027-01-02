@@ -212,7 +212,7 @@ line is the first line of the script's own docstring.
 
 </details>
 
-## Run: one lane's frozen measurement (402)
+## Run: one lane's frozen measurement (403)
 
 <details>
 <summary>Open the list</summary>
@@ -264,6 +264,7 @@ line is the first line of the script's own docstring.
 - [`run_carryhurdle.py`](run_carryhurdle.py): carryhurdle_v1 (R483, M478/M481, gate 0): do the lab's audited cross-venue carry books beat the passive stablecoin yields that harvest the same payer (Ethena sUSDe) or lend the same dollars (Aave ...
 - [`run_cascmkt.py`](run_cascmkt.py): cascmkt_v1 (R253): buy the equal-weight market for 24 h after an hour in which at least 3 top-50 perps show R252's long-cascade trigger, as set out in experiments/cascmkt_v1/PREREG.md.
 - [`run_catch_push.py`](run_catch_push.py): Catch a push (M669): when a coin has moved 3% from the last price of the hour before, a small robot leaves one order further away; served or not on every real trade of Hyperliquid ...
+- [`run_cb_list.py`](run_cb_list.py): R1455: fade a Coinbase spot listing on the Binance USDT perp that already trades.
 - [`run_cbprem.py`](run_cbprem.py): cbprem_v1 (R210): the Coinbase premium as a BTC/ETH signal, as set out in experiments/cbprem_v1/PREREG.md.
 - [`run_cde_carry_screen.py`](run_cde_carry_screen.py): R424 sole offline fixed CDE/Kraken net proxy screen; no native journal or HTTP.
 - [`run_cde_rate_contract.py`](run_cde_rate_contract.py): R423 one-run exact Advanced/MDA field qualification; no return or rate summary.

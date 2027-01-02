@@ -112,11 +112,12 @@ batch or a measurement; this heading does not turn them into forward paper evide
 
 </details>
 
-## Other registered rounds (done, registered or planned) (397)
+## Other registered rounds (done, registered or planned) (398)
 
 <details>
 <summary>Open the list</summary>
 
+- **[cb_list_v1](cb_list_v1/)** R1460, REGISTERED PENDING, 1 trial. Fade a Coinbase spot listing on the Binance USDT perp that already trades, BTC hedge, 24 h ([PREREG](cb_list_v1/PREREG.md), [FINDINGS](cb_list_v1/FINDINGS.md))
 - **[resting_asia_weekend_v1](resting_asia_weekend_v1/)** R1454, REGISTERED PENDING, 1 trial. R1452's waiting orders, 2% from the last trade, on trade.xyz's eight Asian share contracts, week-ends of 21 February to 9 November 2026 ([PREREG](resting_asia_weekend_v1/PREREG.md), [FINDINGS](resting_asia_weekend_v1/FINDINGS.md))
 - **[resting_futures_fwd](resting_futures_fwd/)** R1453, REGISTERED PENDING, 1 trial. R1452's waiting orders, 1% from the last trade on trade.xyz's index, metal and currency contracts, on the 23 week-ends of 2 January to 5 June 2027 ([PREREG](resting_futures_fwd/PREREG.md))
 - **[resting_futures_v1](resting_futures_v1/)** R1452, REGISTERED PENDING, 1 trial. Orders left waiting 1% away on trade.xyz's index, metal and currency contracts from Friday 17:00 to Sunday 18:00 New York, while their futures market is shut: the winter of 2025-26, never read for this ([PREREG](resting_futures_v1/PREREG.md), [FINDINGS](resting_futures_v1/FINDINGS.md))
