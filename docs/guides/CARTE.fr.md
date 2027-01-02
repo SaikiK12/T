@@ -25,7 +25,7 @@
 | [Portage de financement crypto entre plateformes](#carry) | 117 | 9 | 8 | 22 | 41 | 37 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
 | [Autour de l'heure de paiement du financement](#settle) | 14 | 0 | 3 | 5 | 3 | 3 |
-| [Événements et annonces](#events) | 34 | 1 | 3 | 14 | 4 | 12 |
+| [Événements et annonces](#events) | 35 | 1 | 3 | 14 | 4 | 13 |
 | [Flux d'ordres et positionnement des traders](#flow) | 32 | 1 | 0 | 16 | 9 | 6 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 43 | 3 | 4 | 25 | 0 | 11 |
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 26 | 1 | 3 | 8 | 5 | 9 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 44 | 0 | 16 | 1 | 3 | 24 |
-| **Total** | **493** | **17** | **52** | **156** | **87** | **181** |
+| **Total** | **494** | **17** | **52** | **156** | **87** | **182** |
 
 <a id="carry"></a>
 
@@ -254,6 +254,7 @@ Parier sur ce qui suit une annonce : déblocage de jetons, délistage, nouveau c
 | R588 | [`token_sales_v1`](../../experiments/token_sales_v1) | Public token sales, October 2024 to September 2026: does the right to be paid back after the opening make a p… | enregistré |
 | R1412 | [`unlock_large_v1`](../../experiments/unlock_large_v1) | Sell a coin at the close of D-7 against bitcoin and buy it back at the close of D when insiders receive more… | enregistré |
 | R1413 | [`cvr_price_v1`](../../experiments/cvr_price_v1) | Buy a take-over target at its last close for the unsellable right (CVR) that comes with the cash: do the righ… | enregistré |
+| R1460 | [`cb_list_v1`](../../experiments/cb_list_v1) | Fade a Coinbase spot listing on the Binance USDT perp that already trades, BTC hedge, 24 h | enregistré |
 
 <a id="flow"></a>
 
