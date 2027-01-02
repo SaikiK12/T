@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2027-01-02T03:00:00+00:00",
+ "last_scored_hour": "2027-01-02T04:00:00+00:00",
  "days_ticketed": 93,
  "BIN": {
   "coverage": {
@@ -9,30 +9,30 @@
   "held_now": [
    {
     "symbol": "HOMEUSDT",
-    "apr": 0.23259624575075577
+    "apr": 0.203986330331342
    }
   ],
-  "market_mean_apr_now": 0.009037544443548502,
+  "market_mean_apr_now": 0.003449540881720704,
   "top_apr_now": [
    {
     "symbol": "MAGMAUSDT",
-    "apr": 3.7004843352284906,
+    "apr": 3.2062402897281572,
     "spot": false
    },
    {
     "symbol": "POWERUSDT",
-    "apr": 0.29887051884846494,
+    "apr": 0.26929578446167096,
+    "spot": false
+   },
+   {
+    "symbol": "RIVERUSDT",
+    "apr": 0.2130371134444431,
     "spot": false
    },
    {
     "symbol": "HOMEUSDT",
-    "apr": 0.23259624575075577,
+    "apr": 0.203986330331342,
     "spot": true
-   },
-   {
-    "symbol": "RIVERUSDT",
-    "apr": 0.23033933093150458,
-    "spot": false
    },
    {
     "symbol": "MUUSDT",
@@ -102,32 +102,32 @@
    },
    {
     "symbol": "MAGMAUSDT",
-    "apr": 3.7294483379567587
+    "apr": 3.236211658343867
    },
    {
     "symbol": "POWERUSDT",
-    "apr": 0.2963799994176952
+    "apr": 0.2658416672541838
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.2305583299433541
+    "apr": 0.21303833065151898
    }
   ],
-  "market_mean_apr_now": -0.01408629914852488,
+  "market_mean_apr_now": -0.02180086747700116,
   "top_apr_now": [
    {
     "symbol": "MAGMAUSDT",
-    "apr": 3.7294483379567587,
+    "apr": 3.236211658343867,
     "spot": true
    },
    {
     "symbol": "POWERUSDT",
-    "apr": 0.2963799994176952,
+    "apr": 0.2658416672541838,
     "spot": true
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.2305583299433541,
+    "apr": 0.21303833065151898,
     "spot": true
    },
    {
@@ -136,8 +136,8 @@
     "spot": true
    },
    {
-    "symbol": "ZECUSDT",
-    "apr": 0.10949999723379733,
+    "symbol": "SKYAIUSDT",
+    "apr": 0.13614499673773633,
     "spot": true
    }
   ],
