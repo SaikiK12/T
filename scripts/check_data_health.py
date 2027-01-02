@@ -688,6 +688,8 @@ def check_xyz_minutes(rid, rec, root, now, cfg):
 
 SHARE_BAR_MS = 4 * 3_600_000
 SHARE_WINDOW_START = "2026-11-11"
+# Same host and instrument type as scripts/record_okx_xperp.py: X-Perp ids are FUTURES on eea.okx.com.
+OKX_INSTRUMENTS = "https://eea.okx.com/api/v5/public/instruments?instType=FUTURES"
 
 
 def read_share_header(path):
@@ -757,6 +759,21 @@ def share_window_start_ms(first, floor_day):
     return int(day.timestamp() * 1000)
 
 
+def okx_instrument_states():
+    """Public FUTURES listing: instId and state only. No price field is kept."""
+    req = urllib.request.Request(OKX_INSTRUMENTS, headers={"User-Agent": "lab-research/1.0"})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        payload = json.load(resp)
+    if str(payload.get("code")) != "0":
+        raise RuntimeError(f"instruments code {payload.get('code')}")
+    states = {}
+    for item in payload.get("data") or []:
+        inst = item.get("instId")
+        if inst:
+            states[inst] = item.get("state")
+    return states
+
+
 def check_okx_share_4h(rid, rec, root, now, repo):
     """Per-contract 4h gap counts for R1429. Reads only instId and ts from share_4h. Never a price."""
     venue = rec.get("venue", "")
@@ -787,12 +804,24 @@ def check_okx_share_4h(rid, rec, root, now, repo):
             seen.setdefault(inst, set()).add(ts)
 
     universe = read_share_universe(universe_path)
-    latest_any = max((max(ts) for ts in seen.values()), default=None)
     problems = []
     absent = []
     gap_contracts = 0
     missing_bars = 0
     stopped = 0
+    listing = None
+    listing_error = None
+
+    def listing_states():
+        nonlocal listing, listing_error
+        if listing is None and listing_error is None:
+            try:
+                listing = okx_instrument_states()
+            except (RuntimeError, urllib.error.URLError, OSError, ValueError, TimeoutError) as e:
+                listing_error = type(e).__name__
+                listing = {}
+        return listing
+
     for row in universe:
         inst, coin = row["instId"], row["coin"]
         have = seen.get(inst) or set()
@@ -813,12 +842,22 @@ def check_okx_share_4h(rid, rec, root, now, repo):
         last_have = max(have)
         trailing = [t for t in missing if t > last_have]
         interior = [t for t in missing if t <= last_have]
-        # A contract OKX has closed may stop. That is info when other contracts kept printing.
-        if trailing and not interior and latest_any is not None and latest_any > last_have:
-            stopped += 1
-            since = datetime.fromtimestamp(trailing[0] / 1000.0, timezone.utc)
-            problems.append(problem(rid, "STOPPED", f"{coin}: stopped since {since:%Y-%m-%d}", venue))
-            continue
+        # Trailing holes are a delisting only when the public listing confirms it.
+        # A live contract, or a failed listing call, stays an actionable gap.
+        if trailing and not interior:
+            states = listing_states()
+            state = states.get(inst)
+            confirmed = listing_error is None and (inst not in states or state != "live")
+            if confirmed:
+                stopped += 1
+                since = datetime.fromtimestamp(trailing[0] / 1000.0, timezone.utc)
+                shown = "absent" if inst not in states else state
+                problems.append(problem(
+                    rid, "STOPPED",
+                    f"{coin}: stopped since {since:%Y-%m-%d}, state {shown}",
+                    venue,
+                ))
+                continue
         gap_contracts += 1
         missing_bars += len(missing)
         problems.append(problem(
@@ -826,6 +865,8 @@ def check_okx_share_4h(rid, rec, root, now, repo):
             f"{coin}: {len(missing)} missing 4h bars since {datetime.fromtimestamp(start_ms / 1000.0, timezone.utc):%Y-%m-%d}",
             venue,
         ))
+    if listing_error:
+        problems.append(problem(rid, "GAP", f"instruments endpoint failed ({listing_error}); trailing holes counted as gaps", venue))
     if absent:
         problems.append(problem(rid, "MISSING", f"{len(absent)} contracts absent entirely: {', '.join(absent)}", venue))
     # Counts only. No price, return, high, low or volume.

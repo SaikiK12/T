@@ -191,6 +191,7 @@
       "dir": "share_4h",
       "universe": "experiments/resting_okx_fwd/universe.csv",
       "window_start": "2026-11-11",
+      "instruments": "https://eea.okx.com/api/v5/public/instruments?instType=FUTURES",
       "recorder_slots_utc": ["02:37", "14:37"],
       "recorder_grace_min": 120,
       "cadence_min": 720

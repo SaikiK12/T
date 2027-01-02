@@ -311,18 +311,57 @@ class Share4h(unittest.TestCase):
             self.assertNotIn("POISON", text)
             self.assertNotIn("BBB:", text)
 
-    def test_delisted_contract_is_info_not_an_error(self):
+    def trailing_fixture(self, root):
+        uni = self.universe(root, [("AAA", "AAA-X", "2026-11-11"), ("BBB", "BBB-X", "2026-11-11")])
+        stop = int(datetime(2026, 12, 1, tzinfo=timezone.utc).timestamp() * 1000)
+        rows = share_bars("AAA-X", self.START, stop)
+        rows += share_bars("BBB-X", self.START, self.END)
+        write_share_month(root / "share_4h" / "2026-12.csv", rows)
+        return uni
+
+    def test_trailing_holes_and_absent_instrument_are_stopped(self):
         with tempfile.TemporaryDirectory() as d:
             root = Path(d)
-            uni = self.universe(root, [("AAA", "AAA-X", "2026-11-11"), ("BBB", "BBB-X", "2026-11-11")])
-            stop = int(datetime(2026, 12, 1, tzinfo=timezone.utc).timestamp() * 1000)
-            rows = share_bars("AAA-X", self.START, stop)
-            rows += share_bars("BBB-X", self.START, self.END)
-            write_share_month(root / "share_4h" / "2026-12.csv", rows)
-            found = h.check_okx_share_4h("okx-share-4h", self.rec(uni), root, NOW, root)
-            self.assertTrue(any(p["kind"] == "STOPPED" and "AAA: stopped since 2026-12-01" in p["detail"] for p in found))
+            uni = self.trailing_fixture(root)
+            old = h.okx_instrument_states
+            h.okx_instrument_states = lambda: {"BBB-X": "live"}
+            try:
+                found = h.check_okx_share_4h("okx-share-4h", self.rec(uni), root, NOW, root)
+            finally:
+                h.okx_instrument_states = old
+            self.assertTrue(any(p["kind"] == "STOPPED" and "AAA: stopped since 2026-12-01, state absent" in p["detail"] for p in found))
             self.assertFalse(any(p["kind"] == "GAP" and p["detail"].startswith("AAA:") for p in found))
-            self.assertFalse(any(p["kind"] in {"GAP", "MISSING"} and "AAA" in p["detail"] and "stopped" not in p["detail"] for p in found))
+
+    def test_trailing_holes_and_live_instrument_are_a_gap(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            uni = self.trailing_fixture(root)
+            old = h.okx_instrument_states
+            h.okx_instrument_states = lambda: {"AAA-X": "live", "BBB-X": "live"}
+            try:
+                found = h.check_okx_share_4h("okx-share-4h", self.rec(uni), root, NOW, root)
+            finally:
+                h.okx_instrument_states = old
+            self.assertTrue(any(p["kind"] == "GAP" and p["detail"].startswith("AAA:") for p in found))
+            self.assertFalse(any(p["kind"] == "STOPPED" for p in found))
+
+    def test_trailing_holes_and_endpoint_error_are_a_gap(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            uni = self.trailing_fixture(root)
+
+            def boom():
+                raise OSError("down")
+
+            old = h.okx_instrument_states
+            h.okx_instrument_states = boom
+            try:
+                found = h.check_okx_share_4h("okx-share-4h", self.rec(uni), root, NOW, root)
+            finally:
+                h.okx_instrument_states = old
+            self.assertTrue(any(p["kind"] == "GAP" and p["detail"].startswith("AAA:") for p in found))
+            self.assertTrue(any(p["kind"] == "GAP" and "instruments endpoint failed" in p["detail"] for p in found))
+            self.assertFalse(any(p["kind"] == "STOPPED" for p in found))
 
     def test_clean_series_passes(self):
         with tempfile.TemporaryDirectory() as d:
