@@ -1,0 +1,47 @@
+{
+  "bytes": 61843,
+  "columns": [
+    "ts",
+    "currency",
+    "base",
+    "instrument",
+    "expiry_ms",
+    "strike",
+    "cp",
+    "oi",
+    "volume_usd",
+    "mark_iv",
+    "mark_price",
+    "bid",
+    "ask",
+    "underlying_price",
+    "underlying_index",
+    "index_price"
+  ],
+  "complete": true,
+  "currencies": {
+    "BTC": {
+      "error": null,
+      "fetched_at_ms": 1798913485028,
+      "ok": true,
+      "rows": 990,
+      "us_out": 1798913484008022
+    },
+    "ETH": {
+      "error": null,
+      "fetched_at_ms": 1798913485367,
+      "ok": true,
+      "rows": 752,
+      "us_out": 1798913485033688
+    }
+  },
+  "failed": [],
+  "fetched_at": "2027-01-02T18:11:25Z",
+  "file": "2027-01-02/18.parquet",
+  "hour": "2027-01-02T18",
+  "partial": false,
+  "rows": 1742,
+  "sha256": "5f3fdb3d9cde59165609e604b6821da81b58c8e4b60c28cbfbc2351f94b5f3da",
+  "source": "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency={}&kind=option",
+  "ts_ms": 1798913485028
+}
