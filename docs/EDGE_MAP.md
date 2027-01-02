@@ -397,7 +397,7 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 - **Fake-edge checks:** Web vs API fee in forward lanes (audit F8); notice time vs publication time.
 - **Methods (17):** BLOCKED 6, PARTIAL 3, TESTED 6, UNTESTED 2. M015, M060, M061, M062, M155, M190, M260, M280, M282, M294, M400, M465, M1224, M1225, M1226, M1245, M679
 - **In the book of 151 strategies:** none
-- **Rounds:** confirmed none; partial none; null R188, R189, R267, R269, R271, R876; running R268, R270, R272, R1460
+- **Rounds:** confirmed none; partial none; null R188, R189, R267, R269, R271, R876; running R268, R270, R272, R1455, R1460
 - **Reading:** Rules NULL (R188, R189, R267, R269, R271 family failed its reality check); forward lanes R268, R270, R272 running.
 - **Gaps:** Other venues' notices (M280); wallet suspensions (M294); Korean caution flags (M465).
 - **Next:** Add the API-fee column to the forward lanes (M473).

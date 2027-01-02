@@ -269,10 +269,17 @@ def audit(root: Path) -> dict:
         return data["declared"], data["registered"]
 
     for directory, lane_rows in sorted(directories.items()):
-        if len(lane_rows) > 1:
+        moved_ids = reassignment(directory)
+        superseded = (moved_ids is not None and len(lane_rows) == 2
+                      and {row["id"] for row in lane_rows} == set(moved_ids))
+        if len(lane_rows) > 1 and not superseded:
             add("error", "DUPLICATE_LANE",
                 "Multiple registry rows claim this local experiment: "
                 + ", ".join(row["id"] for row in lane_rows), directory)
+        elif superseded:
+            add("info", "REGISTRY_ID_SUPERSEDED",
+                f"{moved_ids[0]} stays because the register is append-only; the lane is registered as {moved_ids[1]}.",
+                directory / REASSIGNMENT, moved_ids[1])
         spec = directory / "PREREG.md"
         side = prereg.sidecar(spec)
         spec_exists = is_file(spec)
@@ -307,10 +314,13 @@ def audit(root: Path) -> dict:
                     add("error", "REGISTRY_ID_INVALID", "PREREG must declare one valid Registry id.",
                         spec)
                 else:
-                    moved = reassignment(directory)
+                    moved = moved_ids
+                    registered_ids = {row["id"] for row in lane_rows}
                     for row in lane_rows:
                         if declared["id"] == row["id"]:
-                            if moved is not None:
+                            if moved is not None and not (
+                                    moved[0] == declared["id"] and moved[1] in registered_ids
+                                    and moved[1] != declared["id"]):
                                 add("warning", "REASSIGNMENT_UNUSED",
                                     "Reassignment file present, but the PREREG id matches the registry row.",
                                     directory / REASSIGNMENT, row["id"])

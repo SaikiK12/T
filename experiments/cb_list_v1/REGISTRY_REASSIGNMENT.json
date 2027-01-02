@@ -1,5 +1,5 @@
 {
  "declared": "R1455",
  "registered": "R1460",
- "reason": "R1455 was claimed first by PR #219 for oi_absorb_v1 (M675). This lane was frozen as R1455/M675 before that claim was seen, so it yields the ids. The frozen PREREG text is unchanged; the registry row is R1460 and the method is M679."
+ "reason": "R1455 was claimed first by PR #219 for oi_absorb_v1 (M675). This lane was frozen as R1455/M675 before that claim was seen, so it yields the ids. The frozen PREREG text is unchanged. The R1455 registry row stays because rounds.csv is append-only; the registered id is R1460 and the method is M679."
 }
