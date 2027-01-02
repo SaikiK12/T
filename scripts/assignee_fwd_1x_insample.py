@@ -119,25 +119,6 @@ def report():
     _, mean_fr, t_fr = a.score(frozen.day, m_fr, first, last)
     windows = weekend_windows()
     lot_overlap = sum(overlaps(int(e.t0), int(e.end), windows) for e in skip2.itertuples()) if len(skip2) else 0
-    # weekend book: 15% of 2,000 EUR a fill, first 19, from published R1422 weekend bp; R1447 has no 2,000-euro account
-    r1422 = {
-        "2026-10-02": 54, "2026-10-09": 43, "2026-10-16": 966, "2026-10-23": 552,
-        "2026-10-30": 10, "2026-11-06": 452,
-    }
-    # combined FCFS on one 2,000 EUR account: weekend fills occupy the account from Saturday 00:00 to Monday 04:00
-    # if that weekend had fills (all six R1422 weekends did). Assignee lots in those windows are skipped.
-    if len(skip2):
-        weekend_busy = skip2.apply(lambda e: overlaps(int(e.t0), int(e.end), windows), axis=1)
-        kept = skip2[~weekend_busy]
-    else:
-        kept = skip2
-    m_kept = a.money(kept) if len(kept) else pd.Series(dtype=float)
-    _, mean_kept, _ = a.score(kept.day, m_kept, first, last) if len(kept) else (None, 0.0, 0.0)
-    days = (B - A) / 86400
-    weekend_eur = 0.0
-    for friday, bp in r1422.items():
-        weekend_eur += 2000.0 * bp / 1e4
-    # R1447 published bp a fill, not an account; counted as overlap windows only
     lines = [
         "IN-SAMPLE, R1434 autumn already read, BTC and ETH, present lots. Not a read of R1435.",
         f"lots with dollars left after presence: {len(q)} of {n} queued; window {first.date()} to {last.date()}",
@@ -151,9 +132,10 @@ def report():
         f"R1434 lots of the 2,000 skip book held during an opened weekend window: {lot_overlap} of {len(skip2)} ({(lot_overlap / len(skip2) if len(skip2) else 0):.1%})",
         "Fill timestamps of those weekends are not in the committed read files; overlap uses the weekend hold window Saturday 00:00 to Monday 04:00 UTC.",
         f"assignee 1x skip book alone: {mean_skip:+.2f} EUR a day (1 $ = 1 EUR, assumed) beside cash {CASH:.2f}",
-        f"weekend R1422 published account on the six overlapping weekends: {weekend_eur / days:+.2f} EUR a day over the 88-day autumn, in-sample, from read.txt bp",
-        f"combined FCFS, assignee lots skipped while a weekend window is open: assignee {mean_kept:+.2f} EUR a day + weekend {weekend_eur / days:+.2f} = {mean_kept + weekend_eur / days:+.2f} EUR a day",
-        "R1447 published a mean a fill, not a 2,000 euro account, so its euros are not added.",
+        "Pairing at leverage 1 needs one shared 2,000 EUR gross cap across both lanes.",
+        "R1422's published weekend account is not leverage 1: 15% a fill, up to 19 fills, up to 2.85x gross.",
+        "The leverage-1 weekend figure is in PR #226: +2.23 EUR/day in-sample, R1425 program with the 700 $ served filter.",
+        "The joint capped figure is not computed.",
     ]
     text = "\n".join(lines)
     out = R / "experiments/assignee_fwd_1x/results/insample_overlap.txt"

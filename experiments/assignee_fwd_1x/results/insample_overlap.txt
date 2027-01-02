@@ -10,6 +10,7 @@ December weekends of R1434 (5, 12, 19, 26 December 2026) have no opened R1422/R1
 R1434 lots of the 2,000 skip book held during an opened weekend window: 12 of 77 (15.6%)
 Fill timestamps of those weekends are not in the committed read files; overlap uses the weekend hold window Saturday 00:00 to Monday 04:00 UTC.
 assignee 1x skip book alone: +2.61 EUR a day (1 $ = 1 EUR, assumed) beside cash 0.24
-weekend R1422 published account on the six overlapping weekends: +4.72 EUR a day over the 88-day autumn, in-sample, from read.txt bp
-combined FCFS, assignee lots skipped while a weekend window is open: assignee +1.80 EUR a day + weekend +4.72 = +6.52 EUR a day
-R1447 published a mean a fill, not a 2,000 euro account, so its euros are not added.
+Pairing at leverage 1 needs one shared 2,000 EUR gross cap across both lanes.
+R1422's published weekend account is not leverage 1: 15% a fill, up to 19 fills, up to 2.85x gross.
+The leverage-1 weekend figure is in PR #226: +2.23 EUR/day in-sample, R1425 program with the 700 $ served filter.
+The joint capped figure is not computed.
