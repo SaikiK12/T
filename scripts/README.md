@@ -212,7 +212,7 @@ line is the first line of the script's own docstring.
 
 </details>
 
-## Run: one lane's frozen measurement (401)
+## Run: one lane's frozen measurement (402)
 
 <details>
 <summary>Open the list</summary>
@@ -480,6 +480,7 @@ line is the first line of the script's own docstring.
 - [`run_resting_holiday.py`](run_resting_holiday.py): R1424 (M646), `experiments/resting_holiday_v1/PREREG.md`: R1422's waiting orders over the seven long week-ends of 2026 (three closed days instead of two), never read before.
 - [`run_resting_kraken.py`](run_resting_kraken.py): R1427 (M649), `experiments/resting_kraken_v1/PREREG.md`: R1422's waiting orders on Kraken's own share contracts at week-ends, judged on Kraken's real books and raw trades.
 - [`run_resting_lighter.py`](run_resting_lighter.py): R1423 (M645), `experiments/resting_lighter_v1/PREREG.md`: R1422's waiting orders, rule unchanged, in another platform's book (Lighter's share contracts, no fee), one read.
+- [`run_resting_ns.py`](run_resting_ns.py): R1426 (M648), `experiments/resting_ns_v1/PREREG.md`: R1422's waiting orders on trade.xyz's 14 index, commodity and FX contracts.
 - [`run_resting_okx.py`](run_resting_okx.py): R1429 (M651), `experiments/resting_okx_fwd/PREREG.md`: R1425's rule, one waiting purchase and one waiting sale at a time while New York is shut, on OKX Europe's own share contracts, at the cost ...
 - [`run_resting_weekend.py`](run_resting_weekend.py): R1422 (M644), `experiments/resting_weekend_v1/PREREG.md`: orders left waiting far from the price while New York is shut, on trade.xyz's share contracts, one read.
 - [`run_risk_limits.py`](run_risk_limits.py): R526 risk_limits_v1: what the live risk limits cost R525's design-gap books, and whether they remove the tail, as set out in experiments/risk_limits_v1/PREREG.md.
@@ -717,7 +718,7 @@ line is the first line of the script's own docstring.
 
 </details>
 
-## Tools and everything else (309)
+## Tools and everything else (311)
 
 <details>
 <summary>Open the list</summary>
@@ -853,6 +854,7 @@ line is the first line of the script's own docstring.
 - [`measure_market_break.py`](measure_market_break.py): M584 (MB1): after a calm week, more than half of the market breaks its one-week low on one day.
 - [`measure_onex_gap.py`](measure_onex_gap.py): ONEX1 and BSTP1 (docs/reviews/open_questions.md): a long on an EU-regulated venue whose funding formula has a small interest term (One Trading, 4% a year) or none (Bitstamp) against a short on ...
 - [`measure_option_benchmarks.py`](measure_option_benchmarks.py): M582: do option hedges sold as cheap or free beat holding less stock and more cash?.
+- [`measure_resting_cost.py`](measure_resting_cost.py): What a waiting order of R1422 pays, against the 7.85 bp a fill that page charged.
 - [`measure_skill_pay.py`](measure_skill_pay.py): What skill is paid when no capital is lent: free forecasting contests (M605) and sellers of predictions (M604).
 - [`measure_slot_margin.py`](measure_slot_margin.py): SLOT2 (docs/reviews/open_questions.md): the largest leverage of a two-venue carry book with no liquidation, by number of slots and by the days between two margin transfers.
 - [`measure_slots.py`](measure_slots.py): SLOT1 (docs/reviews/open_questions.md): R275's carry rule with 3, 5, 10 and 20 slots, net per unit of capital and the growth-optimal stake when venues can fail (scripts/stake_kelly.py).
@@ -933,6 +935,7 @@ line is the first line of the script's own docstring.
 - [`rebalance_run.py`](rebalance_run.py): REBALANCE replay (docs/reviews/rebalance_20261223.md): margin transfers between the Kraken-long and Hyperliquid-short accounts of CARRY_KHL on seen paths.
 - [`rebalance_sim.py`](rebalance_sim.py): Two margin accounts, not one pool: how often a levered design-gap book must move collateral between its venues, how much, and how close an account comes to liquidation between daily checks.
 - [`recording_segments.py`](recording_segments.py): Segment, verify or restore one explicit RECORDED file; never uploads or deletes originals.
+- [`recost_resting_weekend.py`](recost_resting_weekend.py): Replay R1422's already-read week-ends at each contract's own recorded waiting-order cost.
 - [`redeem_ext_fetch.py`](redeem_ext_fetch.py): Quote Balancer V3, Fluid DEX and Uniswap v4 for the 12 LSTs/LRTs of REDEEMDATA on its exact daily blocks (REDEEMEXT, 2026-12-25), retry REDEEMDATA's failed rows with smaller batches, recompute the ...
 - [`redeem_fetch.py`](redeem_fetch.py): Fetch daily executable quotes and redemption values of 12 LSTs/LRTs on Ethereum L1 (REDEEMDATA, 2026-12-24) into data/redeem_20261224.
 - [`registry_haircut.py`](registry_haircut.py): Haircut of the lab's live claims (plan step 5; playbook item 6): each claim's t against Harvey, Liu and Zhu's t > 3.0 bar and against a Bonferroni bar for the number of trials the lab has run in ...

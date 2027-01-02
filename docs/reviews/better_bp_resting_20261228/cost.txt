@@ -1,0 +1,27 @@
+cost of a waiting order, trade.xyz, 1,000 dollars, fee of the day included
+growth-mode tier 0: maker 0.30 bp, taker 0.90 bp; standard: maker 3.00, taker 9.00
+source: books/ and markets/ of claude/xyz-books-data; prices not read
+
+2026-11-13: 76 names, 4 of the 76 on the standard fee, median maker-taker 4.24 bp
+2026-11-20: 76 names, 4 of the 76 on the standard fee, median maker-taker 4.28 bp
+2026-11-27: 76 names, 4 of the 76 on the standard fee, median maker-taker 3.78 bp
+2026-12-04: 76 names, 4 of the 76 on the standard fee, median maker-taker 4.82 bp
+2026-12-11: 76 names, 4 of the 76 on the standard fee, median maker-taker 3.52 bp
+2026-12-18: 76 names, 4 of the 76 on the standard fee, median maker-taker 3.30 bp
+2026-12-25: 76 names, 4 of the 76 on the standard fee, median maker-taker 3.31 bp
+
+before Bruce ATS, week-ends of 14 November to 5 December: 76 names, 14590 name-hours
+  half-spread of 1,000 dollars, bp: median 2.84, mean 7.31
+  maker in, taker out, bp a fill: median 4.25, mean 9.08
+  taker both sides, bp a fill: median 7.90, mean 17.27
+  charged by R1422: 7.85
+  saving against 7.85, median: +3.60 bp a fill
+
+from 11 December, costs only: 76 names, 10941 name-hours
+  half-spread of 1,000 dollars, bp: median 2.03, mean 4.36
+  maker in, taker out, bp a fill: median 3.38, mean 6.13
+  taker both sides, bp a fill: median 6.16, mean 11.38
+  charged by R1422: 7.85
+  saving against 7.85, median: +4.47 bp a fill
+
+Monday 04:00 UTC exit, median half-spread of 1,000 dollars, bp: 2.08 over 7 Mondays
