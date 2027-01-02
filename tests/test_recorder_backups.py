@@ -117,10 +117,41 @@ class ClockBackup(unittest.TestCase):
         clock = text("claude-clock.yml")
         self.assertIn("claude-deribit-chain.yml", clock)
         self.assertIn('m -ge 11', clock)
+        self.assertIn('m -ge 41', clock)
+        self.assertIn('fire "e$h" claude-deribit-chain.yml', clock)
         deribit = text("claude-deribit-chain.yml")
         self.assertIn("11,41", deribit)
         self.assertIn("concurrency:", deribit)
         self.assertIn("cancel-in-progress: false", deribit)
+
+    def test_health_dispatch_at_12_and_full_once_a_day(self):
+        clock = text("claude-clock.yml")
+        health = text("data-health.yml")
+        self.assertIn("data-health.yml -f mode=hourly", clock)
+        self.assertIn("data-health.yml -f mode=full", clock)
+        self.assertIn('m -ge 12', clock)
+        self.assertIn('mode=full', health)
+        self.assertIn("concurrency:", health)
+        # Same windows the clock uses: health at :12, full only in the 08 UTC hour.
+        fired = []
+        for hour in range(24):
+            for minute in (11, 12, 16, 17, 41, 45):
+                if 12 <= minute < 17:
+                    mode = "full" if hour == 8 else "hourly"
+                    fired.append((hour, minute, "data-health.yml", mode))
+                if 41 <= minute < 46:
+                    fired.append((hour, minute, "claude-deribit-chain.yml", ""))
+        full = [row for row in fired if row[2] == "data-health.yml" and row[3] == "full"]
+        hourly = [row for row in fired if row[2] == "data-health.yml" and row[3] == "hourly"]
+        self.assertEqual({row[0] for row in full}, {8})
+        self.assertEqual(len({row[0] for row in hourly}), 23)
+        self.assertNotIn(8, {row[0] for row in hourly})
+        self.assertTrue(all(12 <= row[1] < 17 for row in full + hourly))
+        catchup = [row for row in fired if row[2] == "claude-deribit-chain.yml"]
+        self.assertEqual(len({row[0] for row in catchup}), 24)
+        self.assertTrue(all(41 <= row[1] < 46 for row in catchup))
+        self.assertEqual(clock.count("data-health.yml -f mode=full"), 1)
+        self.assertIn('date -u +%H)" = "08"', clock)
 
 
 class DeribitNoDuplicate(unittest.TestCase):
