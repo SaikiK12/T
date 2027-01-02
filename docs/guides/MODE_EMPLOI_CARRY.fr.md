@@ -51,7 +51,7 @@ de Kraken (+7,51 pb/jour), la règle de funding d'Hyperliquid n'apporte que +0,1
 |---|---|---|---|
 | [Mapping de décembre](../archive/december_decision_20261125.md) §1, §3 | 1re mise : au plus le plus petit de 2 000 $ (plafond des PREREG) et 2 000 € (page des lectures, ligne R510) ; 10 000 € seulement avec un avantage mesuré en avant d'au moins 5 %/an après décroissance | 1x sur les deux comptes (resserré le 2026-12-22) | une calibration, pas un revenu |
 | Allocateur v2 | à jour dans la sortie de l'allocateur | à jour dans la sortie de l'allocateur | « gains plus gros » : Kelly sous une limite de perte (sizing §3) |
-| Barbell de SIZING | 3 à 4 % (à jour dans la sortie de l'allocateur, [barbell.json](../../research/allocator/barbell.json)) | 1,5x (demi-Kelly). Sur l'été 2026 seul (juin à septembre), le même calcul donne environ 1,1x ([sizing_v2](../reviews/sizing_v2_20261223.md), T1) | « petites pertes » : la perte d'une année sur 100 de la poche ne dépasse pas les intérêts du reste |
+| Barbell de SIZING | 3 à 4 % (à jour dans la sortie de l'allocateur, [barbell.json](../../research/allocator/barbell.json)) | 1x pour la mise ([fiche A1](../STRATEGY_BOOK.md), SLOT2). Le demi-Kelly de SIZING reste 1,5x comme calcul ; sur l'été 2026 seul, environ 1,1x ([sizing_v2](../reviews/sizing_v2_20261223.md), T1) | « petites pertes » : la perte d'une année sur 100 de la poche ne dépasse pas les intérêts du reste |
 
 **Les deux contrôles qui débloquent le carry** : ton accès aux dérivés Kraken depuis la France
 (`kraken_eea_derivatives_access`) et le montant dont tu acceptes de perdre la moitié d'un coup
@@ -80,7 +80,7 @@ un aller-retour de 10 USDC qui n'arrive pas (n° 5) : sans virement entre les de
 | 7 | Intérêt sur pertes non couvertes | Rien à faire avec le coussin USDC ; après quelques semaines, History > « Derivatives ledger » ne montre aucune ligne d'intérêt horaire (ligne 15) | 0 € |
 | 8 | Auto Earn sur l'USDC en marge (facultatif) | Unified Wallet activé, Auto Earn sur l'USDC, une petite position ouverte : la marge disponible compte-t-elle l'USDC, le ledger montre-t-il la récompense de la semaine ? Gain : cas b moins cas a (à jour dans la sortie de l'allocateur) (ligne 4) | petite position |
 | 9 | Portfolio margin Hyperliquid (facultatif) | Seulement au-delà de 10 000 $ sur Hyperliquid : page Portfolio, à activer avant d'ouvrir les shorts (ligne 5) | 0 € |
-| 10 | Levier 10x | À laisser à « non » : le carry reste à 2x au plus (ligne 2) | — |
+| 10 | Levier 10x | À laisser à « non » : le carry de la mise reste à 1x ([fiche A1](../STRATEGY_BOOK.md), SLOT2) | — |
 | 11 | HLP, LLP, Orderly/Extended | Rien aujourd'hui ; à revoir seulement si R446/R447 (8 février 2027) ou R620 (23 mars 2027) passent (lignes 6-8) | — |
 | 12 | Impôts | En parallèle, avant la déclaration de 2027 (section 6 ; ligne 16) | — |
 
@@ -110,18 +110,22 @@ d'intérêt horaires apparaissent dans le « Derivatives ledger » (contrôle 7)
 qu'environ un virement par an à 2x sur les 297 jours avec de vrais prix ([sizing_v2](../reviews/sizing_v2_20261223.md),
 T2 ; sizing §2.2 en comptait 0 sur des jours sans prix) : 47 / 53 est prudent.
 
-**3.4 Le levier, choisi une fois.** *Quoi.* Un levier fixe, 2x au plus. *Pourquoi.* À 3x, la mèche du 10 octobre 2025
-liquide un compte sur 19 % des jours de départ, contre 0 % à 2x (sizing §2.5) ; ce jour-là, à 2x, le compte Kraken d'un
-panier large est passé à 1 point du seuil sur les plus bas des transactions, environ 5 sur le prix « mark » (tail_evt,
-« Is 2x defensible? »). Le Kelly exact bute sur le plafond de 3x, d'où le demi-Kelly à 1,5x (sizing §2.5). SIZING2
-(R928) le garde sur les 297 jours avec de vrais prix, mais sur l'été 2026 seul (juin à septembre), le même calcul donne
-environ 1,1x ([sizing_v2](../reviews/sizing_v2_20261223.md), T1). *Pas de bascule au jour le jour.* Sur des paires
+**3.4 Le levier, choisi une fois.** *Quoi.* Un levier fixe, **1x**, celui de la mise 1
+([fiche A1](../STRATEGY_BOOK.md), SLOT2). *Pourquoi.* Sur trois ans et demi de Binance +
+Hyperliquid, un compte à 1,5x aurait été liquidé : une pièce vendue triple en une heure (ACE, 14 août 2026) ou
+grossit pendant des mois. Kraken + Hyperliquid seul aurait tenu à 1,5x, mais sur neuf mois seulement. À 3x, la mèche
+du 10 octobre 2025 liquide un compte sur 19 % des jours de départ, contre 0 % à 2x (sizing §2.5) ; ce jour-là, à 2x,
+le compte Kraken d'un panier large est passé à 1 point du seuil sur les plus bas des transactions, environ 5 sur le
+prix « mark » (tail_evt, « Is 2x defensible? »). Le Kelly exact bute sur le plafond de 3x, d'où le demi-Kelly à 1,5x
+de SIZING (sizing §2.5) : c'est un calcul, pas la mise. SIZING2 (R928) le garde sur les 297 jours avec de vrais prix,
+mais sur l'été 2026 seul (juin à septembre), le même calcul donne environ 1,1x
+([sizing_v2](../reviews/sizing_v2_20261223.md), T1). *Pas de bascule au jour le jour.* Sur des paires
 isolées, un plafond 2x/1x piloté par la part des liquidations Kraken (G3, t 6,00 pour prédire les jours dangereux)
 perd 3,96 pb/jour aux coûts doublés, contre −0,29 en 2x fixe et +1,38 en 1x fixe ; les bascules coûtent à elles seules
 4,18 pb/jour ([x_cascade_v1](../../experiments/x_cascade_v1/FINDINGS.md), « Dynamic 2x/1x book »).
 
 **3.5 La taille d'une jambe.** *Quoi.* Une jambe = capital du carry × levier ÷ 40 (deux comptes, 20 emplacements) :
-4 000 € de carry à 2x donnent 200 € par jambe. *Pourquoi.* C'est la taille que CAPACITY a mesurée, et la taille ne limite
+2 000 € de carry à 1x donnent 50 € par jambe. *Pourquoi.* C'est la taille que CAPACITY a mesurée, et la taille ne limite
 pas ce carry : passer de 2 000 à 50 000 € coûte 0,12 pb/jour à 1x et 0,43 à 2x ; ce qui décide, c'est le niveau du
 funding ([kraken_capacity](../reviews/kraken_capacity_20261223.md), résumé et « Size costs little »). Au-delà de
 100 000 €, ses chiffres sont extrapolés.
@@ -160,7 +164,7 @@ suivent la même crypto (rendements corrélés à 0,9 ou plus sur 30 jours) (PRE
 règle gelée que le labo mesure en avant, avec des coûts mesurés ; ce guide n'en invente pas d'autre.
 
 **4.2 La répartition (2 minutes).** *Quoi.* Lire la valeur de chaque compte en dollars (Hyperliquid : page Portfolio) ;
-part Kraken = Kraken ÷ (Kraken + Hyperliquid). Si Kraken passe sous 30 % du total, ou Hyperliquid sous 33 % (34 % à 2x),
+part Kraken = Kraken ÷ (Kraken + Hyperliquid). Si Kraken passe sous 30 % du total, ou Hyperliquid sous 33 % (la mise est à 1x),
 envoyer des USDC du compte riche vers le compte pauvre pour revenir à 47 / 53, soit environ 17 à 20 % du capital.
 Regarder aussi la distance à la liquidation qu'affiche chaque plateforme (mapping §3, « Daily checks »). *Pourquoi.*
 Cette bande a demandé 2,6 / 5,9 / 8,9 virements par an à 1x / 1,5x / 2x sur un panier de 20 cryptos, de juin 2022 à

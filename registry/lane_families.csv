@@ -464,6 +464,7 @@ resting_holiday_v1,calendar
 resting_fwd,calendar
 resting_asia_v1,calendar
 resting_kraken_v1,calendar
+resting_ns_v1,calendar
 resting_okx_fwd,calendar
 resting_served,infra
 token_premium_v1,settle
@@ -492,3 +493,4 @@ resting_futures_fwd,calendar
 resting_asia_weekend_v1,calendar
 oi_absorb_v1,micro
 oi_absorb_deribit_v1,micro
+cb_list_v1,events

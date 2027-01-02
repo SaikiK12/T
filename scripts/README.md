@@ -102,7 +102,7 @@ line is the first line of the script's own docstring.
 
 </details>
 
-## Record: point-in-time collectors (cannot be backfilled) (50)
+## Record: point-in-time collectors (cannot be backfilled) (51)
 
 <details>
 <summary>Open the list</summary>
@@ -112,6 +112,7 @@ line is the first line of the script's own docstring.
 - [`record_commodity_perps.py`](record_commodity_perps.py): Best quote, trades and reference prices of the 24/7 commodity and index perps on Hyperliquid (HIP-3 `xyz` dex) and Kraken Futures, plus Binance's own TradFi perps, side by side (M443 WTI ...
 - [`record_cuho.py`](record_cuho.py): Recorder for trade.xyz's other futures-referenced perps, COPPER and HO (DIESEL), and the contracts they reference.
 - [`record_deribit_chain.py`](record_deribit_chain.py): Hourly snapshot of the Deribit option chains (BTC, ETH, and the USDC-settled ones such as SOL and XRP): open interest, mark implied volatility, prices and the underlying of every listed option, ...
+- [`record_deribit_hourly.py`](record_deribit_hourly.py): Hourly GitHub snapshot of Deribit's BTC and ETH option chains: open interest, mark IV, mark price, underlying and timestamp of every listed option, from one public request per currency (no key).
 - [`record_dex_prices.py`](record_dex_prices.py): Hourly on-chain pool prices next to the MEXC perp price of the same coin, for M288 (DEX-CEX gap; the prop trader's "on-chain AMMs against exchange futures", docs/VENUE_STRUCTURE.md).
 - [`record_dex_vaults.py`](record_dex_vaults.py): Recorder for two public liquidity vaults on perp DEXes that do not exclude France (M505): Hyperliquid's HLP vault and Lighter's LLP pool.
 - [`record_digest.py`](record_digest.py): Append a SHA-256 digest of every recorder file under data/recorders/ to experiments/recorders/journal/digests.csv (committed).
@@ -211,7 +212,7 @@ line is the first line of the script's own docstring.
 
 </details>
 
-## Run: one lane's frozen measurement (401)
+## Run: one lane's frozen measurement (403)
 
 <details>
 <summary>Open the list</summary>
@@ -263,6 +264,7 @@ line is the first line of the script's own docstring.
 - [`run_carryhurdle.py`](run_carryhurdle.py): carryhurdle_v1 (R483, M478/M481, gate 0): do the lab's audited cross-venue carry books beat the passive stablecoin yields that harvest the same payer (Ethena sUSDe) or lend the same dollars (Aave ...
 - [`run_cascmkt.py`](run_cascmkt.py): cascmkt_v1 (R253): buy the equal-weight market for 24 h after an hour in which at least 3 top-50 perps show R252's long-cascade trigger, as set out in experiments/cascmkt_v1/PREREG.md.
 - [`run_catch_push.py`](run_catch_push.py): Catch a push (M669): when a coin has moved 3% from the last price of the hour before, a small robot leaves one order further away; served or not on every real trade of Hyperliquid ...
+- [`run_cb_list.py`](run_cb_list.py): R1455: fade a Coinbase spot listing on the Binance USDT perp that already trades.
 - [`run_cbprem.py`](run_cbprem.py): cbprem_v1 (R210): the Coinbase premium as a BTC/ETH signal, as set out in experiments/cbprem_v1/PREREG.md.
 - [`run_cde_carry_screen.py`](run_cde_carry_screen.py): R424 sole offline fixed CDE/Kraken net proxy screen; no native journal or HTTP.
 - [`run_cde_rate_contract.py`](run_cde_rate_contract.py): R423 one-run exact Advanced/MDA field qualification; no return or rate summary.
@@ -479,6 +481,7 @@ line is the first line of the script's own docstring.
 - [`run_resting_holiday.py`](run_resting_holiday.py): R1424 (M646), `experiments/resting_holiday_v1/PREREG.md`: R1422's waiting orders over the seven long week-ends of 2026 (three closed days instead of two), never read before.
 - [`run_resting_kraken.py`](run_resting_kraken.py): R1427 (M649), `experiments/resting_kraken_v1/PREREG.md`: R1422's waiting orders on Kraken's own share contracts at week-ends, judged on Kraken's real books and raw trades.
 - [`run_resting_lighter.py`](run_resting_lighter.py): R1423 (M645), `experiments/resting_lighter_v1/PREREG.md`: R1422's waiting orders, rule unchanged, in another platform's book (Lighter's share contracts, no fee), one read.
+- [`run_resting_ns.py`](run_resting_ns.py): R1426 (M648), `experiments/resting_ns_v1/PREREG.md`: R1422's waiting orders on trade.xyz's 14 index, commodity and FX contracts.
 - [`run_resting_okx.py`](run_resting_okx.py): R1429 (M651), `experiments/resting_okx_fwd/PREREG.md`: R1425's rule, one waiting purchase and one waiting sale at a time while New York is shut, on OKX Europe's own share contracts, at the cost ...
 - [`run_resting_weekend.py`](run_resting_weekend.py): R1422 (M644), `experiments/resting_weekend_v1/PREREG.md`: orders left waiting far from the price while New York is shut, on trade.xyz's share contracts, one read.
 - [`run_risk_limits.py`](run_risk_limits.py): R526 risk_limits_v1: what the live risk limits cost R525's design-gap books, and whether they remove the tail, as set out in experiments/risk_limits_v1/PREREG.md.
@@ -620,7 +623,7 @@ line is the first line of the script's own docstring.
 
 </details>
 
-## Check: parity, audits and integrity (54)
+## Check: parity, audits and integrity (55)
 
 <details>
 <summary>Open the list</summary>
@@ -640,6 +643,7 @@ line is the first line of the script's own docstring.
 - [`check_cde_carry_screen.py`](check_cde_carry_screen.py): Independent Decimal identities on R424 serialized accounts, not a second strategy run.
 - [`check_confidence.py`](check_confidence.py): Independent R331 OHLC-feature/logit/calibration/selection/Fraction cash audit.
 - [`check_continuation_control.py`](check_continuation_control.py): Independent rational policy enumeration and saved-account audit for R323.
+- [`check_data_health.py`](check_data_health.py): Read-only recorder watchdog: freshness from timestamps inside the data, empty or thin files, gaps, carry holes, late R200 hours, failed or stuck workflow runs.
 - [`check_dated_carry.py`](check_dated_carry.py): Independent stdlib/Fraction audit of every R327 value and packed cash row.
 - [`check_dated_carry_v2.py`](check_dated_carry_v2.py): R328 label/lineage wrapper around the frozen independent R327 raw oracle.
 - [`check_dependent_null.py`](check_dependent_null.py): Independent literal R321 binomial/OBM/selected-bootstrap arithmetic audit.
@@ -715,7 +719,7 @@ line is the first line of the script's own docstring.
 
 </details>
 
-## Tools and everything else (309)
+## Tools and everything else (312)
 
 <details>
 <summary>Open the list</summary>
@@ -753,6 +757,7 @@ line is the first line of the script's own docstring.
 - [`c_run_zerofee.py`](c_run_zerofee.py): R702 c_zerofee_hedge_v1: a passive touch quote on a zero or near-zero maker-fee venue (Lighter Standard, MEXC USDT-M), filled only by public trades strictly through the limit, held to a markout or ...
 - [`calepin.py`](calepin.py): The owner's notebook: the few methods that gained, their months, their state now and the day they are checked next (owner, 2026-12-31).
 - [`calib_settlelit_fwd.py`](calib_settlelit_fwd.py): R364 settlelit_fwd: the look bounds' size and power, from R363's frozen hops, before the freeze.
+- [`capital_share.py`](capital_share.py): Capital time-sharing and venue haircut on one 2,000 EUR account.
 - [`capture_mexc_funding_forecasts.py`](capture_mexc_funding_forecasts.py): One-shot public MEXC next-funding capture.
 - [`carry_audit.py`](carry_audit.py): Engine against clean room on pre-forward data (CARRYAUDIT, 2026-12-22; docs/reviews/carry_audit_20261222.md).
 - [`carry_cleanroom.py`](carry_cleanroom.py): Clean-room funding cash for one carry pair-leg, rebuilt from raw settlements and daily prices (CARRYAUDIT, 2026-12-22).
@@ -851,6 +856,7 @@ line is the first line of the script's own docstring.
 - [`measure_market_break.py`](measure_market_break.py): M584 (MB1): after a calm week, more than half of the market breaks its one-week low on one day.
 - [`measure_onex_gap.py`](measure_onex_gap.py): ONEX1 and BSTP1 (docs/reviews/open_questions.md): a long on an EU-regulated venue whose funding formula has a small interest term (One Trading, 4% a year) or none (Bitstamp) against a short on ...
 - [`measure_option_benchmarks.py`](measure_option_benchmarks.py): M582: do option hedges sold as cheap or free beat holding less stock and more cash?.
+- [`measure_resting_cost.py`](measure_resting_cost.py): What a waiting order of R1422 pays, against the 7.85 bp a fill that page charged.
 - [`measure_skill_pay.py`](measure_skill_pay.py): What skill is paid when no capital is lent: free forecasting contests (M605) and sellers of predictions (M604).
 - [`measure_slot_margin.py`](measure_slot_margin.py): SLOT2 (docs/reviews/open_questions.md): the largest leverage of a two-venue carry book with no liquidation, by number of slots and by the days between two margin transfers.
 - [`measure_slots.py`](measure_slots.py): SLOT1 (docs/reviews/open_questions.md): R275's carry rule with 3, 5, 10 and 20 slots, net per unit of capital and the growth-optimal stake when venues can fail (scripts/stake_kelly.py).
@@ -931,6 +937,7 @@ line is the first line of the script's own docstring.
 - [`rebalance_run.py`](rebalance_run.py): REBALANCE replay (docs/reviews/rebalance_20261223.md): margin transfers between the Kraken-long and Hyperliquid-short accounts of CARRY_KHL on seen paths.
 - [`rebalance_sim.py`](rebalance_sim.py): Two margin accounts, not one pool: how often a levered design-gap book must move collateral between its venues, how much, and how close an account comes to liquidation between daily checks.
 - [`recording_segments.py`](recording_segments.py): Segment, verify or restore one explicit RECORDED file; never uploads or deletes originals.
+- [`recost_resting_weekend.py`](recost_resting_weekend.py): Replay R1422's already-read week-ends at each contract's own recorded waiting-order cost.
 - [`redeem_ext_fetch.py`](redeem_ext_fetch.py): Quote Balancer V3, Fluid DEX and Uniswap v4 for the 12 LSTs/LRTs of REDEEMDATA on its exact daily blocks (REDEEMEXT, 2026-12-25), retry REDEEMDATA's failed rows with smaller batches, recompute the ...
 - [`redeem_fetch.py`](redeem_fetch.py): Fetch daily executable quotes and redemption values of 12 LSTs/LRTs on Ethereum L1 (REDEEMDATA, 2026-12-24) into data/redeem_20261224.
 - [`registry_haircut.py`](registry_haircut.py): Haircut of the lab's live claims (plan step 5; playbook item 6): each claim's t against Harvey, Liu and Zhu's t > 3.0 bar and against a Bonferroni bar for the number of trials the lab has run in ...
