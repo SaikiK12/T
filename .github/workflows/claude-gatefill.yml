@@ -3,8 +3,8 @@ name: R498 Gate resting-order forward (Claude)
 # least 70 minutes earlier from Gate's and Binance's public trade tapes, then places new paper orders from Gate's live
 # book on the Gate contracts of R390's open book. Paper only: public market data, no key, no account, no order.
 # The script verifies its frozen PREREG first; it places nothing at or after 2026-12-01 00:00 UTC and only settles.
-# Quiet by design (owner, 2026-11-16: no tick e-mails): every step continues on error, so a run never ends red and
-# GitHub sends no failure e-mail. Health is read from experiments/gatefill_fwd/journal/ticks.csv and the lane census.
+# A failed tick still commits whatever the journal wrote, then the run ends red so a silent miss is visible.
+# Health is also read from experiments/gatefill_fwd/journal/ticks.csv and the lane census.
 on:
   schedule:
     - cron: '47 */2 * * *'
@@ -34,7 +34,6 @@ jobs:
           cache: pip
           cache-dependency-path: requirements-test.lock
       - name: Install locked runtime
-        continue-on-error: true
         run: |
           python -m pip install uv==0.12.23
           uv venv --python 3.12.14 .venv
@@ -45,7 +44,6 @@ jobs:
         run: timeout 2400 .venv/bin/python scripts/forward_gatefill.py
       - name: Commit the journal
         if: always() && steps.tick.outcome != 'skipped'
-        continue-on-error: true
         run: |
           set -eu
           git config user.name 'github-actions[bot]'
@@ -59,3 +57,8 @@ jobs:
             sleep $((i * 10))
           done
           echo "push failed after 5 tries"; exit 1
+      - name: Fail the run when the tick failed
+        if: steps.tick.outcome == 'failure'
+        run: |
+          echo "R498 tick failed"
+          exit 1

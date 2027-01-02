@@ -245,9 +245,11 @@ Tous les documents, rangés par rôle. Chaque liste s'ouvre d'un clic.
 ### 7. Audits and reviews
 
 <details>
-<summary>Audits et relectures (224 liens)</summary>
+<summary>Audits et relectures (225 liens)</summary>
 
 - **Dated reviews in `docs/reviews/`, newest first:**
+  - [Kraken carry cost: 7 bp against the measured 23 bp, 2027-01-02](reviews/kraken_cost_20270102.md):
+    frozen 7 bp constants stay; R508 and R920 recosted from committed daily files; other Kraken lanes left unrecosted where the files cannot split the legs.
   - [What is still open for better basis points, 2026-12-27](reviews/open_leads_20261227.md):
     Orderly's BVIV book, one look, 46 bp a side. Under the full-week bar, above the recent week-end bar. Not a net. Stake stays cash.
   - [Where better basis points can come from, 2026-12-27](reviews/better_bp_20261227.md):

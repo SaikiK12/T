@@ -38,8 +38,10 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
       - name: Record the minutes
+        id: rec
         run: python3 scripts/record_xyz_minutes.py --out .minutes-data
       - name: Keep them
+        if: always() && steps.rec.outcome != 'skipped'
         run: |
           set -eu
           cd .minutes-data
@@ -52,3 +54,8 @@ jobs:
             sleep $((i * 10))
           done
           echo "push failed"; exit 1
+      - name: Fail the run when the minutes were not recorded
+        if: steps.rec.outcome == 'failure'
+        run: |
+          echo "minutes recorder failed"
+          exit 1

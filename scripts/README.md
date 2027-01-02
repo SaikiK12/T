@@ -102,7 +102,7 @@ line is the first line of the script's own docstring.
 
 </details>
 
-## Record: point-in-time collectors (cannot be backfilled) (50)
+## Record: point-in-time collectors (cannot be backfilled) (51)
 
 <details>
 <summary>Open the list</summary>
@@ -112,6 +112,7 @@ line is the first line of the script's own docstring.
 - [`record_commodity_perps.py`](record_commodity_perps.py): Best quote, trades and reference prices of the 24/7 commodity and index perps on Hyperliquid (HIP-3 `xyz` dex) and Kraken Futures, plus Binance's own TradFi perps, side by side (M443 WTI ...
 - [`record_cuho.py`](record_cuho.py): Recorder for trade.xyz's other futures-referenced perps, COPPER and HO (DIESEL), and the contracts they reference.
 - [`record_deribit_chain.py`](record_deribit_chain.py): Hourly snapshot of the Deribit option chains (BTC, ETH, and the USDC-settled ones such as SOL and XRP): open interest, mark implied volatility, prices and the underlying of every listed option, ...
+- [`record_deribit_hourly.py`](record_deribit_hourly.py): Hourly GitHub snapshot of Deribit's BTC and ETH option chains: open interest, mark IV, mark price, underlying and timestamp of every listed option, from one public request per currency (no key).
 - [`record_dex_prices.py`](record_dex_prices.py): Hourly on-chain pool prices next to the MEXC perp price of the same coin, for M288 (DEX-CEX gap; the prop trader's "on-chain AMMs against exchange futures", docs/VENUE_STRUCTURE.md).
 - [`record_dex_vaults.py`](record_dex_vaults.py): Recorder for two public liquidity vaults on perp DEXes that do not exclude France (M505): Hyperliquid's HLP vault and Lighter's LLP pool.
 - [`record_digest.py`](record_digest.py): Append a SHA-256 digest of every recorder file under data/recorders/ to experiments/recorders/journal/digests.csv (committed).
@@ -620,7 +621,7 @@ line is the first line of the script's own docstring.
 
 </details>
 
-## Check: parity, audits and integrity (54)
+## Check: parity, audits and integrity (55)
 
 <details>
 <summary>Open the list</summary>
@@ -640,6 +641,7 @@ line is the first line of the script's own docstring.
 - [`check_cde_carry_screen.py`](check_cde_carry_screen.py): Independent Decimal identities on R424 serialized accounts, not a second strategy run.
 - [`check_confidence.py`](check_confidence.py): Independent R331 OHLC-feature/logit/calibration/selection/Fraction cash audit.
 - [`check_continuation_control.py`](check_continuation_control.py): Independent rational policy enumeration and saved-account audit for R323.
+- [`check_data_health.py`](check_data_health.py): Read-only recorder watchdog: freshness from timestamps inside the data, empty or thin files, gaps, carry holes, late R200 hours, failed or stuck workflow runs.
 - [`check_dated_carry.py`](check_dated_carry.py): Independent stdlib/Fraction audit of every R327 value and packed cash row.
 - [`check_dated_carry_v2.py`](check_dated_carry_v2.py): R328 label/lineage wrapper around the frozen independent R327 raw oracle.
 - [`check_dependent_null.py`](check_dependent_null.py): Independent literal R321 binomial/OBM/selected-bootstrap arithmetic audit.
