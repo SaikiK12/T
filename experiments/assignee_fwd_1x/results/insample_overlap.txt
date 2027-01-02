@@ -12,3 +12,4 @@ Fill timestamps of those weekends are not in the committed read files; overlap u
 assignee 1x skip book alone: +2.61 USD a day, +2.47 EUR a day beside cash 0.24 EUR
 EUR conversion: ECB euro reference rate, 31 December 2026, 1.0585 USD per EUR.
 Weekend overlap frequency: 12 of 77 lots, window-level. The joint capped figure is not computed.
+forecast timestamps originally a 12:00Z placeholder; corrected to commit time fb9ba6b38ea983d1506db21d5091f17604f5ab64 on 2027-01-02.

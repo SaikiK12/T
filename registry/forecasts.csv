@@ -1157,8 +1157,8 @@ F1245,forecast,R1454 PAYS,2026-12-31T19:08Z,t at Student's one-sided 5% bar,0.32
 F1246,forecast,R1454 LOSES,2026-12-31T19:08Z,mean zero or less,0.3,experiments/resting_asia_weekend_v1/PREREG.md,,critic 0.3
 F1245,resolve,R1454 PAYS,2026-12-31T19:16Z,,,experiments/resting_asia_weekend_v1/FINDINGS.md,1,t 2.15; 1.77 on real trades
 F1246,resolve,R1454 LOSES,2026-12-31T19:16Z,,,experiments/resting_asia_weekend_v1/FINDINGS.md,0,mean +59 bp
-F1253,forecast,R1459-pays,2027-01-02T12:00Z,R1459 reads PAYS on 30 December 2026 to 31 March 2027,0.14,experiments/assignee_fwd_1x/PREREG.md,,hold cap 2000; written before freeze
-F1254,forecast,R1459-undecided,2027-01-02T12:00Z,R1459 reads UNDECIDED,0.59,experiments/assignee_fwd_1x/PREREG.md,,
-F1255,forecast,R1459-toofew,2027-01-02T12:00Z,R1459 reads TOO FEW,0.12,experiments/assignee_fwd_1x/PREREG.md,,
-F1256,forecast,R1459-toosmall,2027-01-02T12:00Z,R1459 reads TOO SMALL,0.12,experiments/assignee_fwd_1x/PREREG.md,,
-F1257,forecast,R1459-loses,2027-01-02T12:00Z,R1459 reads LOSES,0.03,experiments/assignee_fwd_1x/PREREG.md,,
+F1253,forecast,R1459-pays,2027-01-02T11:57:59Z,R1459 reads PAYS on 30 December 2026 to 31 March 2027,0.14,experiments/assignee_fwd_1x/PREREG.md,,hold cap 2000; written before freeze
+F1254,forecast,R1459-undecided,2027-01-02T11:57:59Z,R1459 reads UNDECIDED,0.59,experiments/assignee_fwd_1x/PREREG.md,,
+F1255,forecast,R1459-toofew,2027-01-02T11:57:59Z,R1459 reads TOO FEW,0.12,experiments/assignee_fwd_1x/PREREG.md,,
+F1256,forecast,R1459-toosmall,2027-01-02T11:57:59Z,R1459 reads TOO SMALL,0.12,experiments/assignee_fwd_1x/PREREG.md,,
+F1257,forecast,R1459-loses,2027-01-02T11:57:59Z,R1459 reads LOSES,0.03,experiments/assignee_fwd_1x/PREREG.md,,
