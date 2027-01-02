@@ -1,0 +1,22 @@
+BTC and ETH, autumn 2026: 122 of 122 lots copied
+  sold in a hurry 5 s after, no hedge (as R1434 read)             115 lots  +12.9 bp a dollar, +3.22 $/day, t +2.13, worst day -18.7, won 65%
+  hedged after 2 s, waiting order 0 bp from the fair price        110 lots   +5.6 bp a dollar, +1.33 $/day, t +1.14, worst day -36.6, won 66%
+  hedged after 2 s, waiting order 2 bp from the fair price        109 lots   +4.7 bp a dollar, +1.09 $/day, t +1.10, worst day -34.7, won 66%
+  hedged after 2 s, waiting order 5 bp from the fair price        107 lots   +3.9 bp a dollar, +0.91 $/day, t +0.99, worst day -40.4, won 68%
+  hedged after 2 s, waiting order 10 bp from the fair price       106 lots   +4.2 bp a dollar, +0.96 $/day, t +0.90, worst day -45.9, won 66%
+
+80 worst hours, October 2025 to August 2026: 54 forced sales, 16 days; Binance's move for whoever takes the other side 2 s after, bp
+  a sale       -60s +66.5 5s -1.8 10s -2.0 20s -1.6 30s -6.4 60s -21.8 120s -13.4 300s -4.8 600s +15.0 1800s -17.5
+  middle sale  -60s +56.2 5s -0.6 10s +1.6 20s +3.1 30s +2.2 60s +2.0 120s +13.9 300s +20.8 600s +23.2 1800s +1.5
+  a day        -60s +80.9 5s -3.1 10s -2.2 20s +4.1 30s -1.4 60s -8.7 120s -7.0 300s +18.1 600s +46.6 1800s +41.8
+  t by day     -60s +5.1 5s -0.9 10s -0.3 20s +0.7 30s -0.1 60s -0.6 120s -0.3 300s +1.0 600s +2.2 1800s +1.3
+27 August to 30 September 2026: 56 forced sales, 17 days; Binance's move for whoever takes the other side 2 s after, bp
+  a sale       -60s +50.2 5s +1.9 10s +0.6 20s +5.4 30s +2.2 60s +0.7 120s +0.7 300s +3.4 600s -2.0 1800s -6.6
+  middle sale  -60s +41.9 5s +2.0 10s +1.4 20s +4.1 30s -0.6 60s +0.9 120s +6.4 300s +11.8 600s -4.1 1800s -11.6
+  a day        -60s +47.7 5s +1.2 10s +1.9 20s +4.4 30s +3.8 60s +0.4 120s +0.9 300s +4.7 600s -1.0 1800s -1.7
+  t by day     -60s +10.1 5s +1.0 10s +0.7 20s +1.4 30s +0.9 60s +0.1 120s +0.1 300s +0.5 600s -0.1 1800s -0.1
+autumn 2026: 449 forced sales, 65 days; Binance's move for whoever takes the other side 2 s after, bp
+  a sale       -60s +59.1 5s +0.4 10s +0.1 20s -1.1 30s -1.0 60s -1.9 120s -3.1 300s +3.6 600s +9.9 1800s -3.8
+  middle sale  -60s +52.8 5s +0.8 10s +3.0 20s +3.5 30s +3.8 60s +2.4 120s +4.0 300s +8.0 600s +13.1 1800s +7.2
+  a day        -60s +50.9 5s -0.5 10s -1.1 20s -1.7 30s -0.7 60s +0.6 120s +1.4 300s +4.4 600s +12.6 1800s +9.7
+  t by day     -60s +18.9 5s -0.7 10s -0.8 20s -1.1 30s -0.5 60s +0.3 120s +0.6 300s +1.4 600s +3.2 1800s +1.9

@@ -1,0 +1,6 @@
+{
+ "scripts/run_prize_quoters.py": "9badd6f01d4b56111ce6af67162c15bd1626472bb40a14aa7f691eacae34eb9b",
+ "docs/provenance/lighter_prize.json": "d62978ee0a1e386ba62ed35149c30278618d326a28b4eccec3fc0691b448fbfb",
+ "tests/test_run_prize_quoters.py": "7a87072cde2cf04a46d5cc80cae6ec29ce9d770df2444b77094bfa841945baf8",
+ "experiments/prize_quoters_v1/results/design.txt": "0b318b4f5e0ff1aaaad6a3a00f76b39d18c172917c529e2b6f777253fec5898f"
+}

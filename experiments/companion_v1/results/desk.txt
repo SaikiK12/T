@@ -1,0 +1,16 @@
+337 days, 2025-12-08 to 2026-11-09; 68 days without Paradex's copy count zero; margin of W at most 1050 $
+W, the frozen rule (5x, whole account)               +4.54 $ a day (t +3.5); worst day -111, week -111, month -2; weeks above zero 65%; deepest fall 111; best month 23%; skew of weeks +1.3
+W at 8x                                              +4.38 $ a day (t +3.4); worst day -66, week -66, month -61; weeks above zero 63%; deepest fall 66; best month 26%; skew of weeks +1.7
+P, days held only                                    +1.07 $ a day (t +5.2); worst day -7, week -4, month +0; weeks above zero 65%; deepest fall 8; best month 26%; skew of weeks +2.0
+W + P                                                +5.24 $ a day (t +4.0); worst day -66, week -66, month -50; weeks above zero 76%; deepest fall 67; best month 24%; skew of weeks +1.5
+W + P, half of each gain                             +2.62 $ a day (t +2.0); worst day -69, week -85, month -74; weeks above zero 49%; deepest fall 142; best month 40%; skew of weeks +1.5
+W + P, W cut by the queue (126 of 196 bp)            +3.68 $ a day (t +2.8); worst day -68, week -77, month -64; weeks above zero 59%; deepest fall 99; best month 31%; skew of weeks +1.5
+W + P, W cut by the queue, then half of all          +1.84 $ a day (t +1.4); worst day -70, week -90, month -81; weeks above zero 47%; deepest fall 202; best month 52%; skew of weeks +1.5
+to 26 September: W + P                               +4.59 $ a day (t +3.8); worst day -66, week -66, month +11; weeks above zero 77%; deepest fall 67; best month 29%; skew of weeks +1.4
+to 26 September: W + P + V on 400 dollars            +4.70 $ a day (t +4.0); worst day -57, week -57, month +18; weeks above zero 79%; deepest fall 90; best month 26%; skew of weeks +1.3
+28 September to 27 December, 83 days with both:
+K                                                    +1.96 $ a day (t +2.2); worst day -14, week -18, month +12; weeks above zero 69%; deepest fall 20; best month 70%; skew of weeks +1.9
+P                                                    +2.60 $ a day (t +4.7); worst day -12, week -6, month +42; weeks above zero 92%; deepest fall 12; best month 46%; skew of weeks +0.4
+K + P                                                +4.57 $ a day (t +3.8); worst day -27, week -24, month +54; weeks above zero 85%; deepest fall 30; best month 56%; skew of weeks +0.3
+links of weeks, W and P 0.19 ; days, K and P 0.39
+six worst weeks of W: [-66.0, -36.0, -29.0, -25.0, -24.0, -15.0] P then [0.0, 11.0, 1.0, 11.0, 0.0, 4.0] V bought for 2,000 then [45.0, 0.0, 252.0, 0.0, 35.0, 0.0]

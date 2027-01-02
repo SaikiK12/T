@@ -110,3 +110,17 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-27T01:20:10Z,2026-12-27,A,enter,MOODENG,kraken,aster,0.552910,false,ontime,0.0241,0.02408,0.023955,0.02394
 2026-12-28T01:20:11Z,2026-12-28,A,exit,XMR,kraken,hyperliquid,0.604034,false,ontime,398.26,397.51,399.11,398.48
 2026-12-28T01:20:11Z,2026-12-28,A,enter,SAGA,hyperliquid,kraken,0.500660,false,ontime,0.01013,0.01008,0.01012,0.010085
+2026-12-30T01:21:14Z,2026-12-30,A,exit,SAND,kraken,aster,0.447568,false,ontime,0.0275,0.02731,0.027565,0.027555
+2026-12-30T01:21:14Z,2026-12-30,A,enter,LUNA2,aster,kraken,0.517405,false,ontime,0.02682,0.02684,0.026885,0.02685
+2026-12-31T01:19:23Z,2026-12-31,A,exit,YFI,kraken,aster,0.939052,true,ontime,1443,1428,,1495.5
+2026-12-31T01:19:23Z,2026-12-31,A,exit,LUNA2,aster,kraken,0.517405,true,ontime,0.02675,0.02701,0.027765,
+2026-12-31T01:19:23Z,2026-12-31,A,enter,EIGEN,aster,kraken,0.511890,false,ontime,0.06775,0.0674,0.069385,0.0694
+2026-12-31T01:19:23Z,2026-12-31,A,enter,PORTAL,aster,kraken,0.455180,false,ontime,0.01606,0.01602,0.016345,0.01633
+2027-01-01T01:19:12Z,2027-01-01,A,exit,FLOKI,kraken,hyperliquid,1.380686,false,ontime,1.453e-05,0.014458,1.446e-05,0.014452
+2027-01-01T01:19:12Z,2027-01-01,A,exit,BIO,kraken,hyperliquid,0.867565,false,ontime,0.01335,0.013367,0.01332,0.013348
+2027-01-01T01:19:12Z,2027-01-01,A,exit,BAT,kraken,aster,0.935649,false,ontime,0.06466,0.06476,0.0644,0.064295
+2027-01-01T01:19:12Z,2027-01-01,A,enter,BICO,aster,kraken,0.430482,false,ontime,0.006839,0.00682,0.00694,0.00694
+2027-01-01T01:19:12Z,2027-01-01,A,enter,SPK,aster,kraken,0.399856,false,ontime,0.01473,0.0149,0.01494,0.01496
+2027-01-01T01:19:12Z,2027-01-01,A,enter,AXS,kraken,aster,0.365106,false,ontime,0.5401,0.5335,0.54185,0.542
+2027-01-02T01:21:15Z,2027-01-02,A,exit,RIVER,kraken,aster,1.166200,false,ontime,1.0786,1.0733,1.0328,1.032
+2027-01-02T01:21:15Z,2027-01-02,A,enter,MON,kraken,hyperliquid,0.340295,false,ontime,0.00884,0.008825,0.008725,0.008727

@@ -1,0 +1,3 @@
+September's edge, net 10.0 bp a dollar: mean +4.03 $ a day, error 1.58, t +2.59; {'PAYS': 0.75, 'UNDECIDED': 0.25}
+half of it, net 5.0 bp a dollar: mean +2.00 $ a day, error 1.43, t +1.41; {'UNDECIDED': 0.71, 'PAYS': 0.29, 'LOSES': 0.0}
+no edge, net 0.0 bp a dollar: mean -0.01 $ a day, error 1.33, t -0.00; {'UNDECIDED': 0.95, 'PAYS': 0.02, 'LOSES': 0.02}

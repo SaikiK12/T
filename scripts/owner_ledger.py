@@ -46,6 +46,8 @@ def is_owner(s):
         return False
     if IMAGE_NOTE.fullmatch(s.strip()):  # the harness's scale note after an image I read, not owner text
         return False
+    if "This session is being continued from a previous conversation" in s[:2000]:  # my own summary, whatever the harness puts before it (L193: 379 lines of it went public)
+        return False
     if "SYSTEM NOTIFICATION" in s[:300] or "agent-message" in s[:200] or "Subagent hand-back" in s[:400]:
         return False
     return True

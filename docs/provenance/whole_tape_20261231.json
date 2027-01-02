@@ -1,0 +1,871 @@
+{
+"folder": "data/whole_tape",
+"source": "huggingface.co/datasets/Hydromancer/hyperliquid-reservoir (CC BY 4.0), fills_perp/hyperliquid, 45 weeks from 2025-11-19, summed on GitHub runs 52966438211 and 52967010063",
+"script": "scripts/scan_tape.py",
+"recorded_utc": "2026-12-31T13:01:21Z",
+"excluded": [],
+"files": 135,
+"bytes": 912937440,
+"combined_sha256": "a09c2de5de221bd16fc749d225696536e904e2a8eaa0f8f64bd0faa07a0f37d2",
+"subfolders": {
+"week-0": {
+"files": 3,
+"bytes": 19325057
+},
+"week-1": {
+"files": 3,
+"bytes": 16685277
+},
+"week-10": {
+"files": 3,
+"bytes": 18816074
+},
+"week-11": {
+"files": 3,
+"bytes": 17739943
+},
+"week-12": {
+"files": 3,
+"bytes": 15982973
+},
+"week-13": {
+"files": 3,
+"bytes": 14889346
+},
+"week-14": {
+"files": 3,
+"bytes": 16194232
+},
+"week-15": {
+"files": 3,
+"bytes": 15320091
+},
+"week-16": {
+"files": 3,
+"bytes": 16706313
+},
+"week-17": {
+"files": 3,
+"bytes": 16173477
+},
+"week-18": {
+"files": 3,
+"bytes": 15734866
+},
+"week-19": {
+"files": 3,
+"bytes": 16213408
+},
+"week-2": {
+"files": 3,
+"bytes": 15744755
+},
+"week-20": {
+"files": 3,
+"bytes": 17508292
+},
+"week-21": {
+"files": 3,
+"bytes": 19049542
+},
+"week-22": {
+"files": 3,
+"bytes": 18048545
+},
+"week-23": {
+"files": 3,
+"bytes": 18299278
+},
+"week-24": {
+"files": 3,
+"bytes": 19840590
+},
+"week-25": {
+"files": 3,
+"bytes": 18584093
+},
+"week-26": {
+"files": 3,
+"bytes": 19863038
+},
+"week-27": {
+"files": 3,
+"bytes": 22112775
+},
+"week-28": {
+"files": 3,
+"bytes": 24221017
+},
+"week-29": {
+"files": 3,
+"bytes": 21571499
+},
+"week-3": {
+"files": 3,
+"bytes": 15225775
+},
+"week-30": {
+"files": 3,
+"bytes": 21778146
+},
+"week-31": {
+"files": 3,
+"bytes": 22902703
+},
+"week-32": {
+"files": 3,
+"bytes": 25155607
+},
+"week-33": {
+"files": 3,
+"bytes": 23004203
+},
+"week-34": {
+"files": 3,
+"bytes": 24052458
+},
+"week-35": {
+"files": 3,
+"bytes": 23966495
+},
+"week-36": {
+"files": 3,
+"bytes": 22741227
+},
+"week-37": {
+"files": 3,
+"bytes": 22701623
+},
+"week-38": {
+"files": 3,
+"bytes": 22166357
+},
+"week-39": {
+"files": 3,
+"bytes": 34639820
+},
+"week-4": {
+"files": 3,
+"bytes": 14639590
+},
+"week-40": {
+"files": 3,
+"bytes": 26132601
+},
+"week-41": {
+"files": 3,
+"bytes": 28160949
+},
+"week-42": {
+"files": 3,
+"bytes": 26983732
+},
+"week-43": {
+"files": 3,
+"bytes": 32564986
+},
+"week-44": {
+"files": 3,
+"bytes": 33923365
+},
+"week-5": {
+"files": 3,
+"bytes": 13123359
+},
+"week-6": {
+"files": 3,
+"bytes": 16626197
+},
+"week-7": {
+"files": 3,
+"bytes": 15668751
+},
+"week-8": {
+"files": 3,
+"bytes": 16887675
+},
+"week-9": {
+"files": 3,
+"bytes": 15267340
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "week-0/hours_00.parquet",
+"bytes": 1158896,
+"sha256": "0e3a2449526ac2331198d6c835eec5e2c963966ea6bafb445a67ff24c6925c36"
+},
+{
+"path": "week-0/opens_00.parquet",
+"bytes": 5057,
+"sha256": "e468f549b7a337b18abb38ad03ab022fd4e8ddb771ba0199452701815d83cb15"
+},
+{
+"path": "week-0/who_00.parquet",
+"bytes": 18161104,
+"sha256": "aa08d70bcadd2aabb139bf2a86921cf68b87c4c86940ae536f357b032cafcc3e"
+},
+{
+"path": "week-1/hours_01.parquet",
+"bytes": 906539,
+"sha256": "bcdde9ffae3501ac7363d99f8c02ce36d3d4aa839cc6bf55dbc05ed257aee637"
+},
+{
+"path": "week-1/opens_01.parquet",
+"bytes": 5056,
+"sha256": "f16557ab8b3a423bea8520c2f2d81d7ea444f33f8b9ea4f5777565bb1712b31d"
+},
+{
+"path": "week-1/who_01.parquet",
+"bytes": 15773682,
+"sha256": "5c3f2461194af9b3603dc5157c847113236fbac0e0a4eb58308f13ae0fcb93d5"
+},
+{
+"path": "week-10/hours_10.parquet",
+"bytes": 1111826,
+"sha256": "02281a327f70e4794c1d7d6efc0df2a41ec825ec893ff77f3bb05a02cf956202"
+},
+{
+"path": "week-10/opens_10.parquet",
+"bytes": 5152,
+"sha256": "6b80a0af811b0d8b1298b0d08a6919d817f73beff00b6367279de240128fe9c7"
+},
+{
+"path": "week-10/who_10.parquet",
+"bytes": 17699096,
+"sha256": "2ef0aafc4374cfd4064b1696b05d80c2996e3c39ae825f24fef20bbef909b534"
+},
+{
+"path": "week-11/hours_11.parquet",
+"bytes": 1099330,
+"sha256": "1f48fbfc4a61d063c49826c9baf41de8ed892fb369770d71aa1dfcdd6d0c538b"
+},
+{
+"path": "week-11/opens_11.parquet",
+"bytes": 5152,
+"sha256": "2b9599f4156ed90eec76f7eb76b7d4140142bb41636b561576b6be30b8b28473"
+},
+{
+"path": "week-11/who_11.parquet",
+"bytes": 16635461,
+"sha256": "41f36360ad1c42fdefe9bb8d95e8ea8e8df0a475196b0c3611438373b6b8d6de"
+},
+{
+"path": "week-12/hours_12.parquet",
+"bytes": 972442,
+"sha256": "2c4226364ee685f27ae2b959867e375887f9af1f03fadf7c9e4d0995eabb472f"
+},
+{
+"path": "week-12/opens_12.parquet",
+"bytes": 5166,
+"sha256": "66c1a2af78ac7f7aa8265c2ce38fc4888ea6350e185db5cc5e6ca7d407b9775b"
+},
+{
+"path": "week-12/who_12.parquet",
+"bytes": 15005365,
+"sha256": "af47eae854806a1a2969045781b0875b62c81f5b0103b89787da29a27f0d9a21"
+},
+{
+"path": "week-13/hours_13.parquet",
+"bytes": 839358,
+"sha256": "9ec06b37e9367c2131d3dc9601adcba4fb3d1c71c91ddcf69d5254c21b1abaa5"
+},
+{
+"path": "week-13/opens_13.parquet",
+"bytes": 5167,
+"sha256": "a703444ce416c7a5e2b04528cca8e6a9f15d932ade15ca03689a8a0f5fd8cc66"
+},
+{
+"path": "week-13/who_13.parquet",
+"bytes": 14044821,
+"sha256": "3cce9c079320dde2f2c684c85e21b1d3247495f4bb22a2d5aba8afe435ef1658"
+},
+{
+"path": "week-14/hours_14.parquet",
+"bytes": 969447,
+"sha256": "4c0dc4e5921d5e234e5a936f12f846a5130ad6d05e3b3c969d2bb4269e949794"
+},
+{
+"path": "week-14/opens_14.parquet",
+"bytes": 5149,
+"sha256": "6ccd28666e68a7245a65ebcf0dfa98c119832579ecba31a87e15079001fb391d"
+},
+{
+"path": "week-14/who_14.parquet",
+"bytes": 15219636,
+"sha256": "aa998abaef2c57cc060fcb42da72ba4feb4eb4288b26317f7adb64354c39f7c7"
+},
+{
+"path": "week-15/hours_15.parquet",
+"bytes": 854833,
+"sha256": "a0e2d92621de5ea6b33d09ae3a82b93b8e5b0c0477b53a7e04e5fc4d918ac71e"
+},
+{
+"path": "week-15/opens_15.parquet",
+"bytes": 5157,
+"sha256": "30726d1e2b7709dcad2d1a77e73ebc02a52562814a7d2c7f5207546d03011aba"
+},
+{
+"path": "week-15/who_15.parquet",
+"bytes": 14460101,
+"sha256": "749aba260f1d3964dd24f1730d856fa611d6948cf811600184cb039251db9fdb"
+},
+{
+"path": "week-16/hours_16.parquet",
+"bytes": 825129,
+"sha256": "d1302ea1a63f00c1405d6e41108547130fa0906447cd9628b0d0b49cdb417083"
+},
+{
+"path": "week-16/opens_16.parquet",
+"bytes": 5156,
+"sha256": "c4890044b1149254f7fb3727b368d3e6a4149e7cced9db6893894b4e342bdd78"
+},
+{
+"path": "week-16/who_16.parquet",
+"bytes": 15876028,
+"sha256": "4dc233b2f825d4fc8bb4c785811f162217b9745294fce33dc08f12bc728ed93f"
+},
+{
+"path": "week-17/hours_17.parquet",
+"bytes": 798409,
+"sha256": "0131afc753a2b2790c619f0638e9c17ccd73a72b22bb2068dbd05143aadc60d7"
+},
+{
+"path": "week-17/opens_17.parquet",
+"bytes": 5149,
+"sha256": "0304f5eec9fc30cac10bb8ea83ee334a2b9626de23ed06a3f0cf94d20b36aa17"
+},
+{
+"path": "week-17/who_17.parquet",
+"bytes": 15369919,
+"sha256": "2b893fef36ce4fd9c7a3e66460041c5e0ce0694810e4fd7995a64fe21e495bf6"
+},
+{
+"path": "week-18/hours_18.parquet",
+"bytes": 767754,
+"sha256": "a403d205c308016e0dd695e85d94597328164258633b99119520b7a12465adfd"
+},
+{
+"path": "week-18/opens_18.parquet",
+"bytes": 5157,
+"sha256": "a0eae87dd3f016206a3fa07f3bfd17b3cab8d1754b9b51ffa796ec0810f375ed"
+},
+{
+"path": "week-18/who_18.parquet",
+"bytes": 14961955,
+"sha256": "1a7abcca0e26bdc4d41d4f780842cf693cb2fb4d6e1e978940fe0e4a3d9b1b0d"
+},
+{
+"path": "week-19/hours_19.parquet",
+"bytes": 789887,
+"sha256": "91ef9fda645c2df77820e0d9dafa3bf01982c6b164f83c62545f89fe26167d0d"
+},
+{
+"path": "week-19/opens_19.parquet",
+"bytes": 5157,
+"sha256": "b7a76bf1998c5c75c94dc9528c4ef35091d17070f6b3e6a33effc433bda61641"
+},
+{
+"path": "week-19/who_19.parquet",
+"bytes": 15418364,
+"sha256": "e7ec6446cb45461eda132d8d47f0cbec6ced976af74d11b424779bcd86cb7a49"
+},
+{
+"path": "week-2/hours_02.parquet",
+"bytes": 921687,
+"sha256": "6d00fcaa60f7f37031a4ab6ac5f78a83e139770b995471a1307f431fbb1a011d"
+},
+{
+"path": "week-2/opens_02.parquet",
+"bytes": 5072,
+"sha256": "69982d231cbc3c2b1d11008a6cd895ef42b761b32696662ce360dc609157783f"
+},
+{
+"path": "week-2/who_02.parquet",
+"bytes": 14817996,
+"sha256": "05c773dce6c37151d429b343d78ceffe4a29bff1da4db2a8a59349adb3632b7e"
+},
+{
+"path": "week-20/hours_20.parquet",
+"bytes": 815426,
+"sha256": "9e392fe4ab79ff0e36716fa762d3cdeb5bd727acbcccdc11575851218984fa73"
+},
+{
+"path": "week-20/opens_20.parquet",
+"bytes": 5157,
+"sha256": "e61db365332ed6f6b98a1ecec29248614c9c2df46caf90dbc2b4e1965c3bf971"
+},
+{
+"path": "week-20/who_20.parquet",
+"bytes": 16687709,
+"sha256": "576ef2ffc2c8149344cd275ae09e96881fb1759b3cc856511774c54583d8fe4b"
+},
+{
+"path": "week-21/hours_21.parquet",
+"bytes": 961120,
+"sha256": "57ddcba88894202b90281eb2e51eeeddb4b55393a2d4c11bdfbd2d7ff1806fc0"
+},
+{
+"path": "week-21/opens_21.parquet",
+"bytes": 5157,
+"sha256": "59a886a97c4f3c3112be7de15b4779dac541ca8da0ed0d41f2c51d24d62f17ce"
+},
+{
+"path": "week-21/who_21.parquet",
+"bytes": 18083265,
+"sha256": "ce9ceb6141a9682d2e1cfd54df6f2464ff6e85a711c01fddc5b86421cc78c5af"
+},
+{
+"path": "week-22/hours_22.parquet",
+"bytes": 831311,
+"sha256": "c6d6ee2156f75be5e552091f3f9255b136b486b83a1d00efb6fb79b23d08f654"
+},
+{
+"path": "week-22/opens_22.parquet",
+"bytes": 5171,
+"sha256": "9b6ece621b54d87e205b29946199a0840f155b64a30fa9f1af2c740965a072bf"
+},
+{
+"path": "week-22/who_22.parquet",
+"bytes": 17212063,
+"sha256": "f2ce4dd7fdb40c0dfbd55778b0837f08b7e78df4c96a70f25cf2960038a3a37a"
+},
+{
+"path": "week-23/hours_23.parquet",
+"bytes": 831529,
+"sha256": "024c6ec1e5c82bdb1a400d37f8f1803682d533b204b152c8f2f23d1d1d7d56d5"
+},
+{
+"path": "week-23/opens_23.parquet",
+"bytes": 5170,
+"sha256": "383ae7f177790ea2f1f27d4e4a710213a42e149dfaa6212c29c30ef928d517eb"
+},
+{
+"path": "week-23/who_23.parquet",
+"bytes": 17462579,
+"sha256": "e8282b5f65070908d927d4d241e929f916f7e490251f3094b7fba49efb644fd6"
+},
+{
+"path": "week-24/hours_24.parquet",
+"bytes": 901145,
+"sha256": "e6c2068be55081b6f12edc5c51b2e02e32e06e787bb86c3fba5e64eaba100c8e"
+},
+{
+"path": "week-24/opens_24.parquet",
+"bytes": 5042,
+"sha256": "0babf3b5fe8a15653b9adbda161670c6cd4c04c2dc17ed09e102fd16d3de1657"
+},
+{
+"path": "week-24/who_24.parquet",
+"bytes": 18934403,
+"sha256": "7ff566faae2d1c5523a52e1fd1e5f4be2926e5d22aedad69b3f4391639725342"
+},
+{
+"path": "week-25/hours_25.parquet",
+"bytes": 816967,
+"sha256": "13776e008637fe84e8534d23afd26566855ebce4b9834603615f73d4bea08d38"
+},
+{
+"path": "week-25/opens_25.parquet",
+"bytes": 5040,
+"sha256": "a1ee12db989895d67ae0c58b89140cca9359850a495188b140a6a8eda1d8cdbb"
+},
+{
+"path": "week-25/who_25.parquet",
+"bytes": 17762086,
+"sha256": "f46745d35c999dfc3312f3c49ccab74e1baf73f5dc92a9bed52ca77824f30af8"
+},
+{
+"path": "week-26/hours_26.parquet",
+"bytes": 853833,
+"sha256": "209c417f0b9fed1c49fbeca72c0d1506d572417603d59e281829403a4953d0f6"
+},
+{
+"path": "week-26/opens_26.parquet",
+"bytes": 5045,
+"sha256": "13a1cf5f3faec7567f0f27122a5c69227d16428c08fcd6a07e78df5afcd1136d"
+},
+{
+"path": "week-26/who_26.parquet",
+"bytes": 19004160,
+"sha256": "6da4d4708530249ab7a9c8f787c7d1537de1d08f5821b0386cefce36e5fc7468"
+},
+{
+"path": "week-27/hours_27.parquet",
+"bytes": 911357,
+"sha256": "3adb92bb95d31fb4dfc564063b081d34cbc005e004d4777a1bda3d33d8776c10"
+},
+{
+"path": "week-27/opens_27.parquet",
+"bytes": 4983,
+"sha256": "d4334473f2c1c2112ec36c6b1903b1bd77df4576b1e7ba93850a810bd799f6ea"
+},
+{
+"path": "week-27/who_27.parquet",
+"bytes": 21196435,
+"sha256": "e15b082d168989bbff4e2c59283e47d070bd6a8473421b789e49f3d212a7bab7"
+},
+{
+"path": "week-28/hours_28.parquet",
+"bytes": 1149853,
+"sha256": "ea611fdb9587e027e4b8b6c9d3a87ae167459806b77af298206a72ad0d5862d0"
+},
+{
+"path": "week-28/opens_28.parquet",
+"bytes": 4983,
+"sha256": "642eb743de0e00b3e5a682a4c16bd24ed2f9544b806e6ca20eca9c4285b6a5aa"
+},
+{
+"path": "week-28/who_28.parquet",
+"bytes": 23066181,
+"sha256": "5d1db030637944bcacf86a4c001f471db2077b01fa4c0d4a53c76f32d28b4bce"
+},
+{
+"path": "week-29/hours_29.parquet",
+"bytes": 899632,
+"sha256": "7b227c40fa7574231a393af2ab46f2c9171d4ceb4a5bdbfac8488dca394f3a35"
+},
+{
+"path": "week-29/opens_29.parquet",
+"bytes": 4983,
+"sha256": "04fa922d2d7cc3fecfec0e63955117089c7ef9e8d2882e7171ca2563bc5dc2b0"
+},
+{
+"path": "week-29/who_29.parquet",
+"bytes": 20666884,
+"sha256": "4fdf65ec2d364229df31363195e835f526c28ad7a35d74d9952c89090f21ac61"
+},
+{
+"path": "week-3/hours_03.parquet",
+"bytes": 875699,
+"sha256": "29f147d0b3e1e00cdf310af0bb9fe3bd9ac375c8b8d6a16c3ba30346adfb0a78"
+},
+{
+"path": "week-3/opens_03.parquet",
+"bytes": 5101,
+"sha256": "464d3570c438ce2eea208a2ccbdd317e3675a7ebe5b27936994ab48bc353c215"
+},
+{
+"path": "week-3/who_03.parquet",
+"bytes": 14344975,
+"sha256": "a924d5a18e3090891bd833a7788af343e50399dc400c679726b369d41afac011"
+},
+{
+"path": "week-30/hours_30.parquet",
+"bytes": 868989,
+"sha256": "441ef4737547d7913eb5aff0380ae64a15d9a3968084d0a539e4c9cdaeba035a"
+},
+{
+"path": "week-30/opens_30.parquet",
+"bytes": 4970,
+"sha256": "6469868b72b2354e2add98731483af6bed7b7763f1bc1ffc90deae6b72c291b1"
+},
+{
+"path": "week-30/who_30.parquet",
+"bytes": 20904187,
+"sha256": "430ddf8185e38230a4452504a591c0d1f29a055c32c89cd45567c4070cbd6b38"
+},
+{
+"path": "week-31/hours_31.parquet",
+"bytes": 893318,
+"sha256": "eaeabd7f05aeab7287c27b9af243558763b141d56c3270d789715ad5fd2e949f"
+},
+{
+"path": "week-31/opens_31.parquet",
+"bytes": 4970,
+"sha256": "9e92ec7c8beab107c980b5da112a9085f482e5f1c438d899c4aacf6cab409910"
+},
+{
+"path": "week-31/who_31.parquet",
+"bytes": 22004415,
+"sha256": "87fc05dbbd3e535d56d8c023a2071ad0ef26ae9f5832955e8ffe904622510730"
+},
+{
+"path": "week-32/hours_32.parquet",
+"bytes": 816801,
+"sha256": "8fe2b9d45c2181bf7363f61ae17b24c676248bfb2471fc0ac7a74f728ed16ef5"
+},
+{
+"path": "week-32/opens_32.parquet",
+"bytes": 4931,
+"sha256": "1f3f0566b7eeceec5f0b3ce84e20ae7266a126c502420bc1f7f0316a3bf3f9ec"
+},
+{
+"path": "week-32/who_32.parquet",
+"bytes": 24333875,
+"sha256": "5df460098091da43e5eac56fb3364371eed1af0d3e409ae32b63624779767907"
+},
+{
+"path": "week-33/hours_33.parquet",
+"bytes": 736954,
+"sha256": "2e013716699a4b6101cccae3168a0ca3720241048b4104b246e0ff841e071266"
+},
+{
+"path": "week-33/opens_33.parquet",
+"bytes": 4948,
+"sha256": "79f20992a2f665c877d93d8c49ff1284405d4b87a6cb8a27096ac223b3473330"
+},
+{
+"path": "week-33/who_33.parquet",
+"bytes": 22262301,
+"sha256": "b2d6a2a0df9dbf769357f3d6f05bde7f76c58284ab7ef862bd7d9bf892facd1b"
+},
+{
+"path": "week-34/hours_34.parquet",
+"bytes": 716420,
+"sha256": "669318036d8fccc456b534dd0e5e732a61845cfa4e5bb4512a682c0e22307e3c"
+},
+{
+"path": "week-34/opens_34.parquet",
+"bytes": 4950,
+"sha256": "7af3f4d896e99c22a40236e5b996bbb9851a0c348412227a9a98cc766112a827"
+},
+{
+"path": "week-34/who_34.parquet",
+"bytes": 23331088,
+"sha256": "ff303368222bf0a3085eb7b86fdf9c485ba74a9b6de662cd86acc59faabbd699"
+},
+{
+"path": "week-35/hours_35.parquet",
+"bytes": 709642,
+"sha256": "5be356f3d553b111839a988df7fb9b1f65f795757d74ff2df113536172c40fad"
+},
+{
+"path": "week-35/opens_35.parquet",
+"bytes": 4950,
+"sha256": "a1c2467375edab84c47854cfac308872bd71e1b1472474b4b88fda4ba67d575e"
+},
+{
+"path": "week-35/who_35.parquet",
+"bytes": 23251903,
+"sha256": "b5a0d265ac2bb1c61c168846ef42c9a8d166463a3aaa35bee8ed23f9211ef2dc"
+},
+{
+"path": "week-36/hours_36.parquet",
+"bytes": 682580,
+"sha256": "aa1d3c644534d70fff5420c47955c91f5e9f8509a39355d48b52797c733d685a"
+},
+{
+"path": "week-36/opens_36.parquet",
+"bytes": 4950,
+"sha256": "f1f37c165e70e8ae820e58f405d445836b7ca1a509a0d12003ee563a1c70997b"
+},
+{
+"path": "week-36/who_36.parquet",
+"bytes": 22053697,
+"sha256": "21110926910860ff04779a95e1d7f1c6709583d617212524ee9022e12aed8625"
+},
+{
+"path": "week-37/hours_37.parquet",
+"bytes": 708842,
+"sha256": "666a3874cf47e9a233be47195e4f1a8c8861bb7a4df44495aa5d1cbb6c92a87a"
+},
+{
+"path": "week-37/opens_37.parquet",
+"bytes": 4948,
+"sha256": "0546f3d8243ba0bc1906cd8a1d360904c9a9e8747970ca25f1f57915d24e7244"
+},
+{
+"path": "week-37/who_37.parquet",
+"bytes": 21987833,
+"sha256": "77f25b083ee4c524043b121f5c26fd59e30df1623eeadea1fa186a2e1295201a"
+},
+{
+"path": "week-38/hours_38.parquet",
+"bytes": 696946,
+"sha256": "341740dd150b8f6fe1fc9d9b01fef6b777a899f94b7322856ea81c02de8a13a7"
+},
+{
+"path": "week-38/opens_38.parquet",
+"bytes": 4949,
+"sha256": "70832b4fe1db4f8de56571088e7dd0e9f5110a73c383d1db7833e43ce5936050"
+},
+{
+"path": "week-38/who_38.parquet",
+"bytes": 21464462,
+"sha256": "73412f474fb04919a085755719390379f4afbc381db32bbb74384bd04ade485a"
+},
+{
+"path": "week-39/hours_39.parquet",
+"bytes": 1121945,
+"sha256": "1282d57a8dd0f3469ccfa78d2bb6328a0ca7840722213037f07600caa08e6115"
+},
+{
+"path": "week-39/opens_39.parquet",
+"bytes": 4950,
+"sha256": "4980ed66ff3787c24c28f3855085e7afc8320fc7d40c72cd6764df030e536dec"
+},
+{
+"path": "week-39/who_39.parquet",
+"bytes": 33512925,
+"sha256": "82eca86e1118fab012032c9b8120d003f5b4f2274ecdfafcb3b60bc2e4ce7155"
+},
+{
+"path": "week-4/hours_04.parquet",
+"bytes": 907180,
+"sha256": "00322f75002a697a203fd68cb5b9c72124cd848ee615d634f5a57dbe3f8adc87"
+},
+{
+"path": "week-4/opens_04.parquet",
+"bytes": 5112,
+"sha256": "bd3755cec036591a3412ecf5fa2df6b196f9524928256f3c10778cbc69465205"
+},
+{
+"path": "week-4/who_04.parquet",
+"bytes": 13727298,
+"sha256": "f1bf123cdbca703d0c47e5fdcb3ad05ecf0f315d95560db334673d7349529746"
+},
+{
+"path": "week-40/hours_40.parquet",
+"bytes": 876704,
+"sha256": "ef084be06663a34a117ae8c96fa8e7d5a24a2d9a11ed228e8a94c6eefe0bcdc7"
+},
+{
+"path": "week-40/opens_40.parquet",
+"bytes": 4979,
+"sha256": "54b85cdeac515966793d866d9f1fa64e3e9808f9e402f8345b4c66c30b586981"
+},
+{
+"path": "week-40/who_40.parquet",
+"bytes": 25250918,
+"sha256": "9029aa6f938266a754f630e625173c44c50b7b92eafc97bea17dee1e2fc404a0"
+},
+{
+"path": "week-41/hours_41.parquet",
+"bytes": 902952,
+"sha256": "021cfa48e7d0f48528f175778a02016f6e47fa80cc941919474cb54bc96d2ce0"
+},
+{
+"path": "week-41/opens_41.parquet",
+"bytes": 4983,
+"sha256": "a6c3d5559aea2ab2e514419436cf88e941a9df3283c0ddbe24af632547a6ce20"
+},
+{
+"path": "week-41/who_41.parquet",
+"bytes": 27253014,
+"sha256": "01d0182b8c7bc4241e5705afe147db6519ec73c3876fed3c99b7052fc66bacd0"
+},
+{
+"path": "week-42/hours_42.parquet",
+"bytes": 893130,
+"sha256": "b301aa7fdba4e41ac9315184858e8c97e7f720f9a64d0dff6e9e13ed803901e3"
+},
+{
+"path": "week-42/opens_42.parquet",
+"bytes": 4985,
+"sha256": "641ab5fb91db2776cfaba9868302e3667762399377403c31d01d06f1e7eb39ed"
+},
+{
+"path": "week-42/who_42.parquet",
+"bytes": 26085617,
+"sha256": "b6bf6f973bf878c64af8df5c47d0d1bd224d32332937b6a2eb016305315f84ec"
+},
+{
+"path": "week-43/hours_43.parquet",
+"bytes": 993050,
+"sha256": "09fe97909380b3666522c893f14df15c1bac486e3a87e28d4d003553e384c11c"
+},
+{
+"path": "week-43/opens_43.parquet",
+"bytes": 4985,
+"sha256": "f10e74ae5fc04a27c3481eb657e5fba4fc1af7fae825c3f9be6a4fb2d6610ce5"
+},
+{
+"path": "week-43/who_43.parquet",
+"bytes": 31566951,
+"sha256": "6420dde507fdc26beab7c642ea8f6a8598505b0e0470b9fb64efa292e0caeead"
+},
+{
+"path": "week-44/hours_44.parquet",
+"bytes": 1034627,
+"sha256": "14017b05f5542408a2cd3157ed66d46ae9c0d2133513d7b927925a328c157138"
+},
+{
+"path": "week-44/opens_44.parquet",
+"bytes": 4985,
+"sha256": "05c5f877a1f5ce82731bf6bd76c53f829be9fde00cfb2c7b8514e55497552897"
+},
+{
+"path": "week-44/who_44.parquet",
+"bytes": 32883753,
+"sha256": "fc250408198c7257e27833fedc631c7e632badb098796718bd1dcd0b90ab5cdf"
+},
+{
+"path": "week-5/hours_05.parquet",
+"bytes": 801797,
+"sha256": "fa6eb017b663e3aebad74e544cad285b94e339ccab9779419babc1dd0fe1763c"
+},
+{
+"path": "week-5/opens_05.parquet",
+"bytes": 5110,
+"sha256": "55c873c1d0a74cb8e5907dd2cd35193278a90cc226dbceb322a3a32c26e9cb99"
+},
+{
+"path": "week-5/who_05.parquet",
+"bytes": 12316452,
+"sha256": "2af2f5df5ca27a8bb03907c3613aff0711d1e5429600eae562bca05bef02e660"
+},
+{
+"path": "week-6/hours_06.parquet",
+"bytes": 920518,
+"sha256": "ee15405e927c7eaebcd296b11f15a13d0211f698ec795285aa5195b80b962908"
+},
+{
+"path": "week-6/opens_06.parquet",
+"bytes": 5112,
+"sha256": "f00f43e86b3a826d369f2e98cc8a13e685070e599f057c868e9d7a63a2dc80f5"
+},
+{
+"path": "week-6/who_06.parquet",
+"bytes": 15700567,
+"sha256": "970745c4a7255b9fd4520b332b8e0fdce9833bf76db975eef4e3e89c2e9a3f43"
+},
+{
+"path": "week-7/hours_07.parquet",
+"bytes": 885602,
+"sha256": "7dca28d29f484db63fd375d0702453db0dffa3ed8470f820929410efb161999e"
+},
+{
+"path": "week-7/opens_07.parquet",
+"bytes": 5092,
+"sha256": "d99117c02828ad68c1db277be62b5b73ffa9616e7ca480587303413ac8da8b26"
+},
+{
+"path": "week-7/who_07.parquet",
+"bytes": 14778057,
+"sha256": "1383153830d6e9d08ab8570b38c91780a08e51c638498dfa687c388daf355718"
+},
+{
+"path": "week-8/hours_08.parquet",
+"bytes": 911967,
+"sha256": "4f49d6c4d8da68720359732fe59d63dfdcc9ed0438112d804c5d0d5353568c63"
+},
+{
+"path": "week-8/opens_08.parquet",
+"bytes": 5140,
+"sha256": "2ad14ebd56c618727d3de84390a38dbe0aef4b50cae7c742b0b5f1fee04914b7"
+},
+{
+"path": "week-8/who_08.parquet",
+"bytes": 15970568,
+"sha256": "f2a5ed90d5660c9eefe62804706aa0d359752245f3583b41d441a048c4dc7c3d"
+},
+{
+"path": "week-9/hours_09.parquet",
+"bytes": 906973,
+"sha256": "4fa972136f3cc77d1c4feb75ca9e9721fd15a76097a4ca18beeee6998d480339"
+},
+{
+"path": "week-9/opens_09.parquet",
+"bytes": 5152,
+"sha256": "21d27dcd41a54122b4faf80ffbe0856bcfdd6d2e6ab01fbf872ed59bdd7bb841"
+},
+{
+"path": "week-9/who_09.parquet",
+"bytes": 14355215,
+"sha256": "2cd5a30176f4ab8e1ba662ef3e5f90f14c9ce27fa5ffc573dce1cb1527bc669c"
+}
+]
+}

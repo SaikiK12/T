@@ -1,0 +1,16 @@
+('shut', 75.0, 'rule') 49 week-ends: fills 3.39 a fill +30 a week-end +51.0 sd 79 t 4.51 | winter +33 pilot +63 | without 5 best +36 worst -149 skew +0.0 above0 65%
+('shut', 75.0, 'harder') 49 week-ends: fills 2.57 a fill +17 a week-end +21.4 sd 78 t 1.92 | winter +17 pilot +24 | without 5 best +6 worst -180 skew +0.0 above0 51%
+('shut', 100.0, 'rule') 49 week-ends: fills 2.27 a fill +50 a week-end +56.7 sd 91 t 4.38 | winter +41 pilot +67 | without 5 best +35 worst -99 skew +1.1 above0 63%
+('shut', 100.0, 'harder') 49 week-ends: fills 1.90 a fill +32 a week-end +30.6 sd 72 t 2.98 | winter +24 pilot +35 | without 5 best +16 worst -114 skew +0.3 above0 45%
+('shut', 150.0, 'rule') 49 week-ends: fills 1.37 a fill +94 a week-end +64.2 sd 104 t 4.33 | winter +53 pilot +72 | without 5 best +39 worst -111 skew +1.8 above0 47%
+('shut', 150.0, 'harder') 49 week-ends: fills 1.24 a fill +86 a week-end +53.6 sd 90 t 4.17 | winter +45 pilot +60 | without 5 best +31 worst -119 skew +1.4 above0 43%
+('shut', 200.0, 'rule') 49 week-ends: fills 0.65 a fill +178 a week-end +58.0 sd 119 t 3.42 | winter +59 pilot +57 | without 5 best +26 worst -69 skew +2.3 above0 31%
+('shut', 200.0, 'harder') 49 week-ends: fills 0.55 a fill +167 a week-end +45.9 sd 110 t 2.93 | winter +38 pilot +51 | without 5 best +14 worst -71 skew +2.8 above0 27%
+('late', 75.0, 'rule') 49 week-ends: fills 3.20 a fill +27 a week-end +44.0 sd 91 t 3.39 | winter +35 pilot +51 | without 5 best +25 worst -171 skew +0.1 above0 67%
+('late', 75.0, 'harder') 49 week-ends: fills 2.57 a fill +23 a week-end +29.1 sd 71 t 2.87 | winter +33 pilot +27 | without 5 best +14 worst -149 skew +0.2 above0 51%
+('late', 100.0, 'rule') 49 week-ends: fills 2.08 a fill +54 a week-end +56.3 sd 77 t 5.08 | winter +56 pilot +57 | without 5 best +37 worst -125 skew +0.9 above0 67%
+('late', 100.0, 'harder') 49 week-ends: fills 1.86 a fill +45 a week-end +41.4 sd 72 t 4.01 | winter +34 pilot +46 | without 5 best +26 worst -143 skew +1.0 above0 55%
+('late', 150.0, 'rule') 49 week-ends: fills 1.24 a fill +98 a week-end +61.1 sd 104 t 4.12 | winter +54 pilot +66 | without 5 best +35 worst -92 skew +2.3 above0 49%
+('late', 150.0, 'harder') 49 week-ends: fills 1.00 a fill +96 a week-end +47.9 sd 98 t 3.41 | winter +47 pilot +49 | without 5 best +23 worst -122 skew +2.3 above0 43%
+('late', 200.0, 'rule') 49 week-ends: fills 0.59 a fill +173 a week-end +51.2 sd 94 t 3.81 | winter +58 pilot +46 | without 5 best +27 worst -23 skew +1.7 above0 31%
+('late', 200.0, 'harder') 49 week-ends: fills 0.51 a fill +187 a week-end +47.7 sd 84 t 3.96 | winter +60 pilot +39 | without 5 best +26 worst +0 skew +1.5 above0 31%

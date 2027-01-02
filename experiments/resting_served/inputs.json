@@ -1,0 +1,6 @@
+{
+ "scripts/check_resting_served.py": "83daccac6f15a0b1c3f7eb042781e4b2ce49d617d37c1c91a2486dc580e5d256",
+ "scripts/run_resting_fwd.py": "2bb1ebaf2c08f7b5c32b2ada3560b725596a74f35e4dbb8eac299c365793a558",
+ "scripts/record_xyz_trades.py": "c162477a952b7afd10da1da2d36b23839adee149ad51084cc681a013db6328f7",
+ "tests/test_check_resting_served.py": "a77118045c8270ced365ce804804d9035ca94ae3b64c550d0c59d9b0c422e25f"
+}

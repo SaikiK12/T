@@ -1,0 +1,7 @@
+{
+ "scripts/scan_tape.py": "22d8cc3eccdf0580f40ced8529249b777b074409b520b94d8cf3d603d71ac1de",
+ "tests/test_scan_tape.py": "fa45e3b7bc15c810f4b5a4cb8e73266dc64be5eb689df6e022bd0aa107cdbfdf",
+ ".github/workflows/claude-whole-tape.yml": "8945e992d2d8cf135aa449f86f6a29cdd82bffd9b9efb448691ca7bd8e52e20c",
+ "docs/provenance/whole_tape_first_20261231.json": "0e61056ffabca9f5d1a2386f7e317e6d3d862be2220dd935e8722db5b3d4c1b4",
+ "experiments/whole_tape_v1/results/first.txt": "f10995347bf687e288791d419ad044bbeafb0d12d185f17a150f877ff2001625"
+}

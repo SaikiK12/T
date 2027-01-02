@@ -1,0 +1,71 @@
+name: Lighter best prices recorder (Claude)
+# The best bid and ask of Bitcoin and Ether on Lighter, second by second, from January to 31 March 2027: at which price
+# a small lot could have been hedged (scripts/record_lighter_best.py; rehearsal of R1439). A run listens five hours and a
+# half and starts the next one an hour before its end; whole hours only, on the data branch claude/lighter-best-data. Public data
+# only: no key, no order. The script stops by itself after 2027-03-31.
+on:
+  schedule:
+    - cron: '11 */3 * * *'
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: 'How long to listen'
+        type: string
+        default: '335'
+permissions:
+  contents: write
+  actions: write      # only to start the next run of this same workflow
+jobs:
+  listen:
+    if: github.repository == 'SaikiK12/T'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Listen
+        env:
+          MINUTES: ${{ inputs.minutes || '335' }}
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          REF: ${{ github.event.repository.default_branch }}
+        run: |
+          set -eu
+          # GitHub drops most scheduled runs: after 4 h 30 this run starts the next one, unless a later one is already up; one hour in common, so no hour is lost.
+          if [ "$MINUTES" = 335 ]; then
+            ( sleep 16200
+              if [ "$(date -u +%Y%m%d)" -gt 20270331 ]; then exit 0; fi
+              later=$(gh api "repos/$GH_REPO/actions/workflows/claude-lighter-best.yml/runs?per_page=20" --jq "[.workflow_runs[] | select(.id > $GITHUB_RUN_ID and .status != \"completed\")] | length") || later=0
+              if [ "$later" = 0 ]; then gh workflow run claude-lighter-best.yml --ref "$REF" && echo "next run started"; fi ) &
+          fi
+          python3 -m venv "$RUNNER_TEMP/v"
+          "$RUNNER_TEMP/v/bin/pip" install -q websockets==16.0
+          "$RUNNER_TEMP/v/bin/python" scripts/record_lighter_best.py --out "$RUNNER_TEMP/heard" --minutes "$MINUTES"
+      - name: Keep the hours no earlier run wrote
+        run: |
+          set -eu
+          [ -d "$RUNNER_TEMP/heard" ] || { echo "no whole hour"; exit 0; }
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for i in 1 2 3 4; do
+            rm -rf .best-data; git worktree prune
+            rc=0; git ls-remote --exit-code --heads origin claude/lighter-best-data > /dev/null || rc=$?
+            if [ "$rc" -eq 0 ]; then
+              git fetch -q --depth 1 origin claude/lighter-best-data
+              git worktree add -q -B claude/lighter-best-data .best-data FETCH_HEAD
+            elif [ "$rc" -eq 2 ]; then
+              git worktree add -q --orphan -b claude/lighter-best-data .best-data
+            else
+              echo "::error::cannot read origin's branches (exit $rc)"; exit 1
+            fi
+            cp -r --update=none "$RUNNER_TEMP/heard/." .best-data/
+            cd .best-data
+            git add -A
+            if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+            git commit -q -m "Lighter best prices ${GITHUB_RUN_ID}"
+            if git push -q origin HEAD:claude/lighter-best-data; then echo "pushed"; exit 0; fi
+            cd ..
+            sleep $((i * 15))
+          done
+          echo "push failed"; exit 1

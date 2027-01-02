@@ -1,0 +1,24 @@
+pilot: 29 week-ends, Saturdays 2026-04-25 to 2026-11-07; 76 fills on 11 contracts; bp of the capital, 50% a fill
+THE RULE                                       fills 2.62  a fill   +54.9 (middle   +75.5,  70% won)  a week-end   +67.2 bp  t +3.79  halves  +69.1  +65.4  worst    -80  +1.92 euros a day
+  word: PAYS (already read: no word counts)
+
+costs twice                                    fills 2.62  a fill   +46.9 (middle   +69.3,  69% won)  a week-end   +57.4 bp  t +3.35  halves  +55.6  +59.1  worst   -105  +1.64 euros a day
+costs three times                              fills 2.62  a fill   +38.8 (middle   +58.5,  68% won)  a week-end   +47.5 bp  t +2.85  halves  +42.0  +52.7  worst   -130  +1.36 euros a day
+served by any trade that goes past             fills 2.72  a fill   +55.9 (middle   +75.7,  72% won)  a week-end   +71.3 bp  t +4.00  halves  +75.0  +67.9  worst    -80  +2.04 euros a day
+passed by 20 bp                                fills 2.14  a fill   +42.8 (middle   +75.5,  66% won)  a week-end   +43.5 bp  t +3.35  halves  +39.8  +47.0  worst    -83  +1.24 euros a day
+passed by 50 bp                                fills 1.59  a fill   +43.1 (middle   +75.5,  70% won)  a week-end   +32.0 bp  t +2.59  halves  +48.3  +16.7  worst   -161  +0.91 euros a day
+out at the worst price of the last minute      fills 2.62  a fill   +52.9 (middle   +72.9,  69% won)  a week-end   +64.7 bp  t +3.73  halves  +65.3  +64.2  worst    -85  +1.85 euros a day
+out fifteen minutes later                      fills 2.62  a fill   +56.0 (middle   +64.7,  72% won)  a week-end   +68.6 bp  t +3.84  halves  +64.3  +72.6  worst   -115  +1.96 euros a day
+75 bp away                                     fills 3.97  a fill   +34.4 (middle   +48.3,  65% won)  a week-end   +63.4 bp  t +4.15  halves  +50.5  +75.4  worst    -91  +1.81 euros a day
+150 bp away                                    fills 1.55  a fill   +97.1 (middle  +127.6,  84% won)  a week-end   +72.0 bp  t +3.27  halves +115.3  +31.6  worst   -111  +2.06 euros a day
+200 bp away                                    fills 0.66  a fill  +174.5 (middle  +200.1,  89% won)  a week-end   +57.2 bp  t +2.36  halves +101.9  +15.4  worst    -69  +1.63 euros a day
+distance from Friday's close                   fills 3.14  a fill   +56.8 (middle   +79.3,  74% won)  a week-end   +87.2 bp  t +3.81  halves  +79.4  +94.5  worst   -207  +2.49 euros a day
+CONTROL, Friday, futures open                  fills 0.31  a fill   +26.7 (middle   +33.5,  75% won)  a week-end    +3.7 bp  t +1.00  halves   +0.0   +7.1  worst     +0  +0.11 euros a day
+with oil and gas                               fills 5.83  a fill   +39.2 (middle   +58.5,  62% won)  a week-end  +100.7 bp  t +4.40  halves  +64.5 +134.5  worst   -217  +2.88 euros a day
+without the two best contracts                 fills 1.31  a fill   +47.7 (middle   +78.8,  76% won)  a week-end   +31.2 bp  t +2.47  halves  +28.6  +33.6  worst   -158  +0.89 euros a day
+without the three best week-ends: +44.9 bp a week-end; share of week-ends above zero 69%, at zero 17%
+  index                                        fills 1.00  a fill   +43.6 (middle   +55.5,  69% won)  a week-end   +21.8 bp  t +2.21  halves  +35.9   +8.7  worst    -80  +0.62 euros a day
+  metal                                        fills 1.48  a fill   +48.6 (middle   +78.8,  67% won)  a week-end   +36.0 bp  t +2.87  halves  +25.8  +45.6  worst   -162  +1.03 euros a day
+  currency                                     fills 0.14  a fill  +109.4 (middle  +105.4, 100% won)  a week-end    +7.5 bp  t +1.75  halves   +3.7  +11.1  worst     +0  +0.22 euros a day
+  by contract, fills and mean a fill: COPPER 11 +53, EUR 1 +154, GBP 2 +90, GOLD 3 +38, JP225 23 +44, PALLADIUM 12 +89, PLATINUM 4 +122, SILVER 9 +5, SP500 2 +65, XYZ100 4 +32
+  by week-end: 04-25 +152 05-02 +17 05-09 +20 05-16 +125 05-23 +83 05-30 +0 06-06 +359 06-13 -80 06-20 -66 06-27 +30 07-04 +128 07-11 +137 07-18 +67 07-25 -6 08-01 +115 08-08 +40 08-15 +124 08-22 +272 08-29 +70 09-05 +121 09-12 -80 09-19 +26 09-26 +88 10-03 +0 10-10 +102 10-17 +0 10-24 +0 10-31 +0 11-07 +103

@@ -1,0 +1,16 @@
+THE RULE, no order on the side of the run: +3.48 $ a day, t +2.82, 403 lots on 61 days, 292,983 $, +14.0 bp a dollar, 79% won, worst day -15.5, best +108.5, days won 35%, skew +5.4, without the best five lots or the best day +251 $
+the same order, always there: +1.62 $ a day, t +0.97, 643 lots on 76 days, 517,664 $, +3.7 bp a dollar, 70% won, worst day -134.3, best +88.9, days won 40%, skew -2.5, without the best five lots or the best day +52 $
+THE REPAIR, day by day: +1.85 $ a day, t +1.40; without its best day +0.85
+by month: 2026-09 +222 (+254 always there), 2026-10 +14 (+36 always there), 2026-11 +89 (+100 always there), 2026-12 +86 (-199 always there)
+worst days always there, and with the repair: 2026-12-05 -134 / -16, 2026-12-13 -42 / +0, 2026-12-15 -26 / -11, 2026-11-14 -23 / -7, 2026-12-18 -17 / +0
+the lots taken during a run, always there: 258 lots, -7.7 bp a dollar, middle lot +4.9, 56% won, -181 $
+the others: 385 lots, +13.2 bp a dollar, middle lot +15.2, 80% won, +373 $
+minutes without a mark, more than five in a day: BTC 2026-09-19 6, BTC 2026-11-04 198
+BTC alone: +3.48 $ a day, t +2.82, 403 lots on 61 days, 292,983 $, +14.0 bp a dollar, 79% won, worst day -15.5, best +108.5, days won 35%, skew +5.4, without the best five lots or the best day +251 $
+beside, 30 bp from the price: +2.20 $ a day, t +1.96, 157 lots on 44 days, 109,969 $, +23.7 bp a dollar, 76% won, worst day -27.8, best +118.5, days won 29%, skew +7.5, without the best five lots or the best day +112 $
+beside, 500 $ a lot: +1.22 $ a day, t +2.79, 413 lots on 61 days, 118,567 $, +12.1 bp a dollar, 79% won, worst day -10.7, best +33.3, days won 37%, skew +4.6, without the best five lots or the best day +102 $
+beside, five seconds old: +1.49 $ a day, t +0.90, 512 lots on 81 days, 387,420 $, +4.5 bp a dollar, 71% won, worst day -101.0, best +111.7, days won 41%, skew +1.0, without the best five lots or the best day +32 $
+beside, sold after 60 seconds: +3.40 $ a day, t +2.81, 356 lots on 61 days, 264,825 $, +15.1 bp a dollar, 76% won, worst day -30.2, best +94.0, days won 37%, skew +4.5, without the best five lots or the best day +241 $
+beside, every sale 5 bp worse: +2.24 $ a day, t +2.09, 403 lots on 61 days, 292,983 $, +9.0 bp a dollar, 73% won, worst day -21.0, best +102.3, days won 32%, skew +6.0, without the best five lots or the best day +108 $
+beside, every lot sold at the worst of the trades that cover it: -2.08 $ a day, t -1.80, 403 lots on 61 days, 292,983 $, -8.4 bp a dollar, 63% won, worst day -98.8, best +28.9, days won 24%, skew -5.0, without the best five lots or the best day -285 $
+(would read PAYS; the repair NOT SEEN: these days gave the idea)

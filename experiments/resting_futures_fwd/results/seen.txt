@@ -1,0 +1,14 @@
+all of it already read, no word counts: PAYS
+money rule with an imagined worst week-end of 10%: not yet
+THE RULE                                       fills 2.10  a fill   +54.6 (middle   +74.3,  65% won)  a week-end   +55.7 bp  t +5.01  halves  +51.3  +59.9  worst   -125  +1.59 euros a day
+costs twice                                    fills 2.10  a fill   +47.4 (middle   +67.3,  63% won)  a week-end   +48.3 bp  t +4.47  halves  +45.3  +51.3  worst   -143  +1.38 euros a day
+costs three times                              fills 2.10  a fill   +40.2 (middle   +59.0,  60% won)  a week-end   +41.0 bp  t +3.86  halves  +39.2  +42.7  worst   -160  +1.17 euros a day
+passed by 20 bp                                fills 1.84  a fill   +52.5 (middle   +78.8,  66% won)  a week-end   +47.7 bp  t +4.41  halves  +34.0  +60.9  worst   -125  +1.36 euros a day
+10,000 dollars in the minutes                  fills 1.96  a fill   +56.0 (middle   +80.8,  67% won)  a week-end   +53.2 bp  t +4.59  halves  +51.1  +55.2  worst   -166  +1.52 euros a day
+150 bp away                                    fills 1.22  a fill   +98.5 (middle  +123.5,  77% won)  a week-end   +60.3 bp  t +4.06  halves  +54.5  +65.9  worst    -92  +1.72 euros a day
+out at the worst price of the last minute      fills 2.10  a fill   +48.9 (middle   +74.1,  63% won)  a week-end   +49.9 bp  t +4.46  halves  +41.6  +58.0  worst   -135  +1.43 euros a day
+without the two best contracts                 fills 1.43  a fill   +47.0 (middle   +68.2,  64% won)  a week-end   +33.6 bp  t +3.54  halves  +31.1  +35.9  worst   -108  +0.96 euros a day
+without the three best week-ends +42.3; above zero 63%; skew +0.9
+winter 2025-26                                 fills 1.80  a fill   +61.8 (middle  +100.6,  64% won)  a week-end   +55.6 bp  t +3.23  halves  +27.6  +83.6  worst    -41  +1.59 euros a day
+April to November 2026                         fills 2.31  a fill   +50.5 (middle   +68.2,  66% won)  a week-end   +55.7 bp  t +3.76  halves  +50.3  +60.8  worst   -125  +1.59 euros a day
+power on 23 week-ends, gain real at 100%: PAYS 98%, LOSES 0%; 50%: PAYS 52%, LOSES 4%; 25%: PAYS 18%, LOSES 20%; 0%: PAYS 3%, LOSES 51%

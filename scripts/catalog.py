@@ -135,6 +135,11 @@ def first_line(text, suffix):
     return line if len(line) <= 200 else line[:197].rsplit(" ", 1)[0] + " ..."
 
 
+def folded(lines):
+    """A long list, closed until the reader opens it (the pages are public and ran to 1,000 lines; owner 2026-12-31)."""
+    return ["<details>", "<summary>Open the list</summary>", "", *lines, "", "</details>", ""]
+
+
 def experiment_catalog(root, source=None):
     """Render registry metadata and local paths only; never inspect results or journal contents.
 
@@ -163,6 +168,8 @@ def experiment_catalog(root, source=None):
          "One folder per lane. A lane is frozen (`PREREG.md`) before any statistic and reports in `FINDINGS.md`; a",
          "forward paper lane also keeps a `journal/`. The ids, statuses and trial counts come from",
          "[`registry/rounds.csv`](../registry/rounds.csv). Newest first.", "",
+         "Looking for an idea rather than a number? `python scripts/edge_map.py --ask WORDS`, or",
+         "[every experiment by family, in French](../docs/guides/CARTE.fr.md).", "",
          "Status: RUNNING, DONE, ARMED (waits for an event), REGISTERED or PLANNED.",
          "Verdict: CONFIRMED, PARTIAL, NULL, DATA_PASS (a measurement), PENDING.", "",
          "These are recorded statuses, not process-health or freshness checks. Running rounds can include a reserved",
@@ -173,6 +180,7 @@ def experiment_catalog(root, source=None):
                                                                             for r in by_dir[d])])]
     for title, ds in groups:
         L += [f"## {title} ({len(ds)})", ""]
+        items = []
         for d in ds:
             for r in sorted(by_dir[d], key=num, reverse=True):
                 links = [f"[{f.split('.')[0]}]({d}/{f})" for f in ("PREREG.md", "FINDINGS.md")
@@ -181,9 +189,9 @@ def experiment_catalog(root, source=None):
                     links.append(f"[journal]({d}/journal/)")
                 n = int(r["trials"]) if r["trials"] else None
                 trials = "trials not set" if n is None else f"{n:,} trial" + ("" if n == 1 else "s")
-                L.append(f"- **[{d}]({d}/)** {r['id']}, {r['status']} {r['verdict']}, {trials}. {r['title'].strip()}"
-                         + (f" ({', '.join(links)})" if links else ""))
-        L.append("")
+                items.append(f"- **[{d}]({d}/)** {r['id']}, {r['status']} {r['verdict']}, {trials}. {r['title'].strip()}"
+                             + (f" ({', '.join(links)})" if links else ""))
+        L += folded(items)
     missing = sorted(set(by_dir) - set(dirs), key=lambda d: -max(num(r) for r in by_dir[d]))
     L += [f"## Registered rounds with no local folder ({sum(len(by_dir[d]) for d in missing)})", "",
           "The registry retains these rounds. Missing local evidence may be a legacy import or an incomplete checkout;",
@@ -217,8 +225,7 @@ def script_catalog(root, source=None):
             continue
         seen |= {f.name for f in mine}
         L += [f"## {heading} ({len(mine)})", ""]
-        L += [f"- [`{f.name}`]({f.name}): {first_line(source.read(str(f)), f.suffix) or 'no description yet'}" for f in mine]
-        L.append("")
+        L += folded([f"- [`{f.name}`]({f.name}): {first_line(source.read(str(f)), f.suffix) or 'no description yet'}" for f in mine])
     return "\n".join(L), len(files)
 
 

@@ -1,0 +1,14 @@
+== 1 October to 27 December 2026, days already read
+THE RULE: +5.84 $ a day, t +3.96, worst day -22.1, five worst -12.6 on average, best +71.4, days won 58%, days with nothing 25%, skew +2.6, without the five best days +3.08
+  88 days, 1297 services, 8,805 $ served a day; 0 of them hedged at a recorded price of Lighter, the others at the close of its minute; 3 coin-days without a mark for more than an hour
+BTC alone: +3.25 $ a day, t +3.69, worst day -5.7, five worst -2.6 on average, best +61.1, days won 41%, days with nothing 51%, skew +4.6, without the five best days +1.60
+ETH alone: +2.59 $ a day, t +2.40, worst day -27.2, five worst -16.7 on average, best +54.4, days won 45%, days with nothing 39%, skew +1.9, without the five best days +0.80
+by month: 2026-10 +165, 2026-11 +151, 2026-12 +198
+people's trades, thousand dollars a day: BTC 2026-10 2,098, BTC 2026-11 1,969, BTC 2026-12 2,495, ETH 2026-10 3,664, ETH 2026-11 1,561, ETH 2026-12 1,095
+beside, hedge at Binance: +5.51 $ a day, t +4.42, worst day -24.9, five worst -8.0 on average, best +63.6, days won 64%, days with nothing 25%, skew +2.8, without the five best days +3.09
+beside, price 0 ms old, hedge at Binance: +6.43 $ a day, t +5.35, worst day -7.8, five worst -3.1 on average, best +63.0, days won 67%, days with nothing 25%, skew +2.8, without the five best days +4.01
+beside, price 500 ms old, hedge at Binance: +5.16 $ a day, t +4.26, worst day -23.6, five worst -9.4 on average, best +64.6, days won 61%, days with nothing 25%, skew +2.9, without the five best days +2.87
+beside, price 1000 ms old, hedge at Binance: +4.21 $ a day, t +3.05, worst day -42.4, five worst -19.4 on average, best +66.1, days won 56%, days with nothing 20%, skew +1.6, without the five best days +1.86
+beside, half of the printed size, hedge at Binance: +4.11 $ a day, t +4.44, worst day -16.6, five worst -5.6 on average, best +46.6, days won 65%, days with nothing 25%, skew +3.0, without the five best days +2.32
+beside, served 2 bp beyond, hedge at Binance: +4.33 $ a day, t +3.91, worst day -24.9, five worst -9.3 on average, best +59.3, days won 62%, days with nothing 26%, skew +3.1, without the five best days +2.25
+beside, hedge at Binance, 5 bp each way: +1.94 $ a day, t +2.50, worst day -26.5, five worst -12.4 on average, best +33.0, days won 56%, days with nothing 25%, skew +1.4, without the five best days +0.59

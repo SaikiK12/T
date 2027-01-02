@@ -113,3 +113,9 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-26T01:19:37Z,2026-12-26,A,enter,FARTCOIN,deribit,hyperliquid,0.169708,false,ontime,0.06914,0.0689,0.069745,0.0697
 2026-12-28T01:21:17Z,2026-12-28,A,exit,RENDER,deribit,hyperliquid,0.154518,false,ontime,1.0084,1.0076,1.0042,1.0031
 2026-12-28T01:21:17Z,2026-12-28,A,enter,TRUMP,hyperliquid,deribit,0.242376,false,ontime,0.73235,0.7247,0.73393,0.7339
+2026-12-29T01:31:15Z,2026-12-29,A,exit,VIRTUAL,deribit,hyperliquid,0.193747,false,ontime,0.3103,0.31007,0.30995,0.30975
+2026-12-29T01:31:15Z,2026-12-29,A,enter,MON,deribit,hyperliquid,0.208248,false,ontime,0.009192,0.009187,0.009177,0.00918
+2026-12-30T01:22:19Z,2026-12-30,A,exit,DASH,hyperliquid,deribit,0.336363,false,ontime,29.264,29.14,29.0765,29.08
+2026-12-30T01:22:19Z,2026-12-30,A,enter,1000SHIB,deribit,hyperliquid,0.168716,false,ontime,0.003051,0.003056,0.003061,0.003064
+2027-01-01T07:21:19Z,2027-01-01,A,exit,ZEC,deribit,hyperliquid,0.074767,false,late,1012.24,1011.9,,
+2027-01-01T07:21:19Z,2027-01-01,A,enter,XPL,deribit,hyperliquid,0.145902,false,late,0.02411,0.024123,,

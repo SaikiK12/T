@@ -1,0 +1,46 @@
+word (decides): UNDECIDED
+33 week-ends of 7 to 22 contracts, 77 fills, 53% above zero; middle fill: 9,932 dollars traded past the order, the orders they met were 4 seconds old
+orders a four-hour candle would call filled: 103; dollars that could reach them in that window: 1,000 or more for 65%, 100 or more for 84%; fills left out because no book came back on Monday: 0
+account at Kraken's own quotes, after fees, bp of capital   33 week-ends:  +11.7 bp (t +1.05, deviation 64), above zero 36%, worst -142, best +227, without the best +5.0; +0.29 euros a day on 2,000
+  fees twice                                                33 week-ends:   +9.3 bp (t +0.87, deviation 62), above zero 36%, worst -148, best +211, without the best +3.0; +0.23 euros a day on 2,000
+  with the funding paid or received                         33 week-ends:  +16.2 bp (t +1.32, deviation 70), above zero 36%, worst -140, best +230, without the best +9.5; +0.40 euros a day on 2,000
+  every trade past the order counts, whoever crossed        33 week-ends:  +16.1 bp (t +1.15, deviation 81), above zero 36%, worst -156, best +286, without the best +7.7; +0.40 euros a day on 2,000
+  only where 5,000 dollars went past                        33 week-ends:   +5.8 bp (t +0.75, deviation 44), above zero 27%, worst -76, best +197, without the best -0.2; +0.14 euros a day on 2,000
+  without its three best contracts (CRCL, SPCX, HOOD)       33 week-ends:   -0.6 bp (t -0.06, deviation 56), above zero 18%, worst -168, best +211, without the best -7.2; -0.02 euros a day on 2,000
+  before August                                             20 week-ends:   +1.2 bp (t +0.23, deviation 24), above zero 25%, worst -53, best +58, without the best -1.8; +0.03 euros a day on 2,000
+  since August                                              13 week-ends:  +27.9 bp (t +1.03, deviation 98), above zero 54%, worst -142, best +227, without the best +11.3; +0.69 euros a day on 2,000
+before fees, bp a fill, mean of the week-end                20 week-ends:  +17.7 bp (t +0.48, deviation 165), above zero 60%, worst -344, best +233, without the best +6.4
+by contract, fills and mean: AAPL 1 -16, AMZN 1 -116, COIN 2 +3, CRCL 13 +100, GOOGL 2 +85, HOOD 3 +200, INTC 3 -70, META 1 -146, MSTR 16 +22, MU 3 +151, NBIS 5 -15, NVDA 2 -222, SKHY 4 +122, SNDK 5 +77, SOXL 10 -49, SPCX 5 +170, TSLA 1 -113
+  2026-02-20  7 contracts,  0 fills, account    +0
+  2026-02-27  7 contracts,  0 fills, account    +0
+  2026-03-06  7 contracts,  0 fills, account    +0
+  2026-03-13  7 contracts,  0 fills, account    +0
+  2026-03-20  7 contracts,  0 fills, account    +0
+  2026-03-27  7 contracts,  0 fills, account    +0
+  2026-04-10  7 contracts,  1 fills, account    -3
+  2026-04-17  7 contracts,  2 fills, account   -44
+  2026-04-24  7 contracts,  0 fills, account    +0
+  2026-05-01  7 contracts,  0 fills, account    +0
+  2026-05-08  7 contracts,  1 fills, account   +29
+  2026-05-15  7 contracts,  1 fills, account   -25
+  2026-05-29  7 contracts,  0 fills, account    +0
+  2026-06-05  7 contracts,  2 fills, account   +58
+  2026-06-12  7 contracts,  1 fills, account   -53
+  2026-06-26  8 contracts,  2 fills, account   +33
+  2026-07-10  8 contracts,  0 fills, account    +0
+  2026-07-17  8 contracts,  1 fills, account   +13
+  2026-07-24  8 contracts,  2 fills, account   +17
+  2026-07-31  8 contracts,  0 fills, account    +0
+  2026-08-07  8 contracts,  1 fills, account   +33
+  2026-08-14 11 contracts,  0 fills, account    +0
+  2026-08-21 11 contracts,  4 fills, account   +57
+  2026-08-28 11 contracts,  4 fills, account  +136
+  2026-09-11 15 contracts,  6 fills, account  -142
+  2026-09-18 15 contracts,  4 fills, account   +89
+  2026-09-25 15 contracts,  2 fills, account   -31
+  2026-10-02 17 contracts,  2 fills, account   +14
+  2026-10-09 17 contracts,  0 fills, account    +0
+  2026-10-16 17 contracts, 20 fills, account  +112
+  2026-10-23 20 contracts,  4 fills, account   -57
+  2026-10-30 22 contracts,  2 fills, account   -75
+  2026-11-06 22 contracts, 15 fills, account  +227

@@ -1,0 +1,8 @@
+the page's: every 4 h, out by Mon 04:00 UTC | 2025-12-05: 49 closures end 13, 4.6 fills, none 4%; +99 bp a fill; +2.28 $ (t +4.2) at 50 $, worst -2.4; twelve: worst +13 middle +26; >0 76%
+the page's: every 4 h, out by Mon 04:00 UTC | 2026-07-03: 19 closures end 13, 5.8 fills, none 0%; +97 bp a fill; +2.81 $ (t +2.7) at 50 $, worst -2.1; twelve: worst +16 middle +26; >0 79%
+9 h and 21 h in Paris (winter), out by Mon 04:00 UTC | 2025-12-05: 49 closures end 13, 3.2 fills, none 8%; +105 bp a fill; +1.68 $ (t +3.5) at 50 $, worst -2.1; twelve: worst +8 middle +16; >0 71%
+9 h and 21 h in Paris (winter), out by Mon 04:00 UTC | 2026-07-03: 19 closures end 13, 4.1 fills, none 0%; +122 bp a fill; +2.51 $ (t +2.3) at 50 $, worst -2.1; twelve: worst +13 middle +20; >0 68%
+9 h and 21 h, out by Mon 08:00 UTC | 2025-12-05: 49 closures end 13, 3.2 fills, none 8%; +118 bp a fill; +1.89 $ (t +3.9) at 50 $, worst -2.1; twelve: worst +7 middle +20; >0 69%
+9 h and 21 h, out by Mon 08:00 UTC | 2026-07-03: 19 closures end 13, 4.1 fills, none 0%; +137 bp a fill; +2.81 $ (t +2.5) at 50 $, worst -2.1; twelve: worst +18 middle +24; >0 74%
+9 h only, out by Mon 08:00 UTC | 2025-12-05: 49 closures end 13, 2.3 fills, none 8%; +120 bp a fill; +1.41 $ (t +4.0) at 50 $, worst -2.2; twelve: worst +5 middle +16; >0 73%
+9 h only, out by Mon 08:00 UTC | 2026-07-03: 19 closures end 13, 2.8 fills, none 0%; +138 bp a fill; +1.92 $ (t +2.4) at 50 $, worst -1.9; twelve: worst +14 middle +16; >0 74%

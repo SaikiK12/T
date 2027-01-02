@@ -1,0 +1,5 @@
+88 days; seconds with a move over 21.75 bp: 1685, on 68 days; the three largest days: {'2026-12-04': 481, '2026-12-05': 419, '2026-12-03': 98}
+people open, people close                            +5.07 $ a day, t +4.15, worst -28.1, five worst -11.9, services 1396
+everyone opens, people close                         +6.45 $ a day, t +3.66, worst -26.3, five worst -16.1, services 3809
+everyone opens and closes                            +7.52 $ a day, t +3.64, worst -33.0, five worst -17.8, services 4650
+everyone and the made-up robots open, people close   -7.42 $ a day, t -2.99, worst -139.8, five worst -72.2, services 4901

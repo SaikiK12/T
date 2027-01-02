@@ -11,3 +11,5 @@ friday,asset,status,w_bp,side,entry_t,entry_px,exit_t,exit_px,price,funding,gros
 2026-12-11,BRENTOIL,no_trade,25.333266458832725,,,,,,,,,,,,,,,,
 2026-12-18,WTI,no_trade,-23.227379202041455,,,,,,,,,,,,,,,,
 2026-12-18,BRENTOIL,no_trade,-32.94521582526267,,,,,,,,,,,,,,,,
+2026-12-25,WTI,holiday,,,,,,,,,,,,,,,,,
+2026-12-25,BRENTOIL,holiday,,,,,,,,,,,,,,,,,

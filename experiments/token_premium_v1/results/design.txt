@@ -1,0 +1,12 @@
+2026-07-11: 4 tokens held, 0 sold, +0.0 bp per dollar held; 
+2026-07-18: 4 tokens held, 0 sold, +0.0 bp per dollar held; 
+2026-07-25: 18 tokens held, 1 sold, +7.2 bp per dollar held; MSTR +258/+0 (hour 14, top 3673)
+2026-08-01: 17 tokens held, 0 sold, +0.0 bp per dollar held; 
+2026-08-08: 15 tokens held, 0 sold, +0.0 bp per dollar held; 
+2026-08-15: 14 tokens held, 0 sold, +0.0 bp per dollar held; 
+2026-08-22: 16 tokens held, 0 sold, +0.0 bp per dollar held; 
+2026-08-29: 23 tokens held, 5 sold, +295.2 bp per dollar held; MSTR +559/+7388 (hour 5, top 16258); NFLX +2582/+0 (hour 22, top 2629); HIMS +436/+1094 (hour 6, top 1384); GME +430/+392 (hour 45, top 488); RDDT +256/+441 (hour 41, top 533)
+2026-09-05: 39 tokens held, 1 sold, +4.3 bp per dollar held; RIVN +335/+0 (hour 1, top 1834)
+2026-09-12: 35 tokens held, 1 sold, +31.9 bp per dollar held; RKLB +2235/+0 (hour 24, top 2350)
+mean +33.9 bp a week-end per dollar held, without the best +4.8; 4 of 10 over zero, worst +0.0
+on 2,000 euros with 1,500 in tokens: +0.73 euro a day (cash 0.24)

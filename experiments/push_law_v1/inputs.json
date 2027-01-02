@@ -1,0 +1,7 @@
+{
+ "scripts/run_push_law.py": "a04e5c72e0e201aebf902d4677664f1dbe494b9c970d4e2915ac743452a05d21",
+ "scripts/run_catch_push.py": "a72664c768722f6f8a8e3795515ef536a9e880e6380ca522d0b8fdf37dd644ee",
+ "scripts/scan_tape.py": "22d8cc3eccdf0580f40ced8529249b777b074409b520b94d8cf3d603d71ac1de",
+ "experiments/push_law_v1/results/pilot.txt": "9bee488829f1b2fe75af566c9e945a6a7b1f277b1c858c17fca3cf1ad0f4ce24",
+ "tests/test_run_push_law.py": "6a9c5f23aca08e4917bb9ec735d30ca5bac2ed7c077b414462fbe4737315b656"
+}

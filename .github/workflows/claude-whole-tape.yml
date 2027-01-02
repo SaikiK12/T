@@ -1,0 +1,34 @@
+name: Whole tape scan (Claude)
+# R1448: every trade of Hyperliquid's own contracts, 45 weeks, twenty machines at most, sums only (experiments/whole_tape_v1/PREREG.md). Started by hand.
+on:
+  workflow_dispatch:
+    inputs:
+      weeks:
+        description: "JSON list of weeks"
+        default: "[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44]"
+permissions:
+  contents: read
+jobs:
+  week:
+    if: github.repository == 'SaikiK12/T'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 16
+      matrix:
+        k: ${{ fromJSON(inputs.weeks) }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          sparse-checkout: scripts
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: "3.13"
+      - run: pip install -q pandas==2.2.3 pyarrow==26.0.0 numpy==2.3.5
+      - run: python -W ignore scripts/scan_tape.py week ${{ matrix.k }} out
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: week-${{ matrix.k }}
+          path: out
+          retention-days: 5

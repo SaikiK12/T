@@ -1,0 +1,8 @@
+{
+ "scripts/run_announced_orders.py": "e0035c8715c2db3916189a8d52f7c0123f7e39c963ee31cfbe29bc2881467213",
+ "tests/test_run_announced_orders.py": "727934d62995314e5fbe7922f81d2db031751b3a5cc80e91078b060577d96191",
+ "docs/provenance/hl_twap_20261231.json": "5aa6ebb2526807e127225ef61a3cb2da569fe9fb4bdb5408cd1d9b7510f3bacc",
+ "experiments/announced_v1/results/learn.py": "e1a941d57ae84ee3177f14f00110c06dd63f0f510cba83d23344efba5ea76776",
+ "experiments/announced_v1/results/learn.txt": "add59b0c327e660d1fc5cd7d5300f72136fc42e707c9ee4bcb9fe017c7fde7fc",
+ "experiments/announced_v1/results/pilots.txt": "5224eef839119732d3ae613648ee783a20e676c08f3c37e655bc403470631a25"
+}

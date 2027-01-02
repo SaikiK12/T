@@ -1,0 +1,26 @@
+1017 accounts of 412 addresses, 2 addresses paid without a series; 5 public pools left out
+paid the week before: 1236 account-weeks; under 200 dollars 61, over 10,000 938
+2026-09-28: 8 account-weeks of 8 addresses, 2,557 dollars the middle one | net +137.5 bp a day = prize +30.9 and trading +106.6 | the middle account +82.1, 62% over zero
+2026-10-05: 16 account-weeks of 16 addresses, 2,550 dollars the middle one | net +43.4 bp a day = prize +134.3 and trading -90.9 | the middle account -30.2, 44% over zero
+2026-10-12: 11 account-weeks of 11 addresses, 2,151 dollars the middle one | net +169.5 bp a day = prize +161.3 and trading +8.2 | the middle account +25.0, 73% over zero
+2026-10-19: 12 account-weeks of 12 addresses, 1,887 dollars the middle one | net -67.3 bp a day = prize +154.1 and trading -221.4 | the middle account +94.1, 58% over zero
+2026-10-26: 8 account-weeks of 8 addresses, 4,930 dollars the middle one | net +7.7 bp a day = prize +167.6 and trading -159.8 | the middle account +1.4, 62% over zero
+2026-11-02: 18 account-weeks of 18 addresses, 3,762 dollars the middle one | net -76.5 bp a day = prize +67.3 and trading -143.9 | the middle account +10.2, 50% over zero
+2026-11-09: 14 account-weeks of 14 addresses, 4,578 dollars the middle one | net +92.3 bp a day = prize +40.6 and trading +51.6 | the middle account +134.3, 71% over zero
+2026-11-16: 17 account-weeks of 17 addresses, 1,552 dollars the middle one | net +383.0 bp a day = prize +93.4 and trading +289.7 | the middle account +139.0, 76% over zero
+2026-11-23: 25 account-weeks of 25 addresses, 1,520 dollars the middle one | net +220.6 bp a day = prize +57.6 and trading +163.0 | the middle account +80.4, 72% over zero
+2026-11-30: 31 account-weeks of 31 addresses, 2,787 dollars the middle one | net -19.2 bp a day = prize +29.4 and trading -48.6 | the middle account +35.5, 77% over zero
+2026-12-07: 38 account-weeks of 38 addresses, 3,733 dollars the middle one | net +96.8 bp a day = prize +8.7 and trading +88.1 | the middle account +43.7, 74% over zero
+2026-12-14: 39 account-weeks of 39 addresses, 2,572 dollars the middle one | net +52.2 bp a day = prize +32.5 and trading +19.8 | the middle account +13.7, 64% over zero
+ALL SMALL: 237 account-weeks of 117 addresses, 3,053 dollars the middle one | net +86.8 bp a day = prize +50.0 and trading +36.7 | the middle account +44.5, 67% over zero
+addresses drawn again: 5% to 95% +25.4 to +141.6 bp a day; the weeks' own mean and bounds: +86.7 / +19.1 / +154.3
+without the one that made most: 236 account-weeks of 116 addresses, 2,920 dollars the middle one | net +72.5 bp a day = prize +62.9 and trading +9.6 | the middle account +44.3, 67% over zero
+without the one that lost most: 234 account-weeks of 116 addresses, 2,920 dollars the middle one | net +97.6 bp a day = prize +50.7 and trading +46.9 | the middle account +45.7, 68% over zero
+  from 200 to 1,000 dollars: 79 account-weeks of 40 addresses, 575 dollars the middle one | net +430.2 bp a day = prize +391.9 and trading +38.3 | the middle account +93.1, 72% over zero
+  from 1,000 to 3,000 dollars: 51 account-weeks of 30 addresses, 1,959 dollars the middle one | net +45.5 bp a day = prize +8.4 and trading +37.1 | the middle account +18.6, 61% over zero
+  from 3,000 to 10,000 dollars: 107 account-weeks of 59 addresses, 6,266 dollars the middle one | net +70.5 bp a day = prize +33.9 and trading +36.6 | the middle account +32.3, 66% over zero
+  from 10,000 to 100,000 dollars: 341 account-weeks of 102 addresses, 34,413 dollars the middle one | net +18.0 bp a day = prize +3.1 and trading +14.9 | the middle account +13.8, 58% over zero
+  from 100,000 to 1,000,000,000,000 dollars: 597 account-weeks of 98 addresses, 653,860 dollars the middle one | net +1.6 bp a day = prize +1.0 and trading +0.6 | the middle account +9.8, 57% over zero
+addresses with 1,000 to 3,000 dollars, all their weeks together: 30, the middle one +20.4 bp a day, 60% at 5 or more, 27% at -5 or less
+on 2,000 euros: +17.35 euro a day (cash 0.24)
+PAYS

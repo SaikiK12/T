@@ -36,7 +36,7 @@ PROTECTED = [
 ]
 APPEND_ONLY = ["docs/LESSONS.md", "docs/OWNER_LEDGER.md", "registry/rounds.csv", "registry/forecasts.csv",
                "docs/GATES_ADDENDA.md"]
-AGENT_GLOBS = ["server.ts", "dashboard/lib/*", "dashboard/*", "docs/gemini/*", "metadata.json", "tsconfig.json", "package.json"]
+AGENT_GLOBS = ["server.ts", "dashboard/lib/*", "dashboard/*", "docs/gemini/*"]
 
 
 def protected(rel):

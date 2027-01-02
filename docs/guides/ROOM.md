@@ -31,7 +31,7 @@ them, make the work of both agents add up.
    workflow refuse a removed line.
 4. **One writer per file.** Claude's files: `CLAUDE.md`, `docs/LESSONS.md`, `docs/OWNER_LEDGER.md`, `docs/STATUS.md`,
    `docs/GATES_ADDENDA.md`, `registry/*`, `docs/reviews/open_questions.md`, `docs/STRATEGY_BOOK.md` and every
-   experiment folder with a frozen PREREG, and `docs/archive/GEMINI_BRIEF.md`. Gemini's files: its own scripts, `server.ts`,
+   experiment folder with a frozen PREREG, and `docs/archive/GEMINI_BRIEF.md`. Gemini's files: its own scripts, `dashboard/server.ts`,
    `lib/*.ts`, `dashboard/`, `paper_ledger/`, `docs/gemini/`, `README.md`, `docs/methods/README.md`, draft
    (unfrozen) `experiments/<lane>/` folders and its own pages in `docs/reviews/`. `AGENTS.md` changes only with the owner. A change to the
    other agent's file goes through a pull request or a message in issue #7.
@@ -80,7 +80,7 @@ them, make the work of both agents add up.
   2026-11-19 00:00 UTC. The 2026-11-07 section below is historical.
 - Claude integrates on `claude/yo-9a1k5w`. The OpenHands drafts (#97-#100) wait for one reviewed batch.
 - Coordination rules (no PR whose head is the default branch; drafts merged or closed within 7 days; an id counts
-  once its row is on the default branch; AGENTS.md changes only with the owner): [STATUS.md](../STATUS.md) section 4.
+  once its row is on the default branch; AGENTS.md changes only with the owner): [the operator guide](OPERATIONS.md#how-the-project-runs).
 
 ## Operational owner from 2026-11-07 (historical)
 

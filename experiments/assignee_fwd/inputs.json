@@ -1,0 +1,14 @@
+{
+ "scripts/run_assignee_fwd.py": "dfd26b85eac64dd4f65afd23632e57238088f2b12b54ebae7ffed96b38bb6b3e",
+ "scripts/run_assignee.py": "627f94ee171f26d78fbd19244ae22eb070951f5bf9d9ac5f5a23e9795ba4018d",
+ "lab/sealed.py": "65090ebe7a86aaebcca2efe6569926c428bac883fb3bc11ec34c71c9dc657175",
+ "docs/provenance/kraken_assign.json": "5cb9043e54638e7e5edad1566d1696cc73207eb9de5e5afe7c164130caa7f2a4",
+ "docs/provenance/kraken_assign_sept.json": "32f16c9d45e86e8cb3be415dfb2b0d56928e818f6fb31a33dc3ace2efe8c2298",
+ "experiments/assignee_v1/PREREG.md": "e9e35cde9fe17249e4583213967274caeb06b13a0fb651a8c8f7396df118a600",
+ "tests/test_run_assignee_fwd.py": "767cda0af335c0a6ada7d271fed815ff538ee681e546a1c64f31c105294a9bf2",
+ "experiments/assignee_fwd/results/power.py": "314feb661baa1780f1c153f002aaa6a088e84663cdeef473e7b5482f225b387b",
+ "experiments/assignee_fwd/results/power.txt": "8d618201ea9b6facab4133505eb7c500c97680344199b5c05424e574509070e5",
+ "experiments/assignee_fwd/results/rehearsal.txt": "02ce9469a6239fd3d24a9c57db6c23a238edd2af004728f8568ad9e3d2af7507",
+ "experiments/assignee_fwd/results/state.py": "09e031d68bed7e623261129dc7a24918ba288f27f92d9c1fef6d334c49fcddaf",
+ "experiments/assignee_fwd/results/state.txt": "e4f955d602d9ea5cde67ae67a55b8aadfc9ee8d1a4d033a313e3b7876341498a"
+}

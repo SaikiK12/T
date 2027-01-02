@@ -1,0 +1,63 @@
+name: trade.xyz week-end trades recorder (Claude)
+# While New York is shut: every public trade of trade.xyz's share contracts, added up by minute, side and price, on the
+# data branch claude/xyz-trades-data (scripts/record_xyz_trades.py). The source has no free history of them. A run
+# listens five hours and a half and a new one starts every two hours, so that a late or lost run leaves no hole; each
+# keeps only the minutes that no earlier run heard whole. Outside a closure the script stops at once.
+# Public data only: no key, no order. Nobody opens a file before the date of the page that uses it.
+on:
+  schedule:
+    - cron: '23 21,23 * * 4,5'
+    - cron: '23 1-23/2 * * 0,6'
+    - cron: '23 1-19/2 * * 5'
+    - cron: '23 1-23/2 * * 1'
+    - cron: '23 1,3,5 * * 2'
+  workflow_dispatch:
+    inputs:
+      trial:
+        description: 'Listen three minutes now, print counts, write nothing'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+jobs:
+  listen:
+    if: github.repository == 'SaikiK12/T'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Listen
+        run: |
+          set -eu
+          python3 -m venv "$RUNNER_TEMP/v"
+          "$RUNNER_TEMP/v/bin/pip" install -q websockets==16.0
+          "$RUNNER_TEMP/v/bin/python" scripts/record_xyz_trades.py --out "$RUNNER_TEMP/heard" ${{ inputs.trial && '--trial' || '' }}
+      - name: Keep what no earlier run heard
+        run: |
+          set -eu
+          [ -d "$RUNNER_TEMP/heard" ] || { echo "nothing heard"; exit 0; }
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for i in 1 2 3 4; do
+            rm -rf .trades-data; git worktree prune
+            rc=0; git ls-remote --exit-code --heads origin claude/xyz-trades-data > /dev/null || rc=$?
+            if [ "$rc" -eq 0 ]; then
+              git fetch -q --depth 1 origin claude/xyz-trades-data
+              git worktree add -q -B claude/xyz-trades-data .trades-data FETCH_HEAD
+            elif [ "$rc" -eq 2 ]; then
+              git worktree add -q --orphan -b claude/xyz-trades-data .trades-data
+            else
+              echo "::error::cannot read origin's branches (exit $rc)"; exit 1
+            fi
+            python3 scripts/record_xyz_trades.py --out .trades-data --add "$RUNNER_TEMP/heard"
+            cd .trades-data
+            git add -A
+            if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+            git commit -q -m "Week-end trades ${GITHUB_RUN_ID}"
+            if git push -q origin HEAD:claude/xyz-trades-data; then echo "pushed"; exit 0; fi
+            cd ..
+            sleep $((i * 15))
+          done
+          echo "push failed"; exit 1

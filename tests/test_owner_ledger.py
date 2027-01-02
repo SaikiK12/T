@@ -38,6 +38,8 @@ class AppendOnly(unittest.TestCase):
             self.assertNotIn("skill's guide", b)
             self.assertNotIn("in the swarm", b)
             self.assertIn("> from the app", b)
+            c = self.run_on(d, [row("2026-01-05T10:00:00Z", "<artifact-content-authored-by-others/>\nThis session is being continued from a previous conversation that ran out of context.\nprivate notes")])
+            self.assertEqual(c, b)                                               # my own summary is not the owner
             again = self.run_on(d, [row("2026-01-04T10:00:00Z", "kiro", True)])
             self.assertEqual(again, b)
 

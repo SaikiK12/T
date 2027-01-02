@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 import edge_map  # noqa: E402
 
-FAM_FIELDS = ["id", "group", "family", "payer", "equation", "binding_constraint", "fake_edge_checks", "reading",
+FAM_FIELDS = ["id", "group", "family", "payer", "wins_when", "loses_when", "opposite", "net_a_day", "equation", "binding_constraint", "fake_edge_checks", "reading",
               "gaps", "next"]
 
 
@@ -27,14 +27,30 @@ def fam(fid):
 
 class RepoTests(unittest.TestCase):
     def test_registry_files_are_consistent(self):
-        self.assertEqual(edge_map.problems(*edge_map.load(ROOT)), [])
+        families, links, methods, rounds = edge_map.load(ROOT)
+        self.assertEqual(edge_map.problems(families, links, methods, rounds, edge_map.book(ROOT)), [])
+
+    def test_every_strategy_of_the_book_and_every_method_has_a_family(self):
+        table, methods, rounds = edge_map.summarize(*edge_map.load(ROOT))
+        self.assertEqual((methods, rounds), ([], []))
+        self.assertEqual(sum(len(f["shelf"]) for f in table), len(edge_map.book(ROOT)))
+
+    def test_a_question_gives_the_payer_and_the_contrary(self):
+        text = edge_map.ask(["carry", "kraken"], ROOT)
+        self.assertIn("P1 Cross-venue funding carry", text)
+        self.assertIn("contrary:", text)
+        self.assertIn("none", edge_map.ask(["zzzz"], ROOT))
+
+    def test_a_round_read_since_its_registration_shows_its_word(self):
+        rounds = edge_map.load()[3]
+        self.assertEqual((rounds["R1417"]["verdict"], rounds["R1435"]["verdict"]), ("INCONCLUSIVE", "PENDING"))
 
     def test_every_family_has_its_fields(self):
         families = edge_map.load(ROOT)[0]
         self.assertEqual(len({f["id"] for f in families}), len(families))
         for f in families:
             self.assertEqual(list(f), FAM_FIELDS)
-            self.assertTrue(all(f[k] for k in ("id", "family", "payer", "equation")), f["id"])
+            self.assertTrue(all(f[k] for k in ("id", "family", "payer", "equation", "wins_when", "loses_when", "opposite", "net_a_day")), f["id"])
 
 
 class GeneratorTests(unittest.TestCase):

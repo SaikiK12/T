@@ -1,0 +1,17 @@
+650 fills on 42 week-ends; asked on the last 28: 552 fills, +96 bp each after costs, spread 326; to double the gain the forecast needs a correlation of 0.29
+clue by clue, correlation with the gain (first 14 week-ends / the others):
+   already       -0.15 / -0.06
+   nervous       -0.09 / -0.03
+   hour          +0.03 / -0.26   changes sign
+   dollars       -0.20 / -0.02
+   quiet         -0.27 / -0.07
+   market        -0.28 / -0.05
+   friday_move   -0.27 / +0.12   changes sign
+   crowd         -0.13 / -0.22
+   buy           -0.10 / +0.28   changes sign
+   small_trades  +0.21 / -0.00   changes sign
+equal stakes: +211.6 bp of capital a week-end, +5.22 a day on 2,000, worst -506
+quant, weighted sum: correlation +0.04 (error 0.12); average stake 0.97; +219.3 bp a week-end, +5.41 a day; more than equal stakes by +7.7 (error 42.9), at the same average stake +13.9; worst -635
+   the formula says x1.02; stakes under one half 26%, above one and a half 24%
+chartist, confluence count: correlation +0.06 (error 0.09); average stake 1.01; +241.5 bp a week-end, +5.96 a day; more than equal stakes by +29.9 (error 33.2), at the same average stake +27.7; worst -433
+   the formula says x1.04; stakes under one half 18%, above one and a half 17%

@@ -1,0 +1,10 @@
+{
+ "scripts/run_people_coins.py": "dc02bade3c96ac62f0d7b2aaab2b56fd11486506e2d2c45598df86798efb115c",
+ "scripts/run_people_fwd.py": "923c0245f2e7215d1829b75859de89d4a1f2d4dc365cbef5e0f61e23720efd45",
+ "scripts/run_people_patient.py": "ed6ae0c66cf08c98d0605bc5e0d1f7fcc6cccbd329fa0c2ddac4212fd2970573",
+ "scripts/run_people_norun.py": "de1566a00d0a01f5c82dd18fb5cf71649e1b2623becc515f84ac98f96993c7e9",
+ "scripts/run_people_only.py": "fda75f42949033d4c1298e4ce54714153f32c116182ef3db89e78a4a02c12190",
+ "tests/test_run_people_coins.py": "4adc3d1d137dbcbecac930d199d93e477b48893a822b591437438e747c595273",
+ "experiments/people_coins_v1/results/pilot.txt": "3943efc5a70453c9dc45c18ed656f8b9bfe6137499d8c204bf00e1b6947b3c0e",
+ "experiments/people_coins_v1/results/power.txt": "3f3853f759c8bfa4fc5b064fc094a708e810153e2023280d028fb09695092625"
+}

@@ -1,0 +1,6 @@
+B true link 0.0: yes 7%, misleads 3%, undecided 91%
+B true link 0.2: yes 47%, misleads 0%, undecided 53%
+B true link 0.3: yes 79%, misleads 0%, undecided 21%
+C true link 0.0: yes 3%, misleads 3%, undecided 94%
+C true link 0.2: yes 45%, misleads 0%, undecided 55%
+C true link 0.3: yes 76%, misleads 0%, undecided 24%

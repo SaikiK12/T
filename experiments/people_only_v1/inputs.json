@@ -1,0 +1,15 @@
+{
+ "scripts/run_people_only.py": "fda75f42949033d4c1298e4ce54714153f32c116182ef3db89e78a4a02c12190",
+ "scripts/run_assignee.py": "627f94ee171f26d78fbd19244ae22eb070951f5bf9d9ac5f5a23e9795ba4018d",
+ "tests/test_run_people_only.py": "abf5c82a02bd043e3f1153a5b792b2cbd604146551a2eaaee119451a7b5659f2",
+ "docs/provenance/paradex_btc_sept.json": "ae9943c1aa61f92aeb17ae709f9557888d59e5417c4c39e25a312b5d36cd8216",
+ "experiments/people_only_v1/results/coins36.py": "6e6309c4c8f9c99f46744fbff3c1cd1d27043ed3f0cb4689ac6c9a8f6ab43e8e",
+ "experiments/people_only_v1/results/coins36.txt": "bd33f2cd55c7a4eb2342d9d24368de22e70a9e618d4cfc7618ebb097bfc5aecb",
+ "experiments/people_only_v1/results/far.py": "717b1d13b7188dca97166d9ab51d2cb9d6aa21a31f3b621f2ebc99963556dfac",
+ "experiments/people_only_v1/results/far.txt": "cdc2999d6511ec895bce9feac18bb4d4a469348db50e612295355aaac7cf885b",
+ "experiments/people_only_v1/results/near.py": "3a0150d5fe6e22ec0b83d0bcb7f8e0d1c9abfb1f2af90beb1966f465b925ef5e",
+ "experiments/people_only_v1/results/near.txt": "140546bdc18f53e4c975ea41980c2ef05cc425b9ba5df86f8842fbfe9b5d8609",
+ "experiments/people_only_v1/results/power.py": "a640a20da26916ef0dd5ae895793bf0630d244436ef72b1bf3741e8d1ad89f3d",
+ "experiments/people_only_v1/results/power.txt": "95e834b30d1316f55add1efeb24e80beac2174b11b1b507add6e652ce4dfb36e",
+ "experiments/people_only_v1/results/rehearsal.txt": "b309a2560af68be49892b9f07cfdff627e0a69f8d506d640a1d13d2a6c0ffaf1"
+}

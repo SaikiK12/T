@@ -1,0 +1,3635 @@
+{
+"folder": "data/lighter_1m",
+"source": "Lighter public one-minute candles (mainnet.zklighter.elliot.ai/api/v1/candles) of BTC and ETH on the days read by R1436 to R1439",
+"script": "experiments/people_patient_v1/results/after.py",
+"recorded_utc": "2026-12-29T13:48:06Z",
+"excluded": [],
+"files": 723,
+"bytes": 22675558,
+"combined_sha256": "c410654fd26defb4f303fb47141cc73a1413bf6802b19c365534fc49bf533144",
+"subfolders": {
+".": {
+"files": 723,
+"bytes": 22675558
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "BTC_2025-10-01.parquet",
+"bytes": 32105,
+"sha256": "f12429801917d92f8591ea42c54777bfc07a48cc64f2fc34acd9b7d2ec3a273b"
+},
+{
+"path": "BTC_2025-10-02.parquet",
+"bytes": 31926,
+"sha256": "77db7e67aa369de278b7a7b7b1fb8faa0729cbdbed4f81ccabeeed4699f5aa66"
+},
+{
+"path": "BTC_2025-10-03.parquet",
+"bytes": 31971,
+"sha256": "7b2fc6fd2f20f760c592fe1cf65771e4a1a0ec678a59eb8454036d7e26468d84"
+},
+{
+"path": "BTC_2025-10-04.parquet",
+"bytes": 31681,
+"sha256": "935382160e546ad5464fc640d17f22cd7d5281b904920488bc65e9dd22ab01de"
+},
+{
+"path": "BTC_2025-10-05.parquet",
+"bytes": 32066,
+"sha256": "1e25ac571db367364d0ff132a9685b1d613cc565f542af3e45450875cd90dd9a"
+},
+{
+"path": "BTC_2025-10-06.parquet",
+"bytes": 32025,
+"sha256": "4e19fb4ef05b33049fee93e9e9c69f65982b3a7783f0ee02b9102207f9c1e10d"
+},
+{
+"path": "BTC_2025-10-07.parquet",
+"bytes": 32274,
+"sha256": "eb558085b8673e04faaad6387ebe2a68d2e132b72649c01b5494e397f5c460d2"
+},
+{
+"path": "BTC_2025-10-08.parquet",
+"bytes": 32174,
+"sha256": "7970725b6f895c086c2eff36ce5597a7de4d9f96ecb65c29d68e25ad94535718"
+},
+{
+"path": "BTC_2025-10-09.parquet",
+"bytes": 32293,
+"sha256": "54e53157f482f6d367bbf5392d9aa339014f17bbe96171ff6edf2324111f859a"
+},
+{
+"path": "BTC_2025-10-10.parquet",
+"bytes": 32262,
+"sha256": "bfdc57a96e665ec01cd737bb67462dcfe8e654d7f9f6e3f2ebfa9a3116d6acd1"
+},
+{
+"path": "BTC_2025-10-11.parquet",
+"bytes": 29535,
+"sha256": "ad6499fbba16e366c7c6b43d29264f04ab13aae89e7de5a584c403f0d34d7fdb"
+},
+{
+"path": "BTC_2025-10-12.parquet",
+"bytes": 32283,
+"sha256": "bb5c71f39e2415205bf50669258031bfd2515098ca1bc98320cf4e4358008fc0"
+},
+{
+"path": "BTC_2025-10-13.parquet",
+"bytes": 32179,
+"sha256": "2cd1af6d983e0fcec919d103346cbe40edd241ef398701d22a85323034f61e9d"
+},
+{
+"path": "BTC_2025-10-14.parquet",
+"bytes": 32408,
+"sha256": "a664467ee38f6bdba3edacbb819652bb5f10cb5882427e82b518918af79641bf"
+},
+{
+"path": "BTC_2025-10-15.parquet",
+"bytes": 32266,
+"sha256": "9226e5568830be0f695509c1bae473631b09c3f0788fe33063de55dc22c3cfce"
+},
+{
+"path": "BTC_2025-10-16.parquet",
+"bytes": 32266,
+"sha256": "2924d75b01af810804e1c228ca38c592068c7a0d50b748b4d8a8052f69b08e32"
+},
+{
+"path": "BTC_2025-10-17.parquet",
+"bytes": 32389,
+"sha256": "5a2afeb28044c98b92693c2e50717f28a716b4b3d8e614b36a677b4adfff3896"
+},
+{
+"path": "BTC_2025-10-18.parquet",
+"bytes": 31520,
+"sha256": "8d572a2346db926f63c7f54e1bf35f03c53263abb4959b91d3db454ce4cccad0"
+},
+{
+"path": "BTC_2025-10-19.parquet",
+"bytes": 32129,
+"sha256": "4c7bad30ebb835bda57c7eb7ad0246995d025a3e6f2c8b81883cfaa319b602e0"
+},
+{
+"path": "BTC_2025-10-20.parquet",
+"bytes": 32028,
+"sha256": "2bb367fa98b3a42ca6e15533bb88c244f40ec77a6debdba1a5afe9897cca025f"
+},
+{
+"path": "BTC_2025-10-21.parquet",
+"bytes": 32494,
+"sha256": "e8392d214059ce6a0200413bba08fadc451e9ee45d8bf03380662f68ba25fa5a"
+},
+{
+"path": "BTC_2025-10-22.parquet",
+"bytes": 31854,
+"sha256": "e1eb82cde4da76260e48763fd59b3878fc1cddcda14d3ab28e2a532534db6f4d"
+},
+{
+"path": "BTC_2025-10-23.parquet",
+"bytes": 32233,
+"sha256": "cbfdbdb2f4665b3b787f35a2611dc1f5a7fc48ebb14bc27c1644eb4e052940cd"
+},
+{
+"path": "BTC_2025-10-24.parquet",
+"bytes": 31948,
+"sha256": "e8e1b6989cc3d769c4e94e03f86006afb503c76e18809f798fe2df5c28c85340"
+},
+{
+"path": "BTC_2025-10-25.parquet",
+"bytes": 31492,
+"sha256": "c7b80ea1fac8d9dba299ca6145a86c4c6e829ddd36354658422a1dfa0d099172"
+},
+{
+"path": "BTC_2025-10-26.parquet",
+"bytes": 31567,
+"sha256": "ab4125a3ce3f4d5b97ed3464b32c398749f80a555ba93f76858621afc9ae7969"
+},
+{
+"path": "BTC_2025-10-27.parquet",
+"bytes": 32058,
+"sha256": "b8a6fb46725463a3516023f78abc583b50d4736003cdb1be8c906374b6bedeeb"
+},
+{
+"path": "BTC_2025-10-28.parquet",
+"bytes": 32043,
+"sha256": "6b298de001e8af9314af3a379f4e083bba8d3d1330fc331b6163e4b0402a172e"
+},
+{
+"path": "BTC_2025-10-29.parquet",
+"bytes": 32164,
+"sha256": "abf8f2260574682916acfee3f8743125ab4e56f2d5ab7347951abdc1785654cc"
+},
+{
+"path": "BTC_2025-10-30.parquet",
+"bytes": 32387,
+"sha256": "87e46f7589ccc403069e839e6c2af411244399da4212ace6d40a2ee919700978"
+},
+{
+"path": "BTC_2025-10-31.parquet",
+"bytes": 32023,
+"sha256": "1f2c9410c04c8afa42e3c24eb1544007ab16a9318ec4b1d14e002003621a0597"
+},
+{
+"path": "BTC_2025-11-01.parquet",
+"bytes": 31431,
+"sha256": "5d9d1a4bc700f8ef2485f36cb5ed19a8f5b228b7b416f530e32275a08472ae7d"
+},
+{
+"path": "BTC_2025-11-02.parquet",
+"bytes": 31713,
+"sha256": "53081e0d959a95b649265fb8dc902ca2b2d28daa1f54ffe684a8b3ad35cf9a04"
+},
+{
+"path": "BTC_2025-11-03.parquet",
+"bytes": 32273,
+"sha256": "ac704beab1d1fc733a4bfb885f061ed7f9182c17bebea464d7ea2ce69d633ad4"
+},
+{
+"path": "BTC_2025-11-04.parquet",
+"bytes": 32432,
+"sha256": "008d95b29331ddf70bb90231d31093f1d012a281fb24e3f3dc946b4ed724477c"
+},
+{
+"path": "BTC_2025-11-05.parquet",
+"bytes": 32258,
+"sha256": "7cbb171d75422fa8c4858087179956d1dea73be7b27ef56598ed4402ec8bea8c"
+},
+{
+"path": "BTC_2025-11-06.parquet",
+"bytes": 32095,
+"sha256": "3e13480fe0fd7a6ef50c3b3d613466ad165adac5ecbe1fab33a94601ba7044d8"
+},
+{
+"path": "BTC_2025-11-07.parquet",
+"bytes": 32413,
+"sha256": "9f934e97258dfef0871bcc1d1b307e6839b7c871de615ba3898b5eada89d4352"
+},
+{
+"path": "BTC_2025-11-08.parquet",
+"bytes": 31861,
+"sha256": "fb9572769123433735a5bf5f10b3e088933d801b074b23f8a968c3edc25fc32b"
+},
+{
+"path": "BTC_2025-11-09.parquet",
+"bytes": 31937,
+"sha256": "44816a8612fa4b1fc3bad93cbd8db14c200e4c4a428eb2bab16f96c87f115c89"
+},
+{
+"path": "BTC_2025-11-10.parquet",
+"bytes": 31926,
+"sha256": "d3b02f590d0015f8334046fc4a49d123953263cf082d72fffdf654923cd85763"
+},
+{
+"path": "BTC_2025-11-11.parquet",
+"bytes": 32309,
+"sha256": "1a11cb8cc8c9cf6f7592c14518efbed5e75dfb6ca88e61f715a95bcd0d542319"
+},
+{
+"path": "BTC_2025-11-12.parquet",
+"bytes": 32106,
+"sha256": "095e1aa78c8d551eebce3ca68cb23694e185a6df85779979390612def94a145f"
+},
+{
+"path": "BTC_2025-11-13.parquet",
+"bytes": 32405,
+"sha256": "2da24436f5dd5e3a57b526b3d9f46287b6982be146bd6fd9ceead2a311371034"
+},
+{
+"path": "BTC_2025-11-14.parquet",
+"bytes": 32436,
+"sha256": "ab4ac17fbce650b51f19b7734ac9a44c8bd0caf2e91e7253c1ceb6988d838d01"
+},
+{
+"path": "BTC_2025-11-15.parquet",
+"bytes": 31863,
+"sha256": "d2a28e54b35c41087ed5e78e554fbe90e223b4d615028448e9a7e72dfe1a2542"
+},
+{
+"path": "BTC_2025-11-16.parquet",
+"bytes": 32001,
+"sha256": "b915345c31967e3c83de28ff3ef2a57943a2ef6c77090ac71eb88086e184e7f0"
+},
+{
+"path": "BTC_2025-11-17.parquet",
+"bytes": 32249,
+"sha256": "e2ce27274cfeb7922f18ff72efde4d3fcf8029ab3000c3711306c7b35eea683a"
+},
+{
+"path": "BTC_2025-11-18.parquet",
+"bytes": 32348,
+"sha256": "8bde501239fdc1f45afeeb24eb271360947a821b8b5afc6e8f1078650f0f0e30"
+},
+{
+"path": "BTC_2025-11-19.parquet",
+"bytes": 32358,
+"sha256": "cd0c9a7febdc6fa03809935bfb9540166d82ffcaa41fda96836b65e4d41d53cc"
+},
+{
+"path": "BTC_2025-11-20.parquet",
+"bytes": 32296,
+"sha256": "ff413afc4ced0b3c24ebe6c31ff20506fc1a0607e8c25f2fa66925d57ad7d329"
+},
+{
+"path": "BTC_2025-11-21.parquet",
+"bytes": 32562,
+"sha256": "dbcf63a867282bf89526b849f99865d6cde774e66d555053f0989dde5028ab80"
+},
+{
+"path": "BTC_2025-11-22.parquet",
+"bytes": 31947,
+"sha256": "f6bb17ac82eed0ad14545d9706a179da7345fa4467d8a96555cc13e81e34ac18"
+},
+{
+"path": "BTC_2025-11-23.parquet",
+"bytes": 32069,
+"sha256": "e2a89463fae9fae25bf6df6b62924bb7dafd8f7080895bb0143b108397914860"
+},
+{
+"path": "BTC_2025-11-24.parquet",
+"bytes": 32291,
+"sha256": "6298ec10128e2fc2eb4a246ac71bb0add464153d0a031956729de065e4c6137d"
+},
+{
+"path": "BTC_2025-11-25.parquet",
+"bytes": 32120,
+"sha256": "ff42af9d18d12945479e6c2c0cb9d5c0b2ee604e50e6e1609314fb169f7d1e15"
+},
+{
+"path": "BTC_2025-11-26.parquet",
+"bytes": 32158,
+"sha256": "166298be2294c01b03fde61fd8a3e2513035bf90a87529a059b216f997fe7e00"
+},
+{
+"path": "BTC_2025-11-27.parquet",
+"bytes": 31774,
+"sha256": "215adce33edbcb2c9b7512fa6c54ac165c5284f14be55eb3d53d15127a9ea000"
+},
+{
+"path": "BTC_2025-11-28.parquet",
+"bytes": 31896,
+"sha256": "370358d6a61f277c8d5df3f79d979caed44e87058ea730cf172e236603ffa66c"
+},
+{
+"path": "BTC_2025-11-29.parquet",
+"bytes": 31419,
+"sha256": "a6f49609b401e89bec9e1b2c5fdcfb10296e929de41050926c29d1e2270a6005"
+},
+{
+"path": "BTC_2025-11-30.parquet",
+"bytes": 31660,
+"sha256": "9a48a0bca933a3fa4036c36413c70890b3c473d4b41754d95440e82bf8f87887"
+},
+{
+"path": "BTC_2025-12-01.parquet",
+"bytes": 32413,
+"sha256": "424df2ebdef3c6c0adfc64ed7fa53330f2ad0845565465ecfb61f1eec7a04ecf"
+},
+{
+"path": "BTC_2025-12-02.parquet",
+"bytes": 32208,
+"sha256": "e0e6bb6d62b818ede63a6c027c2a795a77cfd966d0b10bee5ef302385e2fecb1"
+},
+{
+"path": "BTC_2025-12-03.parquet",
+"bytes": 32067,
+"sha256": "f4b436febf172cbb6b1408c12bcf4a92386910951a278f090b53862ecff00a2e"
+},
+{
+"path": "BTC_2025-12-04.parquet",
+"bytes": 31915,
+"sha256": "d9682b9a8bdec0b360567848546de24defee00ebdcf47a770f55c8d6a2faf433"
+},
+{
+"path": "BTC_2025-12-05.parquet",
+"bytes": 32190,
+"sha256": "fa6ab611fef5c767917eb031c78a4f64d35e8afabd8164b43e114abd79896701"
+},
+{
+"path": "BTC_2025-12-06.parquet",
+"bytes": 31408,
+"sha256": "65a9825856a6d4c30d01dea8379003928556a627f4244ace337c23810d8923eb"
+},
+{
+"path": "BTC_2025-12-07.parquet",
+"bytes": 31924,
+"sha256": "6a30fc7b691e99f582ce287d5f6d42f5be1e24267fde5c6a09cf2f34948e9799"
+},
+{
+"path": "BTC_2025-12-08.parquet",
+"bytes": 32182,
+"sha256": "c519cf194ebaca4671a89163e9d82e97786ecc470d114d64221f5abe34bb7d6b"
+},
+{
+"path": "BTC_2025-12-09.parquet",
+"bytes": 32130,
+"sha256": "a0fd8caf9ac47f1f42d658afb36b1fac6a43191dd48404ead2d8c56925e2585c"
+},
+{
+"path": "BTC_2025-12-10.parquet",
+"bytes": 31869,
+"sha256": "98f958290706ff6dd73d99550a672f18bc3485fc2f5c93e4170e6cbe25649754"
+},
+{
+"path": "BTC_2025-12-11.parquet",
+"bytes": 31982,
+"sha256": "3d7c5bccad2e8e6701c5b449b173c6c0ede24cc4e53e9212003cb4b48315f576"
+},
+{
+"path": "BTC_2025-12-12.parquet",
+"bytes": 31668,
+"sha256": "b2ed1cb6aeb84337c79b215cd8fa41f5d52a17dd87e4af7d94301a67f647d2b6"
+},
+{
+"path": "BTC_2025-12-13.parquet",
+"bytes": 31113,
+"sha256": "39e105b7b94188a5e75a8ed4ab313295ace424c9b3b2069a82d4bf73bcc8552a"
+},
+{
+"path": "BTC_2025-12-14.parquet",
+"bytes": 31856,
+"sha256": "21bf05ca7d62821ba9c326d08018d09d59cff7f341fea22694668e57e6c1224f"
+},
+{
+"path": "BTC_2025-12-15.parquet",
+"bytes": 32043,
+"sha256": "a69ec95f03e2eb9834e59c88c4ba9cdb09fe49aabd72caca0eaa182a92eaee73"
+},
+{
+"path": "BTC_2025-12-16.parquet",
+"bytes": 31995,
+"sha256": "66989e9f4e2fae78945dd8085684549d752c2603d97f06103464760996175c53"
+},
+{
+"path": "BTC_2025-12-17.parquet",
+"bytes": 32257,
+"sha256": "3b08849491c7f27725810e26e91873e74d1815ed23ab586f8a83a84adb640174"
+},
+{
+"path": "BTC_2025-12-18.parquet",
+"bytes": 32258,
+"sha256": "4fcd634ae38752354a87030cbac024f98cb9c5ac2ae7cd67a54d8f4b55b9e12f"
+},
+{
+"path": "BTC_2025-12-19.parquet",
+"bytes": 31990,
+"sha256": "6467281b466d2fbedd29cff02076dad1e7651fc7be9ec184a7dba37c0688c544"
+},
+{
+"path": "BTC_2025-12-20.parquet",
+"bytes": 30773,
+"sha256": "4e1cd2b0ea83dcfa6c87fd2c477197c537aa547bb07d05d4a02265aca61dfd84"
+},
+{
+"path": "BTC_2025-12-21.parquet",
+"bytes": 31182,
+"sha256": "6599a30952fa576c05ad4543a637dc0364c6bb8871af1e42a43c2713ae86d6cd"
+},
+{
+"path": "BTC_2025-12-22.parquet",
+"bytes": 32127,
+"sha256": "403cbed9eddaac10fa61ecbd1073af065cf6f8a0de4aed885af37eb12cdb5aa1"
+},
+{
+"path": "BTC_2025-12-23.parquet",
+"bytes": 31892,
+"sha256": "a18ba9665a5cb3046359353d5d52a9232c038062dfce741bee665b223e793edb"
+},
+{
+"path": "BTC_2025-12-24.parquet",
+"bytes": 31721,
+"sha256": "66bb1a578f1b8cc8d32ea19b993c1279b0333dc90bfe00ffa2bfdf819aa8553a"
+},
+{
+"path": "BTC_2025-12-25.parquet",
+"bytes": 31537,
+"sha256": "1a19631c8a474ff4022975e10c32763a46bd575ae7cf735366e3b69318f3f1c7"
+},
+{
+"path": "BTC_2025-12-26.parquet",
+"bytes": 31830,
+"sha256": "2df4bf25105d2fa1fc2bdfbb682e4513ec093a9aa705009f0b9f755ce9f23e3a"
+},
+{
+"path": "BTC_2025-12-27.parquet",
+"bytes": 30472,
+"sha256": "d6a4c9502e25686deaad884a8f5df3c2a2b51267ec0bce867dff95c449ec151c"
+},
+{
+"path": "BTC_2025-12-28.parquet",
+"bytes": 30902,
+"sha256": "5f1f19057e1a3e3a874579ed3b64493b7f30a298644fdf4120d01b5de39b4b7b"
+},
+{
+"path": "BTC_2025-12-29.parquet",
+"bytes": 32127,
+"sha256": "e75784c49a7105de79d16d1c4d6a3ed137e1275d0d8593f8a3461c9426d35de5"
+},
+{
+"path": "BTC_2025-12-30.parquet",
+"bytes": 31805,
+"sha256": "17c99195868dca1ee7f5e7780fb49d2bb3b2d2ad95292f0defb9161b922bb800"
+},
+{
+"path": "BTC_2025-12-31.parquet",
+"bytes": 31760,
+"sha256": "c26b98ca36e132cea727834dc1fe29b8e6f65a875176f161caad07c9f3493589"
+},
+{
+"path": "BTC_2026-01-01.parquet",
+"bytes": 31322,
+"sha256": "0498a09dd10272e964f236fc1f6fd4d321927001db7ef33e9a749ecd918d292c"
+},
+{
+"path": "BTC_2026-01-02.parquet",
+"bytes": 32012,
+"sha256": "4500f1656d6613e6f861fbd54ceaac44c98fa0741ee798b76dab58c0cab01846"
+},
+{
+"path": "BTC_2026-01-03.parquet",
+"bytes": 31469,
+"sha256": "66b55453d24b491306279a29eacc42b47df47d64a3d491cfdbd82f1ff723771e"
+},
+{
+"path": "BTC_2026-01-04.parquet",
+"bytes": 31090,
+"sha256": "f612ba6cf72bf799cd978a829e91db17afb82138866e157aa87cb8266ec93df0"
+},
+{
+"path": "BTC_2026-01-05.parquet",
+"bytes": 31989,
+"sha256": "e0847a72a8db0b589b2d626aa486e1d6bc8fcae48600410ba4e95c9e5ed663eb"
+},
+{
+"path": "BTC_2026-01-06.parquet",
+"bytes": 31935,
+"sha256": "0c0f8d0aa0f41af9ce9741b655e75bc55ae2bdba58259cfb18e17c0d9afa910d"
+},
+{
+"path": "BTC_2026-01-07.parquet",
+"bytes": 31994,
+"sha256": "a334639c3bfe5ece4626c934506f37fe250e4f47c3af45c0a2b63a928c98d861"
+},
+{
+"path": "BTC_2026-01-08.parquet",
+"bytes": 31959,
+"sha256": "17df580c14c4844b64c2d42276ec86cd613761d988ad6a7888294ea70bae5b0c"
+},
+{
+"path": "BTC_2026-01-09.parquet",
+"bytes": 31830,
+"sha256": "fe305450f7987418e8dd8e3e7dd86aef4c62945cc6091e917c5360047566a8f7"
+},
+{
+"path": "BTC_2026-01-10.parquet",
+"bytes": 30677,
+"sha256": "68e66acff79a3f185ae484bec231bcf10062651e575c48b4b49a51981ef56c6c"
+},
+{
+"path": "BTC_2026-01-11.parquet",
+"bytes": 30968,
+"sha256": "8562f39934957959c9eb2ba8f6754e07398a3c835dc6a93ba68886a2b795143d"
+},
+{
+"path": "BTC_2026-01-12.parquet",
+"bytes": 32090,
+"sha256": "36d2d93b8da8975beed80a375da9dc4aa3878888528441be065a24d4812d8df1"
+},
+{
+"path": "BTC_2026-01-13.parquet",
+"bytes": 32097,
+"sha256": "d7c08ab1491c2833692a865812dbbb6f2c3d758af5b8082457e839f1d73f68bf"
+},
+{
+"path": "BTC_2026-01-14.parquet",
+"bytes": 32030,
+"sha256": "869b6f55bce409935d48c39c4e53e50f33c3da23ae24450ad4d474f643bdb775"
+},
+{
+"path": "BTC_2026-01-15.parquet",
+"bytes": 31873,
+"sha256": "bcbf39db3d1f2c889edb054b3ea74eef88d4dde9471c1b63338b5d7ac888fb99"
+},
+{
+"path": "BTC_2026-01-16.parquet",
+"bytes": 31558,
+"sha256": "b745ec5d5f52f54f312bc69b3f360e9c20fbefb3a47c5bfd9b399b4cbcc4fa4d"
+},
+{
+"path": "BTC_2026-01-17.parquet",
+"bytes": 30953,
+"sha256": "1d1430625ba257b884318f180d35706dcdaeed63b6bab495466a3a02b5225ae5"
+},
+{
+"path": "BTC_2026-01-18.parquet",
+"bytes": 30989,
+"sha256": "32965fdad03cbce6b6ba02c59608d4a2af1eb1211e619c36e5511c7db7283abc"
+},
+{
+"path": "BTC_2026-01-19.parquet",
+"bytes": 31535,
+"sha256": "20b4d632799e11b4ae8377da5e182d0d899c8d447b5671a12858220e35c5b48d"
+},
+{
+"path": "BTC_2026-01-20.parquet",
+"bytes": 32130,
+"sha256": "14ecb36f05cd16c45ccb152ffa7e8828f240f0e6f3832786068351aafb9a77df"
+},
+{
+"path": "BTC_2026-01-21.parquet",
+"bytes": 32277,
+"sha256": "79aee02bbe4ea97d889709253077ce364dde6d7ed95911bc20f4732b57efcdf9"
+},
+{
+"path": "BTC_2026-01-22.parquet",
+"bytes": 31641,
+"sha256": "be87bb0a5245cb69cb48cc4c4c83202a69d30f5cdc2b45f43af90d701bcc138a"
+},
+{
+"path": "BTC_2026-01-23.parquet",
+"bytes": 31977,
+"sha256": "24262265ea773c9f51af94c7cf453bb8259bed61c30d135a2654f7114c36b9de"
+},
+{
+"path": "BTC_2026-01-24.parquet",
+"bytes": 30971,
+"sha256": "a664e61d1228475a85c5eda6559b8a4cbde7b7e62e1e773f43e3c6026fa62f13"
+},
+{
+"path": "BTC_2026-01-25.parquet",
+"bytes": 31913,
+"sha256": "163c7ef79729b6c740d7f3977b4b77602bd22ec463c1e1f63f690511a3609f51"
+},
+{
+"path": "BTC_2026-01-26.parquet",
+"bytes": 31824,
+"sha256": "4e39eec50403da62a127c1ef2f7efa65d32e64d7acbba660723bbe697d7e85da"
+},
+{
+"path": "BTC_2026-01-27.parquet",
+"bytes": 31944,
+"sha256": "a12a22001d29b1ed4a3a41ad6e49131e3f794d8d7bc83af6ac50b2e75d4929e5"
+},
+{
+"path": "BTC_2026-01-28.parquet",
+"bytes": 31613,
+"sha256": "0fa4f6331fd5be7eab41246fd8df669c0968535e830fb54d971bb7bd784cab8b"
+},
+{
+"path": "BTC_2026-01-29.parquet",
+"bytes": 32060,
+"sha256": "250caa06b41e8e33f7dfbb1a6a333af1ccca1cfc03cd919d288b34f201b9769f"
+},
+{
+"path": "BTC_2026-01-30.parquet",
+"bytes": 32152,
+"sha256": "52822f42269205841cad8c4768703392468af272d36073587c0eed06372b41da"
+},
+{
+"path": "BTC_2026-01-31.parquet",
+"bytes": 32167,
+"sha256": "89eaac40c58e9754f05077a1b3eb5900a455abd6a581b0d79e9b26292b939aca"
+},
+{
+"path": "BTC_2026-02-01.parquet",
+"bytes": 32157,
+"sha256": "94836df5682545aa10c6ec6c3e0a86ad3547b0d7f3ee2f47e2bb4dfaa4affa0f"
+},
+{
+"path": "BTC_2026-02-02.parquet",
+"bytes": 32339,
+"sha256": "999b18202deebaff53bc3da74f7b93079e9b8095ff0e8060bdc05ba0cca2308e"
+},
+{
+"path": "BTC_2026-02-03.parquet",
+"bytes": 32316,
+"sha256": "33f0899ed6d8ba824cc7226fd42aa8138b2753d2bb79e2cb8d30bda764eeb4ac"
+},
+{
+"path": "BTC_2026-02-04.parquet",
+"bytes": 32230,
+"sha256": "7e9c6382f96140d36892532c4b65320b46ed0e2632a6007e0033b1a8f8fe51d1"
+},
+{
+"path": "BTC_2026-02-05.parquet",
+"bytes": 32594,
+"sha256": "48e370b7a626e34c7499197b0861d24ee57e30515fc34e69a797f955d9b1dd65"
+},
+{
+"path": "BTC_2026-02-06.parquet",
+"bytes": 32620,
+"sha256": "d5d8e23d681f5fc99ffc6b845ffab75ca3dd1be43c81f802347b935f9ab90883"
+},
+{
+"path": "BTC_2026-02-07.parquet",
+"bytes": 32196,
+"sha256": "2b6ffb30572213d3702c3010426f6402acfb5fc5e9f58741cfa8c13af24332ff"
+},
+{
+"path": "BTC_2026-02-08.parquet",
+"bytes": 31946,
+"sha256": "debb7ff011f5e5d13426f84b82c612480296619fc4c3f231fb031b701ab21da0"
+},
+{
+"path": "BTC_2026-02-09.parquet",
+"bytes": 32203,
+"sha256": "35cb95522995442c9f2d5332c165f2eaac74df929ad84013a2469181a7a6ab35"
+},
+{
+"path": "BTC_2026-02-10.parquet",
+"bytes": 32127,
+"sha256": "a1a27a9298263f4650f0217c2aa9d917762f3bbc3d181669f4d54c115b8812d1"
+},
+{
+"path": "BTC_2026-02-11.parquet",
+"bytes": 32134,
+"sha256": "725e7c646197a06f827351ec7ce43090077d7be32bbd2e759e6951f89ad66fcb"
+},
+{
+"path": "BTC_2026-02-12.parquet",
+"bytes": 32124,
+"sha256": "dad4321c79d960cd47b98e48fd41a89cdbecea7c8b6b0dc5dbaf12c85e6ad43c"
+},
+{
+"path": "BTC_2026-02-13.parquet",
+"bytes": 31990,
+"sha256": "c8db9cc373ab130565a0849966b19014a10a49a52275ba3d83d39300cf61b40a"
+},
+{
+"path": "BTC_2026-02-14.parquet",
+"bytes": 31619,
+"sha256": "b7a5e80bb8d9d84aa514482b690da85db6c5dd813fcac813df340d2e445cc911"
+},
+{
+"path": "BTC_2026-02-15.parquet",
+"bytes": 32014,
+"sha256": "06ebd7bd0ef282076a91ec44b46d4b4cc639bdfab2326dedb4ef8e02010d297f"
+},
+{
+"path": "BTC_2026-02-16.parquet",
+"bytes": 31824,
+"sha256": "fe308758d0505d7023fcf62a9d61b114d016ca14900072b7db1f006b7730c882"
+},
+{
+"path": "BTC_2026-02-17.parquet",
+"bytes": 31955,
+"sha256": "a20b6bd8a52012f5d9a69501d9954e61ecabdf53f25f6754f750f772ecbcef49"
+},
+{
+"path": "BTC_2026-02-18.parquet",
+"bytes": 31912,
+"sha256": "8830f5b0ee77c33e12732f17b690695ccba4042403c5c69f558c28686089d17b"
+},
+{
+"path": "BTC_2026-02-19.parquet",
+"bytes": 31733,
+"sha256": "d56783f3729adfbd76120c1ae57f2c015370b647ed147f6d11089bdef038d368"
+},
+{
+"path": "BTC_2026-02-20.parquet",
+"bytes": 31644,
+"sha256": "35d97b001f203d4e395364451d674ccb4e5b8c4d1c4e1af0cd49cfd2ae45732f"
+},
+{
+"path": "BTC_2026-02-21.parquet",
+"bytes": 31511,
+"sha256": "9dc47ed412bd4d341010ac2a4edae2a242c552893f00dc6527a45192ad2b6669"
+},
+{
+"path": "BTC_2026-02-22.parquet",
+"bytes": 31297,
+"sha256": "517f70313f1a04b3d24c5a84f9bb954c689a2bbbaef0553ba820e66184426ab8"
+},
+{
+"path": "BTC_2026-02-23.parquet",
+"bytes": 32177,
+"sha256": "b39a8bdf113ed0a180f70bdb6013d0e83ab15920549c65fb3c1b567b2f62aa70"
+},
+{
+"path": "BTC_2026-02-24.parquet",
+"bytes": 32155,
+"sha256": "fe55a5fe2e4895ef042e1c1b3787ee96177005afc4a8b25c3de204a569b3860f"
+},
+{
+"path": "BTC_2026-02-25.parquet",
+"bytes": 32340,
+"sha256": "39f453f3aea23aeb02adfd84d3df1623efec966c7649c3f03f3af1d0e2940f7f"
+},
+{
+"path": "BTC_2026-02-26.parquet",
+"bytes": 31956,
+"sha256": "037d84829ffaf43a39c7c76fcfaf9d83b6029e8a46ca4e24a56023d8759d00f8"
+},
+{
+"path": "BTC_2026-02-27.parquet",
+"bytes": 32136,
+"sha256": "9a26cfcbf891a6d6554dc8a1735cb015bf91c6164c66b740d0b47a3a8e522614"
+},
+{
+"path": "BTC_2026-02-28.parquet",
+"bytes": 32271,
+"sha256": "c925b1c84186f4e612f81ec322fefd37192023c93720ca732881dcf411ab83d7"
+},
+{
+"path": "BTC_2026-03-01.parquet",
+"bytes": 32269,
+"sha256": "a92aea7c88a3006f6e9ace9259fb4abc99aac252c9144c2b7ef03f1c67e8acd1"
+},
+{
+"path": "BTC_2026-03-02.parquet",
+"bytes": 32243,
+"sha256": "b7b37d5dcb70a9ab62581d2268f999ce01d75d43c56d4e0a2cecb64eed863bed"
+},
+{
+"path": "BTC_2026-03-03.parquet",
+"bytes": 32133,
+"sha256": "259e986992b6f8ea60b8c4e8db2686d7213ec1c7156d38d9dc0349a8a6e1014f"
+},
+{
+"path": "BTC_2026-03-04.parquet",
+"bytes": 32392,
+"sha256": "f9db338f99501802d461e734edc6c391323e5dc3ee79ed1285fde52547d896ee"
+},
+{
+"path": "BTC_2026-03-05.parquet",
+"bytes": 32079,
+"sha256": "2220f10100fded359c53a3ac9b621dc84bff37639ef4de20e63fa0602f6effba"
+},
+{
+"path": "BTC_2026-03-06.parquet",
+"bytes": 32089,
+"sha256": "bae0e43677b680ff9fee03b678ad7aa46ed9d07169c5e0e2132cd05189b37232"
+},
+{
+"path": "BTC_2026-03-07.parquet",
+"bytes": 31592,
+"sha256": "86b2344287c1b04f0c5654bf35cc8c0e1dd0335d8e64715e212e395faeee839c"
+},
+{
+"path": "BTC_2026-03-08.parquet",
+"bytes": 31769,
+"sha256": "f60c0e39672cd48d80568e5f5f6cdf2f2d04343b789f603c2b753cd299165a3e"
+},
+{
+"path": "BTC_2026-03-09.parquet",
+"bytes": 32164,
+"sha256": "7156869eeda5dee2bc7406df5142e69c68cf47bccb7ad46b7457233a08bd7490"
+},
+{
+"path": "BTC_2026-03-10.parquet",
+"bytes": 32239,
+"sha256": "3b28ae8dd62d378452504112bff1dd76902ed8eecfa30e2363ed891db53de4be"
+},
+{
+"path": "BTC_2026-03-11.parquet",
+"bytes": 31938,
+"sha256": "9ba1d7b74cbeb301b2e27541f19d8c889a93e1c8b4fa73d2974ff50c40fdb7d0"
+},
+{
+"path": "BTC_2026-03-12.parquet",
+"bytes": 31878,
+"sha256": "ca238a6415617116f149e572d56504a585f82712cef1364ea452c6223959e7e5"
+},
+{
+"path": "BTC_2026-03-13.parquet",
+"bytes": 32114,
+"sha256": "bffd01436837fb88ee856093fd3964040907a17d38dd9d91871b1271abf6adea"
+},
+{
+"path": "BTC_2026-03-14.parquet",
+"bytes": 31185,
+"sha256": "43fb1a9a7c145c2878c1121cd23f5064698c07d56dfcb4506bfe3c56a9b95623"
+},
+{
+"path": "BTC_2026-03-15.parquet",
+"bytes": 31564,
+"sha256": "3e90b08fff613bd7b003148cb0f6b7a0d5c93824ffb11ba8cb626aa7b79cb515"
+},
+{
+"path": "BTC_2026-03-16.parquet",
+"bytes": 32087,
+"sha256": "493b719ba6f458d5c7843062f48bb50ed2be1b24c5af70befc798316ffa61178"
+},
+{
+"path": "BTC_2026-03-17.parquet",
+"bytes": 32052,
+"sha256": "f74eacf2208b9b702cec9b16d78e4eb91c36ed8b3d5b9abeb86b03cc9a2bff89"
+},
+{
+"path": "BTC_2026-03-18.parquet",
+"bytes": 32024,
+"sha256": "ac98311fe4d0b0143629c18481bc6653fe284f88db55d4b8472dfbfec8699cab"
+},
+{
+"path": "BTC_2026-03-19.parquet",
+"bytes": 32111,
+"sha256": "8af1192dc1de89c2027b592d2cc3e7a0ae26c7feaed97e09d9c865e6912bacc9"
+},
+{
+"path": "BTC_2026-03-20.parquet",
+"bytes": 31931,
+"sha256": "eb7a28deb1739b9692fe49bb302e751f60491e57cb7b13957b02a1419d25acd8"
+},
+{
+"path": "BTC_2026-03-21.parquet",
+"bytes": 31159,
+"sha256": "20a0a1a7dc8dc4a5b210489584c09b04ecfa196520052eed6260a9030c649e74"
+},
+{
+"path": "BTC_2026-03-22.parquet",
+"bytes": 31739,
+"sha256": "8a17e009840baa45428bb2ffd191d106872e4efc7385458ec5220c30ea54fcf4"
+},
+{
+"path": "BTC_2026-03-23.parquet",
+"bytes": 32118,
+"sha256": "fc4e01c8e613bb3094f785f5d33b174702225f6d972dd2fe1799239acde7cfba"
+},
+{
+"path": "BTC_2026-03-24.parquet",
+"bytes": 32076,
+"sha256": "4a4f147d182c1bb62fe43fe8b3f3eb2a7b6806b431b7203bfc1127ca9a878d62"
+},
+{
+"path": "BTC_2026-03-25.parquet",
+"bytes": 31798,
+"sha256": "24805b8c1cb12150cdceea1f590363d08c3355a264f6d5dddb8bfe47ebb697f7"
+},
+{
+"path": "BTC_2026-03-26.parquet",
+"bytes": 32079,
+"sha256": "2f17ce43f1a217da93ab94589754d84ef497f0658361a636a422f25580f15fd4"
+},
+{
+"path": "BTC_2026-03-27.parquet",
+"bytes": 32036,
+"sha256": "063eb298c1cc19424e6fdfaaba78306c3424864952095bf7ea65ffdfff08526a"
+},
+{
+"path": "BTC_2026-03-28.parquet",
+"bytes": 31553,
+"sha256": "2c1bcb5e82ba22abc4f571922115d3b6a0c37c276c0bef08e3aec0ec834095fe"
+},
+{
+"path": "BTC_2026-03-29.parquet",
+"bytes": 31369,
+"sha256": "79d87941d5e33dbad3d57c9dc66599f05be93d88a72b58a4527d116e4c0012d8"
+},
+{
+"path": "BTC_2026-03-30.parquet",
+"bytes": 32015,
+"sha256": "5a18321029c8996c4bc98fa9be668d1f98c11cfd920bbfd86ecaccb014fc11a5"
+},
+{
+"path": "BTC_2026-03-31.parquet",
+"bytes": 32159,
+"sha256": "95664e48c0e5a601c1a951f5404291e26474917262ad4ae26aa1aca1d924e3ed"
+},
+{
+"path": "BTC_2026-09-01.parquet",
+"bytes": 31936,
+"sha256": "9b366ace931ae9572fe559f9607d2d8e664229de4714e5678199e9eab9c2dc99"
+},
+{
+"path": "BTC_2026-09-02.parquet",
+"bytes": 31764,
+"sha256": "16c7d56a3f9e4d73fd0b62829beaee5765a1c582cd91e261a20e7c514a732b89"
+},
+{
+"path": "BTC_2026-09-03.parquet",
+"bytes": 32098,
+"sha256": "c8a0773bf8d29b1566f0631b8953af288d55014098d8b089bcf0decfc82b9518"
+},
+{
+"path": "BTC_2026-09-04.parquet",
+"bytes": 31699,
+"sha256": "1a017fe6b2de4648970b1ec1d9de98b5f7cf07882d9c96732c2017cb6859d6ae"
+},
+{
+"path": "BTC_2026-09-05.parquet",
+"bytes": 30945,
+"sha256": "79c6ff97f0edc1fac116563457e6a6cee6ecaa3e3a50b6dc55fb3ae450027f8e"
+},
+{
+"path": "BTC_2026-09-06.parquet",
+"bytes": 30949,
+"sha256": "5d1157d12ec03a75526c6042cab169e7f509d76009cbe1141667f6cc88a8bbcb"
+},
+{
+"path": "BTC_2026-09-07.parquet",
+"bytes": 31671,
+"sha256": "8945fcd9d90fdcc09ab8ea3bc3a495b5245dbbd6109fbb15bc9ac5fa7255bb52"
+},
+{
+"path": "BTC_2026-09-08.parquet",
+"bytes": 31574,
+"sha256": "db6e4a7527315a47180e8c911115394c03dfdce994599cd764ab3b09fc5f19c3"
+},
+{
+"path": "BTC_2026-09-09.parquet",
+"bytes": 31961,
+"sha256": "cabbb3c5c5539883153e9448dab3c2e39feefcb88d8ef8282ba7ca7e128f5a03"
+},
+{
+"path": "BTC_2026-09-10.parquet",
+"bytes": 31754,
+"sha256": "6a4e125fc8cb4fad593f5c881ef1e53ced23dfb05f6e30748cfd7545dc6d2e0e"
+},
+{
+"path": "BTC_2026-09-11.parquet",
+"bytes": 31840,
+"sha256": "5c22a383cae0ea8889338cd9724cf35fe44cfa60cd64c8f6176ad9a125787698"
+},
+{
+"path": "BTC_2026-09-12.parquet",
+"bytes": 30467,
+"sha256": "4c57eeb09055d7bc884562e86bccaa4c9fe018aa721aee7c08d1495356fa31a6"
+},
+{
+"path": "BTC_2026-09-13.parquet",
+"bytes": 31012,
+"sha256": "287ab63b60e0efdba705fb55c7160ac18d299381ee8bd09a18287ac328c79c91"
+},
+{
+"path": "BTC_2026-09-14.parquet",
+"bytes": 32060,
+"sha256": "bd376577558bd80cecaf6fbdd7abdd483b08125e3feacc65b6825c789c0a0b81"
+},
+{
+"path": "BTC_2026-09-15.parquet",
+"bytes": 32035,
+"sha256": "c574043e81d92cc4c8d4a4193289a03975ebc68060e49f68c70dde88b673f453"
+},
+{
+"path": "BTC_2026-09-16.parquet",
+"bytes": 31427,
+"sha256": "9c3bf2a5155c0def45dcf6b29b28122ced59fa1ffe3a45756aeffbec5ed37941"
+},
+{
+"path": "BTC_2026-09-17.parquet",
+"bytes": 31472,
+"sha256": "24f58c56ab12ee6d24033745ed979bdda6564dfd52b51cc9cf5236efc7a913e1"
+},
+{
+"path": "BTC_2026-09-18.parquet",
+"bytes": 32085,
+"sha256": "70b6da0f67088bbe28c4e608b33955f7b27a16355c183c5cbc9b1c9c88fc9fa6"
+},
+{
+"path": "BTC_2026-09-19.parquet",
+"bytes": 31334,
+"sha256": "6213aa8ef005213df468e50d659314579259657281b56c4879ac6af277def4cd"
+},
+{
+"path": "BTC_2026-09-20.parquet",
+"bytes": 31439,
+"sha256": "8b5d81004e5e2513a9706035de25cbd6e7d0abe6a5fce6042a8d734f5568b8a9"
+},
+{
+"path": "BTC_2026-09-21.parquet",
+"bytes": 32281,
+"sha256": "54c138385fe7ac085d922178ee3052e4a0ec01c21c9ff3e989b4bdbe897a521d"
+},
+{
+"path": "BTC_2026-09-22.parquet",
+"bytes": 31836,
+"sha256": "6ed666265fdd1fe099f50eea0370f4c18139941a28522082593b9e800522185e"
+},
+{
+"path": "BTC_2026-09-23.parquet",
+"bytes": 32001,
+"sha256": "631f3539906d58c3d012e91e839daa3db345bba9518c63deb77ecb17d9840fa5"
+},
+{
+"path": "BTC_2026-09-24.parquet",
+"bytes": 31801,
+"sha256": "99c35761dcf81beb2096090becc732a8cbf522938aa528e80f3fd2f7233d5fdf"
+},
+{
+"path": "BTC_2026-09-25.parquet",
+"bytes": 31795,
+"sha256": "e6cd2be691237ade96466194eeb82a3ceb10d4f8a200b74f968174a440dacdb4"
+},
+{
+"path": "BTC_2026-09-26.parquet",
+"bytes": 30853,
+"sha256": "ff24b21a37891bc7ee44cf10705f775c6517caf68fa4649609fac4c28b60c2d8"
+},
+{
+"path": "BTC_2026-09-27.parquet",
+"bytes": 31422,
+"sha256": "731e6037ed8473d06925febf558a101a4abb0db9d5950fe2dd51e2a9d5411193"
+},
+{
+"path": "BTC_2026-09-28.parquet",
+"bytes": 31968,
+"sha256": "0b52ca50e556c6a20101ab1e1c6f81ceddc1ce3e413a1aa7367fb0289cd390fa"
+},
+{
+"path": "BTC_2026-09-29.parquet",
+"bytes": 31895,
+"sha256": "d76b2af5fc64bc248ecb5cd7a6c7c4062adecfdcc6e487eeea31d83552ad8ca2"
+},
+{
+"path": "BTC_2026-09-30.parquet",
+"bytes": 31788,
+"sha256": "f24d9ddc7a016af37d830bdcc7ba333a24960982f8e0aa8594d569bf73679e02"
+},
+{
+"path": "BTC_2026-10-01.parquet",
+"bytes": 31906,
+"sha256": "82247e76baa4986ecddc592f38c90de61736eaf2954af6a5f846cfceace19f1b"
+},
+{
+"path": "BTC_2026-10-02.parquet",
+"bytes": 32099,
+"sha256": "7d3bd32136c63504c4a48a0a3ea1abcd75f27427002fac0c5cd0ec503aec84a5"
+},
+{
+"path": "BTC_2026-10-03.parquet",
+"bytes": 30784,
+"sha256": "b6235a93ba563d2884d5181f9c527444d724b282e66e48eecb7e7959234bc421"
+},
+{
+"path": "BTC_2026-10-04.parquet",
+"bytes": 31405,
+"sha256": "7450150f957732b3c845fa35fb91f37a4551ecc442ba6a6d267e8c92bd314f72"
+},
+{
+"path": "BTC_2026-10-05.parquet",
+"bytes": 31904,
+"sha256": "161eba991b829d50bcfadd9b880ebba2c331500905fd0122877f2bc7cde4b7f5"
+},
+{
+"path": "BTC_2026-10-06.parquet",
+"bytes": 31549,
+"sha256": "2ebbdc7518b10d4150b6ccb9de3984518e8efb738bfed7fb30852b41e6791bd0"
+},
+{
+"path": "BTC_2026-10-07.parquet",
+"bytes": 31843,
+"sha256": "0a970f87252ab773ff4854f291674acb6b8efb44db9a72287875cdb94436041f"
+},
+{
+"path": "BTC_2026-10-08.parquet",
+"bytes": 32050,
+"sha256": "8f2ac4f08ac1a11b5acf42827f051c8faf42754935e0af45e7bfca94de75bbdf"
+},
+{
+"path": "BTC_2026-10-09.parquet",
+"bytes": 31657,
+"sha256": "4fbc54a32db604049eeffaf8e12bc026e3cf12657de3f3bb67248a82228e0031"
+},
+{
+"path": "BTC_2026-10-10.parquet",
+"bytes": 30695,
+"sha256": "1904ef5f21b51a2b458792ddf746023521cbddb9ff0ef0f90a9e4b7d2e5b8185"
+},
+{
+"path": "BTC_2026-10-11.parquet",
+"bytes": 31193,
+"sha256": "3d3004389ff95a1814d2c6f4def4a0f8ce9d9c2f2c275d859fc53c91b043485b"
+},
+{
+"path": "BTC_2026-10-12.parquet",
+"bytes": 31921,
+"sha256": "477fa88ad9c98f3785e96f2a1d9706741d48a7136b74b25104ffe5b4dd90e2e9"
+},
+{
+"path": "BTC_2026-10-13.parquet",
+"bytes": 31797,
+"sha256": "c96e4295bc590f5c9b914bf3993753dbccb678577e161adcd22b97a6184fa201"
+},
+{
+"path": "BTC_2026-10-14.parquet",
+"bytes": 31797,
+"sha256": "5df1ac6d5a69c9a21186d028d14d70f7bb40caa556fa86ded59ecbf189eed20c"
+},
+{
+"path": "BTC_2026-10-15.parquet",
+"bytes": 31997,
+"sha256": "5c6edc85545457bbdf0d853c71a88942805d6eecad54f7e676068512a981f6e8"
+},
+{
+"path": "BTC_2026-10-16.parquet",
+"bytes": 31780,
+"sha256": "42166c9abfa36cabc5598970a71f6620a354bc4969ffe1c4c0188ac49e37d734"
+},
+{
+"path": "BTC_2026-10-17.parquet",
+"bytes": 30871,
+"sha256": "1eb50e22b4fa4cf9a00d5ffb70ba81d76ddf318cb1a1e175180be39ecee0052d"
+},
+{
+"path": "BTC_2026-10-18.parquet",
+"bytes": 31628,
+"sha256": "2544c35e3fcd32176f0a76b885ce7706f69383f8721ee15c3898b435592f6df0"
+},
+{
+"path": "BTC_2026-10-19.parquet",
+"bytes": 31703,
+"sha256": "9ef7500ede1943301fd1dcabd86733ec49e9675002ad40f4ae16a52d14ad93b0"
+},
+{
+"path": "BTC_2026-10-20.parquet",
+"bytes": 31852,
+"sha256": "6e1fa9632a6945f703aa405413edd08f7fde9f881cc60d4ad9268dce5fae4c97"
+},
+{
+"path": "BTC_2026-10-21.parquet",
+"bytes": 31760,
+"sha256": "f1c53002b08b09831723e475ff88822e55b07bb64f2d1f6b6e2e98027566793b"
+},
+{
+"path": "BTC_2026-10-22.parquet",
+"bytes": 31862,
+"sha256": "00289b45866880b976a8fb155098e53cdf8add4bc8aaafe190956f322b6c8258"
+},
+{
+"path": "BTC_2026-10-23.parquet",
+"bytes": 31485,
+"sha256": "792d27d09910d1b1c0ab00af22fe10aa6d8d6ef84ef0e75e8bc2920de1f35cfb"
+},
+{
+"path": "BTC_2026-10-24.parquet",
+"bytes": 31598,
+"sha256": "51fa594058ea4ba25ab2737c392b549fb9f25f22fc32dd7d79803d6ea2a655ed"
+},
+{
+"path": "BTC_2026-10-25.parquet",
+"bytes": 31444,
+"sha256": "60f9de2fad4746f23e4f37a0f58914f680007902a5a660853529525257930df6"
+},
+{
+"path": "BTC_2026-10-26.parquet",
+"bytes": 31721,
+"sha256": "8f906fbd31da5db41d4b8161aa36640393e8a368a79483c3216f57f03e19d705"
+},
+{
+"path": "BTC_2026-10-27.parquet",
+"bytes": 31807,
+"sha256": "249ac04d5fa5a8de6d3a80cf713b720d2b980ac6d38e1c90454d2f999fa6a2a8"
+},
+{
+"path": "BTC_2026-10-28.parquet",
+"bytes": 31668,
+"sha256": "47e59ac66ef7bf81fb4e1dc82b4b88d667013d479eaf87f8cccd73618ab2b305"
+},
+{
+"path": "BTC_2026-10-29.parquet",
+"bytes": 31967,
+"sha256": "637f4fb6d9949a473039c982ff4e03437edc1b2d280e4a9534fd2f0cf4d0d006"
+},
+{
+"path": "BTC_2026-10-30.parquet",
+"bytes": 32157,
+"sha256": "fa04a129a53d7d5bfbfeae6ce28cce9149c451901974714af1a641d57d55d7ec"
+},
+{
+"path": "BTC_2026-10-31.parquet",
+"bytes": 31070,
+"sha256": "c43be05e8a36a70dd21b610a74cc0f56f6c11afa6ab657fb5f407b2f48962cf1"
+},
+{
+"path": "BTC_2026-11-01.parquet",
+"bytes": 31191,
+"sha256": "712cdd0dc83e45dc4e29d75c50a74a05270875f93466cd369537aea3881aa145"
+},
+{
+"path": "BTC_2026-11-02.parquet",
+"bytes": 31867,
+"sha256": "9fe65d7f002f810d037283f76fbdb5a436e886fe0620c60292e36d6e8b321782"
+},
+{
+"path": "BTC_2026-11-03.parquet",
+"bytes": 31771,
+"sha256": "70c6636f8bfa6a55986e36bb315411802169692d1fa2bb2b63344f9ef4be3214"
+},
+{
+"path": "BTC_2026-11-04.parquet",
+"bytes": 32171,
+"sha256": "435b7094939569f8a1f0c86f470d879cc414ad14a1564d5f766cb845fee33ee2"
+},
+{
+"path": "BTC_2026-11-05.parquet",
+"bytes": 31893,
+"sha256": "3e1ea2541fc9dfea0d2b670339d03a8d4bd884b6a579aeb82ef1481531ac42aa"
+},
+{
+"path": "BTC_2026-11-06.parquet",
+"bytes": 31656,
+"sha256": "7515adeeef2e4c3866f38c23f54fb1019ed8ab839bcf1f4b02ba2c93e91e82f1"
+},
+{
+"path": "BTC_2026-11-07.parquet",
+"bytes": 30943,
+"sha256": "c4d8dcf3bb540a32896bb0f8867d8cd5a20bcbb4a2126600e8e3b43ae775f568"
+},
+{
+"path": "BTC_2026-11-08.parquet",
+"bytes": 31094,
+"sha256": "78049c67d58e0e52358f98370970182bf51e486b2a61dbe9845bc8bd4236531c"
+},
+{
+"path": "BTC_2026-11-09.parquet",
+"bytes": 31964,
+"sha256": "cd7ea297905e14fe2d6adeefac589dd73421bc469fa6906f0baf7461359c5e00"
+},
+{
+"path": "BTC_2026-11-10.parquet",
+"bytes": 32107,
+"sha256": "22c0b67431b233710b97dff0824a67083d8097ccaf38051d2e1cc6bfd447f4bb"
+},
+{
+"path": "BTC_2026-11-11.parquet",
+"bytes": 31734,
+"sha256": "b5a3b982e4de2140d1951e0f245e9069e2703fccaff0957fa4b6f85d239ded7e"
+},
+{
+"path": "BTC_2026-11-12.parquet",
+"bytes": 31918,
+"sha256": "c8859a88e19fa8bafc19b3105971eec714eb828ea7917b6e09035c04d2f34a04"
+},
+{
+"path": "BTC_2026-11-13.parquet",
+"bytes": 32144,
+"sha256": "b97109124bb2e8aae87d64c4b3815ecd9604a9a3afb7267530408c3d395469a1"
+},
+{
+"path": "BTC_2026-11-14.parquet",
+"bytes": 32180,
+"sha256": "f130ac09f17cafa97d509344cd283b62c0f024b1a805360e6d29c83881ecad70"
+},
+{
+"path": "BTC_2026-11-15.parquet",
+"bytes": 32211,
+"sha256": "3a5609ea55c1c2c6d9c8050cd1e9bcf6d224caa74cd0c811b063f3663ea2da15"
+},
+{
+"path": "BTC_2026-11-16.parquet",
+"bytes": 31915,
+"sha256": "e65921b1d58de5185d609525619946d69d8394c54fb7b8cc5d6c74fdd1bf0675"
+},
+{
+"path": "BTC_2026-11-17.parquet",
+"bytes": 32084,
+"sha256": "af3cc8cf2c20500e394869ab5cbd070c8e1ac4494cb9c5fa8f533eff86d9e78a"
+},
+{
+"path": "BTC_2026-11-18.parquet",
+"bytes": 32167,
+"sha256": "3d769ecdcd369f16c8dd7cd5c59ae42d56024aba13c6473af73d522c38955e5f"
+},
+{
+"path": "BTC_2026-11-19.parquet",
+"bytes": 32236,
+"sha256": "2d5d06576ef8e64b80a7c22eca35bacf77072b1919c4e14913869ab61863c374"
+},
+{
+"path": "BTC_2026-11-20.parquet",
+"bytes": 32287,
+"sha256": "e99ae532a0fd4d44b5be757a4c2414929b9f84d4adcbbf8de1cc9d7eedb77aa0"
+},
+{
+"path": "BTC_2026-11-21.parquet",
+"bytes": 32408,
+"sha256": "920cd5dcb1451cbe5e85b851547dc39147fe38b7c913c8acac5185ce1f630da7"
+},
+{
+"path": "BTC_2026-11-22.parquet",
+"bytes": 31995,
+"sha256": "1903f7359704d2580670413a0ac7e88ae635c5db42dfdef6db75fc9c5a0745fb"
+},
+{
+"path": "BTC_2026-11-23.parquet",
+"bytes": 32025,
+"sha256": "15121dd5f40f531004b4025d40afc652c553a11d257f6dd52ba27b7b7f9945b4"
+},
+{
+"path": "BTC_2026-11-24.parquet",
+"bytes": 32146,
+"sha256": "1c1593225c33aa652dfb0168e7f2b0335408a3ba1106aa5f126a1e19668df9bb"
+},
+{
+"path": "BTC_2026-11-25.parquet",
+"bytes": 32361,
+"sha256": "9f7e5b5fcda6aa9fa938b36480f2e163f839c2d76675bb73339ad6427946dd70"
+},
+{
+"path": "BTC_2026-11-26.parquet",
+"bytes": 31671,
+"sha256": "3272d06ed63deb1744af2a821e62e2d215ba01a22fd3c8e7fa27ccc24361ac48"
+},
+{
+"path": "BTC_2026-11-27.parquet",
+"bytes": 31976,
+"sha256": "1e97b88c17f45becc2a82e5b60b9dfa42141a66dec1946ace125a4a59d2cdbb0"
+},
+{
+"path": "BTC_2026-11-28.parquet",
+"bytes": 31810,
+"sha256": "2acf244fd19801f57e9aeb34532989def232666ec5a1145da50c41660ae6b695"
+},
+{
+"path": "BTC_2026-11-29.parquet",
+"bytes": 32075,
+"sha256": "d544f705228ad0681e9410e0383c02f750ea2dbd98d67056ef20b23af5dffe04"
+},
+{
+"path": "BTC_2026-11-30.parquet",
+"bytes": 32307,
+"sha256": "aeaf4599e9c23f1faccfe43aab5b85cf2a44e9f8ec622c53f812cc51607e70a6"
+},
+{
+"path": "BTC_2026-12-01.parquet",
+"bytes": 32167,
+"sha256": "3926f458f52b785f7d0cf4c15961031439034e1f4928cf9fde7d5062770cee4d"
+},
+{
+"path": "BTC_2026-12-02.parquet",
+"bytes": 31825,
+"sha256": "9a4c3c60a8a0cc5723f524deef3a2aecc7a289b4ef904ff162adb6af3b3ecb27"
+},
+{
+"path": "BTC_2026-12-03.parquet",
+"bytes": 32634,
+"sha256": "38a5d961d0acde2fb6deeb631ec03d5c62e2e08cd5d9c647dd029a003b687907"
+},
+{
+"path": "BTC_2026-12-04.parquet",
+"bytes": 32651,
+"sha256": "4de2a4a5d9d46e2619b5c3e8de8e734e6128c74cb93590bdc4aa7bbfb9a53265"
+},
+{
+"path": "BTC_2026-12-05.parquet",
+"bytes": 32546,
+"sha256": "5a5a1652c7d8f95806d342ea50dd8cbabee589bea7d97b2e6767563b00cb309e"
+},
+{
+"path": "BTC_2026-12-06.parquet",
+"bytes": 32432,
+"sha256": "050adb8730bb4eeeeaade50fe303fc08c57147bad8d2582ecfb0a054a04bd194"
+},
+{
+"path": "BTC_2026-12-07.parquet",
+"bytes": 32373,
+"sha256": "e71416f1234a613225b9b44680fec84439f5985167ed4c1cd7aad9e65d509e5f"
+},
+{
+"path": "BTC_2026-12-08.parquet",
+"bytes": 32061,
+"sha256": "9f06470dda025d55e8b8355eb7c0a225d184de2e95ad8edbb18695458a11a9bb"
+},
+{
+"path": "BTC_2026-12-09.parquet",
+"bytes": 32348,
+"sha256": "6eed5c501e8343dba21531561ae4139401ca8a1eb452a80bf5839c5969edd7fb"
+},
+{
+"path": "BTC_2026-12-10.parquet",
+"bytes": 32207,
+"sha256": "a0129e90993fbffe9f4f0669f89db4adab347d64ec77512a16e72ffb8a662efd"
+},
+{
+"path": "BTC_2026-12-11.parquet",
+"bytes": 31785,
+"sha256": "32edc4ad659f4f014ddb32254b34971bbbc95e0ce42d133259bc69c52259f158"
+},
+{
+"path": "BTC_2026-12-12.parquet",
+"bytes": 31736,
+"sha256": "5704dc23da1d3bca30c7be05715a655f74496d381be741f17d8b929c2eaba17f"
+},
+{
+"path": "BTC_2026-12-13.parquet",
+"bytes": 31596,
+"sha256": "110148dab6a25027ce86d685972483652f6acb25da4344dacdbf798101f20334"
+},
+{
+"path": "BTC_2026-12-14.parquet",
+"bytes": 32011,
+"sha256": "b465c478db1d73ba765812b0e3ddf3287dc055765aa0d83ead29aa0208d1dc69"
+},
+{
+"path": "BTC_2026-12-15.parquet",
+"bytes": 32353,
+"sha256": "16073793c3252bda37e5991ca09a6a4dc5451b3f6659538613f0649b77ddb835"
+},
+{
+"path": "BTC_2026-12-16.parquet",
+"bytes": 32374,
+"sha256": "2372ceee568353ee05436cf031398dc41ac2a20fb7dc19eba18e13248e6ed87d"
+},
+{
+"path": "BTC_2026-12-17.parquet",
+"bytes": 32182,
+"sha256": "9a565290aba0713b56d1c4cf5aa1a4c3d1a5ea03695f8da8b559a803cae319e1"
+},
+{
+"path": "BTC_2026-12-18.parquet",
+"bytes": 32099,
+"sha256": "0e9fe7020133550470d4d46afffdc4b841565d9dfd2cf641197dabdf5e98bcc5"
+},
+{
+"path": "BTC_2026-12-19.parquet",
+"bytes": 31638,
+"sha256": "e19e9af1e27a610ec4ea7ad41bb1935aede2b8c4e2bc5f6a124b5ec254f903ab"
+},
+{
+"path": "BTC_2026-12-20.parquet",
+"bytes": 31708,
+"sha256": "39a54e6982f34b72dc39e6e7691daf9f490a0998e2a8d505486d19ad051e0174"
+},
+{
+"path": "BTC_2026-12-21.parquet",
+"bytes": 32093,
+"sha256": "e8aeb6e2b231e661fd7bf57071c31f7fa0934746d910c994009a0c900e6beb0c"
+},
+{
+"path": "BTC_2026-12-22.parquet",
+"bytes": 32162,
+"sha256": "cdd21da15be02ff5857f5d6b1a12daa4f051580be069ec86c4a4dae6609c9b07"
+},
+{
+"path": "BTC_2026-12-23.parquet",
+"bytes": 31848,
+"sha256": "4ea514f3b634b6c5d6edae09ea97a6fea39640d8eec2503bb0a4281f27f535b2"
+},
+{
+"path": "BTC_2026-12-24.parquet",
+"bytes": 32235,
+"sha256": "07b701322ccd1697190234586fe04d480735f13f2d3b26c9a5a2e5db4c87b27b"
+},
+{
+"path": "BTC_2026-12-25.parquet",
+"bytes": 31840,
+"sha256": "3c9971803d42b5af6da41f7c5ebbc46531d64999dff671ecc4c177e43243a3ff"
+},
+{
+"path": "BTC_2026-12-26.parquet",
+"bytes": 31649,
+"sha256": "5b9dd45e1ae675dc65c4d8a77bb2d57addfcbdf3547c67840930a13cd62c9416"
+},
+{
+"path": "BTC_2026-12-27.parquet",
+"bytes": 31705,
+"sha256": "c7b4c5b6a4983b85824f8818d520f557ba6896faab5a59578c77070a0f6b9ff3"
+},
+{
+"path": "ETH_2025-10-01.parquet",
+"bytes": 31942,
+"sha256": "648058fca0df78b12664771608876de10a16827514dfd102072e91fe31bb46a0"
+},
+{
+"path": "ETH_2025-10-02.parquet",
+"bytes": 32003,
+"sha256": "23bb7d0846bef5056503217d08298d29ffefe73a348fd201f1f66885e4da7550"
+},
+{
+"path": "ETH_2025-10-03.parquet",
+"bytes": 31863,
+"sha256": "fc439829fe8934cd921df1fb8f05a958aee7ae1fb769a15eafbef214207d1982"
+},
+{
+"path": "ETH_2025-10-04.parquet",
+"bytes": 31502,
+"sha256": "6592b45e60cd382202d09daa4e639749598ef65a091d9f96587e46039afa1ed6"
+},
+{
+"path": "ETH_2025-10-05.parquet",
+"bytes": 32041,
+"sha256": "9f033a8d4508eb362f0492dd36b5387317ea6ead4cb5912f2b5694abffc46fae"
+},
+{
+"path": "ETH_2025-10-06.parquet",
+"bytes": 32233,
+"sha256": "a4ecc7cf7fb3d70b6d68fc3668c4ad92a69a6c8fa5b68c0588fe6fa38961076c"
+},
+{
+"path": "ETH_2025-10-07.parquet",
+"bytes": 32283,
+"sha256": "1a5a5e08cf556c19607120726af0c33a9242e0ffec071097e54750eb71c49567"
+},
+{
+"path": "ETH_2025-10-08.parquet",
+"bytes": 32091,
+"sha256": "f4eb25e0f1269294c6c5078f979decf8258e4127af5993f6d215ed689c306242"
+},
+{
+"path": "ETH_2025-10-09.parquet",
+"bytes": 32419,
+"sha256": "0d77972d7eab102d6aed92177b23052c30b53d9a89a7015ae9fc6fa8bf65ad24"
+},
+{
+"path": "ETH_2025-10-10.parquet",
+"bytes": 32405,
+"sha256": "f507152d8dbd0f122bc93976196ace456e7d29b685d96c2246fd62b1c6b656e9"
+},
+{
+"path": "ETH_2025-10-11.parquet",
+"bytes": 29236,
+"sha256": "9f7b042f158d31656b46bc3a678a946968c9dc54a78bd92ae04d93305c4c9959"
+},
+{
+"path": "ETH_2025-10-12.parquet",
+"bytes": 32142,
+"sha256": "6cb378ec85eda690105902784785702c8d42715495acd7668741b130a8dd30e8"
+},
+{
+"path": "ETH_2025-10-13.parquet",
+"bytes": 32319,
+"sha256": "1aab96730a18282b7d9ea7299e56d7a23b34b7a0fc561a42a91bdf4483835c23"
+},
+{
+"path": "ETH_2025-10-14.parquet",
+"bytes": 32424,
+"sha256": "09ae9921b8bec277a730e85e16f9f790b632bbb90df4283e47b119a6d69a22ef"
+},
+{
+"path": "ETH_2025-10-15.parquet",
+"bytes": 32240,
+"sha256": "b8b93ebf767ca5af62ddd87a83094f5e5b7c0d68e99249b584670907f49b975a"
+},
+{
+"path": "ETH_2025-10-16.parquet",
+"bytes": 32069,
+"sha256": "f86336668b45cdf59e8c612a7c292118be3eeaade409c4bc466f73881b5981e6"
+},
+{
+"path": "ETH_2025-10-17.parquet",
+"bytes": 32127,
+"sha256": "652cfef31f4fe277fb63169a3beda58f6a09f5a736737adabed1b474a338326a"
+},
+{
+"path": "ETH_2025-10-18.parquet",
+"bytes": 31395,
+"sha256": "95ad72bbb926919a910a05c1c28aaf38164bc6e64c9a2778898ce2fcac002f17"
+},
+{
+"path": "ETH_2025-10-19.parquet",
+"bytes": 31933,
+"sha256": "56f887fb4e897bf30ab4f6b734159e652ba904435bef9f5296b37b560d1d84fa"
+},
+{
+"path": "ETH_2025-10-20.parquet",
+"bytes": 31945,
+"sha256": "6b89ce991ab10c3dbeed38fed3088be3fb6063a56722777dc7314aa20464ab70"
+},
+{
+"path": "ETH_2025-10-21.parquet",
+"bytes": 32161,
+"sha256": "b2b1f7c268b631c57e8ad80a87cbdf7972ff99c58b7c725fb72597087694d721"
+},
+{
+"path": "ETH_2025-10-22.parquet",
+"bytes": 31858,
+"sha256": "3f9ddd134c44c19cdd825c314d58e4c5bfdaea96dca0a25f279e176bc6d2b2ae"
+},
+{
+"path": "ETH_2025-10-23.parquet",
+"bytes": 31780,
+"sha256": "577ea73bcd174dba9be1073e0864878b34ded7f5292825cc4b199a472ddf7d09"
+},
+{
+"path": "ETH_2025-10-24.parquet",
+"bytes": 31962,
+"sha256": "20016be0f93f53069d14c5b8c23b771d7cca11dc8bb2e898d1b2704be00a16ac"
+},
+{
+"path": "ETH_2025-10-25.parquet",
+"bytes": 31110,
+"sha256": "cd4687e656ab94c22d9b304905556ac6744fb71590ef086c960c3715f6062028"
+},
+{
+"path": "ETH_2025-10-26.parquet",
+"bytes": 31491,
+"sha256": "57e4145b2cccdbcdcbea2755b1d7886f8001649db12e5b3a712ad6828b2e2395"
+},
+{
+"path": "ETH_2025-10-27.parquet",
+"bytes": 32166,
+"sha256": "424d0b5518b6081e23ce2d7b670e35630f99605ffd1fe869a84c79f2ebd1d6b5"
+},
+{
+"path": "ETH_2025-10-28.parquet",
+"bytes": 31988,
+"sha256": "82861551749aa6d28625cc5da34242966a88583d4a242f39606722b3f5bdfb13"
+},
+{
+"path": "ETH_2025-10-29.parquet",
+"bytes": 31922,
+"sha256": "2246e2b568ef6c4b8e8a34c631385391fcce8f512fea23f02a1e5fb044e24845"
+},
+{
+"path": "ETH_2025-10-30.parquet",
+"bytes": 32110,
+"sha256": "ffbb1bc17e53f8ecc528ed2afc567e31060eb60565cbe592475f48d83da80f1d"
+},
+{
+"path": "ETH_2025-10-31.parquet",
+"bytes": 31658,
+"sha256": "6d08f600ba90acb51d4612121b9a100249821c088ee1be17250ed19338d0f635"
+},
+{
+"path": "ETH_2025-11-01.parquet",
+"bytes": 31053,
+"sha256": "787ee033443da4e2e162fe08eb2a132314dad6c02c9a8252a1f643a03852b050"
+},
+{
+"path": "ETH_2025-11-02.parquet",
+"bytes": 31394,
+"sha256": "73eb449945d9af5c66cb2301aac71603ab5a851fe8be8eafa20260c9085722ee"
+},
+{
+"path": "ETH_2025-11-03.parquet",
+"bytes": 32243,
+"sha256": "7ef48094c156f13017a881d2fa9afe7e0c864627cfb7dae1039b9e678956a01f"
+},
+{
+"path": "ETH_2025-11-04.parquet",
+"bytes": 32219,
+"sha256": "05a542721be3878bbad4731a8e68e8feb41bac8746c536cf506dee9a8e270ca7"
+},
+{
+"path": "ETH_2025-11-05.parquet",
+"bytes": 32212,
+"sha256": "0f7d9415b1332e0c1cc034aa4a091b52cd726981406b337030a6127e1fc3126c"
+},
+{
+"path": "ETH_2025-11-06.parquet",
+"bytes": 31854,
+"sha256": "a15a8fdd74cae5f459feddf95b1fb9c3644a7e4f405e890cd79d55cd4597d8c8"
+},
+{
+"path": "ETH_2025-11-07.parquet",
+"bytes": 32139,
+"sha256": "8fcc42687eddc792371798e4c8091bb9c08049b7ed87ca48c546ba6f84e7912c"
+},
+{
+"path": "ETH_2025-11-08.parquet",
+"bytes": 31691,
+"sha256": "012ede8fe949dcd40e7e555b5ca80744ea267dee13465e89ec0786cd04a03381"
+},
+{
+"path": "ETH_2025-11-09.parquet",
+"bytes": 32024,
+"sha256": "4ff489cf043e356d9319d7d5e8aa86a600afac38a2a9b2e9c4df30121ce7fdf5"
+},
+{
+"path": "ETH_2025-11-10.parquet",
+"bytes": 31870,
+"sha256": "9e65e4d49e045767246bd3e22e82c2f24a777be6719e59543ede3edbcdacb71c"
+},
+{
+"path": "ETH_2025-11-11.parquet",
+"bytes": 32110,
+"sha256": "d7802b14fe943e0914c01a449a90daef46a5ba47075fbf7a122c82d9006d854f"
+},
+{
+"path": "ETH_2025-11-12.parquet",
+"bytes": 31947,
+"sha256": "4d776e0e51d333bc851af6baa1372fb56118b7979dff9fb2f4f13eedd832b8dd"
+},
+{
+"path": "ETH_2025-11-13.parquet",
+"bytes": 32271,
+"sha256": "c35ef9cf2015825689b03d54816786411cf6bb486fe95c9d2ccd4725a513625a"
+},
+{
+"path": "ETH_2025-11-14.parquet",
+"bytes": 32022,
+"sha256": "cb4db224eeed78ea6925626b27c629802a8a856487e7467499ca551870ecb65b"
+},
+{
+"path": "ETH_2025-11-15.parquet",
+"bytes": 31543,
+"sha256": "b91dddc4b61c25032842b24506858309300f03dfd3e403f95659075973d3e5bc"
+},
+{
+"path": "ETH_2025-11-16.parquet",
+"bytes": 31957,
+"sha256": "a47ff5ee6d0edadad5710513af598cb4dde4f862120b5eed6d9b19e88714164c"
+},
+{
+"path": "ETH_2025-11-17.parquet",
+"bytes": 32086,
+"sha256": "2d9e961ec01809f6242ed8ae2e05dfa457a06f566c08e9dea9b163d6686cda97"
+},
+{
+"path": "ETH_2025-11-18.parquet",
+"bytes": 32004,
+"sha256": "63494afeb2d72dea6d8c3b8d58d12caf8b3707d3e3098ea180f481fe9e9ec5f0"
+},
+{
+"path": "ETH_2025-11-19.parquet",
+"bytes": 32226,
+"sha256": "64fbe1b6024dcd60ff6beee6c501e6b36b25cbaea8cfa5eaac6c14f942befc8d"
+},
+{
+"path": "ETH_2025-11-20.parquet",
+"bytes": 31956,
+"sha256": "d5b0a79a5617e25bb7eab9dc651173f870ebec0aad163bf64d5769cbd983b85f"
+},
+{
+"path": "ETH_2025-11-21.parquet",
+"bytes": 32115,
+"sha256": "a2d99be60a8cd7070ef93fe77a38a5ce9aa5aac041b0fae4063746416bb17035"
+},
+{
+"path": "ETH_2025-11-22.parquet",
+"bytes": 31435,
+"sha256": "821c101aa3e2103a94db6f517456f983af13de3ad1cf25acafc6e8a56733d14c"
+},
+{
+"path": "ETH_2025-11-23.parquet",
+"bytes": 31292,
+"sha256": "843cd8cb64ecffd9daef0f6cdb8ff342ed0268b9c5d63be54807880ee3ef1d58"
+},
+{
+"path": "ETH_2025-11-24.parquet",
+"bytes": 32035,
+"sha256": "ae3d019a4dd91167a08229c54d70180eabd8f4d0328f26273d17b59be8b37c10"
+},
+{
+"path": "ETH_2025-11-25.parquet",
+"bytes": 31702,
+"sha256": "72f53440355e7f7e3f18a3f98affa73a887dfdc8b04fc83976691efb738fc566"
+},
+{
+"path": "ETH_2025-11-26.parquet",
+"bytes": 31781,
+"sha256": "6b959de87694fb564a210bde8cd264a6956f818d0620d27931f99755b537ba3d"
+},
+{
+"path": "ETH_2025-11-27.parquet",
+"bytes": 31210,
+"sha256": "55e84d161931f3a05718821c9eaf4f6165021f7b158f788ef9f6f8cb819451ea"
+},
+{
+"path": "ETH_2025-11-28.parquet",
+"bytes": 31733,
+"sha256": "912b229a3a47f881e366cb1afd5ef8b3eb9a8c823a0ea115e958474a20463b65"
+},
+{
+"path": "ETH_2025-11-29.parquet",
+"bytes": 31284,
+"sha256": "e335a33eaff9741b7c60b94f3498dbb52c4401c8a6a37ad4e95768817e4509c5"
+},
+{
+"path": "ETH_2025-11-30.parquet",
+"bytes": 31242,
+"sha256": "38179d162b7a3f4582fb1eb1a1e3fbe1d49ee0f55570785a2d2a79f79ad12d9a"
+},
+{
+"path": "ETH_2025-12-01.parquet",
+"bytes": 31796,
+"sha256": "3fa6ee24e3bd1251685644519ca5d7b8ac7db6996d6ed124076e61aecbb41017"
+},
+{
+"path": "ETH_2025-12-02.parquet",
+"bytes": 31617,
+"sha256": "35b83246a7f3f86185ee6427817919518770b68db0995493ec58b2fbd881d1af"
+},
+{
+"path": "ETH_2025-12-03.parquet",
+"bytes": 31952,
+"sha256": "d62572ff9acc72dcbbe5f9ba9a6a756522175c28d9ba5ee778dadb7592f96511"
+},
+{
+"path": "ETH_2025-12-04.parquet",
+"bytes": 31704,
+"sha256": "d36eabdc69c0d98b0b86ef5e9b43b291b415af6d6f5019da86f08b359d96f666"
+},
+{
+"path": "ETH_2025-12-05.parquet",
+"bytes": 31921,
+"sha256": "26acdaefe4ffb8c79263e2245bac673d6778f0c3871878871ca7b6948d84843d"
+},
+{
+"path": "ETH_2025-12-06.parquet",
+"bytes": 30800,
+"sha256": "a48141e370a6d8b72691fcc748b74bb7452cb7193f2efb3c1f5a3439e79a0370"
+},
+{
+"path": "ETH_2025-12-07.parquet",
+"bytes": 31381,
+"sha256": "444251a8ff92e1a6fa15e0d4a38a4c6fad19b95370610a9324cecebfde6dbe52"
+},
+{
+"path": "ETH_2025-12-08.parquet",
+"bytes": 31629,
+"sha256": "fc1860910b4a3620341263b7449a9cbf5e250fd2e688994b1db4efbffd82357f"
+},
+{
+"path": "ETH_2025-12-09.parquet",
+"bytes": 31738,
+"sha256": "7eb2bfda43ff2815147ea540224116080ad060c7a80c6e953b9e6adce909e085"
+},
+{
+"path": "ETH_2025-12-10.parquet",
+"bytes": 31580,
+"sha256": "211589f33089b45828fc565259a17c3b1f8394f587aeab301f354cc07dfaf090"
+},
+{
+"path": "ETH_2025-12-11.parquet",
+"bytes": 31646,
+"sha256": "c0f879ae141240ebf90256eddd7f776113bd66b0c719efb7db6e0efbea82ed0c"
+},
+{
+"path": "ETH_2025-12-12.parquet",
+"bytes": 31589,
+"sha256": "97f379789b7f876c64341ec8a6d1c2a1e10f60da04dde63dd0d0beeb6e5d2c7f"
+},
+{
+"path": "ETH_2025-12-13.parquet",
+"bytes": 31031,
+"sha256": "7f3f184ac81947c1bc7512bac856881ec0a2adcc8af014d9f593c836179a4640"
+},
+{
+"path": "ETH_2025-12-14.parquet",
+"bytes": 31191,
+"sha256": "07ea4be925e7e3b1dea8ba3f4877ad38283fd7a0bf92c1fdddbcf10531fbb27b"
+},
+{
+"path": "ETH_2025-12-15.parquet",
+"bytes": 31992,
+"sha256": "46e4c330795e155367c9d50d9a4e212686fc9b8b358aee9ae2bf29056281c139"
+},
+{
+"path": "ETH_2025-12-16.parquet",
+"bytes": 31297,
+"sha256": "a8199a8ca655dda816e556a6039217716022f2bba3657bb984d39f739ec0ae0d"
+},
+{
+"path": "ETH_2025-12-17.parquet",
+"bytes": 31789,
+"sha256": "03bf70306cbce0ef30411049dac9044509fbb4f9d78d82219794978a774cc838"
+},
+{
+"path": "ETH_2025-12-18.parquet",
+"bytes": 31465,
+"sha256": "18f89797c289510a0e1ef5e1bc3630f52e202fc203bf1223d52efa8b5239bc6c"
+},
+{
+"path": "ETH_2025-12-19.parquet",
+"bytes": 31613,
+"sha256": "d3ea137d3399e564dc4a72e2a66357a86b3fa4ee06d8bf4e22e19554dc6da8d1"
+},
+{
+"path": "ETH_2025-12-20.parquet",
+"bytes": 29626,
+"sha256": "05b93a71da0538f09e8e81cd173093fc381117189c500a74c6bc07d90be2a6fd"
+},
+{
+"path": "ETH_2025-12-21.parquet",
+"bytes": 30712,
+"sha256": "dd12bc764a7856799555c998fd23610bec846e017730959eb72b33f8014d79ff"
+},
+{
+"path": "ETH_2025-12-22.parquet",
+"bytes": 31462,
+"sha256": "b33420db4df3dd67cacaf5c79a8ebb285db6a04fd7ab46a2bfe9027d9a955c4b"
+},
+{
+"path": "ETH_2025-12-23.parquet",
+"bytes": 31632,
+"sha256": "5b25c77f52ae857d7dde0c9c415243c8be7213fc348f54c7df80417c40577854"
+},
+{
+"path": "ETH_2025-12-24.parquet",
+"bytes": 31237,
+"sha256": "08b0d3fd034489fa04bada26c1fbb05594002ade10218db9fbdc437362245846"
+},
+{
+"path": "ETH_2025-12-25.parquet",
+"bytes": 31079,
+"sha256": "34a072e04b421e1f57e47edaad96c42f003b292de679851f622abfde5613975b"
+},
+{
+"path": "ETH_2025-12-26.parquet",
+"bytes": 31360,
+"sha256": "56012f3d6be85380030ecdfeebfb24c6b9e6a471ea32c3d0b6d01e6c3a636714"
+},
+{
+"path": "ETH_2025-12-27.parquet",
+"bytes": 29551,
+"sha256": "e96f2d7022fd438127d672fc0c32dab3131ec2560008c542def6fdc22d1f4339"
+},
+{
+"path": "ETH_2025-12-28.parquet",
+"bytes": 30071,
+"sha256": "6b5ac0411380d1130ec8f4b77206310c2d490e6e47948859682309698066212b"
+},
+{
+"path": "ETH_2025-12-29.parquet",
+"bytes": 31529,
+"sha256": "a187a193fea5ab44b4fc8a006a0370ae7323acf6ad5c7cdeb520cc2f3a0b7721"
+},
+{
+"path": "ETH_2025-12-30.parquet",
+"bytes": 31352,
+"sha256": "f4dc4690b826fac9feab2850c2afbf2619389d0cea2528a3ab5ef393b947a94f"
+},
+{
+"path": "ETH_2025-12-31.parquet",
+"bytes": 30451,
+"sha256": "229b8ec09c6f43856198273ad14737c35c336b7397c65875bce21f08f8a24503"
+},
+{
+"path": "ETH_2026-01-01.parquet",
+"bytes": 29869,
+"sha256": "e7529c926d3603f70123a1a160a070ecf7d7d122bd36db49e711d4d3c5167df6"
+},
+{
+"path": "ETH_2026-01-02.parquet",
+"bytes": 31765,
+"sha256": "52dc79ae750b0c584d2a9b092bc78ba80ff274406c3e932fa99e0815dbc2348c"
+},
+{
+"path": "ETH_2026-01-03.parquet",
+"bytes": 31066,
+"sha256": "61e4a38795cda445e00e47902f34a705c9249497d8da114a2cb955cb6802316c"
+},
+{
+"path": "ETH_2026-01-04.parquet",
+"bytes": 30435,
+"sha256": "f1e85aa2277f2429ca0b7b1c03fb03fc2c358234228ad9d5f1fd3814225cfcd2"
+},
+{
+"path": "ETH_2026-01-05.parquet",
+"bytes": 31788,
+"sha256": "fbfcdf87dc466a724d99bf820831a6a38f1728f0aa8e5bffde5824e69627424f"
+},
+{
+"path": "ETH_2026-01-06.parquet",
+"bytes": 31391,
+"sha256": "64c080898231571140ae3d0fbd70c84f36f93f4d713aab64d5d7cb6d83e3a854"
+},
+{
+"path": "ETH_2026-01-07.parquet",
+"bytes": 31841,
+"sha256": "a868d04630707cc00ac5ca5498a7b71733d014c3da9c187c0ed171cd78155713"
+},
+{
+"path": "ETH_2026-01-08.parquet",
+"bytes": 31551,
+"sha256": "ab891870d69478f5d517762b2d461760ebd532f9e95a75ec38047477c883837d"
+},
+{
+"path": "ETH_2026-01-09.parquet",
+"bytes": 31322,
+"sha256": "153bafc350f534e5d25fdd307d79b49a8849fd414a31154a2fff3b38a8a8e177"
+},
+{
+"path": "ETH_2026-01-10.parquet",
+"bytes": 29976,
+"sha256": "1b59fe5beace7c93d715873aec17f19e397b3e08b6ab1fc41df92dbe70312c1d"
+},
+{
+"path": "ETH_2026-01-11.parquet",
+"bytes": 30894,
+"sha256": "e02fd33f006db314ed1a3e6d2ef05649ad96565fe8fb5b5ba28c1277b840fac7"
+},
+{
+"path": "ETH_2026-01-12.parquet",
+"bytes": 31391,
+"sha256": "49e112b211930d22c1997f8a9c69d2bf6cf22859946310ee888b4bdf8e225c5c"
+},
+{
+"path": "ETH_2026-01-13.parquet",
+"bytes": 31747,
+"sha256": "d1001d93bf3f2b2ff9ab9918937269d6a14d3b176fbf049235df61110725b4ec"
+},
+{
+"path": "ETH_2026-01-14.parquet",
+"bytes": 31763,
+"sha256": "24e09a1e7754ef67bc9824849c073bb1c64b46e5fd6724e522a8eb9b2376e347"
+},
+{
+"path": "ETH_2026-01-15.parquet",
+"bytes": 31791,
+"sha256": "83f0a3412430fdd159d7a61ba9e8ecf46fe6c787b12faf3e3f46b09cdbf8ac77"
+},
+{
+"path": "ETH_2026-01-16.parquet",
+"bytes": 31211,
+"sha256": "e030db3a6ca5799665f791b951879401fd41efb473a1683cde7d4241e219cf79"
+},
+{
+"path": "ETH_2026-01-17.parquet",
+"bytes": 30743,
+"sha256": "fdb3292d26c6de5d1f93164ebfba4cc4c98686c729c6b1f9c308d07a6f74476d"
+},
+{
+"path": "ETH_2026-01-18.parquet",
+"bytes": 31315,
+"sha256": "25e6b78b18ccf61146ebe1b81fac10378232b095db4b43983ca9550f53e49560"
+},
+{
+"path": "ETH_2026-01-19.parquet",
+"bytes": 30840,
+"sha256": "88d6bf9433ddc9242d238ef28419fd9adec7d7ee97d9295763fd937d2d1ad8df"
+},
+{
+"path": "ETH_2026-01-20.parquet",
+"bytes": 31943,
+"sha256": "87f856cd826af92440dfcee47474d0f686c26501d5d63d4f1b197f355ed222b2"
+},
+{
+"path": "ETH_2026-01-21.parquet",
+"bytes": 31709,
+"sha256": "bed18c3e7d8f8946cb67158cb8e886b615a071b25f1993107350c1e11460a5ad"
+},
+{
+"path": "ETH_2026-01-22.parquet",
+"bytes": 31667,
+"sha256": "88656d54d10140e51f69c28afc28da5a7a79fe592849b145fbe20326dac1b601"
+},
+{
+"path": "ETH_2026-01-23.parquet",
+"bytes": 31580,
+"sha256": "d3d0c779657a1eebd4946d8e68acc79d3423733b2d6cc8fdb8838140d6c20f4a"
+},
+{
+"path": "ETH_2026-01-24.parquet",
+"bytes": 29346,
+"sha256": "965629004ef221d9d0934ec460f58e595e433a75f3865bc1e7240d92fdec8303"
+},
+{
+"path": "ETH_2026-01-25.parquet",
+"bytes": 31399,
+"sha256": "8665e667bd2954c60f477bc37042cca91550a0d09dd935d21ce35c8b0c7cd876"
+},
+{
+"path": "ETH_2026-01-26.parquet",
+"bytes": 31582,
+"sha256": "aafbc2682f5e8eef5fc501b64781822be8987e648b56bee1670ec0c45f98d718"
+},
+{
+"path": "ETH_2026-01-27.parquet",
+"bytes": 31638,
+"sha256": "e64fcf1d2d091d77a8639f81852481026d23ed20c7f0253d7238dd408bb77002"
+},
+{
+"path": "ETH_2026-01-28.parquet",
+"bytes": 30938,
+"sha256": "37ae0aa440b9600fd66a375ad1f8622dbe1ffb527c6efb3c7e99f312d275bd0d"
+},
+{
+"path": "ETH_2026-01-29.parquet",
+"bytes": 31874,
+"sha256": "3692e8c422dc7795d15a64998ca655f2c6688779869f62159585ac948515b734"
+},
+{
+"path": "ETH_2026-01-30.parquet",
+"bytes": 31649,
+"sha256": "952938eaed9db8400b7616ff10ea6f45702a40a26e2d234d2eb9c5a2fc7f1e27"
+},
+{
+"path": "ETH_2026-01-31.parquet",
+"bytes": 32060,
+"sha256": "5f6a066a07a10e86567cbed577108b4bea2c76820e7e8d0f70f7182e6013c1e6"
+},
+{
+"path": "ETH_2026-02-01.parquet",
+"bytes": 32036,
+"sha256": "96ef909e224972aa8c5aff4cf83825cdb13cd4d10afa8f5d63cc8508652574ab"
+},
+{
+"path": "ETH_2026-02-02.parquet",
+"bytes": 32101,
+"sha256": "c738cd7e28e4837a16aa00cedf23915f437d5dca2884f35e32c8be7b9204fe39"
+},
+{
+"path": "ETH_2026-02-03.parquet",
+"bytes": 31967,
+"sha256": "96c15f210e394aeb35ee27b09fbec5b2cecfd2c9fff730a29f279e2c3628d76b"
+},
+{
+"path": "ETH_2026-02-04.parquet",
+"bytes": 31944,
+"sha256": "bbca1e0696488609b65ef7e8bea3dc8fcdf05ab688d2915b54b79b36ac427b55"
+},
+{
+"path": "ETH_2026-02-05.parquet",
+"bytes": 32048,
+"sha256": "27e42f599921c4cdb10fe470f359c9a8e5dcd9d23192217ada7db6beac09ba9e"
+},
+{
+"path": "ETH_2026-02-06.parquet",
+"bytes": 31622,
+"sha256": "e93d0477a8d8ca2083725ff4dd79da1533ad20d4b9ca68e954434c1adfbc78b4"
+},
+{
+"path": "ETH_2026-02-07.parquet",
+"bytes": 31613,
+"sha256": "78df3752f8f10b25816e70ad774144cc0e223670fb2876513d057c2cf68c38bf"
+},
+{
+"path": "ETH_2026-02-08.parquet",
+"bytes": 31267,
+"sha256": "af4670b0cfa6bcfd3b25b3b616b1ecd4411c481f882932397023d1f6bb29c377"
+},
+{
+"path": "ETH_2026-02-09.parquet",
+"bytes": 31796,
+"sha256": "e6fd22aa075a18659727189c84d89549a0a327736181b14ba251d2303f51fb6b"
+},
+{
+"path": "ETH_2026-02-10.parquet",
+"bytes": 30930,
+"sha256": "65f23d113e9d8d29b3c36797ab3406d08c60236aa3d08e92ac075d7bc041598f"
+},
+{
+"path": "ETH_2026-02-11.parquet",
+"bytes": 31065,
+"sha256": "79896983a1455a3044ca052187d611e20258bfa00c465a3885d856047c32c8ba"
+},
+{
+"path": "ETH_2026-02-12.parquet",
+"bytes": 30995,
+"sha256": "3182e3b43ab30755caab5e1a17a8b110e666adca863df0a3124077551c1f1e4a"
+},
+{
+"path": "ETH_2026-02-13.parquet",
+"bytes": 31177,
+"sha256": "d1bed40abe7141841eb9599bfa63d0ec89ae229ae11914afbe216da0fd871adf"
+},
+{
+"path": "ETH_2026-02-14.parquet",
+"bytes": 30865,
+"sha256": "035ba62a5783884dac762548135dbabeeaa34efe3f275e868447b24377faa57d"
+},
+{
+"path": "ETH_2026-02-15.parquet",
+"bytes": 31481,
+"sha256": "893393c79259e3d2182557767e6c046259162621ed22b26058ce293af8e9708d"
+},
+{
+"path": "ETH_2026-02-16.parquet",
+"bytes": 30618,
+"sha256": "a52a64b0e04ce7cd2b6108892c47f18dc6ae2900b478ad69f0b12d33dac0aac9"
+},
+{
+"path": "ETH_2026-02-17.parquet",
+"bytes": 30743,
+"sha256": "df67e177dc3f92b9220155ac8a1b01e44aa1ff7e2f7365a56e6211395462132d"
+},
+{
+"path": "ETH_2026-02-18.parquet",
+"bytes": 31037,
+"sha256": "c7d2fd850f6a2829c7fa92bf5eda52ad10fccb302c7bec66a3266c980b7c116c"
+},
+{
+"path": "ETH_2026-02-19.parquet",
+"bytes": 30856,
+"sha256": "1ace24bf5f7544c38660e9c9fc89e4182c25c4996bc5b620a09f0717870e00e6"
+},
+{
+"path": "ETH_2026-02-20.parquet",
+"bytes": 30355,
+"sha256": "763df7716418eef57fef773a4e1c7c7f128642f336eb0c5f5eecc36e877336b4"
+},
+{
+"path": "ETH_2026-02-21.parquet",
+"bytes": 30336,
+"sha256": "3f92ab11cd997d78510de3dc5c6ff69a16a25eecdacc3d880b7fadc755a86420"
+},
+{
+"path": "ETH_2026-02-22.parquet",
+"bytes": 30036,
+"sha256": "e472e7b9de646872038d905ddf9e4de676dc75fde4b7515893cf3f291e0e4d69"
+},
+{
+"path": "ETH_2026-02-23.parquet",
+"bytes": 30883,
+"sha256": "1631c76e28ea679fcdeece012e003e9d25d9277ef2238e442870f3090074282a"
+},
+{
+"path": "ETH_2026-02-24.parquet",
+"bytes": 30697,
+"sha256": "0eb8e5c2166c35add1e37b40a3f6cee6febd730b0757f0c8af0b5b1bcb64137b"
+},
+{
+"path": "ETH_2026-02-25.parquet",
+"bytes": 31589,
+"sha256": "cf5e3f58a78933652ab3aa0d85db4308e1f9242c03b1e0332511c37ee7f8cc1d"
+},
+{
+"path": "ETH_2026-02-26.parquet",
+"bytes": 31194,
+"sha256": "c76b1c9f5bd2b3509cd02a8f3932990498206934427295f0762673c693cb5c72"
+},
+{
+"path": "ETH_2026-02-27.parquet",
+"bytes": 31297,
+"sha256": "49de0cba78f7c0527371808ab4e2a28bc7a312bc440d4fa89c72c976e92f9449"
+},
+{
+"path": "ETH_2026-02-28.parquet",
+"bytes": 31149,
+"sha256": "282a0d4ce088de602f7bf2e91928ae469f42f03c52f49b3e93097e3c3b93ca07"
+},
+{
+"path": "ETH_2026-03-01.parquet",
+"bytes": 31251,
+"sha256": "ee29683d35c345ff6c48bcc0039d6eab75503ad1546800177f9f3e53cd1e85e8"
+},
+{
+"path": "ETH_2026-03-02.parquet",
+"bytes": 31241,
+"sha256": "2b9628384f8512ed47957771e4c1f4548d1dabb5251192ab1da8a543443b5b8f"
+},
+{
+"path": "ETH_2026-03-03.parquet",
+"bytes": 31104,
+"sha256": "cc6e47be8710d4d1c68a4fe365c36fbff5ea9bf3ad5bac1550ca38a56a32b35f"
+},
+{
+"path": "ETH_2026-03-04.parquet",
+"bytes": 31808,
+"sha256": "7a2d7f52bea091467ddc02e7e68c62f3edbe689eb609aeeb19a0d341e812883f"
+},
+{
+"path": "ETH_2026-03-05.parquet",
+"bytes": 31537,
+"sha256": "a30ba839004c0263392232c15515456494e95be7c50e82164d6e6d54578c2742"
+},
+{
+"path": "ETH_2026-03-06.parquet",
+"bytes": 31380,
+"sha256": "c9929d36e4c081b662fe46fb684fad5f00b7bc1283dceca5c1e71948c56cbb1b"
+},
+{
+"path": "ETH_2026-03-07.parquet",
+"bytes": 30194,
+"sha256": "7f9b5a7dc7ea98cde01a0a0f234041e926411e2917212f404a4fdbbaaa4934f5"
+},
+{
+"path": "ETH_2026-03-08.parquet",
+"bytes": 30492,
+"sha256": "3ada545d83db8d9a37e8ff3c7376eb56868ec44ad3f01dd3526015af0b2134bc"
+},
+{
+"path": "ETH_2026-03-09.parquet",
+"bytes": 31005,
+"sha256": "62d7fbd3018887a4402d5ea858dd2c4b9ed79b981d8e0eaad82d9fef5df27d90"
+},
+{
+"path": "ETH_2026-03-10.parquet",
+"bytes": 31209,
+"sha256": "f1cacb674f0c2f0df3baab94cdf3aefad0ef7c2bc7080988d13323b8498b3df5"
+},
+{
+"path": "ETH_2026-03-11.parquet",
+"bytes": 31035,
+"sha256": "b9f0bdea702acbc340ffb38d7618f1375a078871c37d983116d276a9b952332d"
+},
+{
+"path": "ETH_2026-03-12.parquet",
+"bytes": 31198,
+"sha256": "597b11c23396378e2b38f6a5cb5fb285568c0bd33d6f1f650dcb3a7103bc6a8c"
+},
+{
+"path": "ETH_2026-03-13.parquet",
+"bytes": 31564,
+"sha256": "2c8c25a1611f678e480568a4bd33b0291105d267384b264134a9e1bc8327f277"
+},
+{
+"path": "ETH_2026-03-14.parquet",
+"bytes": 30431,
+"sha256": "0a82325dcbf34ef329c61b2e53ad1af81b87408bf26cde7596c6ec4983247254"
+},
+{
+"path": "ETH_2026-03-15.parquet",
+"bytes": 31239,
+"sha256": "f8862e2268b4a2cfaa3732c918d1e7cd961763af3d8ddf3d6257e99fcc7fd075"
+},
+{
+"path": "ETH_2026-03-16.parquet",
+"bytes": 31959,
+"sha256": "c8a3f24b80238fcdeed8d1435d3a2a5df16800aff73fd2b09d60347b012f6982"
+},
+{
+"path": "ETH_2026-03-17.parquet",
+"bytes": 31312,
+"sha256": "4774a4660b9d6f8a4c5cb8163ad2e87db4ebd45c801594d6dd26aafeced6f623"
+},
+{
+"path": "ETH_2026-03-18.parquet",
+"bytes": 31726,
+"sha256": "d602125aee85f1a137f08da189718d805a9d5620843b847723cc0cbacccc563f"
+},
+{
+"path": "ETH_2026-03-19.parquet",
+"bytes": 31862,
+"sha256": "96d42cee92374400f71b907d2c7bc3bdaa35a63e996df9ce7ac8fb7d49650e3d"
+},
+{
+"path": "ETH_2026-03-20.parquet",
+"bytes": 31031,
+"sha256": "1ceb1b59dccd939824418473a552383e445187fd8323a9e3743e85044a059796"
+},
+{
+"path": "ETH_2026-03-21.parquet",
+"bytes": 29295,
+"sha256": "319086e885c408788148ff4046b1a21e721393b3776c19622c53fbc31d964c0b"
+},
+{
+"path": "ETH_2026-03-22.parquet",
+"bytes": 31228,
+"sha256": "d5f0a3bf036f7b9f9aa83e2229ed93a8554d1ab30a8972d586beece77ee2fdf8"
+},
+{
+"path": "ETH_2026-03-23.parquet",
+"bytes": 31675,
+"sha256": "a7b883cf95f81d923800c4d19ed3fd07717586dc7f4680136092c3e4ad68b93a"
+},
+{
+"path": "ETH_2026-03-24.parquet",
+"bytes": 31207,
+"sha256": "e65956be249127a32a2eb9413e15aea3c286342b266f9f41311b9f9a666153be"
+},
+{
+"path": "ETH_2026-03-25.parquet",
+"bytes": 30911,
+"sha256": "32b39b3835460685270475b5d0a0dc798892bcdc99231460f71956f49f2deaa2"
+},
+{
+"path": "ETH_2026-03-26.parquet",
+"bytes": 31457,
+"sha256": "f34e80ae350e32d8ef58c0d67c314e33c56cff656d579b008287da68e3bd4b6c"
+},
+{
+"path": "ETH_2026-03-27.parquet",
+"bytes": 30895,
+"sha256": "ad1dc83db54089d7bc5796fac8a755449bba1cb6908f90f582eed1afcc7d5957"
+},
+{
+"path": "ETH_2026-03-28.parquet",
+"bytes": 30367,
+"sha256": "5cc1cc4a06ec668c3411bacc55e348962d6a491c6bc7256bdd28f03315b311f8"
+},
+{
+"path": "ETH_2026-03-29.parquet",
+"bytes": 29826,
+"sha256": "290cb509e8db5ebf5cd75254c73d4cae769d92aa7e5a3680293159fa4a872228"
+},
+{
+"path": "ETH_2026-03-30.parquet",
+"bytes": 31286,
+"sha256": "eaaa2530c725a92cdf9f9fc3581de7b59fccbb499f7a4b63201ff2329b099ff8"
+},
+{
+"path": "ETH_2026-03-31.parquet",
+"bytes": 31570,
+"sha256": "1a92f5b124e4b27822ba0a056464c32bee215b54f8907fe466f06d86082dd18a"
+},
+{
+"path": "ETH_2026-04-01.parquet",
+"bytes": 31192,
+"sha256": "2666ef1906ac70a106caab9907de36a66c75d71b6ff3fcc361d28f8aea750381"
+},
+{
+"path": "ETH_2026-04-02.parquet",
+"bytes": 31185,
+"sha256": "b5726e62d5edb349ac2b5c73e97a6f062de5a7f4e36db0f9cedafd69245e91e1"
+},
+{
+"path": "ETH_2026-04-03.parquet",
+"bytes": 29955,
+"sha256": "eeb595450280f7d8e381784a452542cead5bc7abec51e27506aa555215c3b92f"
+},
+{
+"path": "ETH_2026-04-04.parquet",
+"bytes": 29470,
+"sha256": "03304b0dc65b0d45251628fcec1feb1ff6f6229860d8ce714a9045aef3e83130"
+},
+{
+"path": "ETH_2026-04-05.parquet",
+"bytes": 30621,
+"sha256": "851d3fa7b8f217906c3f7cb6025be12d20ff81f129f72194ee08fa2b70313aa0"
+},
+{
+"path": "ETH_2026-04-06.parquet",
+"bytes": 31148,
+"sha256": "88eef3addca84d1091f159229343dee63a3b19e0d0e6e0b84d41d2bf8b83e454"
+},
+{
+"path": "ETH_2026-04-07.parquet",
+"bytes": 31453,
+"sha256": "aafcecce9b4fa32543700b49665efdb9130de8336f288f8109306312219651f1"
+},
+{
+"path": "ETH_2026-04-08.parquet",
+"bytes": 31272,
+"sha256": "657eb2308e0ff26eb439a81d74d972d4ea8835fde3b08dc4bd77e10b560e2650"
+},
+{
+"path": "ETH_2026-04-09.parquet",
+"bytes": 30869,
+"sha256": "596ed5ef90a5f7879c8d55650678109f0dd59bc2c01558b368186c83d0e3eab0"
+},
+{
+"path": "ETH_2026-04-10.parquet",
+"bytes": 31148,
+"sha256": "7dd11fb185fd7ee1d7d39eb2637b38c5193811b48721c830a68dd1ac88bedac3"
+},
+{
+"path": "ETH_2026-04-11.parquet",
+"bytes": 30947,
+"sha256": "bc118d70098c463094a0eb30af78638459aca8b36e0f5e218a3e456fb1951670"
+},
+{
+"path": "ETH_2026-04-12.parquet",
+"bytes": 31025,
+"sha256": "65e18c2220304af591e81c279fb13757e1115d0d8a1c68b494dfe1ebfadff212"
+},
+{
+"path": "ETH_2026-04-13.parquet",
+"bytes": 31326,
+"sha256": "f3645eba1c81c6c45715c92cdc3cedc476061cee9b7ae1275a6cc25447844c92"
+},
+{
+"path": "ETH_2026-04-14.parquet",
+"bytes": 31361,
+"sha256": "5a523403cee7c310608943ce8eb84dfc98622f98475396077558dedbbdbb5783"
+},
+{
+"path": "ETH_2026-04-15.parquet",
+"bytes": 31259,
+"sha256": "5188409c2bd1be4952970df0762c1ca745085b592816d78b5994575f072672d8"
+},
+{
+"path": "ETH_2026-04-16.parquet",
+"bytes": 31220,
+"sha256": "de345521000f9d3152f2216d193f9463c3a60be3122ef8ee57530800a54e1af2"
+},
+{
+"path": "ETH_2026-04-17.parquet",
+"bytes": 31539,
+"sha256": "cadad43721641e5c451f58b0d79e47a975eeace9135cfedcf9ff661cf4c88f58"
+},
+{
+"path": "ETH_2026-04-18.parquet",
+"bytes": 31001,
+"sha256": "f6268c7516638f9add57ccce5d0b60745214e31c8a281573b086a597b3944eab"
+},
+{
+"path": "ETH_2026-04-19.parquet",
+"bytes": 31528,
+"sha256": "eaf4c98efc48003e16718595424359433b05d4423e6ba37c23676d2b84812a37"
+},
+{
+"path": "ETH_2026-04-20.parquet",
+"bytes": 31551,
+"sha256": "3bc104b77c3c13140f67bd8ecd881c3e8e2a3a4a61828f79eeda0703a18fe606"
+},
+{
+"path": "ETH_2026-04-21.parquet",
+"bytes": 30798,
+"sha256": "722755447ba73084887a76550bc84234567b2c44c127e708fe91ddfe15831583"
+},
+{
+"path": "ETH_2026-04-22.parquet",
+"bytes": 31142,
+"sha256": "84f008942c2a857f54533a4ec157993b915bb96f6587b0577775fb27d0762ca3"
+},
+{
+"path": "ETH_2026-04-23.parquet",
+"bytes": 31370,
+"sha256": "5e80da12a910f03c9ec12dfa6f479703543ae14c2342eb9e7e4ac81b6759b503"
+},
+{
+"path": "ETH_2026-04-24.parquet",
+"bytes": 30442,
+"sha256": "b8c68a9321baba9028b26fd42fabea185b8b9a045770673a4c1a58cf3dc6ef03"
+},
+{
+"path": "ETH_2026-04-25.parquet",
+"bytes": 29135,
+"sha256": "169bf3621b51161eb04188f109e53d338b985ddffeae11299dcdd1930b44ecd1"
+},
+{
+"path": "ETH_2026-04-26.parquet",
+"bytes": 30599,
+"sha256": "cb580d74e160a979b8b6c5a54aac06b9a77b82dbc9b8b9c4633910c283abb471"
+},
+{
+"path": "ETH_2026-04-27.parquet",
+"bytes": 31244,
+"sha256": "d1ba8f17e4c2ed307762238adb3a5cd1259ff996e413f2efd80bc05fd0513079"
+},
+{
+"path": "ETH_2026-04-28.parquet",
+"bytes": 30682,
+"sha256": "1ff3275e78b5748b1497737ce0a10a88fcc1fdd5443f3c2e805d5df0a2f24b5a"
+},
+{
+"path": "ETH_2026-04-29.parquet",
+"bytes": 31526,
+"sha256": "4444ed55fa42756e1757e0e500cc257094b3000aba8b09e8493d03c8874bcd47"
+},
+{
+"path": "ETH_2026-04-30.parquet",
+"bytes": 30627,
+"sha256": "c3cea1021b0b0464eacea2ab7b662a865a927bc9f6d7d1fb4d38f006579ef212"
+},
+{
+"path": "ETH_2026-05-01.parquet",
+"bytes": 31012,
+"sha256": "84099ef2cb5eb381e31ea7c7af52fd52b85b64b81019017605c7e3bf9c3734bf"
+},
+{
+"path": "ETH_2026-05-02.parquet",
+"bytes": 30065,
+"sha256": "da72181ce24b52a97b1a0d3f095598e0fd64bfd078a6c3ab0d010bfeca6e3a2c"
+},
+{
+"path": "ETH_2026-05-03.parquet",
+"bytes": 30794,
+"sha256": "4a08c027e9f10c5351f34e43656fe503815f028248e90167369a01f604e78bfe"
+},
+{
+"path": "ETH_2026-05-04.parquet",
+"bytes": 31509,
+"sha256": "0e301b216f179fb1e36a67654e5d101ccf641e0598cd47c8d808d647b0a344ab"
+},
+{
+"path": "ETH_2026-05-05.parquet",
+"bytes": 30968,
+"sha256": "5c8609b0aecc4a4771adc0b997ee44a13f97bf988a72ba8916eb2ec9a7976063"
+},
+{
+"path": "ETH_2026-05-06.parquet",
+"bytes": 31336,
+"sha256": "4e151ac31a22bc98bf1f5455bed31f21f09252025597bff2d00cd34f9a6c6567"
+},
+{
+"path": "ETH_2026-05-07.parquet",
+"bytes": 31183,
+"sha256": "ec044da2ca687c031a83988ed14ae5909b023c94e92430e3483bb40d12bbebae"
+},
+{
+"path": "ETH_2026-05-08.parquet",
+"bytes": 31043,
+"sha256": "3dd9a7f6ce715395c5926d0935e448e77dda6c3e2489f0a53a904fc1a59553d4"
+},
+{
+"path": "ETH_2026-05-09.parquet",
+"bytes": 29840,
+"sha256": "93b65feb867c8948156c145236a3f1a8a717bfe8738574b2c9de3d4c1f937e88"
+},
+{
+"path": "ETH_2026-05-10.parquet",
+"bytes": 30455,
+"sha256": "8a1dc4d1f125f14c4ec61d14f7238be70a495ce6b30261f9b38e8745fcf6d419"
+},
+{
+"path": "ETH_2026-05-11.parquet",
+"bytes": 30591,
+"sha256": "88abe58bfad0225feedd08a9b6ab3fc1ab0ea1eeed90b072f00c1de6d13f3a76"
+},
+{
+"path": "ETH_2026-05-12.parquet",
+"bytes": 31118,
+"sha256": "7c6ee4a47006934c5b5bd2dc778749a809855646fffba3459119949eb3b55d2f"
+},
+{
+"path": "ETH_2026-05-13.parquet",
+"bytes": 31219,
+"sha256": "0656a18fb4909a70257096bcf8022ba42c3e1f75861a7c8370b5eb5c612f58f0"
+},
+{
+"path": "ETH_2026-05-14.parquet",
+"bytes": 31311,
+"sha256": "48872c7f89939df9a0ee88aad8fecc019e10d22e7b3ab639314931c44455b3ed"
+},
+{
+"path": "ETH_2026-05-15.parquet",
+"bytes": 31181,
+"sha256": "1d32f3a71c901dc285afed1ecd596449c7c392d92e204fa02fae75e2aa565c8d"
+},
+{
+"path": "ETH_2026-05-16.parquet",
+"bytes": 30366,
+"sha256": "08b3f583d8499ee5fde95cd7e6312c7beb0547435660748bc7820decda843202"
+},
+{
+"path": "ETH_2026-05-17.parquet",
+"bytes": 30391,
+"sha256": "b29611418d753e955d5a4f0036958ed5f811aa58000902b2e39378350a5e95b5"
+},
+{
+"path": "ETH_2026-05-18.parquet",
+"bytes": 30991,
+"sha256": "73340d91a1ffdbbbb458ffec69ce0388db97c8a4c5c93101373a0300592a4463"
+},
+{
+"path": "ETH_2026-05-19.parquet",
+"bytes": 30791,
+"sha256": "c2c3cfa4df6e8efb0c67fd5871180f7d9b243f546f6629b1276a0da3626d33f5"
+},
+{
+"path": "ETH_2026-05-20.parquet",
+"bytes": 30493,
+"sha256": "6520b96ecd488ce3f7dc28f1c91cc53476384c6dc0f6b5e6158e497932e85ed7"
+},
+{
+"path": "ETH_2026-05-21.parquet",
+"bytes": 30794,
+"sha256": "e5fda3c92121bf309cfc42501e24e509a0848caf5ed265cc6a11407e8988a45d"
+},
+{
+"path": "ETH_2026-05-22.parquet",
+"bytes": 30823,
+"sha256": "7d926d57accd1ffbcec004a68bc871f13431c0edf5a9c1eb442f575b46aceaa1"
+},
+{
+"path": "ETH_2026-05-23.parquet",
+"bytes": 31175,
+"sha256": "0574d1bb525b5183e741b4bccdd5f11aa480b4275aae6b6ec333f35369de3d7b"
+},
+{
+"path": "ETH_2026-05-24.parquet",
+"bytes": 30391,
+"sha256": "c039dd8697ac67e6a5e977339c734afd726b39c465079c858861a740b8b01f74"
+},
+{
+"path": "ETH_2026-05-25.parquet",
+"bytes": 30849,
+"sha256": "f600764d5400fdda0c86abdf4d5aca98a912ede2be47ddaa6efc58a38607b2f6"
+},
+{
+"path": "ETH_2026-05-26.parquet",
+"bytes": 31226,
+"sha256": "133401b69f92f2dc693eea83f42c70c703870d6470ed59507c6cf665c3aa3409"
+},
+{
+"path": "ETH_2026-05-27.parquet",
+"bytes": 31099,
+"sha256": "20b9da5fb19be60cfd40b16f927c5de0465fc70fe6ccaf46bcaf2a06c1d1ac67"
+},
+{
+"path": "ETH_2026-05-28.parquet",
+"bytes": 30533,
+"sha256": "8726f0c6aa717295334f427511f59c8e0ffe4216a390e43914f26a8bc5fcca76"
+},
+{
+"path": "ETH_2026-05-29.parquet",
+"bytes": 30270,
+"sha256": "ead8744580f2070442f5076ce5b84f796555b6456a4b75cc0b80f5c89071e309"
+},
+{
+"path": "ETH_2026-05-30.parquet",
+"bytes": 29243,
+"sha256": "673218c85193ce2400445665a2dc7450699183178046a2876e6d3f1f3b3b1981"
+},
+{
+"path": "ETH_2026-05-31.parquet",
+"bytes": 30358,
+"sha256": "7ff4f1b69d171906332fbe9f5355984d3c5dcb7f43c69d3a643e28272e9793b1"
+},
+{
+"path": "ETH_2026-06-01.parquet",
+"bytes": 30693,
+"sha256": "e622b2ea58a33b12ef67d0d47af38e66c78d7f22a1c375de6d8493ddb3aae2b2"
+},
+{
+"path": "ETH_2026-06-02.parquet",
+"bytes": 31099,
+"sha256": "9c0e1e0ce35747bad1dbefd236fe95bb9bb5492901b081cc229fdf5cd40ecfc1"
+},
+{
+"path": "ETH_2026-06-03.parquet",
+"bytes": 31110,
+"sha256": "e363f39a952cdb641c0264575c8a4e4b064fb1ec9b3d4fe8a651b892fd9b71b7"
+},
+{
+"path": "ETH_2026-06-04.parquet",
+"bytes": 30828,
+"sha256": "35fe43cbfd1110b72d2a3d9bf57bf673863bf279461acadd16b8de0c5df2d7cd"
+},
+{
+"path": "ETH_2026-06-05.parquet",
+"bytes": 31445,
+"sha256": "c7b6b506de2d99432b2ff03ba3ce1a2931a5c2d80a512c1a6301f88b659e2285"
+},
+{
+"path": "ETH_2026-06-06.parquet",
+"bytes": 30486,
+"sha256": "456006d1429bac9a5c681bdf7c4b68e2e918ae7ae46b6859e45d27ac49e5a5ee"
+},
+{
+"path": "ETH_2026-06-07.parquet",
+"bytes": 30910,
+"sha256": "d12e47c29946ad937b594f2ffeeb76064c9b5da296e515a642eee0d59372d4e9"
+},
+{
+"path": "ETH_2026-06-08.parquet",
+"bytes": 30652,
+"sha256": "a597edff4ccbae98778989e37e98fb34316f14cb9413c475d9a250f9a2ea8c36"
+},
+{
+"path": "ETH_2026-06-09.parquet",
+"bytes": 30792,
+"sha256": "81580cf2b3427c1a157f687b5079b01ba6bc800c3e3bcc83340dac144764e7e6"
+},
+{
+"path": "ETH_2026-06-10.parquet",
+"bytes": 30533,
+"sha256": "729799f4bf55493f79fa14804087c44f1379280e08045c98da92a9aac7694622"
+},
+{
+"path": "ETH_2026-06-11.parquet",
+"bytes": 30767,
+"sha256": "e6161ce5cd0a238926588e26ed0aef401c59b0545ecca0a9b3dff2036ae7b676"
+},
+{
+"path": "ETH_2026-06-12.parquet",
+"bytes": 29955,
+"sha256": "2b8a7a482c3079464442f9a1ef9fc8395596fa3b4c0adf112aad9a5d7ec762cb"
+},
+{
+"path": "ETH_2026-06-13.parquet",
+"bytes": 29431,
+"sha256": "f77d7454dd55eb85026f84065484f6f4704e7bfd2835afdf729ab99fca5f2a2f"
+},
+{
+"path": "ETH_2026-06-14.parquet",
+"bytes": 30238,
+"sha256": "3b71d6ae62b701661c139258776faa7674c8a053db1f1396a863dd2cac75690c"
+},
+{
+"path": "ETH_2026-06-15.parquet",
+"bytes": 30618,
+"sha256": "998bf328ad7b46b4f8a70591ce1fbb57d7a3c916366f81474c3a56201e353a51"
+},
+{
+"path": "ETH_2026-06-16.parquet",
+"bytes": 30343,
+"sha256": "1b5f879e13a204fbe25f765c7bd8f33e3e11acdbe50438b0bdea5b6a5bbae245"
+},
+{
+"path": "ETH_2026-06-17.parquet",
+"bytes": 30700,
+"sha256": "1bac5660264a6e9d9d4d59159907ff71185f487af052cff5cf99450ef62c2dec"
+},
+{
+"path": "ETH_2026-06-18.parquet",
+"bytes": 30821,
+"sha256": "c7fb535a72a979e4b0007703588308f0638ab98b6e27d74fbf9435a576ebc4a9"
+},
+{
+"path": "ETH_2026-06-19.parquet",
+"bytes": 30094,
+"sha256": "8f835712c1fdfb9ecbfafcb80ef9350033a4584c51d7dbe0031c484370bdfd7f"
+},
+{
+"path": "ETH_2026-06-20.parquet",
+"bytes": 30052,
+"sha256": "e63119cddf6ebb3ffc16b313e62c3c38cdef6908ad1eefcc4a4b7f3a89c962ff"
+},
+{
+"path": "ETH_2026-06-21.parquet",
+"bytes": 30015,
+"sha256": "d7b2860d648e1c70699799ff3f6accb0ed72e0bbebad24778357be30959787b5"
+},
+{
+"path": "ETH_2026-06-22.parquet",
+"bytes": 30574,
+"sha256": "de022d3d80af2e02a386ea7d4088011c51aa97f80fb964d69e292cbcadb33ba0"
+},
+{
+"path": "ETH_2026-06-23.parquet",
+"bytes": 30599,
+"sha256": "2beb467a837d5ce3c334effe6f927a5816bfdc75ee16483835a5d9a05c13ce4d"
+},
+{
+"path": "ETH_2026-06-24.parquet",
+"bytes": 30821,
+"sha256": "b1d93be637106d338bbf7dda72a61ef58c10702f3edee1e3435227ca86295daf"
+},
+{
+"path": "ETH_2026-06-25.parquet",
+"bytes": 30776,
+"sha256": "da5db273c0ad92d948572eaf6f50aee891a0a74fee91bdc6f615b1ecab76a8bc"
+},
+{
+"path": "ETH_2026-06-26.parquet",
+"bytes": 30681,
+"sha256": "08106fea33b8a301fe8e790d76d587ff1a14b8f386e90556796c7f177f262e01"
+},
+{
+"path": "ETH_2026-06-27.parquet",
+"bytes": 29610,
+"sha256": "89c43cb7c6a738e6dc0c2afc05853bc483e63ab5b31f2137d27b4d4a4d4cb4d1"
+},
+{
+"path": "ETH_2026-06-28.parquet",
+"bytes": 29534,
+"sha256": "e99c9b11b1b22fd62f91aa9aeea669ea6dcc6e2dde211e75a8268da8e0ee3f84"
+},
+{
+"path": "ETH_2026-06-29.parquet",
+"bytes": 30545,
+"sha256": "487b77aed80f6c782747e46ce15f787f15940476357a1f68362f68861d0bb5da"
+},
+{
+"path": "ETH_2026-06-30.parquet",
+"bytes": 30491,
+"sha256": "cc23081f17745c94a4761e17998f0c3762cd40dacec447538f6dc8b4ed0bacea"
+},
+{
+"path": "ETH_2026-07-01.parquet",
+"bytes": 30756,
+"sha256": "7ceddeed63bcad57ba9799bb9e7576978a6c75e8a85ffc07169908ebcae855c3"
+},
+{
+"path": "ETH_2026-07-02.parquet",
+"bytes": 30832,
+"sha256": "a971ff9f37359af42ece6f73e7801d78468ab75d12cf4ea62fac633ba605afbb"
+},
+{
+"path": "ETH_2026-07-03.parquet",
+"bytes": 30831,
+"sha256": "ac23d6121a37d274ef6174a7be21b5b9039b3f8b533b114a21706c923a78047e"
+},
+{
+"path": "ETH_2026-07-04.parquet",
+"bytes": 30426,
+"sha256": "fd060e8bb79db0a8ab7966dd11f0f33f1082815ead40f587ab4889cd45cb8181"
+},
+{
+"path": "ETH_2026-07-05.parquet",
+"bytes": 30206,
+"sha256": "ce200cd89dbeda460e041f8a725869348fe6c34f7472f707a4c00e355937f91c"
+},
+{
+"path": "ETH_2026-07-06.parquet",
+"bytes": 30896,
+"sha256": "7991ee4b477f38c47760aa0b05baaef926ae85c750f1b920e7ad7e9d66f4e809"
+},
+{
+"path": "ETH_2026-07-07.parquet",
+"bytes": 30504,
+"sha256": "e106e6d9dc30aea6a01a504cf8aa4c104030192be54b2264ff888194f0d997a0"
+},
+{
+"path": "ETH_2026-07-08.parquet",
+"bytes": 30405,
+"sha256": "b06a81af22fa2d9abb025b28843d327932fb3ae1f3221bde3517d1edd86507e6"
+},
+{
+"path": "ETH_2026-07-09.parquet",
+"bytes": 30022,
+"sha256": "ab9d1b1ecd71d73504aa649391a8e6c1ba216c2dc90784c23b6c54611345ab89"
+},
+{
+"path": "ETH_2026-07-10.parquet",
+"bytes": 30389,
+"sha256": "23e62920432bd47b3284cf2735062f6cbf6fad4feb62a4abb53070246ada8df7"
+},
+{
+"path": "ETH_2026-07-11.parquet",
+"bytes": 29916,
+"sha256": "6bf938bb7686601ba2785fe1803c138ae546297608e9908798bb3c413d3e5db7"
+},
+{
+"path": "ETH_2026-07-12.parquet",
+"bytes": 29942,
+"sha256": "271970f4604bbb5cf37e295e2bbae3bc53d7c82e896348aa2e017678821dfcb1"
+},
+{
+"path": "ETH_2026-07-13.parquet",
+"bytes": 30578,
+"sha256": "85d7bc70bda36cd789dcf2570318f122b392aab439dbea5406361af3da899b79"
+},
+{
+"path": "ETH_2026-07-14.parquet",
+"bytes": 30523,
+"sha256": "f207674727fe32a01de4eeef85a48d68649345b5d242fd249ef7a19f00e39a8b"
+},
+{
+"path": "ETH_2026-07-15.parquet",
+"bytes": 30598,
+"sha256": "d9048b91c5f4d4672f2d209ea468bdd403d55fcef45a04d1cdf0da36cd641684"
+},
+{
+"path": "ETH_2026-07-16.parquet",
+"bytes": 30451,
+"sha256": "d3fb897b16f6c0a975c712f8d9a9f059bbbc77d75f5c21be654b7a8d5a0a1379"
+},
+{
+"path": "ETH_2026-07-17.parquet",
+"bytes": 30500,
+"sha256": "82738c408a677b57f52ff866aaf0361beba6d9ac09441c4908db113a3bf65a83"
+},
+{
+"path": "ETH_2026-07-18.parquet",
+"bytes": 28930,
+"sha256": "d44e0338cf89e5274c29b4dc35af9ef4855219db4fb9e7c25896ef9eaeaac074"
+},
+{
+"path": "ETH_2026-07-19.parquet",
+"bytes": 29136,
+"sha256": "ced611bb46c0b0742706e9a79f4d1337e1d53f226b673075254fce2f35c3f2d8"
+},
+{
+"path": "ETH_2026-07-20.parquet",
+"bytes": 30788,
+"sha256": "5dfa384ef1873c255c8eb2997df899b085820eb4ff622eb8e4ca6758f1b1de9d"
+},
+{
+"path": "ETH_2026-07-21.parquet",
+"bytes": 30344,
+"sha256": "612c4125b9a54f45ef91dee0102dc601a52d16067675ea53173718d4677a5673"
+},
+{
+"path": "ETH_2026-07-22.parquet",
+"bytes": 30266,
+"sha256": "225262bc924b486570c57cf76b8ce1c5283309bb108ed014ed9f26745c6bdcc3"
+},
+{
+"path": "ETH_2026-07-23.parquet",
+"bytes": 30526,
+"sha256": "017b4f12baa37cc4d35fe8334baa8dd330c53fdcd448eb43fae87b14794c03f5"
+},
+{
+"path": "ETH_2026-07-24.parquet",
+"bytes": 30301,
+"sha256": "4f43902ce3011441d4500cb93acf8bd96a213e7003220ae22c93536bd72ea5cf"
+},
+{
+"path": "ETH_2026-07-25.parquet",
+"bytes": 29310,
+"sha256": "8cdc8cd52813362244c4f6701ca3b6bf4fa67595f5ae6a80cf042b8818368b28"
+},
+{
+"path": "ETH_2026-07-26.parquet",
+"bytes": 30136,
+"sha256": "c8c87f29689407d5fae70f2375fce48fabdac599c6b11869e0a30b21e71934cb"
+},
+{
+"path": "ETH_2026-07-27.parquet",
+"bytes": 30593,
+"sha256": "2351c93902be689f83f3f4ee6f425479d6ac125c2c972271054fba28e158d9a0"
+},
+{
+"path": "ETH_2026-07-28.parquet",
+"bytes": 30443,
+"sha256": "f24dbf1b8bc20de19ecdc4f741da1f961deaed22ef287611754b5c846a4b8cde"
+},
+{
+"path": "ETH_2026-07-29.parquet",
+"bytes": 30507,
+"sha256": "3b1772570e4b661979fd7a43c4a035aec476799c2a98e52c2fc1dffbfd6060d9"
+},
+{
+"path": "ETH_2026-07-30.parquet",
+"bytes": 30123,
+"sha256": "b454b1651813fe69589254e418d84c6cbd50ffe3c171b24f0bc40a259101c25a"
+},
+{
+"path": "ETH_2026-07-31.parquet",
+"bytes": 30585,
+"sha256": "5a1769b011645d45c9ed12094de04bd3dcdf216e74c0a8df213e0be48a4bd426"
+},
+{
+"path": "ETH_2026-08-01.parquet",
+"bytes": 29210,
+"sha256": "31c7d22976a54d2d6fb3abd6acdeac257c709e202ebd11199eb2fb01af7b447a"
+},
+{
+"path": "ETH_2026-08-02.parquet",
+"bytes": 30286,
+"sha256": "c3d7932289dea08c29712b0d82289cfdd9384a8494e1f6c53193f78bd6659646"
+},
+{
+"path": "ETH_2026-08-03.parquet",
+"bytes": 30395,
+"sha256": "c6343c574f6fd5580dbb3eda271ef7ac5c5f0b98433a415cde049eef8d5ac61f"
+},
+{
+"path": "ETH_2026-08-04.parquet",
+"bytes": 30071,
+"sha256": "43e8b4a04b84c55991b7c911a3cccaf8ba1b9aee678016c7815d581483aa04c8"
+},
+{
+"path": "ETH_2026-08-05.parquet",
+"bytes": 30157,
+"sha256": "32e80fed1bd49d013202565c09596e440b2ced3163849aadf9778639d5b34ce8"
+},
+{
+"path": "ETH_2026-08-06.parquet",
+"bytes": 29379,
+"sha256": "840699c017c64857d71ad974f75abb06af8093be29461357b42c8310d1f4d9b3"
+},
+{
+"path": "ETH_2026-08-07.parquet",
+"bytes": 29994,
+"sha256": "f7b5cc9b8edb4180b040b0e8a7501f01c3a159a6c2e4965dadb2e4a6c6d858b9"
+},
+{
+"path": "ETH_2026-08-08.parquet",
+"bytes": 28586,
+"sha256": "98e4cf9adcfd188f5c6d23baa9a0ca7f83db84cba1e5e8a410406c606e214144"
+},
+{
+"path": "ETH_2026-08-09.parquet",
+"bytes": 29076,
+"sha256": "66b92d001c805f66cfbce2fb7a86ab142b6c0e77c933fda21c8ba71ffedc2c71"
+},
+{
+"path": "ETH_2026-08-10.parquet",
+"bytes": 30313,
+"sha256": "b051f6c3a8e7312396e689641295724c2f4e54cade25a2993bf3b982198c803d"
+},
+{
+"path": "ETH_2026-08-11.parquet",
+"bytes": 29948,
+"sha256": "e923ae4c2c61e78f7e7422f2868b04dc9cc64415485287106f734f06ec0816bd"
+},
+{
+"path": "ETH_2026-08-12.parquet",
+"bytes": 30047,
+"sha256": "1265e83b4f335c73f97a9cfdc49ab0316330dfc47fe02d328fcfa1b95e60f1f9"
+},
+{
+"path": "ETH_2026-08-13.parquet",
+"bytes": 29785,
+"sha256": "61dfe8a33e416a2f741708f70e033f287f772fe0461289647b1d56876c43633d"
+},
+{
+"path": "ETH_2026-08-14.parquet",
+"bytes": 29495,
+"sha256": "3ae65943d9dd1274050e86d73c3f84a462a4ac9c7909421ad4f8911be1f7cd3d"
+},
+{
+"path": "ETH_2026-08-15.parquet",
+"bytes": 28043,
+"sha256": "c07aba3d9a1d7e6c0e91789537c35b5094772efa8a31934c1a9b7afc317d05e4"
+},
+{
+"path": "ETH_2026-08-16.parquet",
+"bytes": 28523,
+"sha256": "3ce422ec219e387164b9a94f62d03c429a60a1534e4e4970341ae8270a3da212"
+},
+{
+"path": "ETH_2026-08-17.parquet",
+"bytes": 29763,
+"sha256": "ad39862a9c899481c7df6b676f70a160c7fd89755ccb1a510cae4273dffa853c"
+},
+{
+"path": "ETH_2026-08-18.parquet",
+"bytes": 29764,
+"sha256": "5858ba947b4ff00fb93e2f42bcc6f6e33dda9a77ea0d3b7ae835f0abc9fbfbb0"
+},
+{
+"path": "ETH_2026-08-19.parquet",
+"bytes": 31177,
+"sha256": "818faf0733af75ddfaffe60be62e78109af10bbf05a8fe51e02329136399e7da"
+},
+{
+"path": "ETH_2026-08-20.parquet",
+"bytes": 31735,
+"sha256": "483e1b79db24ef909cf48943af5d110fcad8045bec123ae41505eb3038d4f8d7"
+},
+{
+"path": "ETH_2026-08-21.parquet",
+"bytes": 31988,
+"sha256": "ac17c436ab675f0a1d678845aa33dc09955a388ea2f241b3c8669cab960ab452"
+},
+{
+"path": "ETH_2026-08-22.parquet",
+"bytes": 31496,
+"sha256": "bd1da097bb35e9998c31c9ba84b2929a837e2aaa54d1e0940ba06399746e7bd9"
+},
+{
+"path": "ETH_2026-08-23.parquet",
+"bytes": 31628,
+"sha256": "e4847a1033a13a15327c4f3deb312aa626942dbb3b92ebd8ca8cf57f6257a449"
+},
+{
+"path": "ETH_2026-08-24.parquet",
+"bytes": 31703,
+"sha256": "b9847f8987cfbbbf4f6242aa9d97e0bf98d49f124c8e3ffabc5aa04c287d7091"
+},
+{
+"path": "ETH_2026-08-25.parquet",
+"bytes": 31604,
+"sha256": "d0acc7b553cabe6518e7a79789c7b85aa837b1bc0a7aa2702bfedd1963499a40"
+},
+{
+"path": "ETH_2026-08-26.parquet",
+"bytes": 31085,
+"sha256": "33584526cb6ad342cddc9ed4f8461e9603fd32ed9857f73ee7693824271c8264"
+},
+{
+"path": "ETH_2026-08-27.parquet",
+"bytes": 31216,
+"sha256": "a19813a4b8b1fcebafe287f35defbda618680e1ab36421ce37d9beb6f1ca69d4"
+},
+{
+"path": "ETH_2026-08-28.parquet",
+"bytes": 31283,
+"sha256": "eedfd86e0d2bc747a53d2a29ded71aa5c85943a4570338d5b8b73f992e3242ad"
+},
+{
+"path": "ETH_2026-08-29.parquet",
+"bytes": 30331,
+"sha256": "890902bc6e670a721ba0469543d45e17f097a53a0765f4666b940f8177c13844"
+},
+{
+"path": "ETH_2026-08-30.parquet",
+"bytes": 30858,
+"sha256": "4507ff56a0eb0b4d488985dd97a6d6fd2334e388331ed8adc7631e0abb79bc00"
+},
+{
+"path": "ETH_2026-08-31.parquet",
+"bytes": 31436,
+"sha256": "8f04209cc2d0db36c3f64eb1db039585481a563cc8f34e9158d7a6983f5ec798"
+},
+{
+"path": "ETH_2026-10-01.parquet",
+"bytes": 31039,
+"sha256": "01d0fd1c505993108a793f96cfe1802f845075b6a58c5037b50462104003fe3e"
+},
+{
+"path": "ETH_2026-10-02.parquet",
+"bytes": 31654,
+"sha256": "babe64d699fc832b958d82eb00e13c1de1fa77e8f4ffe7abbf3fac990db988c4"
+},
+{
+"path": "ETH_2026-10-03.parquet",
+"bytes": 29443,
+"sha256": "1bef6a3e4b91a091847cb56104f5a11d3951901010416ae03ac2b12156543c10"
+},
+{
+"path": "ETH_2026-10-04.parquet",
+"bytes": 29959,
+"sha256": "8629bfb2b884cf3745e64e53cd52a7dc9dd73f8923fe51bdd34d4b73426384a7"
+},
+{
+"path": "ETH_2026-10-05.parquet",
+"bytes": 31010,
+"sha256": "234e3afcf799a6a93182e1217f0ec5958829ffc10bb87c9f0e8a7350c6ec1898"
+},
+{
+"path": "ETH_2026-10-06.parquet",
+"bytes": 30628,
+"sha256": "4fa261990f0a3387fa36a5b9f5d2d2fad21b27216be782c0a93a8daf396c1f07"
+},
+{
+"path": "ETH_2026-10-07.parquet",
+"bytes": 31392,
+"sha256": "7a6f36c297c90613681570e4a6ceddf9c548b47bfe6a74af3c405bc32ab7e34a"
+},
+{
+"path": "ETH_2026-10-08.parquet",
+"bytes": 31822,
+"sha256": "4976443d810d36af4220f97f32563aa413089abd8c4844f5b7676d934305b217"
+},
+{
+"path": "ETH_2026-10-09.parquet",
+"bytes": 30727,
+"sha256": "0a2c46f55e3be061ba92165a7c53d3c527b422ba3d493e284b154a53990e67cb"
+},
+{
+"path": "ETH_2026-10-10.parquet",
+"bytes": 29775,
+"sha256": "5251428bf74a1b817867688f65bb62a8ae684ee1eba21101db4b8ca7d2604d15"
+},
+{
+"path": "ETH_2026-10-11.parquet",
+"bytes": 30408,
+"sha256": "ae892a9080f5723b1ce6fd4fbe5bc4e9af2e8a728f1aa4991b8b613aaf671360"
+},
+{
+"path": "ETH_2026-10-12.parquet",
+"bytes": 31621,
+"sha256": "2b2f6035605a04d4ea88e11d66430f522ed7042db74ff21e2f6abeba4c99ade9"
+},
+{
+"path": "ETH_2026-10-13.parquet",
+"bytes": 31241,
+"sha256": "9189bf73df3cf9a0ddb6b9f51071f01c4ba87a633611a2b2ae1e139a0133782e"
+},
+{
+"path": "ETH_2026-10-14.parquet",
+"bytes": 31326,
+"sha256": "aeaab73a8d84cc7271864f5f5c41e50981716c797ffa613e352ba9b10d6f41fe"
+},
+{
+"path": "ETH_2026-10-15.parquet",
+"bytes": 31732,
+"sha256": "c6a6122d5ffe3d672f31f840cb8c81b45a4073de27b4e14d0da3ff1cd22017b5"
+},
+{
+"path": "ETH_2026-10-16.parquet",
+"bytes": 31447,
+"sha256": "f98b74ae75e8d3babd9dfb4bd8f5feef442474917df56fc490941ef726e31624"
+},
+{
+"path": "ETH_2026-10-17.parquet",
+"bytes": 31001,
+"sha256": "88b43eebdcbf9beef0b559f0c64210945b0a6703db5240bd5245147b74abcc95"
+},
+{
+"path": "ETH_2026-10-18.parquet",
+"bytes": 31346,
+"sha256": "f9af3764022c79e0c23b8d4a2e60dc44040119cdce87f11b230e5657b1ed8bb3"
+},
+{
+"path": "ETH_2026-10-19.parquet",
+"bytes": 31118,
+"sha256": "298d18ac37003d9a8d59e2c6c884c69514ffa023540a882e7d309e6492a908b3"
+},
+{
+"path": "ETH_2026-10-20.parquet",
+"bytes": 31616,
+"sha256": "9eb28e46962c89f8e6c9667619ca85e60451bc324355b2dd0e5325809b5c9d82"
+},
+{
+"path": "ETH_2026-10-21.parquet",
+"bytes": 31473,
+"sha256": "259228ea4aa5f609ab8cd40d74f8c3f8769d707bcc973a6ee61245da102e1ea2"
+},
+{
+"path": "ETH_2026-10-22.parquet",
+"bytes": 31479,
+"sha256": "cefc7e7aeeb8813f2d405f227604e321c41c013c0e06e9c89e79f001d756e15b"
+},
+{
+"path": "ETH_2026-10-23.parquet",
+"bytes": 30600,
+"sha256": "95217f283551b3d5f3cfb1d1305edb2da6402c37741e52e5f63fd611c2fbbb23"
+},
+{
+"path": "ETH_2026-10-24.parquet",
+"bytes": 31294,
+"sha256": "c559aafd5fe0250989e39e48292408b53ec9f74d9a68c4c110e5c306423fa10f"
+},
+{
+"path": "ETH_2026-10-25.parquet",
+"bytes": 31193,
+"sha256": "bad84658cd1b84cecdc9256c1b600f03e1b812eb44cb01df16c3d26f61647f27"
+},
+{
+"path": "ETH_2026-10-26.parquet",
+"bytes": 30924,
+"sha256": "57864a524e6367cae8ba72539e22ddcbd3ad1103fd502d5a923969613e814d76"
+},
+{
+"path": "ETH_2026-10-27.parquet",
+"bytes": 31073,
+"sha256": "dd1962e5da628d4ae0520242c8221ce0ab0aa737b8dff023a8b8c18b70d0b8a5"
+},
+{
+"path": "ETH_2026-10-28.parquet",
+"bytes": 30993,
+"sha256": "17fa3f0c88cf7b2839b544f1680b1286c0ffe6309c3b4266b0e9b186549dd6c3"
+},
+{
+"path": "ETH_2026-10-29.parquet",
+"bytes": 31581,
+"sha256": "0f70310f4655ee958b651a929c952940e6ebc92067771ec7818da508183c8e3a"
+},
+{
+"path": "ETH_2026-10-30.parquet",
+"bytes": 31142,
+"sha256": "43f5899287c164ae44006e539a1af179244575eaa99750c4b4fd349e0ca21cec"
+},
+{
+"path": "ETH_2026-10-31.parquet",
+"bytes": 29905,
+"sha256": "6197ed2e7de7c0629003ff89faa64cd70178aec704fbb2dbb90f05158a95f3cb"
+},
+{
+"path": "ETH_2026-11-01.parquet",
+"bytes": 29492,
+"sha256": "6d6d5e413ca0c25311d80a5588ecab1d73c3f9bb1eae4681ac764ed0418379c2"
+},
+{
+"path": "ETH_2026-11-02.parquet",
+"bytes": 31136,
+"sha256": "ab8710370f6fc4c819c4d84fef2543f53071b9085702a269c7c2b0360ecfa627"
+},
+{
+"path": "ETH_2026-11-03.parquet",
+"bytes": 31159,
+"sha256": "fccc2e4bbf63ad05ac52a7b43b70718f261afb7e84b8b2563df1ff3a7bbb1950"
+},
+{
+"path": "ETH_2026-11-04.parquet",
+"bytes": 31896,
+"sha256": "1af07a605484323c339e1367f6a13d5f6fe011cddf90d54428e4fc0316b86396"
+},
+{
+"path": "ETH_2026-11-05.parquet",
+"bytes": 31527,
+"sha256": "3851853692c2d1b94691b21d9e495e8bb621b6672017b3cd2ceba438f559be61"
+},
+{
+"path": "ETH_2026-11-06.parquet",
+"bytes": 30588,
+"sha256": "3390ef118d618a4bfaf320b759703b7b94add9da0e71f728a8e18e3accd563d9"
+},
+{
+"path": "ETH_2026-11-07.parquet",
+"bytes": 29848,
+"sha256": "a84143766c3a1795ac56373db1c4dc9409b7126bab11c3de6d2f318783bbf598"
+},
+{
+"path": "ETH_2026-11-08.parquet",
+"bytes": 29869,
+"sha256": "5d8cb2442767084a4a1fcdee514b24056c7768969b6952e21cfb2cb40e0ad062"
+},
+{
+"path": "ETH_2026-11-09.parquet",
+"bytes": 31111,
+"sha256": "1ee09795d9070c05723e75675b2936406d6504690c305db737cb11c3c07750ee"
+},
+{
+"path": "ETH_2026-11-10.parquet",
+"bytes": 31622,
+"sha256": "6df43ed3a75abb51a7aea998fa53a16b20b7761b3c35db9dcba1cc09e284651f"
+},
+{
+"path": "ETH_2026-11-11.parquet",
+"bytes": 31113,
+"sha256": "1bd3c1f31148135c5a37a6f71ea46ab56cd0705212f0d02e8e92da5893d82fce"
+},
+{
+"path": "ETH_2026-11-12.parquet",
+"bytes": 30766,
+"sha256": "b4b43766550312bd8dfb845acb4350f0ddb74b017044a641c62a7d140bfe24f1"
+},
+{
+"path": "ETH_2026-11-13.parquet",
+"bytes": 30987,
+"sha256": "3af0aca501bc3f364df790bdb987d69576bd2552157b52d44de044d301399cba"
+},
+{
+"path": "ETH_2026-11-14.parquet",
+"bytes": 31211,
+"sha256": "e4ee0ac409d713c00923f9a2fd3e8062c612f7be31d32bd4c8a4a9ad5efbd062"
+},
+{
+"path": "ETH_2026-11-15.parquet",
+"bytes": 30853,
+"sha256": "53a475d9edc6f0f07fd261f87c5f2401e056a47fc1a6963097faf12130d216c9"
+},
+{
+"path": "ETH_2026-11-16.parquet",
+"bytes": 30471,
+"sha256": "c94e5427f79962a423acc750900f047174c450cb848da0c8b91de4c4ae98cfc3"
+},
+{
+"path": "ETH_2026-11-17.parquet",
+"bytes": 30916,
+"sha256": "48c1867f0594d293c50c27cfcd5ef2dcafb2f7d1b39e27231054380e84623f5c"
+},
+{
+"path": "ETH_2026-11-18.parquet",
+"bytes": 30778,
+"sha256": "2ddbed39fc3a1723a99f97baca3ad86897a1d2e12a04757d64e5905445e430f3"
+},
+{
+"path": "ETH_2026-11-19.parquet",
+"bytes": 30720,
+"sha256": "6c403692b20828c926129eb5d1014661643af04f017983c5800695d4ee347cfe"
+},
+{
+"path": "ETH_2026-11-20.parquet",
+"bytes": 31125,
+"sha256": "e7fa6a007c0cc66c37ef554e01606dc618ca0497e2459ed3bd1e536bf2211b32"
+},
+{
+"path": "ETH_2026-11-21.parquet",
+"bytes": 30778,
+"sha256": "5244e4e22a3e50d05b09c5b32a2ff939f8594b6ad8d0c082954f91eb4cb1f5d7"
+},
+{
+"path": "ETH_2026-11-22.parquet",
+"bytes": 30502,
+"sha256": "709be7cab822db894afe49007e416b732819d7814a1bf4cd5463ea73bf787c07"
+},
+{
+"path": "ETH_2026-11-23.parquet",
+"bytes": 30599,
+"sha256": "892a9402288094a0e9ba0b84969546bb83aa554049e5c90d12e89bce02f50d10"
+},
+{
+"path": "ETH_2026-11-24.parquet",
+"bytes": 30524,
+"sha256": "de72b6f47a27d7ec46c07c364a6976f0853911777d293e12154b074c5381204e"
+},
+{
+"path": "ETH_2026-11-25.parquet",
+"bytes": 30852,
+"sha256": "2e345c58fae60cc245faa26ae3cabc84f460986e27d9c96a6ecd79de7f98a787"
+},
+{
+"path": "ETH_2026-11-26.parquet",
+"bytes": 29911,
+"sha256": "798a33d06f76a0966c763b5a9a4b2b6b127b83976f2a31d1e9eb774763b2c150"
+},
+{
+"path": "ETH_2026-11-27.parquet",
+"bytes": 30833,
+"sha256": "7c8b7f503e41b7ecd96cfae5cf8210ddee124470126c7f62396bbcc66ab7f84d"
+},
+{
+"path": "ETH_2026-11-28.parquet",
+"bytes": 29824,
+"sha256": "ac1b8415bfcacb02be407f2debf02fdec7715106f938d732433eb3162d2a82be"
+},
+{
+"path": "ETH_2026-11-29.parquet",
+"bytes": 30697,
+"sha256": "6ff70a7660d000dc8b608345e8a0dc1bc8022bce61a84a686277d41763830736"
+},
+{
+"path": "ETH_2026-11-30.parquet",
+"bytes": 30854,
+"sha256": "0bc000570470a7dc78c07cfef9e5b781e58dd3dc2bbdc572b32539d6bac50bef"
+},
+{
+"path": "ETH_2026-12-01.parquet",
+"bytes": 30727,
+"sha256": "36d3e225ee4af828d1744c73ed32c2ed8ef37fefad292b0b60b07e58dd382e26"
+},
+{
+"path": "ETH_2026-12-02.parquet",
+"bytes": 30184,
+"sha256": "c17354d9fe6e7f76abc950e5943aec00a110f244b616a3872252af15aad3295d"
+},
+{
+"path": "ETH_2026-12-03.parquet",
+"bytes": 31335,
+"sha256": "575ba2367c99d9882eeaa33a4048883a1aa0f3b90a60e42c438a97315de605a0"
+},
+{
+"path": "ETH_2026-12-04.parquet",
+"bytes": 31271,
+"sha256": "3565d53a08a708a8c965cf02ac89d4d9beced69c8c2795e4f834cf6a151037b6"
+},
+{
+"path": "ETH_2026-12-05.parquet",
+"bytes": 31287,
+"sha256": "e80f7832055a80f31372f3995f4864204952e915e04665c36bf79712d75a5421"
+},
+{
+"path": "ETH_2026-12-06.parquet",
+"bytes": 31107,
+"sha256": "78c0d2f5e543307a069c2f1b2bffdc41da9619ec0efd72705031262d9f910110"
+},
+{
+"path": "ETH_2026-12-07.parquet",
+"bytes": 30847,
+"sha256": "a6e0ad8ee991c0a6cceafb2433779f79363dd36053a8c9c213024dc0c40d0d8c"
+},
+{
+"path": "ETH_2026-12-08.parquet",
+"bytes": 30469,
+"sha256": "6771e365479b1f2dbe7b5438033a9cb6f0ac6d6aa06fbdf02f70767e08f743ec"
+},
+{
+"path": "ETH_2026-12-09.parquet",
+"bytes": 31047,
+"sha256": "786ffd6290a46e44e3c94d320b85add54fd3a74485c7e9d59a9b148e79f0c5eb"
+},
+{
+"path": "ETH_2026-12-10.parquet",
+"bytes": 30573,
+"sha256": "c4545fcdfd3adfc5eb7d1f0714f757f48a9095540187170010670563fdb5b73b"
+},
+{
+"path": "ETH_2026-12-11.parquet",
+"bytes": 30212,
+"sha256": "63c9bca696db645b5c56c50c55f78ed4dd6bff2ba977db4542a2c484dc09f332"
+},
+{
+"path": "ETH_2026-12-12.parquet",
+"bytes": 29400,
+"sha256": "0867426bda4740563e159aae9adee675b01a5c2e6f1ad19e92d109ce29db8362"
+},
+{
+"path": "ETH_2026-12-13.parquet",
+"bytes": 30060,
+"sha256": "3d0c4b7db22acfdaaceb15c8c5b84d1e596dc4c54c41d591599725ce8a187bc4"
+},
+{
+"path": "ETH_2026-12-14.parquet",
+"bytes": 30947,
+"sha256": "b288e88255abc09a737ed27aca575e0fb6aee106ce481d32ff9ebd988ee33171"
+},
+{
+"path": "ETH_2026-12-15.parquet",
+"bytes": 30752,
+"sha256": "fa9ec1effd8299644ebab32440d9c62dffcb4aa3050db4c2a442994fe0d9313f"
+},
+{
+"path": "ETH_2026-12-16.parquet",
+"bytes": 31118,
+"sha256": "83aaea8f07ea3328c5a208eb7356cebecaa9d61cc704146e1098fa2d79f4b077"
+},
+{
+"path": "ETH_2026-12-17.parquet",
+"bytes": 31113,
+"sha256": "9e3f47566a6bae2e9e95242e33f907398b34ea35af2f8100f3f6d8e5ae99afb5"
+},
+{
+"path": "ETH_2026-12-18.parquet",
+"bytes": 30834,
+"sha256": "05a7f3ad78e50d7f5eb3d9d682a5b4b21a25d811713b95cb494ec93ef23ae092"
+},
+{
+"path": "ETH_2026-12-19.parquet",
+"bytes": 30171,
+"sha256": "f9f74b96f1e1051163cd642959111386fb46f59530a74bcd8e9fabbac9954136"
+},
+{
+"path": "ETH_2026-12-20.parquet",
+"bytes": 30321,
+"sha256": "6760cf674a55d65df76a9f63a87f2d105b4ff3c5ac916202b247555b767b5241"
+},
+{
+"path": "ETH_2026-12-21.parquet",
+"bytes": 30672,
+"sha256": "7df915a324812d4005c2fa362a270b83a238d3280b371c5dacf83fc301ae992b"
+},
+{
+"path": "ETH_2026-12-22.parquet",
+"bytes": 30883,
+"sha256": "e05b66fe17d7afa129687500cb7d9171e8d5ec51a0b23ef01df37d5fc2fd2be5"
+},
+{
+"path": "ETH_2026-12-23.parquet",
+"bytes": 30071,
+"sha256": "f8ac78dbc3bbe7c4290e18e8cbd645a3fea6f8679edd6e80118aeb70af46303e"
+},
+{
+"path": "ETH_2026-12-24.parquet",
+"bytes": 30787,
+"sha256": "93f72b17876cef228266fa6ac1e55e6d0ab94f28c06dc6228eedc4b60d4697d4"
+},
+{
+"path": "ETH_2026-12-25.parquet",
+"bytes": 30564,
+"sha256": "44aa2238b7e0007548817649a293ec52e565c05d3d2cb43870a96d155fafd5ac"
+},
+{
+"path": "ETH_2026-12-26.parquet",
+"bytes": 30054,
+"sha256": "0f0ef3e184d44e63c018289394fda72ef7b2e79cec64e0f4f210c6dce33957c2"
+},
+{
+"path": "ETH_2026-12-27.parquet",
+"bytes": 30032,
+"sha256": "482eb2ac5be10e8b1592049c5f74bf949a756878154950e6e919f5eecc042c75"
+}
+]
+}

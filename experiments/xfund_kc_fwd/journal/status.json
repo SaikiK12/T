@@ -1,22 +1,16 @@
 {
  "lane": "xfund_kc_fwd",
  "rid": "R279",
- "updated": "2026-12-28T00:49:54.897326+00:00",
+ "updated": "2027-01-02T00:50:14.370369+00:00",
  "waiting": false,
  "ready": {
   "binance": 1.0,
-  "gate": 1.162,
-  "kucoin": 0.997
+  "gate": 0.994,
+  "kucoin": 0.998
  },
  "data": {
   "gate": {
    "files": 860,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
-  "kucoin": {
-   "files": 642,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
@@ -30,6 +24,12 @@
     "BDXNUSDT",
     "SXPUSDT"
    ]
+  },
+  "kucoin": {
+   "files": 642,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
   }
  },
  "A": {
@@ -44,18 +44,6 @@
     "long": "gate",
     "short": "kucoin",
     "spread_in": 0.4068
-   },
-   {
-    "coin": "SUNUSDT",
-    "long": "gate",
-    "short": "kucoin",
-    "spread_in": 0.3768
-   },
-   {
-    "coin": "TAKEUSDT",
-    "long": "gate",
-    "short": "kucoin",
-    "spread_in": 0.5256
    },
    {
     "coin": "BRUSDT",
@@ -112,18 +100,6 @@
     "spread_in": 3.5903
    },
    {
-    "coin": "EWYUSDT",
-    "long": "kucoin",
-    "short": "gate",
-    "spread_in": 1.2691
-   },
-   {
-    "coin": "PIEVERSEUSDT",
-    "long": "gate",
-    "short": "kucoin",
-    "spread_in": 1.1571
-   },
-   {
     "coin": "OUSDT",
     "long": "gate",
     "short": "kucoin",
@@ -158,15 +134,39 @@
     "long": "gate",
     "short": "kucoin",
     "spread_in": 1.431
+   },
+   {
+    "coin": "1000RATSUSDT",
+    "long": "gate",
+    "short": "kucoin",
+    "spread_in": 1.395
+   },
+   {
+    "coin": "CLANKERUSDT",
+    "long": "kucoin",
+    "short": "gate",
+    "spread_in": 1.2997
+   },
+   {
+    "coin": "MUSDT",
+    "long": "gate",
+    "short": "kucoin",
+    "spread_in": 1.2448
+   },
+   {
+    "coin": "AUSDT",
+    "long": "kucoin",
+    "short": "gate",
+    "spread_in": 1.505
    }
   ],
-  "scored_days": 67,
+  "scored_days": 72,
   "late_days": 17,
-  "total": 0.021272655000000005,
-  "total_2x": 0.017142655000000003,
-  "total_3x": 0.013012655,
-  "total_close": 0.018000708999999997,
-  "nw_t": 3.5714122652724605,
+  "total": 0.0195410543,
+  "total_2x": 0.015201054300000003,
+  "total_3x": 0.010861054299999999,
+  "total_close": 0.0163182444,
+  "nw_t": 2.7293589640668774,
   "max_drawdown": -0.0068217274000000015,
   "replay_days": 61,
   "replay_total": 0.014157526699999999
@@ -251,12 +251,6 @@
     "spread_in": 1.5631
    },
    {
-    "coin": "EDENUSDT",
-    "long": "kucoin",
-    "short": "binance",
-    "spread_in": 1.4179
-   },
-   {
     "coin": "BWETUSDT",
     "long": "binance",
     "short": "kucoin",
@@ -297,18 +291,24 @@
     "long": "kucoin",
     "short": "binance",
     "spread_in": 2.0415
+   },
+   {
+    "coin": "SOPHUSDT",
+    "long": "binance",
+    "short": "kucoin",
+    "spread_in": 2.2833
    }
   ],
-  "scored_days": 67,
+  "scored_days": 72,
   "late_days": 17,
-  "total": 0.014218777,
-  "total_2x": 0.010578777,
-  "total_3x": 0.006938777,
-  "total_close": 0.005960864799999998,
-  "nw_t": 2.009531002340405,
+  "total": 0.0189589214,
+  "total_2x": 0.0152489214,
+  "total_3x": 0.011538921399999999,
+  "total_close": 0.0107885926,
+  "nw_t": 2.1692313890384987,
   "max_drawdown": -0.004164942299999998,
   "replay_days": 61,
   "replay_total": 0.0146265184
  },
- "last_day": "2026-12-28"
+ "last_day": "2027-01-02"
 }

@@ -1,0 +1,6 @@
+April to September 2026: +4.20 $ a day, swing 14.4 a day; orders a day in the read x0.73
+  100% kept (+3.08 $ a day): PAYS 62%, UNDECIDED 36%, GONE 2%, LOSES 0%
+  75% kept (+2.31 $ a day): PAYS 43%, UNDECIDED 52%, GONE 5%, LOSES 0%
+  50% kept (+1.54 $ a day): PAYS 23%, UNDECIDED 64%, GONE 13%, LOSES 0%
+  25% kept (+0.77 $ a day): PAYS 8%, UNDECIDED 65%, GONE 26%, LOSES 1%
+  0% kept (+0.00 $ a day): PAYS 2%, UNDECIDED 48%, GONE 46%, LOSES 4%

@@ -1,0 +1,11 @@
+WORD: GONE
+THE RULE: 1601 orders, -10.4 bp each, 50% above zero, held 31 min; -18.14 $ a day, t -1.06, days above zero 50%, worst day -1028, best +301, skew -4.9; last 30 days -3.19; without the ten best days -31.30; 109 orders without a trade to enter
+  by month, $ a day: 2026-07 -55.30, 2026-08 +4.56, 2026-09 -3.19
+  costs twice: 1601 orders, -15.9 bp each, 47% above zero, held 31 min; -27.65 $ a day, t -1.60, days above zero 43%, worst day -1039, best +287, skew -4.9; last 30 days -14.37; without the ten best days -39.60
+  ten bp more a round trip: 1601 orders, -20.4 bp each, 42% above zero, held 31 min; -35.54 $ a day, t -2.07, days above zero 33%, worst day -1044, best +269, skew -4.9; last 30 days -23.89; without the ten best days -46.27
+  entry five minutes later: 1334 orders, +0.4 bp each, 50% above zero, held 31 min; +0.58 $ a day, t +0.09, days above zero 51%, worst day -293, best +231, skew -0.7; last 30 days -3.48; without the ten best days -10.18
+  without the account that sent the most: 1357 orders, -13.0 bp each, 49% above zero, held 33 min; -19.19 $ a day, t -1.14, days above zero 52%, worst day -1041, best +287, skew -5.1; last 30 days -8.29; without the ten best days -30.64
+  the other side (a mirror, not a rule): 1601 orders, -25.5 bp each, 43% above zero, held 31 min; -44.36 $ a day, t -2.62, days above zero 30%, worst day -1053, best +296, skew -4.8; last 30 days -19.18; without the ten best days -53.29
+  Bitcoin, Ether, Solana, HYPE: 450 orders, +9.6 bp each, 56% above zero, held 28 min; +4.71 $ a day, t +3.63, days above zero 62%, worst day -33, best +58, skew +1.1; last 30 days +6.49; without the ten best days +1.37
+  other coins: 1151 orders, -18.3 bp each, 47% above zero, held 32 min; -22.85 $ a day, t -1.35, days above zero 46%, worst day -1018, best +290, skew -4.9; last 30 days -9.67; without the ten best days -34.91
+6 of 1135 windows of prices without a trade

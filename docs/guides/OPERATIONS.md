@@ -230,3 +230,42 @@ The [M090/M322 implementation handoff](../archive/PROSPECTIVE_LEADS_DRAFT_202610
 the prototypes and remaining admission requirements. The
 [R374 signed-content capture](../../experiments/m090_content_v2/FINDINGS.md) adds a tested public adapter and replayable signed archive; UTC and forecast scoring remain disabled.
 The [R372 ORB implementation and pilot](../../experiments/orb_index_v1/FINDINGS.md) contains the runnable four-account engine, frozen input contract, independently checked result and exact execution limits.
+
+## How the project runs
+
+The charter of 2026-11-16 ([reasons](../reviews/stepback_20261116.md)).
+
+1. **Decision first.** A new lane names the decision it feeds and its date. If it cannot decide within about a year
+   at a realistic effect, it is registered as monitoring. Existing frozen lanes keep their own scope.
+2. **Constraint before signal.** Measure cost, capacity and venue access at the owner's size before testing a
+   signal.
+3. **Finish before starting.**
+   - No more live forward lanes than today.
+   - Rows with no writer get their note before a new forward lane opens.
+   - At most 3 new registry rows a week, unless the owner asks for more.
+4. **One authority per fact.**
+   - This page for "now".
+   - The registry for rounds and the queue.
+   - PREREG and FINDINGS for each lane's scope.
+   - Everything else is dated evidence.
+5. **Quiet by default.**
+   - Automated commits never notify the owner.
+   - Claude sends at most one short French note a week, only when something changed or a decision is due.
+   - Ids always come with a plain gloss.
+6. **Who decides.**
+   - **The owner:** money, accounts, keys, large downloads, compute budgets, the hard rules, and any recurring
+     wake-up.
+   - **Agents, without asking:** maintenance, docs, integration, writer-lost notes, and new lanes within these limits.
+7. **Coordination.**
+   - Drafts based on the default branch are merged or closed within 7 days of their last push.
+   - An R or M id used on any branch is never reused, even if that branch never merges.
+   - `AGENTS.md` changes only with the owner's approval.
+
+**Upkeep check** (at each session, or weekly if the owner turns the weekly task on). Each item is bounded to one
+session; an item that needs the owner stops and asks:
+1. Run `python scripts/carry_timing.py`. It counts the late-day budget of the eight deciding carry books from
+   `decisions.csv` only, never their returns. A failed `claude-carry-paper.yml` run is fixed before any other work.
+2. Run `python scripts/lane_census.py`.
+3. Any `workflow-quiet` row means a writer that stopped: read its last run.
+4. Read any decision that falls due.
+5. Rewrite this page if anything changed.

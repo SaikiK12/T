@@ -1,0 +1,30 @@
+606 contracts, 0 coin-days missing of 34547, 78 contract-months of 13171
+R1449's RULE, 58 months: 61961 served, 33003 taken, mean 61 bp, above zero 0.60; euros a day +2.79, t 3.08, less five best days +2.09, days up 0.55, worst day -583, deepest fall -1468
+      costs 12: 61961 orders, mean 71 bp, euros a day +3.72, t 4.10, worst day -576
+      costs 36: 61961 orders, mean 47 bp, euros a day +1.48, t 1.63, worst day -592
+      without its five best coins: 60710 orders, mean 58 bp, euros a day +2.58, t 2.86, worst day -587
+      purchases: 29392 orders, mean 166 bp, euros a day +3.57, t 4.68, worst day -292
+      sales: 32569 orders, mean -33 bp, euros a day -2.05, t -2.66, worst day -680
+      10 lines of 200: 61961 orders, mean 61 bp, euros a day +4.18, t 1.90, worst day -795
+      by year, euros a day: 2021 +6.79, 2022 +2.30, 2023 +4.05, 2024 +2.85, 2025 -3.01; bp an order: 2021 165 (12882), 2022 69 (5595), 2023 106 (6304), 2024 99 (12272), 2025 -24 (24908)
+      months above zero 0.72, worst month -544; last 365 days -1.90
+IN COMPANY, 58 months: 33895 served, 16450 taken, mean 110 bp, above zero 0.62; euros a day +2.67, t 3.14, less five best days +1.99, days up 0.32, worst day -577, deepest fall -1771
+      costs 12: 33895 orders, mean 120 bp, euros a day +3.13, t 3.68, worst day -570
+      costs 36: 33895 orders, mean 96 bp, euros a day +2.01, t 2.37, worst day -586
+      without its five best coins: 33142 orders, mean 106 bp, euros a day +2.49, t 2.94, worst day -575
+      purchases: 20949 orders, mean 221 bp, euros a day +3.70, t 5.27, worst day -320
+      sales: 12946 orders, mean -69 bp, euros a day -1.69, t -2.58, worst day -700
+      10 lines of 200: 33895 orders, mean 110 bp, euros a day +2.65, t 1.58, worst day -684
+      by year, euros a day: 2021 +8.90, 2022 +2.41, 2023 +2.85, 2024 +2.51, 2025 -4.53; bp an order: 2021 268 (7517), 2022 145 (2977), 2023 195 (3023), 2024 163 (7165), 2025 -35 (13213)
+      months above zero 0.79, worst month -719; last 365 days -3.27
+alone, 58 months: 30156 served, 21292 taken, mean 0 bp, above zero 0.57; euros a day +0.42, t 0.87, less five best days +0.11, days up 0.53, worst day -222, deepest fall -784
+      costs 12: 30156 orders, mean 10 bp, euros a day +1.02, t 2.12, worst day -219
+      costs 36: 30156 orders, mean -14 bp, euros a day -0.43, t -0.89, worst day -226
+      without its five best coins: 29618 orders, mean -5 bp, euros a day +0.26, t 0.55, worst day -227
+      purchases: 9094 orders, mean 25 bp, euros a day +0.53, t 1.51, worst day -163
+      sales: 21062 orders, mean -10 bp, euros a day -0.71, t -1.55, worst day -153
+      10 lines of 200: 30156 orders, mean 0 bp, euros a day +2.17, t 1.12, worst day -853
+      by year, euros a day: 2021 -0.28, 2022 -0.27, 2023 +1.46, 2024 +0.95, 2025 +0.18; bp an order: 2021 20 (5724), 2022 -22 (2761), 2023 25 (3401), 2024 10 (5363), 2025 -14 (12907)
+      months above zero 0.62, worst month -476; last 365 days +0.46
+in company less alone: +110 bp an order, t 3.48; less those whose hour never had company (20517 orders, 24 bp): +87, t 2.70; the first of a crowd: 9641 orders, -50 bp
+WORDS: the rule PAYS; in company PAYS; company BETTER; its last 365 days -3.27; NO SISTER PAGE

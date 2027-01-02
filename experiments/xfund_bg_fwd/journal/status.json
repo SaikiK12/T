@@ -1,11 +1,11 @@
 {
  "lane": "xfund_bg_fwd",
  "rid": "R390",
- "updated": "2026-12-28T01:10:03.985190+00:00",
+ "updated": "2027-01-02T01:11:03.409895+00:00",
  "waiting": false,
  "ready": {
   "binance": 1.0,
-  "gate": 1.162
+  "gate": 0.994
  },
  "data": {
   "gate": {
@@ -81,22 +81,10 @@
     "spread_in": 0.9619
    },
    {
-    "coin": "FIGHTUSDT",
-    "long": "gate",
-    "short": "binance",
-    "spread_in": 0.7529
-   },
-   {
     "coin": "RPLUSDT",
     "long": "gate",
     "short": "binance",
     "spread_in": 0.6746
-   },
-   {
-    "coin": "ZETAUSDT",
-    "long": "binance",
-    "short": "gate",
-    "spread_in": 0.5381
    },
    {
     "coin": "POWERUSDT",
@@ -111,22 +99,10 @@
     "spread_in": 0.5375
    },
    {
-    "coin": "EWYUSDT",
-    "long": "binance",
-    "short": "gate",
-    "spread_in": 2.8906
-   },
-   {
     "coin": "BTWUSDT",
     "long": "binance",
     "short": "gate",
     "spread_in": 2.4828
-   },
-   {
-    "coin": "EDENUSDT",
-    "long": "gate",
-    "short": "binance",
-    "spread_in": 1.6098
    },
    {
     "coin": "TACUSDT",
@@ -151,18 +127,42 @@
     "long": "binance",
     "short": "gate",
     "spread_in": 0.7122
+   },
+   {
+    "coin": "SAMSUNGUSDT",
+    "long": "binance",
+    "short": "gate",
+    "spread_in": 0.9342
+   },
+   {
+    "coin": "BLUAIUSDT",
+    "long": "gate",
+    "short": "binance",
+    "spread_in": 0.7481
+   },
+   {
+    "coin": "MAGMAUSDT",
+    "long": "gate",
+    "short": "binance",
+    "spread_in": 0.9068
+   },
+   {
+    "coin": "B2USDT",
+    "long": "gate",
+    "short": "binance",
+    "spread_in": 0.7725
    }
   ],
-  "scored_days": 54,
+  "scored_days": 59,
   "late_days": 8,
-  "total": 0.0136300698,
-  "total_2x": 0.010550069799999999,
-  "total_3x": 0.007470069800000002,
-  "total_close": 0.014434898899999998,
-  "nw_t": 2.4141839982251754,
+  "total": 0.016683331899999997,
+  "total_2x": 0.013183331900000001,
+  "total_3x": 0.009683331900000001,
+  "total_close": 0.0167007307,
+  "nw_t": 2.8820063770969466,
   "max_drawdown": -0.0027531094,
   "replay_days": 74,
   "replay_total": 0.012552786799999998
  },
- "last_day": "2026-12-28"
+ "last_day": "2027-01-02"
 }

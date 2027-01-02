@@ -1,0 +1,4653 @@
+{
+"folder": "data/kraken_patient",
+"source": "Kraken Futures public executions and Binance public trades around the 122 BTC and ETH lots of R1434 and other forced sales",
+"script": "experiments/assignee_fwd/results/exit_pilot.py",
+"recorded_utc": "2026-12-29T13:48:07Z",
+"excluded": [],
+"files": 925,
+"bytes": 47437039,
+"combined_sha256": "1156fcc1111326be26e499b548a946c6b068acf4d274384e142febb899b5d145",
+"subfolders": {
+"after": {
+"files": 681,
+"bytes": 8758844
+},
+"spot": {
+"files": 122,
+"bytes": 1650321
+},
+"trades": {
+"files": 122,
+"bytes": 37027874
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "after/PF_ETHUSD_1760130749240.parquet",
+"bytes": 15208,
+"sha256": "57b3edff4883df126ae0c56199148ceae28f27273cadc3dad48ffaebbe2953ea"
+},
+{
+"path": "after/PF_ETHUSD_1760130814836.parquet",
+"bytes": 15205,
+"sha256": "fe35c23a87dc6df091f2e9ba3ab0a35cbd4796df451409725b51a8a866ed1e04"
+},
+{
+"path": "after/PF_ETHUSD_1760131662951.parquet",
+"bytes": 15467,
+"sha256": "2f3c21c17f4f01d69a3954de675ce3a6b9bc01e88b32e35b5d96e8396d6946fc"
+},
+{
+"path": "after/PF_ETHUSD_1760132406196.parquet",
+"bytes": 14624,
+"sha256": "094aa61d1cdd511dd80a4d0046b0bb04d4e0b91426d0c8d0a7ad9364ba52ec9e"
+},
+{
+"path": "after/PF_ETHUSD_1760132809002.parquet",
+"bytes": 14063,
+"sha256": "c203856cb769983cbf821a379eaba58af7b8234f63c4df618b39dd93d8e91374"
+},
+{
+"path": "after/PF_ETHUSD_1762167554561.parquet",
+"bytes": 9201,
+"sha256": "0e7f4e83fc949830a8e873d08dc0b1498a760d5cde189586e81af88be1da50cf"
+},
+{
+"path": "after/PF_ETHUSD_1762287477211.parquet",
+"bytes": 13986,
+"sha256": "6c342fb11a73ab7fe0fc793c7015126b0aa719839de7a80af73a2d082391d367"
+},
+{
+"path": "after/PF_ETHUSD_1769869604224.parquet",
+"bytes": 12540,
+"sha256": "fe1c6d8e52491a1a44631983977466b87e35cc637cb7e8d1d0e674c03fd0c39e"
+},
+{
+"path": "after/PF_ETHUSD_1769879516963.parquet",
+"bytes": 13033,
+"sha256": "1bf187a287f4f7d71fc56aad15c3c33b9434a686784cd9ed17f66b2303f206af"
+},
+{
+"path": "after/PF_ETHUSD_1787151920625.parquet",
+"bytes": 12112,
+"sha256": "8123c6ecfa99c44a8c565ccb1d195177f21b446440eb0f02174922335def3055"
+},
+{
+"path": "after/PF_ETHUSD_1787153066158.parquet",
+"bytes": 11542,
+"sha256": "f7ee2dbbb3ff730ce301730f8d20a839c7999ef1053e459619f6e98f0bba7da5"
+},
+{
+"path": "after/PF_ETHUSD_1787153253572.parquet",
+"bytes": 11448,
+"sha256": "cffd62d37a32b90f6b846a998bc18533614f5fd3fefd2774c7500ef48e6cfc35"
+},
+{
+"path": "after/PF_ETHUSD_1787171129843.parquet",
+"bytes": 9686,
+"sha256": "91ee340e80c192c51c62904ceadab4f43bb81ceac0e48cc39d2e74678df59625"
+},
+{
+"path": "after/PF_ETHUSD_1787172616138.parquet",
+"bytes": 13015,
+"sha256": "6f3c344021479ab0591a067529d6cf02c95fa444b5d79b5df43b166e0794a340"
+},
+{
+"path": "after/PF_ETHUSD_1787172725157.parquet",
+"bytes": 13111,
+"sha256": "edf0b0f924e49622371dcbe3fa3e98f823da33dca1fe6e1ebcdedc1efb7371e0"
+},
+{
+"path": "after/PF_ETHUSD_1787173474226.parquet",
+"bytes": 13429,
+"sha256": "99df9fa1a669399f7ffaf5b1b771c30aee28b9a3448f5e23ab98854c07ad21dc"
+},
+{
+"path": "after/PF_ETHUSD_1787173579560.parquet",
+"bytes": 13370,
+"sha256": "e2c16cd2e931b8c0ae2cecf1fbe1d95e754c19ddc0ac641a17c6c625cb5ede25"
+},
+{
+"path": "after/PF_ETHUSD_1787173641166.parquet",
+"bytes": 13292,
+"sha256": "37bb57c13e537030bf6d83c1d8804149baa2707f1902826146bc51589d85d271"
+},
+{
+"path": "after/PF_ETHUSD_1787375368743.parquet",
+"bytes": 11833,
+"sha256": "790c22b5f6662d0eced6535c289327d1ae0d88c1000d24c981cb42a60a6a5a81"
+},
+{
+"path": "after/PF_ETHUSD_1787819411167.parquet",
+"bytes": 9569,
+"sha256": "ab3ce23fb3a3228cb7afe7fb94d5b509c8d1e05f990eed565cc1ac19ab72eef5"
+},
+{
+"path": "after/PF_ETHUSD_1787822770587.parquet",
+"bytes": 9948,
+"sha256": "df95aced2998a6ff9af653ad52d72a4d18024bc072c875499e42120793a2dbc4"
+},
+{
+"path": "after/PF_ETHUSD_1787826391207.parquet",
+"bytes": 9021,
+"sha256": "1d2d92c34d047ef53e3801061299d17bbdee8e1e65d05de363a6ef91df1e7f9c"
+},
+{
+"path": "after/PF_ETHUSD_1787934312888.parquet",
+"bytes": 10236,
+"sha256": "598685468d0bf3dec1c174df57cd6d9d3968b1bbc050b0743fdadfc5ba425386"
+},
+{
+"path": "after/PF_ETHUSD_1788106388708.parquet",
+"bytes": 10007,
+"sha256": "f994e3928fe31578ae9fadda25501e3112a62707c8ae8efb1363ce2dc39da338"
+},
+{
+"path": "after/PF_ETHUSD_1788132202689.parquet",
+"bytes": 11922,
+"sha256": "727f1fd9dde06581c07f83238c253088f27b7918a97681e16ae195dbbe1ce8b2"
+},
+{
+"path": "after/PF_ETHUSD_1788133641914.parquet",
+"bytes": 10585,
+"sha256": "5ba13f9eb9b3e0ec0d620272e370c3c7bc48780d2338f87d423e20c1e6cd849f"
+},
+{
+"path": "after/PF_ETHUSD_1788287951800.parquet",
+"bytes": 10309,
+"sha256": "b7d15cfe966f0445fafc253cd16a4ab4b2a123126826f8925e54f0db90bcda4e"
+},
+{
+"path": "after/PF_ETHUSD_1788525006761.parquet",
+"bytes": 11191,
+"sha256": "a10666edcf35d576b9bb970025e7bf745cdc0315d018ceea6a61cb2a9a966527"
+},
+{
+"path": "after/PF_ETHUSD_1788525013296.parquet",
+"bytes": 11200,
+"sha256": "ed1bce100fd49284a678ac6ec39f2d6f654317fc62ac3b44b7dadddcbf6fde2f"
+},
+{
+"path": "after/PF_ETHUSD_1788525015786.parquet",
+"bytes": 11198,
+"sha256": "c2f7900984f9a336f0c5304ad2a7e11fbf97538ee9051647a8504bc84c92b954"
+},
+{
+"path": "after/PF_ETHUSD_1789044429320.parquet",
+"bytes": 10947,
+"sha256": "bdf12ee518b317c135a465fb0f04676c586f8a95bf7e10abd47a6405050aa0db"
+},
+{
+"path": "after/PF_ETHUSD_1789130052361.parquet",
+"bytes": 11822,
+"sha256": "0df5222b35ff24e28c9577fc2768af02a82bc1812fcac75cf15319673b00007a"
+},
+{
+"path": "after/PF_ETHUSD_1789134724631.parquet",
+"bytes": 13522,
+"sha256": "daf6d84b3c08518702f331ad8037e2b5c267e1af1dd779e2afd7d9d6719fa13e"
+},
+{
+"path": "after/PF_ETHUSD_1789134736914.parquet",
+"bytes": 13493,
+"sha256": "25b6054cf7f7531901df75676d64bd57359d907135aa24f81dc7c559fd385c39"
+},
+{
+"path": "after/PF_ETHUSD_1789135156689.parquet",
+"bytes": 12690,
+"sha256": "559cabed4a73ba42b592742d2195fa65f301e20924e021901f546b3d9da2119d"
+},
+{
+"path": "after/PF_ETHUSD_1789135156909.parquet",
+"bytes": 12690,
+"sha256": "559cabed4a73ba42b592742d2195fa65f301e20924e021901f546b3d9da2119d"
+},
+{
+"path": "after/PF_ETHUSD_1789135376766.parquet",
+"bytes": 12060,
+"sha256": "d0805bca62b6fc6c0c8d6c7332a99be857ca67c9cf258f9bec316cb0dbd949d4"
+},
+{
+"path": "after/PF_ETHUSD_1789135387031.parquet",
+"bytes": 12018,
+"sha256": "66d0bdb949e45149433e4c9758d6cd1d208885a22c111d2fc33a4c041c743a78"
+},
+{
+"path": "after/PF_ETHUSD_1789288425141.parquet",
+"bytes": 7017,
+"sha256": "7106676899dd0c27777fee3c5cd37f68ea97578671892b87598e8c60fb83e0bf"
+},
+{
+"path": "after/PF_ETHUSD_1789479340705.parquet",
+"bytes": 10274,
+"sha256": "bebfab61338a0018ba148c3ce22e24a8eb331d3ef9cc89ebe01283407410461b"
+},
+{
+"path": "after/PF_ETHUSD_1789479562457.parquet",
+"bytes": 10212,
+"sha256": "7683cba3d09c5a2267f69b5c4c08c7909003ae2ee3a373df488eea1c7ecc9bd5"
+},
+{
+"path": "after/PF_ETHUSD_1789479568801.parquet",
+"bytes": 10247,
+"sha256": "d5c32bca5e542256a5328ba2afabedeeb38447c74b2321903f76f46279509ab9"
+},
+{
+"path": "after/PF_ETHUSD_1789482923134.parquet",
+"bytes": 11714,
+"sha256": "070719d8f0cd69781a167c8961a1eab8002aa95e7719df0e46847202abacbe6e"
+},
+{
+"path": "after/PF_ETHUSD_1789483897720.parquet",
+"bytes": 10037,
+"sha256": "c9cef9a2aaeac85a444dfaa972f569c0ad0c7024fadd8204b2f6360671f5e9db"
+},
+{
+"path": "after/PF_ETHUSD_1789483919713.parquet",
+"bytes": 10014,
+"sha256": "c438d0e55f0ebfc6f45b2938c486cad570cbd5b2d37752341cb3622c1c8e5e8b"
+},
+{
+"path": "after/PF_ETHUSD_1789497431737.parquet",
+"bytes": 12856,
+"sha256": "817b8cdaaaa13880719e64bbbdbfaacc2aa349efa91c5d0dc606756e016a4fd0"
+},
+{
+"path": "after/PF_ETHUSD_1789497433045.parquet",
+"bytes": 12863,
+"sha256": "bf04b9588523cd8cb756e728ea5edd8959d39e838b723d2b901a2f975df53d3d"
+},
+{
+"path": "after/PF_ETHUSD_1789497953891.parquet",
+"bytes": 12061,
+"sha256": "23877f41a0fab0c6c0afb67d68b2c76233accfef13017f2d4bc691258c5bac3a"
+},
+{
+"path": "after/PF_ETHUSD_1789738787083.parquet",
+"bytes": 12497,
+"sha256": "c5836869af8b92ff8cd81a28eb7392e06ef7a6249b92e4549361342679288c6e"
+},
+{
+"path": "after/PF_ETHUSD_1789739466164.parquet",
+"bytes": 11842,
+"sha256": "4353a7f76aaa18e0c84df93d472ba2d02bb28d7cb3c5f691a0b0e21f0423e914"
+},
+{
+"path": "after/PF_ETHUSD_1789739478712.parquet",
+"bytes": 11836,
+"sha256": "485dac6cf18093b50dbb89cd6ab3799c69d1f60a5a82c7a560d839904cb7d298"
+},
+{
+"path": "after/PF_ETHUSD_1789949589861.parquet",
+"bytes": 10896,
+"sha256": "beaba4a3f84ad21e9fd0f39e1ab96406797e1af3c4becf05f459d62ac539d976"
+},
+{
+"path": "after/PF_ETHUSD_1789950017076.parquet",
+"bytes": 10915,
+"sha256": "b5c2bd63f97db91e6bedd4459ae2329a429d00188d449a0fcb02e568520c87e7"
+},
+{
+"path": "after/PF_ETHUSD_1789979555417.parquet",
+"bytes": 10808,
+"sha256": "4e600307baa70adf29444286f45d99253dda7ca53936b42cb6053fb2694a6e65"
+},
+{
+"path": "after/PF_ETHUSD_1789983525385.parquet",
+"bytes": 10766,
+"sha256": "03bf18a1486fc56c2d958f02c5818e834e5c7060879fa6688f7a3ed9feb61554"
+},
+{
+"path": "after/PF_ETHUSD_1790005910443.parquet",
+"bytes": 10034,
+"sha256": "a79128a611cefe4f3b2b8fa4bae250d58ff8d0865d1b8ee0bb79791682c9403d"
+},
+{
+"path": "after/PF_ETHUSD_1790039940536.parquet",
+"bytes": 8325,
+"sha256": "ecbac49c356014bda0ecba4fd3c8882d2d1e70005c85607fffaca9cde3b12b5e"
+},
+{
+"path": "after/PF_ETHUSD_1790172633287.parquet",
+"bytes": 12136,
+"sha256": "1d7192068c3534bc7bcbe60ad8f06308da55f4122280c9701fed0926b8f78030"
+},
+{
+"path": "after/PF_ETHUSD_1790560157716.parquet",
+"bytes": 8443,
+"sha256": "300e2dfb446d1506d79ba0922318cac18168cae2941f4291e7f72af97c990326"
+},
+{
+"path": "after/PF_ETHUSD_1790615551570.parquet",
+"bytes": 9711,
+"sha256": "6a64a16aa34fd2af77f837fafbea9311339e57168f07626da93fb9c783dee8df"
+},
+{
+"path": "after/PF_ETHUSD_1790929038092.parquet",
+"bytes": 8388,
+"sha256": "a5a9e38b1ea31d3444405b2f164465d4320f5134ef0f0e64a902b88b1ecde545"
+},
+{
+"path": "after/PF_ETHUSD_1790929058252.parquet",
+"bytes": 8360,
+"sha256": "2d1911acce627e6d143f753dc9a69e9961ded9294b6b2bf1c518d6ea23c23abc"
+},
+{
+"path": "after/PF_ETHUSD_1791338466769.parquet",
+"bytes": 10385,
+"sha256": "07a11ab206fa561decf12c7e101e0b15e37234c0fe8537e3a0077111a2cbe21c"
+},
+{
+"path": "after/PF_ETHUSD_1791338471322.parquet",
+"bytes": 10385,
+"sha256": "797050527f279215c4f9b521a7fc5eb94780ee6e31746a1e7eabb58dd0a41fd1"
+},
+{
+"path": "after/PF_ETHUSD_1791338476739.parquet",
+"bytes": 10371,
+"sha256": "5a419d83dc335b5f56641d2b58e99d157bac86f4e91fea3f7fec7a930123d3ec"
+},
+{
+"path": "after/PF_ETHUSD_1791338481651.parquet",
+"bytes": 10398,
+"sha256": "b05154542f29c99a7b4ae9cc749631abff13c7c0c25502337d1b36acef84cf63"
+},
+{
+"path": "after/PF_ETHUSD_1791338484634.parquet",
+"bytes": 10379,
+"sha256": "92fcd896bd506ecb7aa7bd48c9e1f76f82c29ac4d64f7f8fdf1dfa13cc9ae2fc"
+},
+{
+"path": "after/PF_ETHUSD_1791367662217.parquet",
+"bytes": 7844,
+"sha256": "43d63278d579b719a952aa84c1bb8d2c25c91ac5c2cba11dcf5044f808c94a3c"
+},
+{
+"path": "after/PF_ETHUSD_1791367663938.parquet",
+"bytes": 7854,
+"sha256": "a4f38c455ff411feaea86f2dc07a591612339417aab0953e8942ba3214e252a6"
+},
+{
+"path": "after/PF_ETHUSD_1791378152335.parquet",
+"bytes": 7931,
+"sha256": "a8a8f27274d6dfe2ba2cda63682efe442a3b2b4b576679098244afc237298829"
+},
+{
+"path": "after/PF_ETHUSD_1791378153491.parquet",
+"bytes": 7935,
+"sha256": "9b0092a8adcab1dbc5f143581f802ddc7406c9bae08b3feb8822085069b7a6d6"
+},
+{
+"path": "after/PF_ETHUSD_1791472844066.parquet",
+"bytes": 12231,
+"sha256": "3b59c165ac4ac8126bd1e6f18def96d5915f9b38e3b668a8d3ff9635ab8c459a"
+},
+{
+"path": "after/PF_ETHUSD_1791472856001.parquet",
+"bytes": 12240,
+"sha256": "46b7687e3a5787c81159ed5d0adb3af4818d1b0bcdb1b8ded03c9bd0c369b8f2"
+},
+{
+"path": "after/PF_ETHUSD_1791472990472.parquet",
+"bytes": 12121,
+"sha256": "9271dfa0695fe65fce45fd2d7d36c0db801294c06bd9ba4e2c7d82775b8740d5"
+},
+{
+"path": "after/PF_ETHUSD_1791473738532.parquet",
+"bytes": 12042,
+"sha256": "414a44dd0f7137a5201441112414c9921c36b7fd20e7a9effef7324cab8c0433"
+},
+{
+"path": "after/PF_ETHUSD_1791846136154.parquet",
+"bytes": 8632,
+"sha256": "801d6062fe9a1c2820c634ec5fc25f6fc1b79edbbe97c4357f4317c51d2418d5"
+},
+{
+"path": "after/PF_ETHUSD_1792030931359.parquet",
+"bytes": 11925,
+"sha256": "211689f2bb102000f592120b576668d473ca71e83ffe7b8e970b595149fa0a1e"
+},
+{
+"path": "after/PF_ETHUSD_1792030967444.parquet",
+"bytes": 11874,
+"sha256": "660a3d5b481fa3a2cd3c42ad498818c5151d2e81a0757b14d31464ca5cafd3dc"
+},
+{
+"path": "after/PF_ETHUSD_1792031059098.parquet",
+"bytes": 11793,
+"sha256": "b3ea494c4c8579103d6ac66a894e2e0c23b386fd99ea70c72d068c4871973444"
+},
+{
+"path": "after/PF_ETHUSD_1792031318534.parquet",
+"bytes": 11976,
+"sha256": "3daf89c94c1717e4642af4126c2d60cd3798fe2e26809c6647045075c492963c"
+},
+{
+"path": "after/PF_ETHUSD_1792031318914.parquet",
+"bytes": 11976,
+"sha256": "3daf89c94c1717e4642af4126c2d60cd3798fe2e26809c6647045075c492963c"
+},
+{
+"path": "after/PF_ETHUSD_1792031333431.parquet",
+"bytes": 11962,
+"sha256": "dde31c4599f61c8c5e9646cbb10806ab99e6144cab9fd1b00063bd7a34af3023"
+},
+{
+"path": "after/PF_ETHUSD_1792031336509.parquet",
+"bytes": 11959,
+"sha256": "27ad78dc2f2ec7c7675cdf60ecb57124adea6bc48a3a960900313de1f376d4e1"
+},
+{
+"path": "after/PF_ETHUSD_1792458581163.parquet",
+"bytes": 9503,
+"sha256": "1038a95cb90a6a54bfc08146e01ffa1b62fdd0bad21c2c08a55986fcdf3a091e"
+},
+{
+"path": "after/PF_ETHUSD_1792687810534.parquet",
+"bytes": 9067,
+"sha256": "4ec9798419a62b6fb519e9c2d050d6250a877b07d1889952a9d301d5a03aa69e"
+},
+{
+"path": "after/PF_ETHUSD_1792851409517.parquet",
+"bytes": 9918,
+"sha256": "4336bd3687fe6d1dd9617dc820fb1a6a3af1fe384bac9fa11f2b0ef3b5366385"
+},
+{
+"path": "after/PF_ETHUSD_1792854599721.parquet",
+"bytes": 11107,
+"sha256": "b75d0efe12dcd999792161a9d701f84e9e75e129351311e50c4a3a7e88a98e0c"
+},
+{
+"path": "after/PF_ETHUSD_1792854977736.parquet",
+"bytes": 10404,
+"sha256": "ab988198d7ad0b88dd2530426d9b2dbdae13ab9d17df4452a1e5f06f8df8ccca"
+},
+{
+"path": "after/PF_ETHUSD_1792884770796.parquet",
+"bytes": 5466,
+"sha256": "628ad1ffd8e33d6e4bf228ae96f7c1acf9d570aacda9a656da3922c25dd4ad69"
+},
+{
+"path": "after/PF_ETHUSD_1793306047721.parquet",
+"bytes": 12233,
+"sha256": "31768379baf8fe5100904c324e0a6676d902513a0398d87e587a247f3b0cdbb7"
+},
+{
+"path": "after/PF_ETHUSD_1793306498243.parquet",
+"bytes": 12392,
+"sha256": "412b7d2e708949c45dbeb31f913fcd7c2997319266a4d0fa0d5951434b3eb53b"
+},
+{
+"path": "after/PF_ETHUSD_1793306539693.parquet",
+"bytes": 12332,
+"sha256": "625fa3abe006a073964c41fd83201bfed285c3fdfa87999d11f0fa35ffbaccbe"
+},
+{
+"path": "after/PF_ETHUSD_1793306545339.parquet",
+"bytes": 12311,
+"sha256": "1e91f0da757d8b3411f888ffe81612d091168f09667303cc373716cb46d0bcbe"
+},
+{
+"path": "after/PF_ETHUSD_1793306595327.parquet",
+"bytes": 12200,
+"sha256": "5d4ae6b799bfc194922771b69bb464d2e9a067cf9f8743634131d1dfedc165e4"
+},
+{
+"path": "after/PF_ETHUSD_1793306595934.parquet",
+"bytes": 12200,
+"sha256": "5d4ae6b799bfc194922771b69bb464d2e9a067cf9f8743634131d1dfedc165e4"
+},
+{
+"path": "after/PF_ETHUSD_1793319524910.parquet",
+"bytes": 11530,
+"sha256": "6e46235645f2c5db6bdf3b0c9304727a3d8495b86b16c6af22ccdf4781583bf6"
+},
+{
+"path": "after/PF_ETHUSD_1793323857393.parquet",
+"bytes": 10577,
+"sha256": "95112c54bb7cee65893cbdd3fcae57c342bb262d137117efcf0ee5e98c735a87"
+},
+{
+"path": "after/PF_ETHUSD_1793589896004.parquet",
+"bytes": 7062,
+"sha256": "e7a897b9bf1be8e6d3e722d4c93c0fd51517f34137fe7024ff5685b678146faa"
+},
+{
+"path": "after/PF_ETHUSD_1793589896081.parquet",
+"bytes": 7062,
+"sha256": "e7a897b9bf1be8e6d3e722d4c93c0fd51517f34137fe7024ff5685b678146faa"
+},
+{
+"path": "after/PF_ETHUSD_1793589897465.parquet",
+"bytes": 7181,
+"sha256": "bddda7835e4205de415461bb31afe6032934d1a936f2725e12bd8c85b80160a0"
+},
+{
+"path": "after/PF_ETHUSD_1793708569096.parquet",
+"bytes": 7524,
+"sha256": "e80ea7d705de23aa529d68fb9919149cf25923e886b2e77db26e4e77395033ca"
+},
+{
+"path": "after/PF_ETHUSD_1793712723422.parquet",
+"bytes": 9133,
+"sha256": "bb4d265235d9ec4ac2b801e225bbc6f2263bf1714688ab2bdf00526dd00bf334"
+},
+{
+"path": "after/PF_ETHUSD_1793761327398.parquet",
+"bytes": 9644,
+"sha256": "0ba5aa674e0515ee4502b5427ec68c5f536244f60870c9dfb5724732f9e106ce"
+},
+{
+"path": "after/PF_ETHUSD_1793780133920.parquet",
+"bytes": 8319,
+"sha256": "255fc27feb57dab4e02a5560f3b1bb7b2bc3d134b51b3591175f5d017c483049"
+},
+{
+"path": "after/PF_ETHUSD_1793803688210.parquet",
+"bytes": 13284,
+"sha256": "fae916d98f3cf74b4ac2946ac65ddc84d64d37341492a82f5b487597ce288e70"
+},
+{
+"path": "after/PF_ETHUSD_1793804662253.parquet",
+"bytes": 11624,
+"sha256": "bdbe1c8e84d379cef5c1c32df930555dfeb7db7929858dce4e8c8a8caee8efa7"
+},
+{
+"path": "after/PF_ETHUSD_1793891421198.parquet",
+"bytes": 13179,
+"sha256": "01962fa08fecd1bf533fd7ae0db0257041334e4372d48b10d5ec710c41a7cd69"
+},
+{
+"path": "after/PF_ETHUSD_1793892283726.parquet",
+"bytes": 12346,
+"sha256": "f1450eca6eeb97c4d7cb7063286f89c0d1f8539b5040e50fcb506f560d942267"
+},
+{
+"path": "after/PF_ETHUSD_1793893852985.parquet",
+"bytes": 12123,
+"sha256": "4808ad2e7243824c4b4ad324d0ce610381373402824e54cd3239deaa916d42d3"
+},
+{
+"path": "after/PF_ETHUSD_1793920101632.parquet",
+"bytes": 10379,
+"sha256": "37740648cdea9d82ddf9f01c183e73de797bf740cae5987f754908c60f90a915"
+},
+{
+"path": "after/PF_ETHUSD_1794174668248.parquet",
+"bytes": 11734,
+"sha256": "396c1fa81c78a7be4e737a7148719584d2cc48f90aac6723c6cfb891693df755"
+},
+{
+"path": "after/PF_ETHUSD_1794174781658.parquet",
+"bytes": 11803,
+"sha256": "84764a0aa7ca2e57d9ab6ea42790e5ceb08280e49b38722d894c8f7b4b06e23f"
+},
+{
+"path": "after/PF_ETHUSD_1794174879020.parquet",
+"bytes": 11807,
+"sha256": "4d701fb6a84aae8cc5bb47975e10e933ded04b2adc1b3370dfce285d9422fc49"
+},
+{
+"path": "after/PF_ETHUSD_1794174943363.parquet",
+"bytes": 11811,
+"sha256": "7dd578cead10be939233bcde395ddba3de04e64ec714921be5726e15bce5dda8"
+},
+{
+"path": "after/PF_ETHUSD_1794174945699.parquet",
+"bytes": 11807,
+"sha256": "4dff592e7326892e39da1f4f213ddc13b1f90f8a7194298540376a9eb579f382"
+},
+{
+"path": "after/PF_ETHUSD_1794174950398.parquet",
+"bytes": 11811,
+"sha256": "af23cce31458cfc19ea88dc099adfd543b14eaa8961e9e59d3c95cefacff89f8"
+},
+{
+"path": "after/PF_ETHUSD_1794174952249.parquet",
+"bytes": 11807,
+"sha256": "70329f431712fe535bfae4ff2547a4dc6676f96fca2527a89cd607955e2422c1"
+},
+{
+"path": "after/PF_ETHUSD_1794317410422.parquet",
+"bytes": 10522,
+"sha256": "6a64fad128e1d7fa3ac81392880ad4527b646b807bfa5ca6313c032a2d9a7ef3"
+},
+{
+"path": "after/PF_ETHUSD_1794324926121.parquet",
+"bytes": 11651,
+"sha256": "1706b51ee16fc3b8eb464557c60618fe3f8069e7b31e79297d163b366be7dd12"
+},
+{
+"path": "after/PF_ETHUSD_1794325237084.parquet",
+"bytes": 11133,
+"sha256": "4333bdd380fbab25cbc971fc067f84569ca7732d3ff13dd2f6c1068d386222da"
+},
+{
+"path": "after/PF_ETHUSD_1794411291245.parquet",
+"bytes": 9519,
+"sha256": "1f5fd2c771fc10d3be036bd93d2fd158cf4030507eb1d433c0061603b780900a"
+},
+{
+"path": "after/PF_ETHUSD_1794437361324.parquet",
+"bytes": 8826,
+"sha256": "ba9b9beb63583216ac15f6d17e2b920430911d1f72bf923c1cb9384a2a124e9d"
+},
+{
+"path": "after/PF_ETHUSD_1794437361418.parquet",
+"bytes": 8826,
+"sha256": "ba9b9beb63583216ac15f6d17e2b920430911d1f72bf923c1cb9384a2a124e9d"
+},
+{
+"path": "after/PF_ETHUSD_1794438767090.parquet",
+"bytes": 9674,
+"sha256": "e6bf3d83a178c0802fa829ae67a087a8d9607cc77c603e82fff7db3d8213afeb"
+},
+{
+"path": "after/PF_ETHUSD_1794538344250.parquet",
+"bytes": 9988,
+"sha256": "7125a4593687d97845d5b81607a5300148241982b7b27cb39755926c4fa00b20"
+},
+{
+"path": "after/PF_ETHUSD_1794539929040.parquet",
+"bytes": 10681,
+"sha256": "2d2982eccb5ec291d7825710c699554abb10000f61a6810c6cd7534a175746bb"
+},
+{
+"path": "after/PF_ETHUSD_1794541885383.parquet",
+"bytes": 9806,
+"sha256": "11c0849af216eb1c41c7dc5297c3bf5d99da20aa0990671c542586c75e0109e6"
+},
+{
+"path": "after/PF_ETHUSD_1794542025907.parquet",
+"bytes": 9619,
+"sha256": "73e9896301953ebaf4351ed4d83a096581b8b42de88cc075f084622709943afb"
+},
+{
+"path": "after/PF_ETHUSD_1794549360159.parquet",
+"bytes": 10075,
+"sha256": "b8cf6809bad69e1c372a9d6de6b6f2542796e7fd9931024a7ea3e72ff00f0018"
+},
+{
+"path": "after/PF_ETHUSD_1794623281334.parquet",
+"bytes": 10313,
+"sha256": "b97b44f1f4fcdaa8651d912adc92fc43ac40300f108eb47013bae02faa295466"
+},
+{
+"path": "after/PF_ETHUSD_1794623366922.parquet",
+"bytes": 10210,
+"sha256": "c6bf457c5ae26e19032deb3b9f91b916191ff1068daff7b41818522433cc9e1b"
+},
+{
+"path": "after/PF_ETHUSD_1794664910962.parquet",
+"bytes": 9601,
+"sha256": "143d5017f2925084f3af89a32625fdcf82fd9911aae4c3b152d713f174160740"
+},
+{
+"path": "after/PF_ETHUSD_1794666275072.parquet",
+"bytes": 10254,
+"sha256": "9f50474b116afb6d5d9776da9807c7c390b1408b66da24b40b5539f01b5eb13c"
+},
+{
+"path": "after/PF_ETHUSD_1794669253995.parquet",
+"bytes": 10186,
+"sha256": "3fa19955534e4f9b322ed46c4593548bee7b26522b42f5047dbf8e49e7f96222"
+},
+{
+"path": "after/PF_ETHUSD_1794689648379.parquet",
+"bytes": 11541,
+"sha256": "90d2c195cecda2a8355c19bc2f520a2ec208237549bdc4c3d052904091a708b2"
+},
+{
+"path": "after/PF_ETHUSD_1794691097058.parquet",
+"bytes": 10770,
+"sha256": "01772b879c30e810fd72bdc43420fefff1aac5fdf960c42096e2696fcddf8ac3"
+},
+{
+"path": "after/PF_ETHUSD_1794694120352.parquet",
+"bytes": 10880,
+"sha256": "208d6376cd3902a7b6c78c782605fe61adcf44edce4460e2b50d325b960bd77a"
+},
+{
+"path": "after/PF_ETHUSD_1794704895651.parquet",
+"bytes": 10554,
+"sha256": "6b271215d26e6db145170c3ca1be0aaa1fb93227986c3eaf3e3a3219b6037927"
+},
+{
+"path": "after/PF_ETHUSD_1794708956799.parquet",
+"bytes": 11677,
+"sha256": "10fe536dfa7255deb2a5123af476a40891713c75669bbb110e7cdc36bb98b714"
+},
+{
+"path": "after/PF_ETHUSD_1794839742669.parquet",
+"bytes": 10575,
+"sha256": "d269dd58da0ae7515ddaf3c07ac5f3d27be51e8026a00274a000efd4a3a7f462"
+},
+{
+"path": "after/PF_ETHUSD_1794951015268.parquet",
+"bytes": 8288,
+"sha256": "1acf4814eda3bc36ff709fbf1e1ff8e3e91113a021377b71c281ee6bcbcc09d1"
+},
+{
+"path": "after/PF_ETHUSD_1795176456294.parquet",
+"bytes": 9093,
+"sha256": "bdc66c0823b96f4cf384f13c02d7b92291bfa2ba2b690852f5d52eb78adb54ff"
+},
+{
+"path": "after/PF_ETHUSD_1795187979240.parquet",
+"bytes": 12097,
+"sha256": "0df61213460a89cedfe92a228ac410412fc8fabcc50a86c0283e8cb8242fd127"
+},
+{
+"path": "after/PF_ETHUSD_1795189607416.parquet",
+"bytes": 11434,
+"sha256": "fdc7e183d3f2782dea8003d9b2a804e5927aed56ff93927d6ea3f13975267d1d"
+},
+{
+"path": "after/PF_ETHUSD_1795190565621.parquet",
+"bytes": 10808,
+"sha256": "20658c4c6f0d67af73bff9add0f22554d355d90dbef97db1b77cec426f08c2da"
+},
+{
+"path": "after/PF_ETHUSD_1795202050697.parquet",
+"bytes": 10934,
+"sha256": "471c4e4fe7cc44a3182c866faca76a93f5f59b36a0bf71893a24d2004ccd3fc0"
+},
+{
+"path": "after/PF_ETHUSD_1795230324688.parquet",
+"bytes": 9521,
+"sha256": "a9964b00db1430b533d3b99a6bbe480568c5f01818209018de30072639cc2a73"
+},
+{
+"path": "after/PF_ETHUSD_1795231892453.parquet",
+"bytes": 10324,
+"sha256": "a0c0514bb7f9e57c8f1e878d7b114e545c918a98f6f42aa88942a37c89463e1d"
+},
+{
+"path": "after/PF_ETHUSD_1795231955933.parquet",
+"bytes": 10240,
+"sha256": "021ef67bd6827cb53b022debe5b25d3ffd9a128638f437ea9ff1e0091c66a852"
+},
+{
+"path": "after/PF_ETHUSD_1795233967211.parquet",
+"bytes": 10244,
+"sha256": "6535d70e52e7fd68d14a3711b6ebacfa4864160794d2de09781452b1183815e9"
+},
+{
+"path": "after/PF_ETHUSD_1795243560750.parquet",
+"bytes": 11314,
+"sha256": "217e637525c117e84a4508e93d30b76e3e6f74dbbbbd1b66a9b1f289756a3810"
+},
+{
+"path": "after/PF_ETHUSD_1795264537728.parquet",
+"bytes": 8125,
+"sha256": "0f6f7c1572dde4463aa90908c76c8fac907853bc0976c415e33e43884779799e"
+},
+{
+"path": "after/PF_ETHUSD_1795266455111.parquet",
+"bytes": 9445,
+"sha256": "d3daaee30a9f8666f915d51d54ded974c24bddaedb8fe5ccaddbf648afd9fcdd"
+},
+{
+"path": "after/PF_ETHUSD_1795268196417.parquet",
+"bytes": 9651,
+"sha256": "66af840da3e1a9c4471f4d83a1a3c7eda6b523b27e5536770a727b3ada862ab3"
+},
+{
+"path": "after/PF_ETHUSD_1795274259327.parquet",
+"bytes": 8948,
+"sha256": "f06d3a9cf6185792d94ad1c2e7f125b96bcb70ab1e45dfd106df290adf66f496"
+},
+{
+"path": "after/PF_ETHUSD_1795404016637.parquet",
+"bytes": 9665,
+"sha256": "75164bf4a0c197441f1bab0b9d64274fee3355d05c494c6f3dae820b5904f316"
+},
+{
+"path": "after/PF_ETHUSD_1795592210355.parquet",
+"bytes": 8103,
+"sha256": "02ee19ed12d900d6b178961bbbc1335cb575b836abdf0d844ec1538112d6957a"
+},
+{
+"path": "after/PF_ETHUSD_1795617252331.parquet",
+"bytes": 11363,
+"sha256": "93cdb4ab9b5bc72a8353f94e2e1be3745e79faaf9f0c7ee837abe0809590d1c9"
+},
+{
+"path": "after/PF_ETHUSD_1795618892529.parquet",
+"bytes": 11057,
+"sha256": "210d51011b6b0106942615b4425d262bc3cc2adc8e2f160816c2381ea24d1613"
+},
+{
+"path": "after/PF_ETHUSD_1795652194970.parquet",
+"bytes": 9154,
+"sha256": "56070ce44e85eb046b23dda1f4bbe0b3dc3cfd46d2f612a1a9d42dd0375e3ca0"
+},
+{
+"path": "after/PF_ETHUSD_1795790060999.parquet",
+"bytes": 12242,
+"sha256": "5d7effb66d990eb5084694dae71d97b7027669249dfeed0ffd6d8e61a6d9cd6e"
+},
+{
+"path": "after/PF_ETHUSD_1795791687258.parquet",
+"bytes": 10795,
+"sha256": "7932c755d749a94e1351f34310e3d036eb4bbcf00958d8ec80ea583659dc8b7a"
+},
+{
+"path": "after/PF_ETHUSD_1795940553950.parquet",
+"bytes": 7687,
+"sha256": "eca2ae7b8026d8dd73d6c04601796bc7d97935fd565106aa46b1412100ce0863"
+},
+{
+"path": "after/PF_ETHUSD_1796164626401.parquet",
+"bytes": 8298,
+"sha256": "571e8d949b6837dcf3b53feb0740dd652abf9f659e95792a60addd8b78c175bd"
+},
+{
+"path": "after/PF_ETHUSD_1796198475674.parquet",
+"bytes": 7846,
+"sha256": "5412e3f1c9b804eb0020d6c88b932711e072156e4dba29d5190cd20f17520ba5"
+},
+{
+"path": "after/PF_ETHUSD_1796277040844.parquet",
+"bytes": 10747,
+"sha256": "e413a5e05493a4cbaf8a77f3ee05ff195ae36385622288e9e3764eee22936b9e"
+},
+{
+"path": "after/PF_ETHUSD_1796290794777.parquet",
+"bytes": 11863,
+"sha256": "efcdd68fbb08ef4baeb7f64dd89bcbd025f8ca5ba0fdb96ea47d347dc6ee643a"
+},
+{
+"path": "after/PF_ETHUSD_1796291546443.parquet",
+"bytes": 10959,
+"sha256": "ef938673d04c376730e82618166b441c5a01d5b3568b264ace7bd86c8313131d"
+},
+{
+"path": "after/PF_ETHUSD_1796291655565.parquet",
+"bytes": 10706,
+"sha256": "60e8d23405e3513625463f62ac387823256d72a6d500dbb6c1f53b1bb81e831e"
+},
+{
+"path": "after/PF_ETHUSD_1796299766633.parquet",
+"bytes": 10448,
+"sha256": "ad9d037fb545458356e415cec7780d72c863a13673c48e96dd3188f630052b02"
+},
+{
+"path": "after/PF_ETHUSD_1796299840194.parquet",
+"bytes": 10429,
+"sha256": "875e9e4055bc8abcdf354c6594137f2f5d3ba4ad189b3274aa31446ca33f5ef0"
+},
+{
+"path": "after/PF_ETHUSD_1796311033067.parquet",
+"bytes": 10551,
+"sha256": "706fb69157a3acb9b6d3efa1c32a241d0daf4e1d7213b9ce48f394632e31a262"
+},
+{
+"path": "after/PF_ETHUSD_1796331632444.parquet",
+"bytes": 10748,
+"sha256": "b30094d4566dcf553ac12fd6354f71747217b34b0bc8f525d8330cf0aef76773"
+},
+{
+"path": "after/PF_ETHUSD_1796414629106.parquet",
+"bytes": 11196,
+"sha256": "577940ab9b75d04ff7299a4bbf282860be40340b580e6db0b0d02397baba8bda"
+},
+{
+"path": "after/PF_ETHUSD_1796415848851.parquet",
+"bytes": 10566,
+"sha256": "384fa20b0d2490e700258c41be9c2ad42ad88f073cec575ea5f07752f64f1a2c"
+},
+{
+"path": "after/PF_ETHUSD_1796419278166.parquet",
+"bytes": 9997,
+"sha256": "e038aaf44d9bf56857847fa242d2cc28fa066d299f14ba9ec82a1f9001aa228b"
+},
+{
+"path": "after/PF_ETHUSD_1796419755221.parquet",
+"bytes": 10108,
+"sha256": "e00de7a3d9016fac1932e25e1d591f4d6d1d13a9ed7a9c8b7c6ca6efd2b4421d"
+},
+{
+"path": "after/PF_ETHUSD_1796423949707.parquet",
+"bytes": 12387,
+"sha256": "441e798fd45815fbfb7cf3d2fb60f10643cc24ae7de300f917fd1187d1437c8b"
+},
+{
+"path": "after/PF_ETHUSD_1796424033883.parquet",
+"bytes": 12608,
+"sha256": "3bf3a0689e642d1a6327d9bfbc2bff88a5c00544666f806f719ddd65a93cb0da"
+},
+{
+"path": "after/PF_ETHUSD_1796424279330.parquet",
+"bytes": 12843,
+"sha256": "5d088e8cd02bc1ece818f3fb312d3617a366e4ede5d78d776ea48ceeb1ca2600"
+},
+{
+"path": "after/PF_ETHUSD_1796424339756.parquet",
+"bytes": 12898,
+"sha256": "16e6541bad3732f406ec5fcebc0195446df6026c6582f5eaddc1daaea57c9ba3"
+},
+{
+"path": "after/PF_ETHUSD_1796424402797.parquet",
+"bytes": 12852,
+"sha256": "08a6084f85a5fbb6f5ef4018e031fe7f49d2d3190f012a52bc80110a157a8174"
+},
+{
+"path": "after/PF_ETHUSD_1796424453813.parquet",
+"bytes": 12895,
+"sha256": "771cf5c1390fc9608cd645bd43ff30851e43929ee37f1244fc38901b3e794b47"
+},
+{
+"path": "after/PF_ETHUSD_1796424462847.parquet",
+"bytes": 12914,
+"sha256": "017ac23a5df690eee5f0d7e337c71c5a1599c2ccb1e6493b451a32f4ac1182ba"
+},
+{
+"path": "after/PF_ETHUSD_1796424465788.parquet",
+"bytes": 12924,
+"sha256": "a176e06e94ae8ce95e932a2c72402a955bbb19811c606b01e4d0f8b416769a21"
+},
+{
+"path": "after/PF_ETHUSD_1796425616414.parquet",
+"bytes": 12364,
+"sha256": "9019b61fb010d2fdddc72caf714247d35874add48d7a8a88ccb64efa66978885"
+},
+{
+"path": "after/PF_ETHUSD_1796425642408.parquet",
+"bytes": 12387,
+"sha256": "6e92c9f14054a576a3a683fa62713b05a26f7a57314b42b678fdc8a31fc5f6c6"
+},
+{
+"path": "after/PF_ETHUSD_1796425651546.parquet",
+"bytes": 12382,
+"sha256": "7b082cdf50637d95f25dc47b46434ed730492809128e49dda1d56254ba91140a"
+},
+{
+"path": "after/PF_ETHUSD_1796425778447.parquet",
+"bytes": 12427,
+"sha256": "4fda00f6d57e090e96c4b3d9bbb9dab84d9cfdcc5ef901659107484691fb18db"
+},
+{
+"path": "after/PF_ETHUSD_1796471445976.parquet",
+"bytes": 10657,
+"sha256": "b30e33167eb7388176fca4b0d9a96d2f4842c0a0f743ffdcbb15a692a9b35705"
+},
+{
+"path": "after/PF_ETHUSD_1796473577682.parquet",
+"bytes": 11273,
+"sha256": "81745e207f618983c3045a7896de1b0f5d41b67d3dec67f0f6e37fa257773684"
+},
+{
+"path": "after/PF_ETHUSD_1796475279904.parquet",
+"bytes": 11771,
+"sha256": "65039400bb109407cad7ee7127f5fead394b93df1e5adf7ca7d9f3978130363e"
+},
+{
+"path": "after/PF_ETHUSD_1796475280488.parquet",
+"bytes": 11771,
+"sha256": "312b12481aa5eca48363556b04149e8b59881de187aa6cd9d8b1d672aab3c775"
+},
+{
+"path": "after/PF_ETHUSD_1796485658837.parquet",
+"bytes": 10167,
+"sha256": "94084ad9452ffd81ac04057d31ae4c57505aba7c07a704e0ba0e824cfc2edf2a"
+},
+{
+"path": "after/PF_ETHUSD_1796491350761.parquet",
+"bytes": 11806,
+"sha256": "9980d1150e45db10696126ccb5c35424ebf2f389717cf588b6faac7ce26bd646"
+},
+{
+"path": "after/PF_ETHUSD_1796491475049.parquet",
+"bytes": 11865,
+"sha256": "6ae94cfa4dd02bc99c08c261bc964f4167750a6bbb008c4f81ed3272f1019f86"
+},
+{
+"path": "after/PF_ETHUSD_1796491691722.parquet",
+"bytes": 11773,
+"sha256": "62c492c1d04be4ce9796a248d57afe5bc26a5ffe49987f5fa3b28366453d8f77"
+},
+{
+"path": "after/PF_ETHUSD_1796492615033.parquet",
+"bytes": 10632,
+"sha256": "924619787a12651e50b10807d9a0c263c9a6791b268f3e7ba8292e8d44bbd564"
+},
+{
+"path": "after/PF_ETHUSD_1796526444888.parquet",
+"bytes": 10614,
+"sha256": "73323e5aaa2b651a1ffef63ed6da1526c64cac060dc45679ff5a3b6c73b207a2"
+},
+{
+"path": "after/PF_ETHUSD_1796560277420.parquet",
+"bytes": 10453,
+"sha256": "2a436265aeb79d595351b058172a712b24295e32eeac42fe58f3823fcba51d03"
+},
+{
+"path": "after/PF_ETHUSD_1796608878979.parquet",
+"bytes": 9739,
+"sha256": "135ab54cc0f8095b7a6985b043d5255b50f286a88f731565011d330f2bed6c14"
+},
+{
+"path": "after/PF_ETHUSD_1796657787728.parquet",
+"bytes": 9757,
+"sha256": "0cb42e264e8fe850853674e65ac1a53d217393c87ec261bc342929353e0224e3"
+},
+{
+"path": "after/PF_ETHUSD_1796820555105.parquet",
+"bytes": 9113,
+"sha256": "47bcea42b327baaf467451353345a2514fc2c264d11785b29b6f1e9f194bd871"
+},
+{
+"path": "after/PF_ETHUSD_1797287620309.parquet",
+"bytes": 10474,
+"sha256": "7b8eec0e078dfca6b036a98eef33e2392e93db85227146ea4886319b963ad07b"
+},
+{
+"path": "after/PF_ETHUSD_1797303664195.parquet",
+"bytes": 7185,
+"sha256": "f4bb6a398d02ad1b3ed23502e6c1d928759b231801b6bdd11d4e255dddb56672"
+},
+{
+"path": "after/PF_ETHUSD_1797316871627.parquet",
+"bytes": 8413,
+"sha256": "1a6340077f3cbdf2ebb30b96d59014839579ec1c0fca652f170e36d3119b6ed3"
+},
+{
+"path": "after/PF_ETHUSD_1797430919425.parquet",
+"bytes": 9635,
+"sha256": "fe6861090788c0fe30543a5c97e5609ad73a23853b382bc70af5a3e3a84a4782"
+},
+{
+"path": "after/PF_ETHUSD_1797433234469.parquet",
+"bytes": 9894,
+"sha256": "bb89c4fbff999e164420f6c6157887dcaac9c96d26c19fd53f58aec4d9580a6d"
+},
+{
+"path": "after/PF_ETHUSD_1797434707464.parquet",
+"bytes": 9765,
+"sha256": "19f51e66df695f71bac3645876ef151020461d4c53d1994d012712ba5ab625fd"
+},
+{
+"path": "after/PF_ETHUSD_1797447052846.parquet",
+"bytes": 8568,
+"sha256": "1c288b0442bad590a9e7465cdd4e2fa5f1fbe5a050201b43436fe09f56948973"
+},
+{
+"path": "after/PF_ETHUSD_1797467691218.parquet",
+"bytes": 8119,
+"sha256": "3b4dab90ad839880ee94f7c12e875846ff6b03e00af4cb6cdb826d3cc55113b9"
+},
+{
+"path": "after/PF_ETHUSD_1797503505456.parquet",
+"bytes": 7484,
+"sha256": "b1d7cd31574e579d5f8a4386bfea691ae1547d1ed3f8befe86d0921ef815ad0d"
+},
+{
+"path": "after/PF_ETHUSD_1797519277324.parquet",
+"bytes": 11076,
+"sha256": "8d0edd8787306f93bf301f4f527c81228527f64dda60817810cbdb0e33b0d095"
+},
+{
+"path": "after/PF_ETHUSD_1797527120700.parquet",
+"bytes": 9113,
+"sha256": "a34dc4e630b7b788d6744287459b9cfef495af0d3c692a474bc5520ff76a256b"
+},
+{
+"path": "after/PF_ETHUSD_1797527298225.parquet",
+"bytes": 8621,
+"sha256": "8f11cc151212610a5ff6979efa2311842695d1ff2b42533f898752331235046e"
+},
+{
+"path": "after/PF_ETHUSD_1797605094842.parquet",
+"bytes": 10673,
+"sha256": "fe97bc5c1a01952fc4edf8f0a9de7a4fed39ed89713f2dbfd7145f1bd6055148"
+},
+{
+"path": "after/PF_ETHUSD_1797605158390.parquet",
+"bytes": 10628,
+"sha256": "1d2cc4b3fe8e99e1ebe562f48b53faa83df62ce5c701fa32a7efe35e60230b0b"
+},
+{
+"path": "after/PF_ETHUSD_1797630888390.parquet",
+"bytes": 9111,
+"sha256": "698f0634a1ec61242cb660aa5b153f00a9ba55f674f11bc5e34c8f316a20f82f"
+},
+{
+"path": "after/PF_ETHUSD_1797701177437.parquet",
+"bytes": 9387,
+"sha256": "7ac56058cffef6ec6fee820b1746534ea6f5c8c594cfe3b3f954a00dc075fe4d"
+},
+{
+"path": "after/PF_ETHUSD_1797714537089.parquet",
+"bytes": 6526,
+"sha256": "9a72854a599e5f4f2c3b36f38ff3457f47866076bd3dd6831ec262b44336e75d"
+},
+{
+"path": "after/PF_ETHUSD_1797775226096.parquet",
+"bytes": 7929,
+"sha256": "87baf9c0cfa2630ca6361cc39d2965ef387ade04db2a40bbfc33861a8fe4bcf4"
+},
+{
+"path": "after/PF_ETHUSD_1797802677274.parquet",
+"bytes": 7008,
+"sha256": "e2435425a5017cfc598a6054bb890e8f67cb3307a26e8cf0906c3a734e8ee182"
+},
+{
+"path": "after/PF_ETHUSD_1797917818660.parquet",
+"bytes": 8921,
+"sha256": "d257e383eaf5686112e0fdcae66457763121a0e8c9cfdc409cb847404ec944fd"
+},
+{
+"path": "after/PF_ETHUSD_1797974573736.parquet",
+"bytes": 10060,
+"sha256": "d79758caf7ead5b258e3c0e3914eb5614342bbba478077fca8611aef6a26287b"
+},
+{
+"path": "after/PF_ETHUSD_1798036510491.parquet",
+"bytes": 9224,
+"sha256": "f2d68084f51e38b69cf9c0ab6c0667736b224caacf9698e827d782ec38484d12"
+},
+{
+"path": "after/PF_ETHUSD_1798124627181.parquet",
+"bytes": 10564,
+"sha256": "a7c7495df390b607f487afbf260dfba5cafe0b3aed7d90a99ffd51a0ab49ccdd"
+},
+{
+"path": "after/PF_ETHUSD_1798234709933.parquet",
+"bytes": 8068,
+"sha256": "275ebe95c9a37b3be1c071231debd3ec3a782e8e5264fbaeb57da8dc8de11bd9"
+},
+{
+"path": "after/PF_XBTUSD_1760129899671.parquet",
+"bytes": 16546,
+"sha256": "eaac64ce3eefdeaf61f432d5438f31ec5a563e603d5aa2b770487956238f7a5f"
+},
+{
+"path": "after/PF_XBTUSD_1760129963359.parquet",
+"bytes": 16710,
+"sha256": "720cb6687ad2225992762472810cfa95550df41da14837d9e5ba0f797d4ba092"
+},
+{
+"path": "after/PF_XBTUSD_1760130814836.parquet",
+"bytes": 17198,
+"sha256": "cfa22fd1cc93a8bc69cbc1a78a0f36a690cb786b7aa0f146df2afb3b05a9b6f8"
+},
+{
+"path": "after/PF_XBTUSD_1760130815009.parquet",
+"bytes": 17195,
+"sha256": "c24f59b7df2bb889167c9705160dfe11dd9d727531065ed034a68cd901bdef40"
+},
+{
+"path": "after/PF_XBTUSD_1760131662951.parquet",
+"bytes": 17221,
+"sha256": "3e774787550b431cc7cc921cfa194b698d15ecfc02884894980fe6f7502341a5"
+},
+{
+"path": "after/PF_XBTUSD_1760132156585.parquet",
+"bytes": 16977,
+"sha256": "81b33cca7ecf2f1e5e02518b634381113176b482cf1e9cb972fbf77796176313"
+},
+{
+"path": "after/PF_XBTUSD_1760132809002.parquet",
+"bytes": 16737,
+"sha256": "b31b610db24cffd658f4ee5541ff65992104f165b53e5057149b7b3d777f8a22"
+},
+{
+"path": "after/PF_XBTUSD_1760132979325.parquet",
+"bytes": 16705,
+"sha256": "4d93ff10a1a9e176a181f79e6cd6fb05fc60601f8e9466ade29d84804a528a51"
+},
+{
+"path": "after/PF_XBTUSD_1763710453520.parquet",
+"bytes": 14479,
+"sha256": "a83eb39568dc9c53523d36f6b468e792f60069a5b9c8f8e6b5eeca97358b6f96"
+},
+{
+"path": "after/PF_XBTUSD_1763710456952.parquet",
+"bytes": 14489,
+"sha256": "d731f8145c40a78836765e14e332276b23b0b3f21cd66ff73f24857dbef30a9b"
+},
+{
+"path": "after/PF_XBTUSD_1769879544501.parquet",
+"bytes": 15506,
+"sha256": "ea4cab1c9a9d15ba1d6c81c329159f31d4044b4a03199ac4cdd576e707ee8f0a"
+},
+{
+"path": "after/PF_XBTUSD_1769884999520.parquet",
+"bytes": 15514,
+"sha256": "1854039f90ef42c68eca2e8f833cd2b4731c56de95295d644758b20af770760c"
+},
+{
+"path": "after/PF_XBTUSD_1770306173413.parquet",
+"bytes": 16166,
+"sha256": "34b35a99026431d1a28f49cf1fa4485a5ce7a5507af058c71b85b3e1c822b6d0"
+},
+{
+"path": "after/PF_XBTUSD_1770336850012.parquet",
+"bytes": 17368,
+"sha256": "36e797fe9aa42697dd14255867ec6790bfc6284aa7275eda080b64dc97201944"
+},
+{
+"path": "after/PF_XBTUSD_1779061230013.parquet",
+"bytes": 11109,
+"sha256": "0e616899dc6976680c8278d32a13f0f3d209d66cdc5c0e39eb44d7b20eb5f848"
+},
+{
+"path": "after/PF_XBTUSD_1779061306462.parquet",
+"bytes": 11213,
+"sha256": "5df2062a0b61fd033f7a9c5eaa7fc36643107f0a6481e4199ca2f5169e1e57f4"
+},
+{
+"path": "after/PF_XBTUSD_1779940973236.parquet",
+"bytes": 10688,
+"sha256": "527d288f124def6069f6e74bedb4283413aadb63e879652f0d698fc7aeb7dc6c"
+},
+{
+"path": "after/PF_XBTUSD_1780365982843.parquet",
+"bytes": 10372,
+"sha256": "a53685925e5f6c6544bcd793618ec9ef36421a2ec4b7dcafae10a65d2d3cf22d"
+},
+{
+"path": "after/PF_XBTUSD_1780410234264.parquet",
+"bytes": 12262,
+"sha256": "6a06e4c972212b10b4b21344d17581df3203ade5779fac5c2c7ae22d707d836d"
+},
+{
+"path": "after/PF_XBTUSD_1780410437818.parquet",
+"bytes": 12137,
+"sha256": "712c06d0ed0e3d643a5af10384610e8097dd3dc8e538d9984a4aac1010a1b113"
+},
+{
+"path": "after/PF_XBTUSD_1780440762467.parquet",
+"bytes": 11138,
+"sha256": "c5576b16d5aabe32df9ea0a730c9652b4bc6a4a4a2966785be0e6ab0d5d79f6e"
+},
+{
+"path": "after/PF_XBTUSD_1780520116981.parquet",
+"bytes": 10844,
+"sha256": "2c0cffaf485bce1a4d18dda9b4add08f5a307441ccf1862e8fcb854d6a763768"
+},
+{
+"path": "after/PF_XBTUSD_1780535776281.parquet",
+"bytes": 14152,
+"sha256": "c88cf7d6689560e9bb195d594c5fe21ac7a4125e8a2a7af9acd3cafbc23cace8"
+},
+{
+"path": "after/PF_XBTUSD_1780536204993.parquet",
+"bytes": 14197,
+"sha256": "9c35fdda168b3e70fe32a710183821d28a082238faaf97949d1c567100cf354a"
+},
+{
+"path": "after/PF_XBTUSD_1780538544206.parquet",
+"bytes": 15689,
+"sha256": "3930ce25b195daf933bd5cdb6940bf1aa994963ed66b109d0a1e1286701c1c27"
+},
+{
+"path": "after/PF_XBTUSD_1780870461944.parquet",
+"bytes": 13299,
+"sha256": "efc427dd223760bf16badef719d15f16da6cc0215a3369cc00e177c161ad4386"
+},
+{
+"path": "after/PF_XBTUSD_1780870526740.parquet",
+"bytes": 13304,
+"sha256": "0e4ebb4edf2e5472f5fa174091543dece74188b55752e3e8cb37a6b5a76f3360"
+},
+{
+"path": "after/PF_XBTUSD_1787153060697.parquet",
+"bytes": 14509,
+"sha256": "2040b65100e13d5d075e6406ad437fe1bcf5d5c1147eb8d35b7e31ce87ae6b44"
+},
+{
+"path": "after/PF_XBTUSD_1787153250731.parquet",
+"bytes": 14486,
+"sha256": "8ec30fd0a5069eb621f3f40cc2490be65923cdb62da466a0e1c663b72fc0d2e7"
+},
+{
+"path": "after/PF_XBTUSD_1787275017538.parquet",
+"bytes": 12923,
+"sha256": "8c5b7e3de93280220e996a2c35224fb3144f127230bffea78c8eae23ce34e993"
+},
+{
+"path": "after/PF_XBTUSD_1787275083875.parquet",
+"bytes": 13058,
+"sha256": "02b2ee859ef9aac699ba1c29c1b65cc306e954902c68bcc1142927a1200034f5"
+},
+{
+"path": "after/PF_XBTUSD_1787276851808.parquet",
+"bytes": 13122,
+"sha256": "5760240492e1135f996161ecaab9fdccf9b121cd3cb26d8cc0ddfb267bc4e6ed"
+},
+{
+"path": "after/PF_XBTUSD_1787300042849.parquet",
+"bytes": 13350,
+"sha256": "98092ec551491b8b39652b3ad296ac1d3e4dd26be5d3b27549af596d97d89b7b"
+},
+{
+"path": "after/PF_XBTUSD_1787302638779.parquet",
+"bytes": 15787,
+"sha256": "bc14b87255607a4029e0f8fb2be85d5f6b872458083c4cf56a411c3c680fb082"
+},
+{
+"path": "after/PF_XBTUSD_1787880798626.parquet",
+"bytes": 10516,
+"sha256": "7e1594d2f433f200e46e8308978ed7049e80dd1643d82e7d1384934d0f5e6406"
+},
+{
+"path": "after/PF_XBTUSD_1787926001005.parquet",
+"bytes": 12922,
+"sha256": "50eb2c1f55e780ff3cfa73bf32b5dd3f896d27320a6e70e71c878a2e8b798d1d"
+},
+{
+"path": "after/PF_XBTUSD_1787934191704.parquet",
+"bytes": 12752,
+"sha256": "7d5832f41cccc056aae4b1ce0a934b21d9000563b2aed7fa94b6eb6e73da5eec"
+},
+{
+"path": "after/PF_XBTUSD_1788287283725.parquet",
+"bytes": 10007,
+"sha256": "a870c66a03d238db3d15863cd003b15869bd85c3f92aebea1bda628cff0287f6"
+},
+{
+"path": "after/PF_XBTUSD_1788446941369.parquet",
+"bytes": 12922,
+"sha256": "adad5ce9d633b484e7d7a9399bbe58bb2c08a33e7e483414128875c493b3acfd"
+},
+{
+"path": "after/PF_XBTUSD_1788446943982.parquet",
+"bytes": 12913,
+"sha256": "2b59a76f2d49fbb3db260a9d418944fa877a4e985565a26d78ed3ee7f0ae7b8c"
+},
+{
+"path": "after/PF_XBTUSD_1788471274992.parquet",
+"bytes": 9362,
+"sha256": "268b9f7a4be3a735666f9476bf376e73060f933b827cdd6456311754382dff3b"
+},
+{
+"path": "after/PF_XBTUSD_1788471275931.parquet",
+"bytes": 9337,
+"sha256": "e2c71d155a28a086e1e6b92ee76c756bd58c4be682b9254bbd8874655d432235"
+},
+{
+"path": "after/PF_XBTUSD_1788525012122.parquet",
+"bytes": 12328,
+"sha256": "5fe71adc101d5e4f07927f776a275079663761d979ddff5e63e1755b079f3163"
+},
+{
+"path": "after/PF_XBTUSD_1788525012842.parquet",
+"bytes": 12328,
+"sha256": "5fe71adc101d5e4f07927f776a275079663761d979ddff5e63e1755b079f3163"
+},
+{
+"path": "after/PF_XBTUSD_1788525016105.parquet",
+"bytes": 12321,
+"sha256": "51edd56e4e916d52fefec259d0b6da92e230a800ffd6f23d071173b77b29dd56"
+},
+{
+"path": "after/PF_XBTUSD_1788525042366.parquet",
+"bytes": 12386,
+"sha256": "0fa245988268bb86fad6cac26d307be9a9bc290a208a14e4c02479c50e7d75f6"
+},
+{
+"path": "after/PF_XBTUSD_1788525101781.parquet",
+"bytes": 12471,
+"sha256": "358e882c84a38793e120568aaab68c5c20d29c23692ae38661aeecf579ace68e"
+},
+{
+"path": "after/PF_XBTUSD_1788705139129.parquet",
+"bytes": 7785,
+"sha256": "68e1719bd22c2897e6a28272c44811afcad358bf3bb6294819f0ba35846903fe"
+},
+{
+"path": "after/PF_XBTUSD_1788705139679.parquet",
+"bytes": 7785,
+"sha256": "68e1719bd22c2897e6a28272c44811afcad358bf3bb6294819f0ba35846903fe"
+},
+{
+"path": "after/PF_XBTUSD_1788748753844.parquet",
+"bytes": 7962,
+"sha256": "f9d53a0b3f6cfd8dac9fd681762108a116efbef93d209745981ef7f95a623976"
+},
+{
+"path": "after/PF_XBTUSD_1789043438745.parquet",
+"bytes": 11551,
+"sha256": "99af95fbee4c69287466b02f49d3965b847a33a6ff8126ec61cc074d86818a6d"
+},
+{
+"path": "after/PF_XBTUSD_1789044429798.parquet",
+"bytes": 11336,
+"sha256": "177b4a14f62dbea843dca60224ba1a2293b414d80bab230431e5e2afc343793b"
+},
+{
+"path": "after/PF_XBTUSD_1789081736182.parquet",
+"bytes": 8094,
+"sha256": "25ff32591c8d14c6d6fcd3eaea92d1c4418b2cbef76598d2b5d46e0498123b2b"
+},
+{
+"path": "after/PF_XBTUSD_1789129819899.parquet",
+"bytes": 12892,
+"sha256": "beea348090a4e3f0f20976cd69054dc3441e21ed94a9d9138c61fa4f7733e938"
+},
+{
+"path": "after/PF_XBTUSD_1789129820846.parquet",
+"bytes": 12883,
+"sha256": "07059cba87a82b2d1ef85d880d860599604c5a3dd1e90061329dfb03f1817fad"
+},
+{
+"path": "after/PF_XBTUSD_1789130052361.parquet",
+"bytes": 13186,
+"sha256": "cdc09ada3f35822899152c6dcd47dcb256ea770009cdfa8855195607c49dd059"
+},
+{
+"path": "after/PF_XBTUSD_1789130243490.parquet",
+"bytes": 13393,
+"sha256": "31306262767de99a4f6debaf853783a672af97a7256534183652cbe1dd284def"
+},
+{
+"path": "after/PF_XBTUSD_1789130412448.parquet",
+"bytes": 13425,
+"sha256": "c469d8a38cd8c583cc243b4fce11eb8765da30161d1a5eac7e886e6b28cbe59e"
+},
+{
+"path": "after/PF_XBTUSD_1789134552852.parquet",
+"bytes": 14117,
+"sha256": "a2732de705df948aa071a857331bfa4a6f24ae0d73477d69156f94e5060293f2"
+},
+{
+"path": "after/PF_XBTUSD_1789135170826.parquet",
+"bytes": 13235,
+"sha256": "1fbe799d72c5c02f83367ef39459b2b7953f378cc24f9c59604ac3e0e82b3e38"
+},
+{
+"path": "after/PF_XBTUSD_1789496949283.parquet",
+"bytes": 13544,
+"sha256": "b29202b7effd8ab3ddcdd5be2c6aa719b22d6b46878bd80c4fa41315876dd7bb"
+},
+{
+"path": "after/PF_XBTUSD_1789497427403.parquet",
+"bytes": 14618,
+"sha256": "a81a3b1f20783bb64a657abd8a141e713ad2fd5f2ddff587d7ba3180254f5e5d"
+},
+{
+"path": "after/PF_XBTUSD_1789497432307.parquet",
+"bytes": 14630,
+"sha256": "857fe9d4885b5c49333649f382caaa90eeca2b23197d2e79accc2b47d1b4b5b7"
+},
+{
+"path": "after/PF_XBTUSD_1789497991001.parquet",
+"bytes": 14641,
+"sha256": "f93f1620d7efaf2f42385f0bc48c73b22a99e7db8a76b9c4ed3f1130f10f5954"
+},
+{
+"path": "after/PF_XBTUSD_1789498196972.parquet",
+"bytes": 14515,
+"sha256": "d0c48bd4b06ba56fa5e8a9267fde1a2dddb9a9773806392928cc6cca8b01a3ec"
+},
+{
+"path": "after/PF_XBTUSD_1789739206178.parquet",
+"bytes": 13849,
+"sha256": "b72adab8506000bd1d8dff0bb32cfb740c682fdbf21c0a07948c333f7492facd"
+},
+{
+"path": "after/PF_XBTUSD_1789739206714.parquet",
+"bytes": 13849,
+"sha256": "b72adab8506000bd1d8dff0bb32cfb740c682fdbf21c0a07948c333f7492facd"
+},
+{
+"path": "after/PF_XBTUSD_1789739473177.parquet",
+"bytes": 13842,
+"sha256": "f3d30244e8721959fb7552a079cb6e9c428e7a69bf715e5cd060841b79f77920"
+},
+{
+"path": "after/PF_XBTUSD_1789739512038.parquet",
+"bytes": 13883,
+"sha256": "af0f6265085a7e3989a9c219a790fa9f0461df4f09c16d93dfbc7e34aed6a1af"
+},
+{
+"path": "after/PF_XBTUSD_1789758975567.parquet",
+"bytes": 7723,
+"sha256": "9816286f5892fe1823df69205eb5f45004d6ce1ce040a3452665bfeab0177c5b"
+},
+{
+"path": "after/PF_XBTUSD_1789938185780.parquet",
+"bytes": 6519,
+"sha256": "a643db0dc77f26b973f933a16298facb1e840f0c7d7ad1f590d7761e3caeeae2"
+},
+{
+"path": "after/PF_XBTUSD_1789953773343.parquet",
+"bytes": 9116,
+"sha256": "e6199f7da229e6f2a41d5db78bac6e149a5896c956481b80ea4f425855eca3e2"
+},
+{
+"path": "after/PF_XBTUSD_1789978991313.parquet",
+"bytes": 11293,
+"sha256": "b14815eaf6cce8d6fd027a5b62e560bc4ebd090709d667daea093f4ebab35d98"
+},
+{
+"path": "after/PF_XBTUSD_1789979585582.parquet",
+"bytes": 12359,
+"sha256": "0b181a8485538b0c28cd23074ebf69fff26d2a59cdd0261ae9c5967d08c9067e"
+},
+{
+"path": "after/PF_XBTUSD_1789979793575.parquet",
+"bytes": 12406,
+"sha256": "36c531d18501e7f5f117da971cc7827e793f9da214ebe23f090a78e5c4da18e6"
+},
+{
+"path": "after/PF_XBTUSD_1789979838510.parquet",
+"bytes": 12392,
+"sha256": "b7a870d526dabf80dce915a3eea452f12c1a2daa7f04744eb425f3311a6f0914"
+},
+{
+"path": "after/PF_XBTUSD_1789979899998.parquet",
+"bytes": 12458,
+"sha256": "c27134920c0912ad9d68fc85f2f9f348ba9f3f4df7c0d4b89000c8e97a8346b1"
+},
+{
+"path": "after/PF_XBTUSD_1789979911011.parquet",
+"bytes": 12461,
+"sha256": "36ceb4011c2ec89cff31770f08ab5f0b3d880220751c7518d1378c4e41184285"
+},
+{
+"path": "after/PF_XBTUSD_1789979927978.parquet",
+"bytes": 12440,
+"sha256": "65e9f68017c52205b9bff1a02dcfbe3036393a0457ea58da003d338e450211fd"
+},
+{
+"path": "after/PF_XBTUSD_1789979929242.parquet",
+"bytes": 12422,
+"sha256": "ee96b50e1692295579eb5f3c19650b975fd9ae587376e02531647ccaad2ac139"
+},
+{
+"path": "after/PF_XBTUSD_1789982784021.parquet",
+"bytes": 12230,
+"sha256": "a75aafd41f3b21aa6e26c006bc24784bcf02628ef0fe367fd303ceb1150de819"
+},
+{
+"path": "after/PF_XBTUSD_1789982785829.parquet",
+"bytes": 12234,
+"sha256": "6988a4c00751815b6b870ee8e749d24d0bba520ec898bdc474fd860d88641d35"
+},
+{
+"path": "after/PF_XBTUSD_1789983523864.parquet",
+"bytes": 11976,
+"sha256": "d9696794afee71d2b808a2445388efb779266c0c6c9bf3086c082a39237fbe5c"
+},
+{
+"path": "after/PF_XBTUSD_1789998623590.parquet",
+"bytes": 12728,
+"sha256": "2d7a9372a1cf3482a55f2e8565c66e4a37cd47a093f2e5475e97604f65fceb09"
+},
+{
+"path": "after/PF_XBTUSD_1790018414082.parquet",
+"bytes": 9072,
+"sha256": "5a23e1aa5c849331eeb6b01bff8f62c0d463d5948ac53ea58aa71f201e1377dc"
+},
+{
+"path": "after/PF_XBTUSD_1790019273185.parquet",
+"bytes": 9237,
+"sha256": "f6726ba960fa305913e56fcdab2413e3dca9d379e96c21ccdf2a82f8a87bd527"
+},
+{
+"path": "after/PF_XBTUSD_1790022395402.parquet",
+"bytes": 9344,
+"sha256": "dac85e0c28276d9a25a527c9cb7c0586c3c5debac9ef19972adf142527c551d3"
+},
+{
+"path": "after/PF_XBTUSD_1790022395464.parquet",
+"bytes": 9344,
+"sha256": "dac85e0c28276d9a25a527c9cb7c0586c3c5debac9ef19972adf142527c551d3"
+},
+{
+"path": "after/PF_XBTUSD_1790172649764.parquet",
+"bytes": 13443,
+"sha256": "05aee991a3697f21a8128cdbf78b2ce06ec96024997c5513a396594b70f64fd2"
+},
+{
+"path": "after/PF_XBTUSD_1790179284961.parquet",
+"bytes": 10394,
+"sha256": "cf68f6e5ff8463b5d0d4bb96ae738415fc242a1ba2c11c87ddb1dd229982c20b"
+},
+{
+"path": "after/PF_XBTUSD_1790260098984.parquet",
+"bytes": 11359,
+"sha256": "6d1bcb63c19249170525cd0f23cd878bfde0add925a2d46b2ae2c1a5fd99b71d"
+},
+{
+"path": "after/PF_XBTUSD_1790914849537.parquet",
+"bytes": 11052,
+"sha256": "3e3c17209c237cb35515eee608d4f9001beea0c78e13e91cdf4bd832a39b304d"
+},
+{
+"path": "after/PF_XBTUSD_1790944269498.parquet",
+"bytes": 10634,
+"sha256": "6cde3e1421a71b4728c3f03c31f1a937ec81d38fbe1a268b17e9262af2a34478"
+},
+{
+"path": "after/PF_XBTUSD_1790966370181.parquet",
+"bytes": 9202,
+"sha256": "d6cc64c2172d59481b9ae21435066a1043965e3d40a078313a8eca800ae94998"
+},
+{
+"path": "after/PF_XBTUSD_1790966382179.parquet",
+"bytes": 9240,
+"sha256": "d040fb35e2fef7c186fef7aa3a6fdaea397348da46eadeffe301082d404af144"
+},
+{
+"path": "after/PF_XBTUSD_1791152181816.parquet",
+"bytes": 8604,
+"sha256": "b0def144789b2127d6d003248852b9056ee88ac44efecf1a74688e1ff5aa91c4"
+},
+{
+"path": "after/PF_XBTUSD_1791338468245.parquet",
+"bytes": 11875,
+"sha256": "50f830f1be00424131ed9829bdce3a526a68f06e47bfd8db1d1f639bcd0637cb"
+},
+{
+"path": "after/PF_XBTUSD_1791338471322.parquet",
+"bytes": 11879,
+"sha256": "b3fdcb8a27a93939d74e620ea0c2e9a230ac625d39727fd401f03e25fa187377"
+},
+{
+"path": "after/PF_XBTUSD_1791338479639.parquet",
+"bytes": 11854,
+"sha256": "d0513dab0cc7994fb5daa9bddcd7f38e958e8003965e7eb100e7566a0112f92c"
+},
+{
+"path": "after/PF_XBTUSD_1791338481651.parquet",
+"bytes": 11864,
+"sha256": "23607c26454fa485bdb3b9d4539a0b192a9d5a4af16a7c4c2c951aaff20f9664"
+},
+{
+"path": "after/PF_XBTUSD_1791433214305.parquet",
+"bytes": 10155,
+"sha256": "cc24d99c3656690362c274175949b1bcd68bb1ec5c6d59053117084030bb1840"
+},
+{
+"path": "after/PF_XBTUSD_1791466951305.parquet",
+"bytes": 11606,
+"sha256": "3b4cb9bca28a22a038c043cf9e89d510dbe63d9892c580010ca1d37e2eda809e"
+},
+{
+"path": "after/PF_XBTUSD_1791472995002.parquet",
+"bytes": 13458,
+"sha256": "5de9f4c06e09763075352d65f1c6877343a2a71a8bb4ef9bf8162f4b93c7b3bb"
+},
+{
+"path": "after/PF_XBTUSD_1791473878799.parquet",
+"bytes": 13321,
+"sha256": "ca27de52d321145118fbdd41364341cf75725160010c873e0dab253b893e1086"
+},
+{
+"path": "after/PF_XBTUSD_1791546377732.parquet",
+"bytes": 8557,
+"sha256": "5db80234ed3a6b5d78dc0187f2000cf69a61743872601e76ac7e3d10e489260d"
+},
+{
+"path": "after/PF_XBTUSD_1791734219002.parquet",
+"bytes": 7328,
+"sha256": "35e8b4c9cc81269234c5fe7c6d86304cd5f2e66c3cf5cdd4d97c090ef150b812"
+},
+{
+"path": "after/PF_XBTUSD_1792031333431.parquet",
+"bytes": 13416,
+"sha256": "12aedb9ad692504246e39f1ca63f256f227da7e85ad1028e75fb17dd57f8f9fd"
+},
+{
+"path": "after/PF_XBTUSD_1792031336509.parquet",
+"bytes": 13412,
+"sha256": "64b17dee637267b507089fd4f42c3f0e70a6126dc6f71039dfd3e36bef957019"
+},
+{
+"path": "after/PF_XBTUSD_1792072435875.parquet",
+"bytes": 12717,
+"sha256": "a20b7677e4eef76ea5314276dbcaf9ba0ae4102d129380e64f4367441601423d"
+},
+{
+"path": "after/PF_XBTUSD_1792854603395.parquet",
+"bytes": 11860,
+"sha256": "003fbfdf10881cedecbaf9f4c3862b94aad72526286208423810cda612549099"
+},
+{
+"path": "after/PF_XBTUSD_1792854978387.parquet",
+"bytes": 11955,
+"sha256": "efc31ab8ff201e3ef24594f0d47eaf2218f5d762379e03d013cd54c91dc159f4"
+},
+{
+"path": "after/PF_XBTUSD_1792970858051.parquet",
+"bytes": 9827,
+"sha256": "646a212ed1ab8267eeda0a677de6ddbdb1b3ee4e95cf0e67173c80c53e865185"
+},
+{
+"path": "after/PF_XBTUSD_1793238544064.parquet",
+"bytes": 10576,
+"sha256": "1bb76009b8ea1a586300dbaaee2ee21b201121dd078684d6a177e66f62ed4a6e"
+},
+{
+"path": "after/PF_XBTUSD_1793284431075.parquet",
+"bytes": 11330,
+"sha256": "b659f496c375473871facf342eba314407dc4d99c9d47812a45b909cf8155606"
+},
+{
+"path": "after/PF_XBTUSD_1793306537234.parquet",
+"bytes": 15276,
+"sha256": "3d878d45676752e1b140f3a64a8bb50bb9913694d837e15e2b01d184f9ecdee8"
+},
+{
+"path": "after/PF_XBTUSD_1793306595327.parquet",
+"bytes": 15346,
+"sha256": "26005ab544151c4e78670d5aaff4ae00fb3410170fa8a921a02fc13cf1404739"
+},
+{
+"path": "after/PF_XBTUSD_1793306597700.parquet",
+"bytes": 15344,
+"sha256": "9bb49ac7e97d1c9c39caa8f94d254c556104c0cccf4d6f2ae288ed1f02d0d92c"
+},
+{
+"path": "after/PF_XBTUSD_1793306598862.parquet",
+"bytes": 15340,
+"sha256": "b4e49c4804ef97b8169ea3e5ea2d616e01f68d50a6819d01a283d9dc592b32af"
+},
+{
+"path": "after/PF_XBTUSD_1793306718204.parquet",
+"bytes": 15233,
+"sha256": "c2cc9737cac890400cf603f3c976956cf6551b8476954774603b5083e808ace3"
+},
+{
+"path": "after/PF_XBTUSD_1793306846234.parquet",
+"bytes": 15207,
+"sha256": "bf94f3c1f3de865be2320579d65d4b48fb0272f0761fb3673b3b953d1d5e61b7"
+},
+{
+"path": "after/PF_XBTUSD_1793317543744.parquet",
+"bytes": 12437,
+"sha256": "a132b0896945db5ab86666baf9249b1adf9ca6af760ff45e5b67d6566ecf84dd"
+},
+{
+"path": "after/PF_XBTUSD_1793317611153.parquet",
+"bytes": 12602,
+"sha256": "0595139559db9976f12db4298058a83d9f976a9c9014604daa28ef854e0b8dea"
+},
+{
+"path": "after/PF_XBTUSD_1793319525251.parquet",
+"bytes": 14638,
+"sha256": "b4d1bb400bbf765fca2639236ed64aea3763f1eecdf656389d0d67ea81642653"
+},
+{
+"path": "after/PF_XBTUSD_1793761197169.parquet",
+"bytes": 10908,
+"sha256": "a9710cafdf401cff872c3ccad2b1c7e44ebe3b11f05c35c406a0d96ea1eb52f8"
+},
+{
+"path": "after/PF_XBTUSD_1793803688210.parquet",
+"bytes": 15398,
+"sha256": "47bd1cb20668a69faa7d7897ed9faa5ce7565eaa53c611f4ea8b5f0f4363c86d"
+},
+{
+"path": "after/PF_XBTUSD_1793804679875.parquet",
+"bytes": 14578,
+"sha256": "6011bf0f79e155f66abca809190e28161526b99562858779aef5d9ab17aec4d5"
+},
+{
+"path": "after/PF_XBTUSD_1793804758981.parquet",
+"bytes": 14615,
+"sha256": "e1f30c04e643aae94d141081645e4f90839d8f89b8a685c236d17cd2805c0e0f"
+},
+{
+"path": "after/PF_XBTUSD_1793805032419.parquet",
+"bytes": 14466,
+"sha256": "e3adb70c210d7db8dc3121c1814266aca91ee4205c079d285ee733b87f492dd3"
+},
+{
+"path": "after/PF_XBTUSD_1793890916092.parquet",
+"bytes": 15974,
+"sha256": "ffb573cc0bdc0e3ea10ccd924e3b93fd80f854d8c78dac97941a19e67f236a24"
+},
+{
+"path": "after/PF_XBTUSD_1793891510082.parquet",
+"bytes": 15577,
+"sha256": "92903d2ff67406285aff3ff878d2d3766ca48ee38b44150fc9771928441a157a"
+},
+{
+"path": "after/PF_XBTUSD_1793920209676.parquet",
+"bytes": 11829,
+"sha256": "8658c7e9bc9374c449c13202bb292b3d4672d93791f68a589c5f6ce1f4668e17"
+},
+{
+"path": "after/PF_XBTUSD_1793977504194.parquet",
+"bytes": 13383,
+"sha256": "24e3c6dec2689c98d016e3ab10e7e5bf1f7b58688e202ad8678f50b29f97982e"
+},
+{
+"path": "after/PF_XBTUSD_1794174919518.parquet",
+"bytes": 12773,
+"sha256": "5d9580f0e5be4b976b0b5374fda5da2098762cc0632415c22989c43d5ccff9a6"
+},
+{
+"path": "after/PF_XBTUSD_1794174920763.parquet",
+"bytes": 12785,
+"sha256": "77f00e46c2eaa4cd633b8440d2f7b4c73c38c02f676f7a43fda58a6c92467df1"
+},
+{
+"path": "after/PF_XBTUSD_1794174921770.parquet",
+"bytes": 12787,
+"sha256": "fdcfe475c54c85b2b16cb483bf8f8604ff00990697c70faed1b861e2fef80583"
+},
+{
+"path": "after/PF_XBTUSD_1794174945694.parquet",
+"bytes": 12800,
+"sha256": "c08a1697f6172c7b8c73b7690244338fce1783fb61d9a345deaca3184726a827"
+},
+{
+"path": "after/PF_XBTUSD_1794174948227.parquet",
+"bytes": 12795,
+"sha256": "99dfce30f89cd32209bb39139bab46673ff747773b82485d54adde6b9e5552ca"
+},
+{
+"path": "after/PF_XBTUSD_1794317425874.parquet",
+"bytes": 11840,
+"sha256": "56b867290643053c45fa12af0d6e3f0d4f362d5410148a11e2d3f7f0e7c65b31"
+},
+{
+"path": "after/PF_XBTUSD_1794325057991.parquet",
+"bytes": 12728,
+"sha256": "fee5a6091905983d3915e74ff1f50cbe70c917f71b93e29b78d15978209f83cb"
+},
+{
+"path": "after/PF_XBTUSD_1794438767090.parquet",
+"bytes": 10712,
+"sha256": "7b2857363f1d60b487d3182deb5f16cb16198717890387948622539b2e6a25bd"
+},
+{
+"path": "after/PF_XBTUSD_1794488991446.parquet",
+"bytes": 11846,
+"sha256": "a359e903e31642ae66e133a6fcd0d7bc9defb6a36f52642870df17e280e0f4ae"
+},
+{
+"path": "after/PF_XBTUSD_1794495284253.parquet",
+"bytes": 12442,
+"sha256": "cc7ec47acdb3c299079ec7bc07eb569ca388d7322748e5f33759188ec901fd66"
+},
+{
+"path": "after/PF_XBTUSD_1794530181890.parquet",
+"bytes": 10480,
+"sha256": "d5cd1e132c64b32733baa3861afa3baf90004d222af8b8b991a0d5d5aefd3aeb"
+},
+{
+"path": "after/PF_XBTUSD_1794538342610.parquet",
+"bytes": 13239,
+"sha256": "0cb3c60a3e9ad344f37fd5f72a36d52b5b7a2dd3e6a48009630c0abed24e6eed"
+},
+{
+"path": "after/PF_XBTUSD_1794539741061.parquet",
+"bytes": 13815,
+"sha256": "8517b40b04b5d87d71c688783b92b1e59d01f3e087c720a8df82f0adfa9305cf"
+},
+{
+"path": "after/PF_XBTUSD_1794540057477.parquet",
+"bytes": 13893,
+"sha256": "b080d6d286a536a8e0d800db1265961c2daa8a5a81b40ab809c987b807599abc"
+},
+{
+"path": "after/PF_XBTUSD_1794540190052.parquet",
+"bytes": 13966,
+"sha256": "9962117415e40ff99b1da2d94d51e7dc4d416a6fe0d29908f8e3f3e456038381"
+},
+{
+"path": "after/PF_XBTUSD_1794541884821.parquet",
+"bytes": 12690,
+"sha256": "3ffcfce4152c145cae44e879222bfd7a18e5742fb7fcdfcffc80898f8a0532fc"
+},
+{
+"path": "after/PF_XBTUSD_1794546023247.parquet",
+"bytes": 10624,
+"sha256": "0609d82182d9d3e8f341c7035a5d2bfaf8b627caf2f49116ed2daaf62fe6ff2c"
+},
+{
+"path": "after/PF_XBTUSD_1794549360320.parquet",
+"bytes": 11744,
+"sha256": "65adbcb0b9baeb9ff699176431070258c5cf4c7b6e874144c527bf77b460fd28"
+},
+{
+"path": "after/PF_XBTUSD_1794549373775.parquet",
+"bytes": 11745,
+"sha256": "d055c544a55e0ec5ca03035338b96235ad2f11c6375c5c8bbf6aba282bd81547"
+},
+{
+"path": "after/PF_XBTUSD_1794580722976.parquet",
+"bytes": 12971,
+"sha256": "023ceaffaa80663f02c88efb058d1d135890102c207f61ea05a6c126b37eb4e6"
+},
+{
+"path": "after/PF_XBTUSD_1794622908001.parquet",
+"bytes": 11730,
+"sha256": "de125ccf9ec107699457dba84c462ae2e6931e4dc532e22a51f2f875ce1a7fe4"
+},
+{
+"path": "after/PF_XBTUSD_1794623280432.parquet",
+"bytes": 12197,
+"sha256": "6a96bc5f5177fb540e3007e6fa53d9378c866adbfd7336e6922cc1a8c6c6af2f"
+},
+{
+"path": "after/PF_XBTUSD_1794623364004.parquet",
+"bytes": 12224,
+"sha256": "036ae606ba113472b2f97fb0dd83571dd2e9a7123dc2d04f2512a4f03743190a"
+},
+{
+"path": "after/PF_XBTUSD_1794623365491.parquet",
+"bytes": 12224,
+"sha256": "2cc6c95e5550d5478d3f7a10ff2d55fc888def29ade1f46f18f2b0a230308af9"
+},
+{
+"path": "after/PF_XBTUSD_1794623366782.parquet",
+"bytes": 12225,
+"sha256": "08ae22136ba5549029542c49dab609f1674c20b272c527126bd06df3ae08c201"
+},
+{
+"path": "after/PF_XBTUSD_1794627153521.parquet",
+"bytes": 11664,
+"sha256": "1ad250e30c2f2dd6c9d0695a53786ff9d8122396984b320b66e40852fa058114"
+},
+{
+"path": "after/PF_XBTUSD_1794664913397.parquet",
+"bytes": 12187,
+"sha256": "abb2d4d092f69a03cfe50efb516a7a2045a96377fa8c989dc8bdf9aeeb2941bc"
+},
+{
+"path": "after/PF_XBTUSD_1794666275499.parquet",
+"bytes": 12929,
+"sha256": "ad5df2de16bf1faa341ba2f5310ea7081c97f299f6a2bc81d27c2e9c6124f848"
+},
+{
+"path": "after/PF_XBTUSD_1794689655367.parquet",
+"bytes": 14286,
+"sha256": "4c6778ab27049ae185753498f9f7ecc54a31ddceb6845600d72191885b900b61"
+},
+{
+"path": "after/PF_XBTUSD_1794691097228.parquet",
+"bytes": 12957,
+"sha256": "4f3aca051a8095a5a1b3283b6971c8289d7f063488fc5a6367445a93687ff725"
+},
+{
+"path": "after/PF_XBTUSD_1794694119926.parquet",
+"bytes": 14479,
+"sha256": "df8938c30ed32695d7f8e440c05b193ab677c7549b3bee23b528a73196e2a48d"
+},
+{
+"path": "after/PF_XBTUSD_1794694234375.parquet",
+"bytes": 14427,
+"sha256": "e7e02d510e4badf3a45209b93bec382354031c2b5421aff0daf22b67dc2ab04c"
+},
+{
+"path": "after/PF_XBTUSD_1794694234503.parquet",
+"bytes": 14427,
+"sha256": "e7e02d510e4badf3a45209b93bec382354031c2b5421aff0daf22b67dc2ab04c"
+},
+{
+"path": "after/PF_XBTUSD_1794694236941.parquet",
+"bytes": 14430,
+"sha256": "e7176d9606fcbae82947b8973693e71582dc1bf9b425a7d354f4aba7279663ce"
+},
+{
+"path": "after/PF_XBTUSD_1794704573239.parquet",
+"bytes": 14689,
+"sha256": "379bdc247e22503cd97194e75f1cf7e85bdf4b78aeb29f8c6c1c8df440f1fdb6"
+},
+{
+"path": "after/PF_XBTUSD_1794706478396.parquet",
+"bytes": 14747,
+"sha256": "5ff76eba0de86ebc0e6e1006ff3d19e5357f4ddb61a5598e5a7561f7f7bc60eb"
+},
+{
+"path": "after/PF_XBTUSD_1794706791835.parquet",
+"bytes": 15509,
+"sha256": "f1c64361adf3d93700045da9499104544f6c5486a8a739f2ad95dbc54300ad43"
+},
+{
+"path": "after/PF_XBTUSD_1794708465469.parquet",
+"bytes": 15945,
+"sha256": "7195306311b134c6294a746c2cde0d4e212f57cf321f0aafaac996d71fc152ba"
+},
+{
+"path": "after/PF_XBTUSD_1794733482665.parquet",
+"bytes": 12979,
+"sha256": "dc0f8e6f8476538076240590051b2895f89cf0162d6d0f99e686019fb24fc843"
+},
+{
+"path": "after/PF_XBTUSD_1794769841500.parquet",
+"bytes": 9025,
+"sha256": "e51b1d505a7e0f7e4c16e87965da1a2be1a9e04be76906b8fb19e833e4fc8f12"
+},
+{
+"path": "after/PF_XBTUSD_1794930560479.parquet",
+"bytes": 15380,
+"sha256": "749e761c1cab7e0187e4ed8f692db091cf1f81815c2ce80d77d575593f5e8d45"
+},
+{
+"path": "after/PF_XBTUSD_1795012723401.parquet",
+"bytes": 15360,
+"sha256": "c6e4c50923961ef3f9e5914d6907d0bb186a4df5d3d91bc16ccba552372d37ec"
+},
+{
+"path": "after/PF_XBTUSD_1795018809312.parquet",
+"bytes": 11610,
+"sha256": "3b01d8b2461a2febe71893a49cc1f627bc2d65b43e9b05c412075f2d82101e42"
+},
+{
+"path": "after/PF_XBTUSD_1795123059608.parquet",
+"bytes": 10882,
+"sha256": "0b1fa52e9b23a62dc218fc71b1fea304df92c97f52866c26b7055faaded4aa91"
+},
+{
+"path": "after/PF_XBTUSD_1795139666623.parquet",
+"bytes": 13286,
+"sha256": "e44da8a32d6eed1cdb115514573931ecc3c86e9c5a3c7c03b56ab63532f2ffad"
+},
+{
+"path": "after/PF_XBTUSD_1795143587460.parquet",
+"bytes": 10428,
+"sha256": "48a2b11e5ca3694eff7dc3b655757a50471e019cbf06cd879f85f3b0cf4a06eb"
+},
+{
+"path": "after/PF_XBTUSD_1795190602044.parquet",
+"bytes": 15312,
+"sha256": "22b23d380d6ee1e4d88cceb685e350659023a52006cb42d7914f36c7cf9cbd7a"
+},
+{
+"path": "after/PF_XBTUSD_1795200243216.parquet",
+"bytes": 13155,
+"sha256": "d6de2f3d758d7d45d503468e266656094db3475ab27daccefd025e8e1037ce6e"
+},
+{
+"path": "after/PF_XBTUSD_1795200417834.parquet",
+"bytes": 13410,
+"sha256": "440750e1ec2919d766763f9238050da5c7444e63eac6b6cc69a5f99801f136e0"
+},
+{
+"path": "after/PF_XBTUSD_1795200433777.parquet",
+"bytes": 13447,
+"sha256": "0bb663f099da94a1ebe4900a0a0b5eb7959cedb7903d2740345b58928c4c7ff2"
+},
+{
+"path": "after/PF_XBTUSD_1795200453139.parquet",
+"bytes": 13474,
+"sha256": "227b6fd14f8b8fc1c60f68ecda12011367dce7140903456a01111d40bfdde6e2"
+},
+{
+"path": "after/PF_XBTUSD_1795200455567.parquet",
+"bytes": 13470,
+"sha256": "4f10c1a702ce1aa6477c17e829f711053f54e94bfb15398e3982ad6829a6b1fe"
+},
+{
+"path": "after/PF_XBTUSD_1795202277439.parquet",
+"bytes": 13951,
+"sha256": "390311f9b82de6fdb41588ef09603db2ccbf661256a438e6e23d6d45fe330dba"
+},
+{
+"path": "after/PF_XBTUSD_1795230324754.parquet",
+"bytes": 13161,
+"sha256": "6bdc6e135d8f1a7776178b5e9e7dbcc6cdd8006f32d55c9250852174e9110fda"
+},
+{
+"path": "after/PF_XBTUSD_1795231887949.parquet",
+"bytes": 15239,
+"sha256": "b5b1902706b6bd639b2f496da045191a28b42b1ec4ea8c21aaa03a99e8ee3c38"
+},
+{
+"path": "after/PF_XBTUSD_1795231950956.parquet",
+"bytes": 15321,
+"sha256": "21e3fa93cf90500f24921f0f19ea4780a06b49f37ff8d44a6a01f8b7aef31762"
+},
+{
+"path": "after/PF_XBTUSD_1795232665429.parquet",
+"bytes": 16312,
+"sha256": "dc1e8a0cb2365c9db7c21820199ae30c777912094d51b4be3e9551fb6c5150ed"
+},
+{
+"path": "after/PF_XBTUSD_1795233838238.parquet",
+"bytes": 15614,
+"sha256": "df9c1e31b123a45a3a3f241d7ac15b0ab28042a11ce930e7391f9b917cdcb41f"
+},
+{
+"path": "after/PF_XBTUSD_1795234038184.parquet",
+"bytes": 15429,
+"sha256": "38ed13dc623df852a971d8faae5b42c8e354d9cda906cefdf940a5a8ed497789"
+},
+{
+"path": "after/PF_XBTUSD_1795241775041.parquet",
+"bytes": 15317,
+"sha256": "229999c33cf78e510562d0e71772edf709f9d4c6c2d92ad54886d240b1851c8d"
+},
+{
+"path": "after/PF_XBTUSD_1795264532729.parquet",
+"bytes": 12094,
+"sha256": "e40e807c9746a22f321813a9200f91a7d82b046c7d34a951ba37db900d940623"
+},
+{
+"path": "after/PF_XBTUSD_1795264533285.parquet",
+"bytes": 12088,
+"sha256": "c85f9306f423688714a037d0ab7b3a1c92407ddfeae866b10f3e2a9be28d3a7b"
+},
+{
+"path": "after/PF_XBTUSD_1795266461035.parquet",
+"bytes": 13225,
+"sha256": "a1c590d7a1d43f4d538a410a442b68aa124f7cdefaa1af5514728eb89eacc4cd"
+},
+{
+"path": "after/PF_XBTUSD_1795268197730.parquet",
+"bytes": 14709,
+"sha256": "186b26549360a734958f825c4a6968878f9172a09a1062797bf7e28948741279"
+},
+{
+"path": "after/PF_XBTUSD_1795274176382.parquet",
+"bytes": 12450,
+"sha256": "9d5b49b56338a19190eb4922ab3b4353481ca9001d46dac4fe5c571ef519958e"
+},
+{
+"path": "after/PF_XBTUSD_1795274260452.parquet",
+"bytes": 12379,
+"sha256": "96eb0458f9590e74799b406b52feefbf395e629d85bc1d777fd7088b19377322"
+},
+{
+"path": "after/PF_XBTUSD_1795274415739.parquet",
+"bytes": 12312,
+"sha256": "8345c1fa42a0fc5f1cc8c695a2e5b8ecce55c9eb6354fd45d870753e803c32eb"
+},
+{
+"path": "after/PF_XBTUSD_1795335884926.parquet",
+"bytes": 13617,
+"sha256": "d74eb3043fac51b4de839a20fa37afb0f95cb2608a62fb18c17fea7540960790"
+},
+{
+"path": "after/PF_XBTUSD_1795336549428.parquet",
+"bytes": 12861,
+"sha256": "cb8b14685156b9ffe8cd8bce34e22af14ce3d9a2f5e255b4ae68a3291cdca5fc"
+},
+{
+"path": "after/PF_XBTUSD_1795404092204.parquet",
+"bytes": 13471,
+"sha256": "63b58e4eb2e9f628ff4003b40b181143afa6f1cf38a28041e9438f64c4f26d9e"
+},
+{
+"path": "after/PF_XBTUSD_1795404092707.parquet",
+"bytes": 13471,
+"sha256": "63b58e4eb2e9f628ff4003b40b181143afa6f1cf38a28041e9438f64c4f26d9e"
+},
+{
+"path": "after/PF_XBTUSD_1795442160291.parquet",
+"bytes": 14646,
+"sha256": "f38dd4c89f1b8e93829d569228226db8a73119b70470671b383d023562782ad4"
+},
+{
+"path": "after/PF_XBTUSD_1795442249837.parquet",
+"bytes": 14906,
+"sha256": "02b4c2feefa469203b191a6974928c17d0523978531c65d91fa3d2ada73a9031"
+},
+{
+"path": "after/PF_XBTUSD_1795442346129.parquet",
+"bytes": 15403,
+"sha256": "dfe4d5289d31f3b027a544b41942a167680dd0a09d01efed72cb6f1d75ea4684"
+},
+{
+"path": "after/PF_XBTUSD_1795443936443.parquet",
+"bytes": 16439,
+"sha256": "07925ea68eee184250fdd4f683084e1678910dc2745a5513cd7bac1a6e74f515"
+},
+{
+"path": "after/PF_XBTUSD_1795445318136.parquet",
+"bytes": 15551,
+"sha256": "24e8c6f33fb323964d7243efaf4fc74f6715284e09f157abeee0f704b820d292"
+},
+{
+"path": "after/PF_XBTUSD_1795571538426.parquet",
+"bytes": 11623,
+"sha256": "eb49f20e51a96b1a2c84839ec57970d73cba4231077e112e641aa4b3d8feaa41"
+},
+{
+"path": "after/PF_XBTUSD_1795617250388.parquet",
+"bytes": 15317,
+"sha256": "859ff4908723d1825faee2fad9e30aab93fe27b25e5e95dacd53d1fb05cfee6b"
+},
+{
+"path": "after/PF_XBTUSD_1795618677068.parquet",
+"bytes": 14715,
+"sha256": "d71a1a820d7ee48dacfea45b48a41552b09e54c3c7de5bd2ce69673a799115b6"
+},
+{
+"path": "after/PF_XBTUSD_1795618890118.parquet",
+"bytes": 14496,
+"sha256": "41c0c4caf2ced96c1b49954d8a26b3f2c6da80fe24a2d3607a83402b7967eca2"
+},
+{
+"path": "after/PF_XBTUSD_1795652192451.parquet",
+"bytes": 12433,
+"sha256": "8116021f18585146c50cefed8736e53588dc55749aa4816838e0c3ae2900e007"
+},
+{
+"path": "after/PF_XBTUSD_1795745254376.parquet",
+"bytes": 12819,
+"sha256": "184f5be8729c3c4f14a37fa468a7f368f315960552fa881a304896769f7acf16"
+},
+{
+"path": "after/PF_XBTUSD_1795746386514.parquet",
+"bytes": 12748,
+"sha256": "6e3d7316701fcd060e358be3ef2cd91bd08b052e7a2fa61482185272dae3b111"
+},
+{
+"path": "after/PF_XBTUSD_1795746387475.parquet",
+"bytes": 12750,
+"sha256": "4f2fb8de0a9e128bfe970137483f98f5b56e2b98dc7c489ac1815684f6f5167e"
+},
+{
+"path": "after/PF_XBTUSD_1795790536534.parquet",
+"bytes": 16239,
+"sha256": "ea26c2807b93cd3b660b3ade01efd0e234568932e4adc4ce45037bdac43bb0ec"
+},
+{
+"path": "after/PF_XBTUSD_1795940545927.parquet",
+"bytes": 10331,
+"sha256": "eb3c078008b3015ad39ecc84b70e35877e610c5c695aedc8a4eab6d8ef547a13"
+},
+{
+"path": "after/PF_XBTUSD_1795940571955.parquet",
+"bytes": 10367,
+"sha256": "279fce4f7795421e35107b7473aa1e71ea5c7cabc5ddac5b2932fe8180fbaf88"
+},
+{
+"path": "after/PF_XBTUSD_1795947450658.parquet",
+"bytes": 9129,
+"sha256": "842605cd574010a2dc1c4bed13b762205c3fb03cbe82517611e7af28bf327908"
+},
+{
+"path": "after/PF_XBTUSD_1795958559381.parquet",
+"bytes": 12203,
+"sha256": "1b354fe5d9a674d5a5a0fdfc0a169e00341037758f0316a9544a23f02d0e6ef1"
+},
+{
+"path": "after/PF_XBTUSD_1795958599256.parquet",
+"bytes": 12238,
+"sha256": "995c576674d60f7af155a47b39db9590663f3ffe19a1b7b22d41a710cc167ad8"
+},
+{
+"path": "after/PF_XBTUSD_1795976138018.parquet",
+"bytes": 9546,
+"sha256": "18a812fd1c7381df8e91aa48c6419f7509cba0024a12d1ffc888dafdeafa4a93"
+},
+{
+"path": "after/PF_XBTUSD_1795976204533.parquet",
+"bytes": 9556,
+"sha256": "a3e064388081a4a2dae948037fbfdf67f982e8ec75a329d14938140405eee684"
+},
+{
+"path": "after/PF_XBTUSD_1795987934459.parquet",
+"bytes": 10541,
+"sha256": "5549e5d368c82a67668b74510606d5a33daceebcb8cc5a7028f7a6019d0331f4"
+},
+{
+"path": "after/PF_XBTUSD_1796050333138.parquet",
+"bytes": 13789,
+"sha256": "1fea045dc393d61583a9e2f0a5ece8bdcc7c5305314bfe26c2cad86a5d2ec006"
+},
+{
+"path": "after/PF_XBTUSD_1796077042343.parquet",
+"bytes": 10157,
+"sha256": "28dfc38d1dc49db0d7c2e074f8ea3f806b70d14d9dad6f0faa36814e9c8522e0"
+},
+{
+"path": "after/PF_XBTUSD_1796164629898.parquet",
+"bytes": 10172,
+"sha256": "2207635d754711189520aa23e08041a987453c94cc58867bdb59373306a93d02"
+},
+{
+"path": "after/PF_XBTUSD_1796198483306.parquet",
+"bytes": 11038,
+"sha256": "012c4c5e30c1d624aaa0e06d989be1a4efeb3b93cc76a3b119b184af8a023f11"
+},
+{
+"path": "after/PF_XBTUSD_1796220672408.parquet",
+"bytes": 11158,
+"sha256": "2b10354d4c0d874fef32ac0e113f9daea4772a0c2268966d23e0c042e023523b"
+},
+{
+"path": "after/PF_XBTUSD_1796253731274.parquet",
+"bytes": 10174,
+"sha256": "7f35d56b324972b94af4e42281f60255ded703e6df4d8aa6cb3f7355d8fe77e2"
+},
+{
+"path": "after/PF_XBTUSD_1796275426751.parquet",
+"bytes": 13574,
+"sha256": "4e8b3a5505613cf03d6edf7df18d8e5af5da5ad2e8413b75f85e76a432d7aa7f"
+},
+{
+"path": "after/PF_XBTUSD_1796278671016.parquet",
+"bytes": 15306,
+"sha256": "678306b27fa3cba71da8e2cd0ca639cc23b58fe8b8dab66c400aebbed6e5ea4e"
+},
+{
+"path": "after/PF_XBTUSD_1796282811610.parquet",
+"bytes": 14066,
+"sha256": "854abe354e52d286452ce9e8f89fc6895f6380e08bc547a8f7af2073044a3b3c"
+},
+{
+"path": "after/PF_XBTUSD_1796288680304.parquet",
+"bytes": 13881,
+"sha256": "72e5598339f73b30fbedfba721bbd5324d66a1602099f1ab54f6ac84165b521b"
+},
+{
+"path": "after/PF_XBTUSD_1796289853356.parquet",
+"bytes": 15828,
+"sha256": "5d0ca32063470f56bb88d58e45e7893f38644fa6aed8450c2dd9d1fdfb48c0c1"
+},
+{
+"path": "after/PF_XBTUSD_1796290665401.parquet",
+"bytes": 16618,
+"sha256": "e0d2d2e6fc92c13f50c1366fd84904e08df7f99126fb466fd385413da3a0948c"
+},
+{
+"path": "after/PF_XBTUSD_1796290752123.parquet",
+"bytes": 16729,
+"sha256": "c44fe2c87221ff0715bd94ba79b340c3ce1ff686d9bab2c18c54003e4fd29b0f"
+},
+{
+"path": "after/PF_XBTUSD_1796290793533.parquet",
+"bytes": 16762,
+"sha256": "fadc3bddea935fd819de67f1b812a8164d5f90011adf0c92e693cda7176dc3f3"
+},
+{
+"path": "after/PF_XBTUSD_1796291369099.parquet",
+"bytes": 16700,
+"sha256": "69ba7c3ac31ee73e29b94c7f1e531d7e09f31c2e5b204e15c355086bf24ea0ff"
+},
+{
+"path": "after/PF_XBTUSD_1796291498141.parquet",
+"bytes": 16598,
+"sha256": "f04ac4872f7d4c547407462f5d1814c87848ca71d635325f25b42ecb01155c3c"
+},
+{
+"path": "after/PF_XBTUSD_1796291541589.parquet",
+"bytes": 16552,
+"sha256": "d97720f3fff848c21a4ca21d29c9c7e76721640532d25efa4f1d3111ab5b3e46"
+},
+{
+"path": "after/PF_XBTUSD_1796291580216.parquet",
+"bytes": 16514,
+"sha256": "0910cc2dda14468a2bffd4a8225c74acc4ef53bd26be8193bf703f9254c09d57"
+},
+{
+"path": "after/PF_XBTUSD_1796291667258.parquet",
+"bytes": 16390,
+"sha256": "b25ad12d24e1e53049ad3f9186dd48786d3c6c169b41363159fdba8c665aee50"
+},
+{
+"path": "after/PF_XBTUSD_1796291679251.parquet",
+"bytes": 16393,
+"sha256": "d2b5237cd03c03227a20eb1233091b88b6b33b7a64badf3b54bf753ac561e65d"
+},
+{
+"path": "after/PF_XBTUSD_1796291844848.parquet",
+"bytes": 16261,
+"sha256": "fd86d960fcf2b9703897995331de4531600a8b82750d71e38769f18942acffb6"
+},
+{
+"path": "after/PF_XBTUSD_1796292135137.parquet",
+"bytes": 16006,
+"sha256": "444d097f1df0bf03a7a3d6aa4885de2a53ca553622e1f7202cb16ef55645259a"
+},
+{
+"path": "after/PF_XBTUSD_1796294048029.parquet",
+"bytes": 15265,
+"sha256": "8c5c8e6703c525e6e695200bcbc05cc0e9ab486d28767419d53fc65d592addc8"
+},
+{
+"path": "after/PF_XBTUSD_1796294715612.parquet",
+"bytes": 14495,
+"sha256": "0869ae7db41608f078c9c7f11f87e2781b7b47c1335e6c6893aa955454a81933"
+},
+{
+"path": "after/PF_XBTUSD_1796298997502.parquet",
+"bytes": 15863,
+"sha256": "3a8a2a611c5e77c67a3cb3f9b52a32e92cf7acab048f9eb9b7bbdf509628ca33"
+},
+{
+"path": "after/PF_XBTUSD_1796299175172.parquet",
+"bytes": 16136,
+"sha256": "d34f325d21f18361b4fcf81b87f018a9747b173a59bc933adb03f556a3095694"
+},
+{
+"path": "after/PF_XBTUSD_1796299709962.parquet",
+"bytes": 16424,
+"sha256": "0331cc46ae61aeda4a91157280ac5e62f4e9f9b7aea879aa9b5ea8cca100bed3"
+},
+{
+"path": "after/PF_XBTUSD_1796299820693.parquet",
+"bytes": 16434,
+"sha256": "8d5b4ede1bc9a0e27ca69bfbc3d384295f4c38cd917de505f9acb2a38ae0c2be"
+},
+{
+"path": "after/PF_XBTUSD_1796299825212.parquet",
+"bytes": 16451,
+"sha256": "9c7ebbd72d052f4daf9167c8a5fd843812e02582ccbfa37fd6dd3c805cef388e"
+},
+{
+"path": "after/PF_XBTUSD_1796299835413.parquet",
+"bytes": 16435,
+"sha256": "7cb7b4447c84cfddd2a5533210a3f03355dcb97a9221e26ecaaf5264b1595b23"
+},
+{
+"path": "after/PF_XBTUSD_1796300044787.parquet",
+"bytes": 16472,
+"sha256": "cc63952fa735e95902f547780be7d6a38d1bb0ef4571a0aa9a8cc64a4fd0d1c8"
+},
+{
+"path": "after/PF_XBTUSD_1796300131720.parquet",
+"bytes": 16530,
+"sha256": "73c1bf4afbc4ecd6966d70e31cbda17f994db81ea06e85eff549f3756afad7c8"
+},
+{
+"path": "after/PF_XBTUSD_1796300177682.parquet",
+"bytes": 16537,
+"sha256": "098dbea12d06378321873333cce01dcea66dc1527dba353e16825e46c0ba352a"
+},
+{
+"path": "after/PF_XBTUSD_1796300308868.parquet",
+"bytes": 16572,
+"sha256": "2bd3b775aaf722ea5b17bb433ebebd36e75b3b675e4c59f63ac1c3dbc81dbe19"
+},
+{
+"path": "after/PF_XBTUSD_1796302526222.parquet",
+"bytes": 16447,
+"sha256": "36c84d92d146d4182b48e395a60807e89c20af9fd2d0be0778b71945f0256d55"
+},
+{
+"path": "after/PF_XBTUSD_1796302527696.parquet",
+"bytes": 16442,
+"sha256": "6f8dc59f19b05b54218e5be1f8a3b0ac57a37a0e6b53d70d0d4725da7dc38a13"
+},
+{
+"path": "after/PF_XBTUSD_1796305679245.parquet",
+"bytes": 16481,
+"sha256": "6d72a56bf724823c78f11c4a38db7c0fd226ac54ea4b38ecb101adffbfbddd35"
+},
+{
+"path": "after/PF_XBTUSD_1796309168266.parquet",
+"bytes": 16352,
+"sha256": "7bb2a1db0910fd7e6ddb55ea0f386bdddb80d98bea71219b09125b99fd4e6df9"
+},
+{
+"path": "after/PF_XBTUSD_1796311035988.parquet",
+"bytes": 16181,
+"sha256": "9b5d364afe883e6fa4a2211f909debff78f81f8bf39016cc405fe8739954509e"
+},
+{
+"path": "after/PF_XBTUSD_1796311988602.parquet",
+"bytes": 15883,
+"sha256": "1d313c28823547679f53509ba322dc91b0581066290680f918074bd139e23f87"
+},
+{
+"path": "after/PF_XBTUSD_1796311990488.parquet",
+"bytes": 15881,
+"sha256": "e2d3c3cfd656d615b238b314b1c0cd8bd2c87b81c43ca6d5a7c6ecd3fac1348b"
+},
+{
+"path": "after/PF_XBTUSD_1796321565675.parquet",
+"bytes": 16212,
+"sha256": "17a65200d315836456f6fbcb1a8a7e2e2de7cd05e3e1fa377addc999ddfec9ac"
+},
+{
+"path": "after/PF_XBTUSD_1796328632048.parquet",
+"bytes": 16489,
+"sha256": "1638dd84d6ca1e5463113ba7f67b864aff66fb254ec3372912accec64e6c70a4"
+},
+{
+"path": "after/PF_XBTUSD_1796328824445.parquet",
+"bytes": 16529,
+"sha256": "50f06bcccbcf72bf294ec3c58ed4f91a8e78e41ee2cd2799dbaeaff0ea91e79b"
+},
+{
+"path": "after/PF_XBTUSD_1796328895609.parquet",
+"bytes": 16563,
+"sha256": "991fdaa2840610ac6889fa2f6315967805f03fb115960a54f6c287b6b9d7ba04"
+},
+{
+"path": "after/PF_XBTUSD_1796330602748.parquet",
+"bytes": 15994,
+"sha256": "4549449a8cd2a0acaf3779fcfa6ed6611b024a1573f35066496339c041cd91e0"
+},
+{
+"path": "after/PF_XBTUSD_1796340478530.parquet",
+"bytes": 14331,
+"sha256": "593688009d101a31c45ef9ee9abc524aa56fd38e93ca74def5201a8e387334bc"
+},
+{
+"path": "after/PF_XBTUSD_1796386889345.parquet",
+"bytes": 14631,
+"sha256": "3d21a392cb86c48fe8d59e5f86999a85dabd9f658e12d9a8bd2f09420d0429d8"
+},
+{
+"path": "after/PF_XBTUSD_1796387357574.parquet",
+"bytes": 14580,
+"sha256": "d45da62878677021dbea777268a233b9e50542b3db8f401eb2d98bcd654444ac"
+},
+{
+"path": "after/PF_XBTUSD_1796393714214.parquet",
+"bytes": 15772,
+"sha256": "88f69366256ae0ec1769e91f2492d86ea79bad5ea9c8bca2f189b1d7e96eab6c"
+},
+{
+"path": "after/PF_XBTUSD_1796401418574.parquet",
+"bytes": 14812,
+"sha256": "c4a25f854915dcfee5d8175e77cee95792eec097dff1f7bbf8703bbb9fdc7f54"
+},
+{
+"path": "after/PF_XBTUSD_1796401948202.parquet",
+"bytes": 14488,
+"sha256": "08531d98805729552f03a06283e46c66f5252ffbaf8f3e423293fc34b3a8a7f0"
+},
+{
+"path": "after/PF_XBTUSD_1796407222911.parquet",
+"bytes": 15868,
+"sha256": "4410506bfb3ed2dfbb9ce977d36d65d79921a50e507e0958935a28d97383db04"
+},
+{
+"path": "after/PF_XBTUSD_1796407276800.parquet",
+"bytes": 15904,
+"sha256": "448629e103c5399ce2efd39565344094c03f98c1136fd740a4fe27cd9c15897d"
+},
+{
+"path": "after/PF_XBTUSD_1796407354889.parquet",
+"bytes": 15961,
+"sha256": "7a8f24fbdbaa4c9441f5de26b05918f2342d7758eb08091fa0422afd669baf84"
+},
+{
+"path": "after/PF_XBTUSD_1796410419374.parquet",
+"bytes": 15795,
+"sha256": "2445daa96adf31e5e48c70296d9ab970800d058970df33f5a7f897e547146998"
+},
+{
+"path": "after/PF_XBTUSD_1796410603197.parquet",
+"bytes": 15813,
+"sha256": "e4c185efbf7e31cc1706b98cea49681e00aaa9cb61b8f1496faa3c05a217edb1"
+},
+{
+"path": "after/PF_XBTUSD_1796414572215.parquet",
+"bytes": 16486,
+"sha256": "ac8509118d82e8f9f2720afc4a6c11586fd4c94cc556270f59422eca64c362b3"
+},
+{
+"path": "after/PF_XBTUSD_1796415378043.parquet",
+"bytes": 16540,
+"sha256": "f26279c00ae97b34ba5fa292126579cd997711cb51309b236f4d8d6f0300e9a2"
+},
+{
+"path": "after/PF_XBTUSD_1796415850401.parquet",
+"bytes": 16519,
+"sha256": "f2d1ca517f15341d2e9ab4d137247a8ec8b71e51e7b9265934289cd1021e7167"
+},
+{
+"path": "after/PF_XBTUSD_1796416166224.parquet",
+"bytes": 16577,
+"sha256": "f0984c247ebf565943a12c0a5bb4a58c1c9be6679e72d46eedce9992aee06909"
+},
+{
+"path": "after/PF_XBTUSD_1796416300748.parquet",
+"bytes": 16627,
+"sha256": "182808706238fcfbd554c20532b76be81d4d0f33578bce68df3fc10c6ea603c7"
+},
+{
+"path": "after/PF_XBTUSD_1796416527413.parquet",
+"bytes": 16624,
+"sha256": "89c684ecc7717d78de896b4726c02b60041fcf292bbd9b39019dccf4e9dab3fb"
+},
+{
+"path": "after/PF_XBTUSD_1796417175071.parquet",
+"bytes": 16228,
+"sha256": "ed23dfd8c2a6bd3f11639e38e93db17b88a9682133e313849da9bd36955bbc3b"
+},
+{
+"path": "after/PF_XBTUSD_1796420101376.parquet",
+"bytes": 15892,
+"sha256": "1a5cd485b802604b2e5b6114ffe2dc9d952994e2bbf2ec6faef298c192a3a993"
+},
+{
+"path": "after/PF_XBTUSD_1796421780485.parquet",
+"bytes": 15897,
+"sha256": "a3dadb1f710201f86d8b448a6cf7b4ed585b3c035e581a757db3859932978902"
+},
+{
+"path": "after/PF_XBTUSD_1796424036233.parquet",
+"bytes": 16858,
+"sha256": "cae5c44c44c560c0cf4596028882497b109b602faf940e377191b2fed36c47ef"
+},
+{
+"path": "after/PF_XBTUSD_1796424339832.parquet",
+"bytes": 17051,
+"sha256": "4d3f43a64ff7f49e7f108cb1c6a322ccbc89dda683b13f8dc972b6412a092891"
+},
+{
+"path": "after/PF_XBTUSD_1796424423184.parquet",
+"bytes": 17063,
+"sha256": "e3a6523d82d22d9782ef5b14b89d9d3449513fce759f066f9aba0620d941a8e5"
+},
+{
+"path": "after/PF_XBTUSD_1796424423872.parquet",
+"bytes": 17063,
+"sha256": "e3a6523d82d22d9782ef5b14b89d9d3449513fce759f066f9aba0620d941a8e5"
+},
+{
+"path": "after/PF_XBTUSD_1796424424941.parquet",
+"bytes": 17055,
+"sha256": "4aa3cf77070559e38d56ca5591967e0a26422bf24be1854100024eb1863aa591"
+},
+{
+"path": "after/PF_XBTUSD_1796424427858.parquet",
+"bytes": 17054,
+"sha256": "64b585b63be3f184156b011c201ae41107a2cce9d01a5ca20f66d9bb58e67754"
+},
+{
+"path": "after/PF_XBTUSD_1796424431401.parquet",
+"bytes": 17070,
+"sha256": "23c6c0026a99e24e6229c2eafd46f6eef23610cdcb4b34e2d278956eb2f7f3ae"
+},
+{
+"path": "after/PF_XBTUSD_1796424438410.parquet",
+"bytes": 17082,
+"sha256": "75b70f0720d717a1141a8a7d2fbc4ea80e2965244e4b6bd0782e48e43d682b7e"
+},
+{
+"path": "after/PF_XBTUSD_1796424518429.parquet",
+"bytes": 17116,
+"sha256": "3ee503d576ae4b41a4b06233d8e470281abbe986f78b0f33466986569deeb98d"
+},
+{
+"path": "after/PF_XBTUSD_1796424546888.parquet",
+"bytes": 17128,
+"sha256": "9505a238b22b444c30ec9341639eba25db8c0e2377166f6d633bda1c340ec556"
+},
+{
+"path": "after/PF_XBTUSD_1796424556358.parquet",
+"bytes": 17125,
+"sha256": "b1da03065e18a8b60a62985e0584806b2dd5e8d5a4c706dfd61782c1d04a4bff"
+},
+{
+"path": "after/PF_XBTUSD_1796424580309.parquet",
+"bytes": 17132,
+"sha256": "79dd1e1e2a8bc9f1f99f87ae12073791335e44caf90c58dcfa0d9c822387b534"
+},
+{
+"path": "after/PF_XBTUSD_1796424580414.parquet",
+"bytes": 17132,
+"sha256": "79dd1e1e2a8bc9f1f99f87ae12073791335e44caf90c58dcfa0d9c822387b534"
+},
+{
+"path": "after/PF_XBTUSD_1796425566995.parquet",
+"bytes": 17160,
+"sha256": "c20dfc856ccf2f0cd5e0cdda49d52045d8cf43834d005b97637a9df65aea85c6"
+},
+{
+"path": "after/PF_XBTUSD_1796425610767.parquet",
+"bytes": 17150,
+"sha256": "fdc0d31a1d28e317ea4e18d5e6f569bd31fff67437d9849f062ad23ac44c9504"
+},
+{
+"path": "after/PF_XBTUSD_1796425631540.parquet",
+"bytes": 17137,
+"sha256": "011bc2ef93b467b0df97bf97ee67fd50966591b337e2d9c28d6fda958b8c4283"
+},
+{
+"path": "after/PF_XBTUSD_1796425638419.parquet",
+"bytes": 17126,
+"sha256": "f0eabd5fc905b5433f757f6d31e45cc9a941ac878829aa74a30cd02aa9cf050b"
+},
+{
+"path": "after/PF_XBTUSD_1796425642408.parquet",
+"bytes": 17129,
+"sha256": "c4f112f0fef574af5528abcaec3049daf7663252a8700fd92ca82a994daf3286"
+},
+{
+"path": "after/PF_XBTUSD_1796425739477.parquet",
+"bytes": 17178,
+"sha256": "79c7dabee90cd16c4e3c81c5a51377e68c75e7ef4c6873de57b90adb5f0e3702"
+},
+{
+"path": "after/PF_XBTUSD_1796425742525.parquet",
+"bytes": 17164,
+"sha256": "39c9745cbf8be3e72e4dd96934e32c677f28a57c1373af6e648f691cc7083051"
+},
+{
+"path": "after/PF_XBTUSD_1796425750041.parquet",
+"bytes": 17169,
+"sha256": "d1aaf9ecc5f805cbc01470b2e9ddb9540f3be675212bbd43d67c85d40cb90455"
+},
+{
+"path": "after/PF_XBTUSD_1796425759431.parquet",
+"bytes": 17188,
+"sha256": "0f9ed6c6e01d3663b7145135e0c60049fa463a94f6f0b4aee0a6b99bb0a0a9b8"
+},
+{
+"path": "after/PF_XBTUSD_1796425777134.parquet",
+"bytes": 17170,
+"sha256": "e149348e6d0864cc054ff2a7f935266e187f571ae22494f0433b5533ca94e18a"
+},
+{
+"path": "after/PF_XBTUSD_1796426210410.parquet",
+"bytes": 17110,
+"sha256": "a5055b7fdbb87ebe7b623c248e1563a2dc24120b755d8ea4cd369043a0efce32"
+},
+{
+"path": "after/PF_XBTUSD_1796427558064.parquet",
+"bytes": 16852,
+"sha256": "98ed259e410490598236197b891f84121c556832103978fd08842086f7927fdd"
+},
+{
+"path": "after/PF_XBTUSD_1796429818982.parquet",
+"bytes": 16513,
+"sha256": "bd3736cdcca5af30f5cf7e26dbe6e3943179bfa911112fac598f65b021ba5d3f"
+},
+{
+"path": "after/PF_XBTUSD_1796435701548.parquet",
+"bytes": 16665,
+"sha256": "4eafccf76fad672827698ce8059a36a469aa0c2ba981aee8318743d16afa002b"
+},
+{
+"path": "after/PF_XBTUSD_1796436730570.parquet",
+"bytes": 16691,
+"sha256": "945e88e147add3430224d7cf9ea73cb1dd68aac6717e96bfb287334b0f88d4bf"
+},
+{
+"path": "after/PF_XBTUSD_1796439943352.parquet",
+"bytes": 15970,
+"sha256": "445faba28ea7bb03cee792c046776fb4fcd99df9682ab0e57bd6cc240a01c835"
+},
+{
+"path": "after/PF_XBTUSD_1796447331386.parquet",
+"bytes": 15143,
+"sha256": "f54950010eb3d15cfb1c0c0b35cf6fe875f199c459185cb1568842a68e886036"
+},
+{
+"path": "after/PF_XBTUSD_1796448157088.parquet",
+"bytes": 14640,
+"sha256": "ecb03d93926d6d7ad4926d57e13a969a0ac56f656716f71ee1b265ec6f333c8d"
+},
+{
+"path": "after/PF_XBTUSD_1796466562777.parquet",
+"bytes": 16430,
+"sha256": "102e5c22634907b6147aa6b4b504b46b5442946c3bf63fb8b877d4c9add04f3a"
+},
+{
+"path": "after/PF_XBTUSD_1796466656012.parquet",
+"bytes": 16443,
+"sha256": "755afc6441deed47a988b58ffaf20a49cf647b56a04f3ab245d15682d1c0a326"
+},
+{
+"path": "after/PF_XBTUSD_1796466981335.parquet",
+"bytes": 16865,
+"sha256": "9ecfb596a53a9355eaa2c490ed8bdfcd5e85089540929289cd67b11273805606"
+},
+{
+"path": "after/PF_XBTUSD_1796468003179.parquet",
+"bytes": 16720,
+"sha256": "67625c3e94ccfc0b0b5a5743ea48969e03031c14b8336f8bcc9c2f17890b1630"
+},
+{
+"path": "after/PF_XBTUSD_1796471316077.parquet",
+"bytes": 16342,
+"sha256": "8a3a8a408f53657f4e6f354d09947a3e60bbf24a59b0674d4bfa760a4021e393"
+},
+{
+"path": "after/PF_XBTUSD_1796473526377.parquet",
+"bytes": 16778,
+"sha256": "f56eb3669cb7f30ab4066b62122d43e3e0c9794d97979c3406dbdf5677d6b941"
+},
+{
+"path": "after/PF_XBTUSD_1796474281941.parquet",
+"bytes": 16833,
+"sha256": "059c158899c72d2b17daaeef1788dc4078fad4b56c1c84df6a271247f9fe75b3"
+},
+{
+"path": "after/PF_XBTUSD_1796475329303.parquet",
+"bytes": 16771,
+"sha256": "6a33edf2e9e925cb2194fb5d526c5b428a5d52e571ad0f9306671d88018a22e7"
+},
+{
+"path": "after/PF_XBTUSD_1796475331717.parquet",
+"bytes": 16777,
+"sha256": "6cb7c07983a49345dcf05077910b4448f0e041496bbb2e652084951c5c9788f9"
+},
+{
+"path": "after/PF_XBTUSD_1796475445167.parquet",
+"bytes": 16769,
+"sha256": "b5784c319bbc51efca49ef71d4f4eea0dd555189838e60d6e540191a39b76cb2"
+},
+{
+"path": "after/PF_XBTUSD_1796476115564.parquet",
+"bytes": 16528,
+"sha256": "59a379be24add5c7e6a59c80ee3646bed1f01605079a09fbe14bce01202e5429"
+},
+{
+"path": "after/PF_XBTUSD_1796476379500.parquet",
+"bytes": 16521,
+"sha256": "dee9353515fc203a0ad6438a45560efa9e9de0b57de9d97fe2e52bdfdf5516aa"
+},
+{
+"path": "after/PF_XBTUSD_1796477409650.parquet",
+"bytes": 16496,
+"sha256": "661f1f5285552b5fff0af6cc9485a9b7beab5a19bc7b40209c98d4bd7bfd0552"
+},
+{
+"path": "after/PF_XBTUSD_1796477893658.parquet",
+"bytes": 16549,
+"sha256": "bfbb85458f2384432c4b2197ada605b152e26fc9d7d69f25546fd807a2be41a1"
+},
+{
+"path": "after/PF_XBTUSD_1796478289616.parquet",
+"bytes": 16703,
+"sha256": "1d11af874d65721c3dd3d1a3618db1c5d018472fac2c9ad02f035a30263f4201"
+},
+{
+"path": "after/PF_XBTUSD_1796479675414.parquet",
+"bytes": 16681,
+"sha256": "a1743825bf855b428da70e273db069ab6d826d2d1bb59a3c97a30169ed551baf"
+},
+{
+"path": "after/PF_XBTUSD_1796480384050.parquet",
+"bytes": 16598,
+"sha256": "58e3d6cd99664662694cf53f8a32f0d173cf4118df3f5230aebea6aa14054fe3"
+},
+{
+"path": "after/PF_XBTUSD_1796483581274.parquet",
+"bytes": 16253,
+"sha256": "ca4a6c90dbec7445962274e92476ede6739d29abf51383a71fa3d0e23e7bc294"
+},
+{
+"path": "after/PF_XBTUSD_1796488843027.parquet",
+"bytes": 16344,
+"sha256": "f5479ef6ffd3d4c772883e1e2db352565b8051befa01e2200b1e58d1dc75d82b"
+},
+{
+"path": "after/PF_XBTUSD_1796491351692.parquet",
+"bytes": 16580,
+"sha256": "4d8ce4b3a3def00339f2e936cfe824b397ceda2c91a37f6a4d793dcb552bc2ca"
+},
+{
+"path": "after/PF_XBTUSD_1796491352291.parquet",
+"bytes": 16577,
+"sha256": "c2d6faf84367113fef0d2970c1e5c4b9db9fa909260afa98e09c80fe3262029e"
+},
+{
+"path": "after/PF_XBTUSD_1796494653435.parquet",
+"bytes": 15893,
+"sha256": "dd45189066b54341d117c0444422ec69e63906851a3a23c2e5ae802d760b46fe"
+},
+{
+"path": "after/PF_XBTUSD_1796495492781.parquet",
+"bytes": 15344,
+"sha256": "0306258da822ccba858bd08fae9e60cc122b88e649ffd647f48285bd9776e9c1"
+},
+{
+"path": "after/PF_XBTUSD_1796499694196.parquet",
+"bytes": 15455,
+"sha256": "ab07a75fb192d737c8530ffc3b9e6f0c9023238141430f62330c744f3af484a4"
+},
+{
+"path": "after/PF_XBTUSD_1796510095456.parquet",
+"bytes": 13556,
+"sha256": "44e28d0a60217449ab3155b32e3193d17a872cbf0d3f3d69c7c1a9fbbf21a97a"
+},
+{
+"path": "after/PF_XBTUSD_1796526570905.parquet",
+"bytes": 14459,
+"sha256": "cfda8b9c0fb471e1352f57abe1bcb7750b1ae5f8f555aaee41ee0230ae1c92d3"
+},
+{
+"path": "after/PF_XBTUSD_1796527369011.parquet",
+"bytes": 14017,
+"sha256": "56b338f6cf2805194940807b036efc4806f29b8d3f17846e6dc276be7ceb3e67"
+},
+{
+"path": "after/PF_XBTUSD_1796540363519.parquet",
+"bytes": 12916,
+"sha256": "5a31a9b8ed489a9cd6114a102adfe960642fa54b39a9e4867aefdb003d160417"
+},
+{
+"path": "after/PF_XBTUSD_1796551398287.parquet",
+"bytes": 15108,
+"sha256": "ac6db7e27ce236e63e56a90e437d95cdecc95dc71b410f11e10243dc783af6f4"
+},
+{
+"path": "after/PF_XBTUSD_1796559564265.parquet",
+"bytes": 15527,
+"sha256": "c91026b196aa905a927624805de4fa51ac653edff37a87b90fb803a641d27a36"
+},
+{
+"path": "after/PF_XBTUSD_1796560152496.parquet",
+"bytes": 16119,
+"sha256": "4804c5539092803e3b6e0a1fdd3d5faaadc19f3b3000aab880bb14c904502952"
+},
+{
+"path": "after/PF_XBTUSD_1796560255910.parquet",
+"bytes": 16160,
+"sha256": "03d11588f9ae38ce919dbb27f506f9abdf7b1c9679998e24ab66515421e9fc70"
+},
+{
+"path": "after/PF_XBTUSD_1796560950603.parquet",
+"bytes": 16172,
+"sha256": "bea1d319f83fa3dd720fa20c731d94d74a93cc7c93a0c872eb4337ae046a7f4e"
+},
+{
+"path": "after/PF_XBTUSD_1796564503278.parquet",
+"bytes": 14850,
+"sha256": "56592662a228daf2704dc2f19dfcb2015e813142674c3f61c4c63aa8ca41a961"
+},
+{
+"path": "after/PF_XBTUSD_1796570811576.parquet",
+"bytes": 14741,
+"sha256": "728ee17d16d558469ef8c0232533f161a49ce2721803aea02c7ca2451ff3ed31"
+},
+{
+"path": "after/PF_XBTUSD_1796571162200.parquet",
+"bytes": 15068,
+"sha256": "93903308c8629b4d8ccf2952cb2af1229f230f3a1c4bf610e5fbe5524fb60c7a"
+},
+{
+"path": "after/PF_XBTUSD_1796574049954.parquet",
+"bytes": 14539,
+"sha256": "d649a053564fa63d5889efd8d88ecda50fef15359c6260066f9c4074b26d19b6"
+},
+{
+"path": "after/PF_XBTUSD_1796586346920.parquet",
+"bytes": 13323,
+"sha256": "ed426e64fc3c5eab1627507f6e330e67187ec58e15388068bf05529c29bb4409"
+},
+{
+"path": "after/PF_XBTUSD_1796596485147.parquet",
+"bytes": 13620,
+"sha256": "f1ddb4cb82b3fd9d7bc6b76801f7076bd9de28ac21817fb90d5d0055ec86a76d"
+},
+{
+"path": "after/PF_XBTUSD_1796608869319.parquet",
+"bytes": 15399,
+"sha256": "86cda5d865e032c2a50555e411208657724001f9374adb6f6006284ee5500f14"
+},
+{
+"path": "after/PF_XBTUSD_1796629298317.parquet",
+"bytes": 12144,
+"sha256": "46cf7afe2a01fe5a6c8c154b41971ebc8a2226e926f9f6d666b1d352ab534f6e"
+},
+{
+"path": "after/PF_XBTUSD_1796646527438.parquet",
+"bytes": 13633,
+"sha256": "ca6d11bef3dffae69eb0e35e1ebde0f294580217c6c65bca8dbd642ddccb9ecf"
+},
+{
+"path": "after/PF_XBTUSD_1796647354047.parquet",
+"bytes": 13718,
+"sha256": "36ad78a630d2920d0ac240d93e538e24bf38a675998dd64f04e704371c096642"
+},
+{
+"path": "after/PF_XBTUSD_1796655799397.parquet",
+"bytes": 16424,
+"sha256": "b71599b04956eac43ce48d620e2eb3947d247424ce856c6e8d6548ffc1b85472"
+},
+{
+"path": "after/PF_XBTUSD_1796657992934.parquet",
+"bytes": 15752,
+"sha256": "c7325839af2126d46423415891ea091ac4af13004be25f6f0f6b985f3ee452f3"
+},
+{
+"path": "after/PF_XBTUSD_1796753301243.parquet",
+"bytes": 14673,
+"sha256": "f24253ec6d9aa7d09d1fa41f8cc460aa566257efb325cf4ad8d73f5a71fce0e8"
+},
+{
+"path": "after/PF_XBTUSD_1796800090794.parquet",
+"bytes": 13349,
+"sha256": "f9dcbaae79cd3b53f850fc1be84e7b5602c77f93da73ff78b4298dbfdf6b690d"
+},
+{
+"path": "after/PF_XBTUSD_1796811707621.parquet",
+"bytes": 13048,
+"sha256": "71f96756b254030b5f12d26a05c92326bf5348716cf8458c8f7e0da5a503f1e5"
+},
+{
+"path": "after/PF_XBTUSD_1796819891807.parquet",
+"bytes": 14656,
+"sha256": "ab5bc5300104d04c7567fbf478f854cf24da4f65fa7e56a0ec901f6f83d7d617"
+},
+{
+"path": "after/PF_XBTUSD_1796827156396.parquet",
+"bytes": 15977,
+"sha256": "3ef3efbf51b2d396b7e3b269e40c72810ff1fae412dfc37e8cf702f6ba864e40"
+},
+{
+"path": "after/PF_XBTUSD_1796827156424.parquet",
+"bytes": 15977,
+"sha256": "3ef3efbf51b2d396b7e3b269e40c72810ff1fae412dfc37e8cf702f6ba864e40"
+},
+{
+"path": "after/PF_XBTUSD_1796836304564.parquet",
+"bytes": 12937,
+"sha256": "e4a727e9d0de610c5a9aef7fd6f486c14ed3d4b5b51885fed3f4547a1829302f"
+},
+{
+"path": "after/PF_XBTUSD_1796843116844.parquet",
+"bytes": 15752,
+"sha256": "7fffc6939b00be5d5859432acf074f95cfb0a1209390b0b89ffdb1f5d6806011"
+},
+{
+"path": "after/PF_XBTUSD_1796843196853.parquet",
+"bytes": 15917,
+"sha256": "8f85a742ccf93581345eb0a73e26d0a49a11fddb2da167140a8eb33fc2bed479"
+},
+{
+"path": "after/PF_XBTUSD_1796844979418.parquet",
+"bytes": 15985,
+"sha256": "2c83aba0282497ad6c39c3d55fac739c1c9b6be3adb109ef19a592866a5d5e2e"
+},
+{
+"path": "after/PF_XBTUSD_1796846842846.parquet",
+"bytes": 16143,
+"sha256": "34430331e078d18c7f4d95dd60c3e09fabbf91071e70940c223f6cc46575c59c"
+},
+{
+"path": "after/PF_XBTUSD_1796867318494.parquet",
+"bytes": 14177,
+"sha256": "d9045517ed6fc3c498c95455babb32830c83fb1247251928a4f27f032d8a0668"
+},
+{
+"path": "after/PF_XBTUSD_1796892579624.parquet",
+"bytes": 13568,
+"sha256": "1df033c1366551d9938a1aa921c1d2dc329b3c2d7808b79ebb3f6000431a7bfe"
+},
+{
+"path": "after/PF_XBTUSD_1796914963792.parquet",
+"bytes": 15941,
+"sha256": "1bf31f5e07724101a2c9cf113ff2f4fb723ed9fb1495fc9ad84e6f2a58f73154"
+},
+{
+"path": "after/PF_XBTUSD_1796958036270.parquet",
+"bytes": 12982,
+"sha256": "bd55f659e2a9e1e39c9413b5618f8de46dce6bab21b6fa91ffa303d8c75bd723"
+},
+{
+"path": "after/PF_XBTUSD_1796983347636.parquet",
+"bytes": 10986,
+"sha256": "3752c2c00fa16ef1b0241025063f06e3c2f1c6bad18bfd0ae2b03badf438c83e"
+},
+{
+"path": "after/PF_XBTUSD_1797004386091.parquet",
+"bytes": 13336,
+"sha256": "db434d788144dee324629c494bf7dfc2e44edbf120bb20911c2fcc320d4f3113"
+},
+{
+"path": "after/PF_XBTUSD_1797038613029.parquet",
+"bytes": 10087,
+"sha256": "fe12ecda7fdfc0738b4cffad14311fa41b0dffd04369b5e6fbde9487e71db67f"
+},
+{
+"path": "after/PF_XBTUSD_1797085068326.parquet",
+"bytes": 10405,
+"sha256": "93f1f19ac8d74a0f094200a66627a52b863c2a0d0cc124ac42b328975e3e1954"
+},
+{
+"path": "after/PF_XBTUSD_1797138046988.parquet",
+"bytes": 10371,
+"sha256": "2ffb16877d419eda396c524466b119d9ffc16bbd41fb75cb10639db3a3f5d9fe"
+},
+{
+"path": "after/PF_XBTUSD_1797179919340.parquet",
+"bytes": 10283,
+"sha256": "6915b745517007395bb5f297d4272697703b1a4405c31fe072e11e6a978e3019"
+},
+{
+"path": "after/PF_XBTUSD_1797282085093.parquet",
+"bytes": 11359,
+"sha256": "6fc3479bd8831e0f88533f9dc9caa4e2147c6d6ff2f3da4278b67b66ea63e2db"
+},
+{
+"path": "after/PF_XBTUSD_1797287620744.parquet",
+"bytes": 13459,
+"sha256": "7b407a3878483f494438c321a8c2f1b3fa18a0aa5b0b45cd12a492eb5c6e2580"
+},
+{
+"path": "after/PF_XBTUSD_1797288380351.parquet",
+"bytes": 14604,
+"sha256": "aee1dd92bc4f856a7cb4a79d2175b1e52b301ad76c5c4cdc7c0c975178f411fb"
+},
+{
+"path": "after/PF_XBTUSD_1797290458053.parquet",
+"bytes": 12081,
+"sha256": "d3d766089d07333a3d65201ddd9d7e64b44a366d69ed40e64b60dbc03acdbffd"
+},
+{
+"path": "after/PF_XBTUSD_1797307382957.parquet",
+"bytes": 12909,
+"sha256": "51a528d5b07bab2f424f6b86a755dfc2db51bde2b902c13f84ca4f9ad76753ce"
+},
+{
+"path": "after/PF_XBTUSD_1797307660091.parquet",
+"bytes": 12979,
+"sha256": "7a0f79de7a7e516c2fb8c8bc29c7521ebe0e284e052639c3e4c0d8c9dd512473"
+},
+{
+"path": "after/PF_XBTUSD_1797324419660.parquet",
+"bytes": 12105,
+"sha256": "84d5173f9ed4f90ef57db741c0801df248e67b9269245db6b0b26ec886ae6b9e"
+},
+{
+"path": "after/PF_XBTUSD_1797330312006.parquet",
+"bytes": 11521,
+"sha256": "a4bcb869dacd1a169fd7dc3805b52549811793615bf3a18e8aff97ebb32cfb63"
+},
+{
+"path": "after/PF_XBTUSD_1797338000718.parquet",
+"bytes": 12325,
+"sha256": "a0d21ec8bbae848dd503f557ab726267ff11d01e72e0de07234b3949adde9729"
+},
+{
+"path": "after/PF_XBTUSD_1797347123351.parquet",
+"bytes": 15321,
+"sha256": "9d13240c3d2804266a90bc2e4b1fb1ae751c5f3cb595fcc60ddd0fee1090fd3a"
+},
+{
+"path": "after/PF_XBTUSD_1797357972208.parquet",
+"bytes": 13890,
+"sha256": "bbd24d7828e42a4c2844699bfcb3e6e7e02766ec283c5a1451efd3ed29238739"
+},
+{
+"path": "after/PF_XBTUSD_1797376748716.parquet",
+"bytes": 13527,
+"sha256": "f80a0f0892d8a8050d5fd2ba5a56f583447bab3747c45d425bbf956066cb6478"
+},
+{
+"path": "after/PF_XBTUSD_1797412712448.parquet",
+"bytes": 12882,
+"sha256": "49ffde523cad503e03768dc81968bb786dda4e98c367ad3464746aef919a0b0b"
+},
+{
+"path": "after/PF_XBTUSD_1797412713087.parquet",
+"bytes": 12882,
+"sha256": "153dc3f0a3cc6c41b9b8ce2f99fceac44303d19f9abadf5450fa0f2e2cfedac5"
+},
+{
+"path": "after/PF_XBTUSD_1797430919156.parquet",
+"bytes": 15318,
+"sha256": "f7582cbe944c00033b48de8fe211738cd2702f2402b500572a3c8519c456a426"
+},
+{
+"path": "after/PF_XBTUSD_1797435724454.parquet",
+"bytes": 14561,
+"sha256": "36198afb85e97d20a1b6df4a3cce6f3a1a35922eae881b7a32149f4e92a1283d"
+},
+{
+"path": "after/PF_XBTUSD_1797456416477.parquet",
+"bytes": 10630,
+"sha256": "2e681dafa9e9c8195e621ac3df7d1e322e92d93452e2180919ff7c249da6b2b1"
+},
+{
+"path": "after/PF_XBTUSD_1797467691218.parquet",
+"bytes": 12720,
+"sha256": "5ccdf24f1e2cfeb79270accb3e7b8b0b85acd3a00834713874c843554633f8a6"
+},
+{
+"path": "after/PF_XBTUSD_1797469583951.parquet",
+"bytes": 12430,
+"sha256": "4afe01123ce1e531d7eb2d981455b6014f26e4c64a88be682a1677cfe2a703b6"
+},
+{
+"path": "after/PF_XBTUSD_1797503426007.parquet",
+"bytes": 11429,
+"sha256": "9b02aebd50d88e9025041346245e94a72a31cdff4459fa0e93dc8a36405bc3b7"
+},
+{
+"path": "after/PF_XBTUSD_1797505808205.parquet",
+"bytes": 11300,
+"sha256": "abddba68fb56230c7eb833f1e8f26e75677bac21b05ffddeb48f66fa0e7b6a93"
+},
+{
+"path": "after/PF_XBTUSD_1797519207592.parquet",
+"bytes": 15740,
+"sha256": "a376e08e63814fa0b0fb5c2e0d4c4ab44c99629c1fbb027385dd0d853a2de252"
+},
+{
+"path": "after/PF_XBTUSD_1797519277324.parquet",
+"bytes": 15843,
+"sha256": "32d46fbde383d018414dff8a1648302fbf5c7fcd1dfafe8b5a97b2b7ce694934"
+},
+{
+"path": "after/PF_XBTUSD_1797526433208.parquet",
+"bytes": 13064,
+"sha256": "efc9cb42a8bd0fc52d8700937b2b8b857e158272acb5fc82b923232158fafa9f"
+},
+{
+"path": "after/PF_XBTUSD_1797605079882.parquet",
+"bytes": 15779,
+"sha256": "9d96d50bf40bf97597971d0feeb1f528d1560d068a757f5daf711dd380d9006f"
+},
+{
+"path": "after/PF_XBTUSD_1797605214489.parquet",
+"bytes": 15767,
+"sha256": "8b77fc5f92663cd602191bb8dbfd9286a5ea66e7380c7766e2b9c1eecbde6c0e"
+},
+{
+"path": "after/PF_XBTUSD_1797609578875.parquet",
+"bytes": 13728,
+"sha256": "d8aca2de57f537a721b9a62efc1c65f67b06346440322a6fb814b1345a2416f5"
+},
+{
+"path": "after/PF_XBTUSD_1797611254999.parquet",
+"bytes": 13765,
+"sha256": "10e8a5a83b17cd66f0fe0ace21a282aeb329c9eaa5e6964501441a0907e637e0"
+},
+{
+"path": "after/PF_XBTUSD_1797630891923.parquet",
+"bytes": 12868,
+"sha256": "8da62060c3725bd6cdba4696af3e9256de435f7b8bd901228f660be862365204"
+},
+{
+"path": "after/PF_XBTUSD_1797643756913.parquet",
+"bytes": 13729,
+"sha256": "598dcdff74c5723c4f20d96072f457b2234cd75e38ffe818d0686390b7460b80"
+},
+{
+"path": "after/PF_XBTUSD_1797643765718.parquet",
+"bytes": 13713,
+"sha256": "28c3dc802cdce852c29f9186bcdc055a27b2bc47a6a2b5884ef19ec7ee45f35b"
+},
+{
+"path": "after/PF_XBTUSD_1797643767314.parquet",
+"bytes": 13721,
+"sha256": "280dadbd6042a5425f44604c4af25115ffe0dfe9c787afcb820042e428b45434"
+},
+{
+"path": "after/PF_XBTUSD_1797644128229.parquet",
+"bytes": 13955,
+"sha256": "41e3a5d612aecbc30b8eb22e5770c9d4729daee647aaf0efd132af2bb46243b8"
+},
+{
+"path": "after/PF_XBTUSD_1797665897546.parquet",
+"bytes": 10736,
+"sha256": "2165f9f167982f4742db8f21cb77d42b8ebc107a19d42dafb93353ff1d7a751c"
+},
+{
+"path": "after/PF_XBTUSD_1797701139582.parquet",
+"bytes": 10893,
+"sha256": "1472460336cbe57fe2d780f55f1a3d3d957830a705269c9661798472de3acc06"
+},
+{
+"path": "after/PF_XBTUSD_1797772163682.parquet",
+"bytes": 12689,
+"sha256": "605dc3ca43238c2ddf913e558fcad7e2bedff339868cde942c00ee10bdef34a4"
+},
+{
+"path": "after/PF_XBTUSD_1797775209428.parquet",
+"bytes": 13056,
+"sha256": "b1f7359a0409c2b027be4eb1c50d473b4c95679da673ff7357e2bf4bb1ad2740"
+},
+{
+"path": "after/PF_XBTUSD_1797821729855.parquet",
+"bytes": 11459,
+"sha256": "35f24633da27b17ce4399b7dc52b9cff1adf90151391f13625740dab4d17f4f9"
+},
+{
+"path": "after/PF_XBTUSD_1797862288705.parquet",
+"bytes": 13723,
+"sha256": "878ce469699cb4bff84aedbf756ecad39e0b6be7313c673a5e779890e23ca132"
+},
+{
+"path": "after/PF_XBTUSD_1797971154830.parquet",
+"bytes": 15142,
+"sha256": "9ed6b0581d0fca9886c451c4fe530096cd6f963ccf9207c69ab4065536d31602"
+},
+{
+"path": "after/PF_XBTUSD_1797971238283.parquet",
+"bytes": 15237,
+"sha256": "f3abd9926630c017605a9acd5a1ec58954a15af534f5444ec55412bb6a6dbe69"
+},
+{
+"path": "after/PF_XBTUSD_1797971302775.parquet",
+"bytes": 15426,
+"sha256": "082f52d0e07b3b9b9eac30803edd777c7bbdebed5c3480efae32acc2eeaf5049"
+},
+{
+"path": "after/PF_XBTUSD_1797972078379.parquet",
+"bytes": 15849,
+"sha256": "08c4df37354c9383f735ae7edb729c69b35b837aff215f45155d88996d32651a"
+},
+{
+"path": "after/PF_XBTUSD_1797972680090.parquet",
+"bytes": 15822,
+"sha256": "c1e8c1057d3ffcc0f1cae72f16873ada68ba99f7a4beba842a40dbd26cc37f66"
+},
+{
+"path": "after/PF_XBTUSD_1797973517181.parquet",
+"bytes": 15887,
+"sha256": "fa9a51480f7baf88c625a7d53d0c64ce18cad68bb8ed487ad8213e79a95f5da9"
+},
+{
+"path": "after/PF_XBTUSD_1797977004218.parquet",
+"bytes": 15697,
+"sha256": "4d2b242a8771a35a57dd58a4e56ea0ee318342fd2060712fb1259238d2ee8eab"
+},
+{
+"path": "after/PF_XBTUSD_1797977403001.parquet",
+"bytes": 15940,
+"sha256": "59304d8365114959af03b5102fc60ab47086bcd739433c10c09de659b6ee8b5f"
+},
+{
+"path": "after/PF_XBTUSD_1797977595410.parquet",
+"bytes": 15956,
+"sha256": "75dc199a06a3ac5b9cfd7fe97f989f08e15e720f5cd37ec5f2773a69f0d22ee7"
+},
+{
+"path": "after/PF_XBTUSD_1797977908638.parquet",
+"bytes": 15849,
+"sha256": "0c39bccf705714f6321bf2faf051c1bf7059b21fdaaf690b07f0ce69c9cd7fe8"
+},
+{
+"path": "after/PF_XBTUSD_1797978184710.parquet",
+"bytes": 15846,
+"sha256": "ccf42091278a1192194f7860a4da60cef47cf081e305e7ae0ce1837e130d7a51"
+},
+{
+"path": "after/PF_XBTUSD_1797978197716.parquet",
+"bytes": 15836,
+"sha256": "9f343d291784609443b6491606d9c07fed52f6f7757ff056dc8015dc8782c4df"
+},
+{
+"path": "after/PF_XBTUSD_1797991507239.parquet",
+"bytes": 13143,
+"sha256": "4fb1eaeb01cbfdd34f5dadc0e8931ee5a136d4c08f617a531b89b7e082bd73b1"
+},
+{
+"path": "after/PF_XBTUSD_1798032749978.parquet",
+"bytes": 12591,
+"sha256": "a7b5eef795459e9180dd25322301c440b991bbd3d6ffd55dc00fb480d752e96d"
+},
+{
+"path": "after/PF_XBTUSD_1798032750398.parquet",
+"bytes": 12591,
+"sha256": "a6eef0109c9d898e00c33ef6c72343330098a52dca34dd76881a69a485981eef"
+},
+{
+"path": "after/PF_XBTUSD_1798036509467.parquet",
+"bytes": 14505,
+"sha256": "dae9b6fe178759ded0ef5b7803f629fbffbea3424ca1ee330483ec786223430b"
+},
+{
+"path": "after/PF_XBTUSD_1798091491982.parquet",
+"bytes": 11396,
+"sha256": "e7fdceeb22a6b5cbd17d693e21eee974bf692622c06607fbb37fd8445cc88612"
+},
+{
+"path": "after/PF_XBTUSD_1798124627785.parquet",
+"bytes": 16008,
+"sha256": "3d0bf8f4391eba960e1768dc74680eae379f17782b36d1138a2dea152573ab3c"
+},
+{
+"path": "after/PF_XBTUSD_1798125019765.parquet",
+"bytes": 15675,
+"sha256": "9cd57045b2bf32951b8b151a5c9b4e0682e0a19362f53944e87c428bd08ccdaf"
+},
+{
+"path": "after/PF_XBTUSD_1798135452043.parquet",
+"bytes": 13705,
+"sha256": "6e4670023741e7a8177a28a823cc04cf12eec1942decb4b30d665d158dba6301"
+},
+{
+"path": "after/PF_XBTUSD_1798137351252.parquet",
+"bytes": 13060,
+"sha256": "8250b99b99c737dfe5ba3a7e7ddbcec28df424f9bee1db066a1ce56a63572f46"
+},
+{
+"path": "after/PF_XBTUSD_1798150426769.parquet",
+"bytes": 13332,
+"sha256": "6be28d4755bd98aea1fc6cedac6e2aa68551d52d6043dff2ddea2df0381d6191"
+},
+{
+"path": "after/PF_XBTUSD_1798185066588.parquet",
+"bytes": 13532,
+"sha256": "7d306b5ba61c0d27272fd45b5e37e97f82fb08daac0094fbae8dc1587362461b"
+},
+{
+"path": "after/PF_XBTUSD_1798203678902.parquet",
+"bytes": 12838,
+"sha256": "2f670ac2d22f07b06c61b097fdfd2a03135bfe6abbbbb595d32ae8ea3b35b54a"
+},
+{
+"path": "after/PF_XBTUSD_1798236199642.parquet",
+"bytes": 12682,
+"sha256": "2f3a6adb231224fa9b3a06afc1023226d5cee47ed9a8744e1aaf2140bc3f53c6"
+},
+{
+"path": "after/PF_XBTUSD_1798237734527.parquet",
+"bytes": 11161,
+"sha256": "32d0d5a729c58192656ca80c211edab6dbca1ff6401c0b945153fbe2ba56ca3b"
+},
+{
+"path": "after/PF_XBTUSD_1798394339864.parquet",
+"bytes": 10100,
+"sha256": "71859e267906d4519eb68ec5ac856232b0bdff80495f62b6c8cef328419bb505"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1791338471322.parquet",
+"bytes": 10385,
+"sha256": "797050527f279215c4f9b521a7fc5eb94780ee6e31746a1e7eabb58dd0a41fd1"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1791338476739.parquet",
+"bytes": 10371,
+"sha256": "5a419d83dc335b5f56641d2b58e99d157bac86f4e91fea3f7fec7a930123d3ec"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1791338484634.parquet",
+"bytes": 10379,
+"sha256": "92fcd896bd506ecb7aa7bd48c9e1f76f82c29ac4d64f7f8fdf1dfa13cc9ae2fc"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1791367661979.parquet",
+"bytes": 7854,
+"sha256": "54d4588630391de5e13c42c27619304a6d981316bbe7b0d0bca1e71fe368d0a4"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1791378152335.parquet",
+"bytes": 7931,
+"sha256": "a8a8f27274d6dfe2ba2cda63682efe442a3b2b4b576679098244afc237298829"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1791378153491.parquet",
+"bytes": 7935,
+"sha256": "9b0092a8adcab1dbc5f143581f802ddc7406c9bae08b3feb8822085069b7a6d6"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1791472844066.parquet",
+"bytes": 12231,
+"sha256": "3b59c165ac4ac8126bd1e6f18def96d5915f9b38e3b668a8d3ff9635ab8c459a"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1791472856001.parquet",
+"bytes": 12240,
+"sha256": "46b7687e3a5787c81159ed5d0adb3af4818d1b0bcdb1b8ded03c9bd0c369b8f2"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1791472990472.parquet",
+"bytes": 12121,
+"sha256": "9271dfa0695fe65fce45fd2d7d36c0db801294c06bd9ba4e2c7d82775b8740d5"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1791473738532.parquet",
+"bytes": 12042,
+"sha256": "414a44dd0f7137a5201441112414c9921c36b7fd20e7a9effef7324cab8c0433"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1792030967444.parquet",
+"bytes": 11874,
+"sha256": "660a3d5b481fa3a2cd3c42ad498818c5151d2e81a0757b14d31464ca5cafd3dc"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1792031318534.parquet",
+"bytes": 11976,
+"sha256": "3daf89c94c1717e4642af4126c2d60cd3798fe2e26809c6647045075c492963c"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1792031333431.parquet",
+"bytes": 11962,
+"sha256": "dde31c4599f61c8c5e9646cbb10806ab99e6144cab9fd1b00063bd7a34af3023"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1792031336509.parquet",
+"bytes": 11959,
+"sha256": "27ad78dc2f2ec7c7675cdf60ecb57124adea6bc48a3a960900313de1f376d4e1"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1793306539693.parquet",
+"bytes": 12332,
+"sha256": "625fa3abe006a073964c41fd83201bfed285c3fdfa87999d11f0fa35ffbaccbe"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1793306545339.parquet",
+"bytes": 12311,
+"sha256": "1e91f0da757d8b3411f888ffe81612d091168f09667303cc373716cb46d0bcbe"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1793306595327.parquet",
+"bytes": 12200,
+"sha256": "5d4ae6b799bfc194922771b69bb464d2e9a067cf9f8743634131d1dfedc165e4"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1793892283726.parquet",
+"bytes": 12346,
+"sha256": "f1450eca6eeb97c4d7cb7063286f89c0d1f8539b5040e50fcb506f560d942267"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1794174944712.parquet",
+"bytes": 11806,
+"sha256": "a745e99b1d63a9e39008e8e8cf2977999b95e393bf0046f70c1a718c79f82853"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1794174950398.parquet",
+"bytes": 11811,
+"sha256": "af23cce31458cfc19ea88dc099adfd543b14eaa8961e9e59d3c95cefacff89f8"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1794174952249.parquet",
+"bytes": 11807,
+"sha256": "70329f431712fe535bfae4ff2547a4dc6676f96fca2527a89cd607955e2422c1"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1794437361324.parquet",
+"bytes": 8826,
+"sha256": "ba9b9beb63583216ac15f6d17e2b920430911d1f72bf923c1cb9384a2a124e9d"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1794623366922.parquet",
+"bytes": 10210,
+"sha256": "c6bf457c5ae26e19032deb3b9f91b916191ff1068daff7b41818522433cc9e1b"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1796424033159.parquet",
+"bytes": 12608,
+"sha256": "3bf3a0689e642d1a6327d9bfbc2bff88a5c00544666f806f719ddd65a93cb0da"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1796424453813.parquet",
+"bytes": 12895,
+"sha256": "771cf5c1390fc9608cd645bd43ff30851e43929ee37f1244fc38901b3e794b47"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1796424465788.parquet",
+"bytes": 12924,
+"sha256": "a176e06e94ae8ce95e932a2c72402a955bbb19811c606b01e4d0f8b416769a21"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1796425641992.parquet",
+"bytes": 12387,
+"sha256": "b43037c535a5078abca8ae6ab25c7607929750b8a5c8fcecac41639147862c7c"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1796425651546.parquet",
+"bytes": 12382,
+"sha256": "7b082cdf50637d95f25dc47b46434ed730492809128e49dda1d56254ba91140a"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1796475279904.parquet",
+"bytes": 11771,
+"sha256": "65039400bb109407cad7ee7127f5fead394b93df1e5adf7ca7d9f3978130363e"
+},
+{
+"path": "spot/PF_ETHUSD_Buy_1798036510491.parquet",
+"bytes": 9224,
+"sha256": "f2d68084f51e38b69cf9c0ab6c0667736b224caacf9698e827d782ec38484d12"
+},
+{
+"path": "spot/PF_ETHUSD_Sell_1790929058252.parquet",
+"bytes": 8360,
+"sha256": "2d1911acce627e6d143f753dc9a69e9961ded9294b6b2bf1c518d6ea23c23abc"
+},
+{
+"path": "spot/PF_ETHUSD_Sell_1791338481651.parquet",
+"bytes": 10398,
+"sha256": "b05154542f29c99a7b4ae9cc749631abff13c7c0c25502337d1b36acef84cf63"
+},
+{
+"path": "spot/PF_ETHUSD_Sell_1793589896004.parquet",
+"bytes": 7062,
+"sha256": "e7a897b9bf1be8e6d3e722d4c93c0fd51517f34137fe7024ff5685b678146faa"
+},
+{
+"path": "spot/PF_ETHUSD_Sell_1793589897465.parquet",
+"bytes": 7181,
+"sha256": "bddda7835e4205de415461bb31afe6032934d1a936f2725e12bd8c85b80160a0"
+},
+{
+"path": "spot/PF_ETHUSD_Sell_1793780133920.parquet",
+"bytes": 8319,
+"sha256": "255fc27feb57dab4e02a5560f3b1bb7b2bc3d134b51b3591175f5d017c483049"
+},
+{
+"path": "spot/PF_ETHUSD_Sell_1793803688210.parquet",
+"bytes": 13284,
+"sha256": "fae916d98f3cf74b4ac2946ac65ddc84d64d37341492a82f5b487597ce288e70"
+},
+{
+"path": "spot/PF_ETHUSD_Sell_1795404016637.parquet",
+"bytes": 9665,
+"sha256": "75164bf4a0c197441f1bab0b9d64274fee3355d05c494c6f3dae820b5904f316"
+},
+{
+"path": "spot/PF_ETHUSD_Sell_1797519277324.parquet",
+"bytes": 11076,
+"sha256": "8d0edd8787306f93bf301f4f527c81228527f64dda60817810cbdb0e33b0d095"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1790966382129.parquet",
+"bytes": 9240,
+"sha256": "d040fb35e2fef7c186fef7aa3a6fdaea397348da46eadeffe301082d404af144"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1791338471322.parquet",
+"bytes": 11879,
+"sha256": "b3fdcb8a27a93939d74e620ea0c2e9a230ac625d39727fd401f03e25fa187377"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1791338479639.parquet",
+"bytes": 11854,
+"sha256": "d0513dab0cc7994fb5daa9bddcd7f38e958e8003965e7eb100e7566a0112f92c"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1791433213250.parquet",
+"bytes": 10150,
+"sha256": "34292b6c71dd97716a3cfbc72d336a76b4d16794247f7fca8750a420ddaf6bc8"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1792854601630.parquet",
+"bytes": 11893,
+"sha256": "3057e2d230def3fba9d678eb0fb2e68c60523375579c82272cd8ad352e2a752b"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1793306595327.parquet",
+"bytes": 15346,
+"sha256": "26005ab544151c4e78670d5aaff4ae00fb3410170fa8a921a02fc13cf1404739"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1793306597700.parquet",
+"bytes": 15344,
+"sha256": "9bb49ac7e97d1c9c39caa8f94d254c556104c0cccf4d6f2ae288ed1f02d0d92c"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1793306718204.parquet",
+"bytes": 15233,
+"sha256": "c2cc9737cac890400cf603f3c976956cf6551b8476954774603b5083e808ace3"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1793319524844.parquet",
+"bytes": 14644,
+"sha256": "5ead70463cdd1c01b0c9a8e92c7fcc92baccbd1393357ce56d64bf089a5003b4"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1794174917126.parquet",
+"bytes": 12769,
+"sha256": "4bd7303d0822dc30da3e0a75fa63ed09bfbccb279995cccd7c3760fb1b703b93"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1794174921770.parquet",
+"bytes": 12787,
+"sha256": "fdcfe475c54c85b2b16cb483bf8f8604ff00990697c70faed1b861e2fef80583"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1794174944980.parquet",
+"bytes": 12800,
+"sha256": "a7c0a5315d2a43a7c6eeabbb020467c792b4c1c150fa8a8bd0cc9707bce8e7de"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1794174947733.parquet",
+"bytes": 12800,
+"sha256": "707d46f7cd42b5a9ba75bf95415698f5b3ffa8d5911687cec6b104fbcea82184"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1794539741061.parquet",
+"bytes": 13815,
+"sha256": "8517b40b04b5d87d71c688783b92b1e59d01f3e087c720a8df82f0adfa9305cf"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1794540189969.parquet",
+"bytes": 13970,
+"sha256": "6ed4c8f7cf7e449b35f8f2813e7c388241f47b605ea31a117089b8973c8e406e"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1794549373775.parquet",
+"bytes": 11745,
+"sha256": "d055c544a55e0ec5ca03035338b96235ad2f11c6375c5c8bbf6aba282bd81547"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1794623364004.parquet",
+"bytes": 12224,
+"sha256": "036ae606ba113472b2f97fb0dd83571dd2e9a7123dc2d04f2512a4f03743190a"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1794623365491.parquet",
+"bytes": 12224,
+"sha256": "2cc6c95e5550d5478d3f7a10ff2d55fc888def29ade1f46f18f2b0a230308af9"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1794623366782.parquet",
+"bytes": 12225,
+"sha256": "08ae22136ba5549029542c49dab609f1674c20b272c527126bd06df3ae08c201"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1794627153521.parquet",
+"bytes": 11664,
+"sha256": "1ad250e30c2f2dd6c9d0695a53786ff9d8122396984b320b66e40852fa058114"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1794694234375.parquet",
+"bytes": 14427,
+"sha256": "e7e02d510e4badf3a45209b93bec382354031c2b5421aff0daf22b67dc2ab04c"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1794694236941.parquet",
+"bytes": 14430,
+"sha256": "e7176d9606fcbae82947b8973693e71582dc1bf9b425a7d354f4aba7279663ce"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1795200432715.parquet",
+"bytes": 13446,
+"sha256": "ab1401eacfc22996868475099385a0408fef56ba108f2e02cb0ebf56b5c5a379"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1795200453139.parquet",
+"bytes": 13474,
+"sha256": "227b6fd14f8b8fc1c60f68ecda12011367dce7140903456a01111d40bfdde6e2"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1795200455567.parquet",
+"bytes": 13470,
+"sha256": "4f10c1a702ce1aa6477c17e829f711053f54e94bfb15398e3982ad6829a6b1fe"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1795940545927.parquet",
+"bytes": 10331,
+"sha256": "eb3c078008b3015ad39ecc84b70e35877e610c5c695aedc8a4eab6d8ef547a13"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1795940570058.parquet",
+"bytes": 10323,
+"sha256": "9d70812ade39c65e27e890e6b3679816d5db4aa276e06d0c716dca2975ed57d5"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796290792621.parquet",
+"bytes": 16769,
+"sha256": "78447660c1330f9b452e3049b5dc583ca01b39a2ac68b191c5cdb38d154fbcee"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796291541589.parquet",
+"bytes": 16552,
+"sha256": "d97720f3fff848c21a4ca21d29c9c7e76721640532d25efa4f1d3111ab5b3e46"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796291580216.parquet",
+"bytes": 16514,
+"sha256": "0910cc2dda14468a2bffd4a8225c74acc4ef53bd26be8193bf703f9254c09d57"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796291679251.parquet",
+"bytes": 16393,
+"sha256": "d2b5237cd03c03227a20eb1233091b88b6b33b7a64badf3b54bf753ac561e65d"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796294715612.parquet",
+"bytes": 14495,
+"sha256": "0869ae7db41608f078c9c7f11f87e2781b7b47c1335e6c6893aa955454a81933"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796299825212.parquet",
+"bytes": 16451,
+"sha256": "9c7ebbd72d052f4daf9167c8a5fd843812e02582ccbfa37fd6dd3c805cef388e"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796299835301.parquet",
+"bytes": 16435,
+"sha256": "7cb7b4447c84cfddd2a5533210a3f03355dcb97a9221e26ecaaf5264b1595b23"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796300044443.parquet",
+"bytes": 16472,
+"sha256": "cc63952fa735e95902f547780be7d6a38d1bb0ef4571a0aa9a8cc64a4fd0d1c8"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796300177682.parquet",
+"bytes": 16537,
+"sha256": "098dbea12d06378321873333cce01dcea66dc1527dba353e16825e46c0ba352a"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796302527476.parquet",
+"bytes": 16442,
+"sha256": "6f8dc59f19b05b54218e5be1f8a3b0ac57a37a0e6b53d70d0d4725da7dc38a13"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796407276800.parquet",
+"bytes": 15904,
+"sha256": "448629e103c5399ce2efd39565344094c03f98c1136fd740a4fe27cd9c15897d"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796407353876.parquet",
+"bytes": 15966,
+"sha256": "fc7ced1ca30e7b61e21d85217d64a41075af1957fafb7ce17b38bde15aa5499e"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796410603197.parquet",
+"bytes": 15813,
+"sha256": "e4c185efbf7e31cc1706b98cea49681e00aaa9cb61b8f1496faa3c05a217edb1"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796424423184.parquet",
+"bytes": 17063,
+"sha256": "e3a6523d82d22d9782ef5b14b89d9d3449513fce759f066f9aba0620d941a8e5"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796424424941.parquet",
+"bytes": 17055,
+"sha256": "4aa3cf77070559e38d56ca5591967e0a26422bf24be1854100024eb1863aa591"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796424427858.parquet",
+"bytes": 17054,
+"sha256": "64b585b63be3f184156b011c201ae41107a2cce9d01a5ca20f66d9bb58e67754"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796424431401.parquet",
+"bytes": 17070,
+"sha256": "23c6c0026a99e24e6229c2eafd46f6eef23610cdcb4b34e2d278956eb2f7f3ae"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796424438410.parquet",
+"bytes": 17082,
+"sha256": "75b70f0720d717a1141a8a7d2fbc4ea80e2965244e4b6bd0782e48e43d682b7e"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796424546888.parquet",
+"bytes": 17128,
+"sha256": "9505a238b22b444c30ec9341639eba25db8c0e2377166f6d633bda1c340ec556"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796424556358.parquet",
+"bytes": 17125,
+"sha256": "b1da03065e18a8b60a62985e0584806b2dd5e8d5a4c706dfd61782c1d04a4bff"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796424580309.parquet",
+"bytes": 17132,
+"sha256": "79dd1e1e2a8bc9f1f99f87ae12073791335e44caf90c58dcfa0d9c822387b534"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796425566995.parquet",
+"bytes": 17160,
+"sha256": "c20dfc856ccf2f0cd5e0cdda49d52045d8cf43834d005b97637a9df65aea85c6"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796425610767.parquet",
+"bytes": 17150,
+"sha256": "fdc0d31a1d28e317ea4e18d5e6f569bd31fff67437d9849f062ad23ac44c9504"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796425638419.parquet",
+"bytes": 17126,
+"sha256": "f0eabd5fc905b5433f757f6d31e45cc9a941ac878829aa74a30cd02aa9cf050b"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796425642080.parquet",
+"bytes": 17129,
+"sha256": "c4f112f0fef574af5528abcaec3049daf7663252a8700fd92ca82a994daf3286"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796425739477.parquet",
+"bytes": 17178,
+"sha256": "79c7dabee90cd16c4e3c81c5a51377e68c75e7ef4c6873de57b90adb5f0e3702"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796425742415.parquet",
+"bytes": 17164,
+"sha256": "39c9745cbf8be3e72e4dd96934e32c677f28a57c1373af6e648f691cc7083051"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796425750041.parquet",
+"bytes": 17169,
+"sha256": "d1aaf9ecc5f805cbc01470b2e9ddb9540f3be675212bbd43d67c85d40cb90455"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796425759373.parquet",
+"bytes": 17188,
+"sha256": "0f9ed6c6e01d3663b7145135e0c60049fa463a94f6f0b4aee0a6b99bb0a0a9b8"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796425775541.parquet",
+"bytes": 17192,
+"sha256": "6e573ac717f6a99028e9b2cdaecb83c6a1b44da025f5761a1549ab5368d595a0"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796475329303.parquet",
+"bytes": 16771,
+"sha256": "6a33edf2e9e925cb2194fb5d526c5b428a5d52e571ad0f9306671d88018a22e7"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796495492781.parquet",
+"bytes": 15344,
+"sha256": "0306258da822ccba858bd08fae9e60cc122b88e649ffd647f48285bd9776e9c1"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796510095456.parquet",
+"bytes": 13556,
+"sha256": "44e28d0a60217449ab3155b32e3193d17a872cbf0d3f3d69c7c1a9fbbf21a97a"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1796647354007.parquet",
+"bytes": 13718,
+"sha256": "36ad78a630d2920d0ac240d93e538e24bf38a675998dd64f04e704371c096642"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1797412712305.parquet",
+"bytes": 12882,
+"sha256": "49ffde523cad503e03768dc81968bb786dda4e98c367ad3464746aef919a0b0b"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1797991507239.parquet",
+"bytes": 13143,
+"sha256": "4fb1eaeb01cbfdd34f5dadc0e8931ee5a136d4c08f617a531b89b7e082bd73b1"
+},
+{
+"path": "spot/PF_XBTUSD_Buy_1798032749978.parquet",
+"bytes": 12591,
+"sha256": "a7b5eef795459e9180dd25322301c440b991bbd3d6ffd55dc00fb480d752e96d"
+},
+{
+"path": "spot/PF_XBTUSD_Sell_1791338481651.parquet",
+"bytes": 11864,
+"sha256": "23607c26454fa485bdb3b9d4539a0b192a9d5a4af16a7c4c2c951aaff20f9664"
+},
+{
+"path": "spot/PF_XBTUSD_Sell_1793803688210.parquet",
+"bytes": 15398,
+"sha256": "47bd1cb20668a69faa7d7897ed9faa5ce7565eaa53c611f4ea8b5f0f4363c86d"
+},
+{
+"path": "spot/PF_XBTUSD_Sell_1793805032419.parquet",
+"bytes": 14466,
+"sha256": "e3adb70c210d7db8dc3121c1814266aca91ee4205c079d285ee733b87f492dd3"
+},
+{
+"path": "spot/PF_XBTUSD_Sell_1795264532655.parquet",
+"bytes": 12094,
+"sha256": "e40e807c9746a22f321813a9200f91a7d82b046c7d34a951ba37db900d940623"
+},
+{
+"path": "spot/PF_XBTUSD_Sell_1795404091196.parquet",
+"bytes": 13472,
+"sha256": "262d141cb87a8ab07fe0eea49ec0a6210c7a4d88af7a46f47383afb2e87db6d1"
+},
+{
+"path": "spot/PF_XBTUSD_Sell_1795746386514.parquet",
+"bytes": 12748,
+"sha256": "6e3d7316701fcd060e358be3ef2cd91bd08b052e7a2fa61482185272dae3b111"
+},
+{
+"path": "spot/PF_XBTUSD_Sell_1795958599256.parquet",
+"bytes": 12238,
+"sha256": "995c576674d60f7af155a47b39db9590663f3ffe19a1b7b22d41a710cc167ad8"
+},
+{
+"path": "spot/PF_XBTUSD_Sell_1796292135137.parquet",
+"bytes": 16006,
+"sha256": "444d097f1df0bf03a7a3d6aa4885de2a53ca553622e1f7202cb16ef55645259a"
+},
+{
+"path": "spot/PF_XBTUSD_Sell_1796311990488.parquet",
+"bytes": 15881,
+"sha256": "e2d3c3cfd656d615b238b314b1c0cd8bd2c87b81c43ca6d5a7c6ecd3fac1348b"
+},
+{
+"path": "spot/PF_XBTUSD_Sell_1796416527413.parquet",
+"bytes": 16624,
+"sha256": "89c684ecc7717d78de896b4726c02b60041fcf292bbd9b39019dccf4e9dab3fb"
+},
+{
+"path": "spot/PF_XBTUSD_Sell_1796476379500.parquet",
+"bytes": 16521,
+"sha256": "dee9353515fc203a0ad6438a45560efa9e9de0b57de9d97fe2e52bdfdf5516aa"
+},
+{
+"path": "spot/PF_XBTUSD_Sell_1796491350552.parquet",
+"bytes": 16587,
+"sha256": "e4b52bf2f95dbedc6ffe37bb26cc92333986d2ef86768d8e3c98c3d796047327"
+},
+{
+"path": "spot/PF_XBTUSD_Sell_1796827155410.parquet",
+"bytes": 15987,
+"sha256": "a634a95a26e4f5df68e9e731ba825bd3a8d9cb3cd7c46ea3017fcf5c2939ffcf"
+},
+{
+"path": "spot/PF_XBTUSD_Sell_1797467691218.parquet",
+"bytes": 12720,
+"sha256": "5ccdf24f1e2cfeb79270accb3e7b8b0b85acd3a00834713874c843554633f8a6"
+},
+{
+"path": "spot/PF_XBTUSD_Sell_1797519277324.parquet",
+"bytes": 15843,
+"sha256": "32d46fbde383d018414dff8a1648302fbf5c7fcd1dfafe8b5a97b2b7ce694934"
+},
+{
+"path": "spot/PF_XBTUSD_Sell_1797643756913.parquet",
+"bytes": 13729,
+"sha256": "598dcdff74c5723c4f20d96072f457b2234cd75e38ffe818d0686390b7460b80"
+},
+{
+"path": "spot/PF_XBTUSD_Sell_1797643765369.parquet",
+"bytes": 13713,
+"sha256": "28c3dc802cdce852c29f9186bcdc055a27b2bc47a6a2b5884ef19ec7ee45f35b"
+},
+{
+"path": "spot/PF_XBTUSD_Sell_1797643767314.parquet",
+"bytes": 13721,
+"sha256": "280dadbd6042a5425f44604c4af25115ffe0dfe9c787afcb820042e428b45434"
+},
+{
+"path": "spot/PF_XBTUSD_Sell_1797978197395.parquet",
+"bytes": 15836,
+"sha256": "9f343d291784609443b6491606d9c07fed52f6f7757ff056dc8015dc8782c4df"
+},
+{
+"path": "spot/PF_XBTUSD_Sell_1798124627181.parquet",
+"bytes": 16008,
+"sha256": "3d0bf8f4391eba960e1768dc74680eae379f17782b36d1138a2dea152573ab3c"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1791338471322.parquet",
+"bytes": 194340,
+"sha256": "af6575e4276af0b1c24181b95adfc440af88315b73b01e3b47dbdc88301e03c8"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1791338476739.parquet",
+"bytes": 194051,
+"sha256": "9306a2b9fbbb610a7ced7353e17164dc8cab1d287aa359d9e13776c17fe45348"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1791338484634.parquet",
+"bytes": 194403,
+"sha256": "b842e7cece36f16a3ca5161f511df5e5c0ece923805d465e146b34bb72078c06"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1791367661979.parquet",
+"bytes": 103250,
+"sha256": "24e0f7f790f575200a18d679f2cb9a6ef02a3ad997c3b085a8ecd1f54ac2ab79"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1791378152335.parquet",
+"bytes": 101149,
+"sha256": "01f8f3b781d6b8c07b82c1cf36cf00607cce8d1607a2451d3ff036576b7b0de4"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1791378153491.parquet",
+"bytes": 99045,
+"sha256": "ac740748253b23bb3b2eee1597d6fcdd651c3249bdae2848311336583b36387e"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1791472844066.parquet",
+"bytes": 317960,
+"sha256": "64de3d69770d1f33c372673fddc42d8a697cb08d84afd85410e9af72264eee90"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1791472856001.parquet",
+"bytes": 318483,
+"sha256": "bb11cd1444d62e87868ce22ab35e58d4b658f25ba05421d2cc8d8988205f1f9b"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1791472990472.parquet",
+"bytes": 314883,
+"sha256": "93e4e96b8213899a00f18f35c5a90075c42014a924ba41c97cfe4a518288c1a4"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1791473738532.parquet",
+"bytes": 273031,
+"sha256": "fc3e2195b37c59d54f5ba7c484c62a80cdd1f210fd3b7e8b0fcb978e8a54d549"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1792030967444.parquet",
+"bytes": 175173,
+"sha256": "803774310f69f00584f85eb94b2a717fbe71af116c7d437481ccdf16c1724289"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1792031318534.parquet",
+"bytes": 183639,
+"sha256": "9f8fe14a6b45066bd63076b720ce02ce814bb8c2614e5fe3d56545cfa46a69f4"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1792031333431.parquet",
+"bytes": 182173,
+"sha256": "b70e398a2de498508ee5f8a272bc3ab499092873aca077119793e02b4b5f9a3d"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1792031336509.parquet",
+"bytes": 182570,
+"sha256": "e81c29c9d063f5391a2c15ee6a4af6404599d32ae26649e1074cd82bb6d5998f"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1793306539693.parquet",
+"bytes": 276838,
+"sha256": "1ab249b9350557d2d91b4a44c237828a1dd492bf7b9fef1f0ce02994c7dcba3c"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1793306545339.parquet",
+"bytes": 276867,
+"sha256": "8b2793ec7222a35f36a3e86fe785b3959e24941d03d805984360bba8a0447cda"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1793306595327.parquet",
+"bytes": 275782,
+"sha256": "7ec23a3efe6bc36aea622f79071ac4995b58cff34b418fd0da86f79e960eeac5"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1793892283726.parquet",
+"bytes": 246058,
+"sha256": "89a4583a9e07e81afc93b79439a5b8fcbd04734b2ad4019f41ee1e03a87383d2"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1794174944712.parquet",
+"bytes": 260805,
+"sha256": "2ad6f48bfca91b876b4514242ad3325573b5479edc5b0f8fa8c9cda373cdaad8"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1794174950398.parquet",
+"bytes": 262358,
+"sha256": "c1d4a8d2a3f6d98e8065a6620437d58e1e814b981959dc8d2b3d29406911d160"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1794174952249.parquet",
+"bytes": 262128,
+"sha256": "94254135507f8cc250694bf8de1cde4076fcfd36f245b422e7b0118952ca1089"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1794437361324.parquet",
+"bytes": 53544,
+"sha256": "bf30cc4d9936088451f1b1939f9e7bb3e4e16b730c5374753027f9612484a4a1"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1794623366922.parquet",
+"bytes": 105616,
+"sha256": "6a29cac14af3d470cd68c5ec7e37f8e2879bd4526464fada742dda0a7d4bb499"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1796424033159.parquet",
+"bytes": 354834,
+"sha256": "19eab2b9f1cd7e3318fa6a1ce1c5186388b7306be219b7f49813e445afbe9aac"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1796424453813.parquet",
+"bytes": 435517,
+"sha256": "fa59be9331afd77b9aac44105b4e48ee5082670974cd1da58e5611a89f9c4f82"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1796424465788.parquet",
+"bytes": 437147,
+"sha256": "42443dc8d6c3fa671a97c9c3ef71ab8c88b642188dac036c2c9b3ae2a086c355"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1796425641992.parquet",
+"bytes": 365888,
+"sha256": "936e4f13ec2899d6ca531bbcbb065c36401d9b9ed6cd782063b2378f70ca3d2f"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1796425651546.parquet",
+"bytes": 365493,
+"sha256": "a047f0680711e075d448894845865a77d1fc09c938be95ef274ff75f954ec848"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1796475279904.parquet",
+"bytes": 257919,
+"sha256": "2107fa907397f5f8a031b9b5f94c43f8842402164e6334f23fa96f12dfb2ad29"
+},
+{
+"path": "trades/PF_ETHUSD_Buy_1798036510491.parquet",
+"bytes": 96853,
+"sha256": "3fa537e9e2c9505be89a66dcb17e12471cfb9b4ae57db1a640a891879a9ba72d"
+},
+{
+"path": "trades/PF_ETHUSD_Sell_1790929058252.parquet",
+"bytes": 108733,
+"sha256": "2603189699ede529956d10840ad3776e137daaa7a79c570a8ccbbe03922a7aa5"
+},
+{
+"path": "trades/PF_ETHUSD_Sell_1791338481651.parquet",
+"bytes": 194258,
+"sha256": "1fd3f5dc662e855f7d55f15a8bc0eff661151a1a19ef3f6fe725866b87eb2b91"
+},
+{
+"path": "trades/PF_ETHUSD_Sell_1793589896004.parquet",
+"bytes": 54010,
+"sha256": "bd652446860f2472623bee99d49aaa70a67ac192d51b9458893abbefefb2c229"
+},
+{
+"path": "trades/PF_ETHUSD_Sell_1793589897465.parquet",
+"bytes": 54010,
+"sha256": "bd652446860f2472623bee99d49aaa70a67ac192d51b9458893abbefefb2c229"
+},
+{
+"path": "trades/PF_ETHUSD_Sell_1793780133920.parquet",
+"bytes": 86075,
+"sha256": "fe5f096361932047abe78a882e51d0e17958cb28d0e9fc35ba9317aaedf6c50d"
+},
+{
+"path": "trades/PF_ETHUSD_Sell_1793803688210.parquet",
+"bytes": 230165,
+"sha256": "455232dc7bc8d913868b0c47a15ba710facc3058d0c485ef2593de54e1c9d51c"
+},
+{
+"path": "trades/PF_ETHUSD_Sell_1795404016637.parquet",
+"bytes": 75838,
+"sha256": "ef4d061398ed8423870e855095f114ad087689ec1874605411ccccb2e738470e"
+},
+{
+"path": "trades/PF_ETHUSD_Sell_1797519277324.parquet",
+"bytes": 144466,
+"sha256": "be90d2b2fcf666350a2ac406f25f5db607c79c17485c570f050965fd88b493ac"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1790966382129.parquet",
+"bytes": 211115,
+"sha256": "55089f9869b35e931f56ed4a84825b5fe4e21b1545b9898031a55c5c6369991f"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1791338471322.parquet",
+"bytes": 237410,
+"sha256": "a972eab757f4a13f7b4a43cd0a16b76419e14200c78ba1f584bdbf199ac53dfb"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1791338479639.parquet",
+"bytes": 237401,
+"sha256": "1012d7838ce5a60b50bc960cbf4819b3389a3ac09cc2195000f4b5094749cabd"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1791433213250.parquet",
+"bytes": 166628,
+"sha256": "74b30fd306c2638100dd7971be264715fb5d41c4e47b2fedaddf49a3157eac83"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1792854601630.parquet",
+"bytes": 210412,
+"sha256": "8dafd7e04d11bcbdb0017b41b7eb72b8bc9b163ca940d16dc50dda4326ee1faa"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1793306595327.parquet",
+"bytes": 330757,
+"sha256": "98a93dc43dfee80c5550f5e52b13aaabe06b7bece110425b127170dad7215ce6"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1793306597700.parquet",
+"bytes": 330551,
+"sha256": "44e0f78e4c979f6f507432673ac6df7def172be4c6525c3f71676ec6ec5382c3"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1793306718204.parquet",
+"bytes": 316836,
+"sha256": "9519cadc3d6fb236448db34fae8af7843688872696e7a9fb5a90445063c3bb78"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1793319524844.parquet",
+"bytes": 258697,
+"sha256": "dfd4c12d650b79da3e8fa7dc66c2fd6019d4d9d245e016827c687f854bc7540a"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1794174917126.parquet",
+"bytes": 247019,
+"sha256": "bb31bfebee22883aced048f7b885866bca4b835b860de393bbe9eef03b53f884"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1794174921770.parquet",
+"bytes": 245990,
+"sha256": "90e222a8476f63a2535b5266234d939a7c8ae442e31cb04bb1db881f3c2a01fd"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1794174944980.parquet",
+"bytes": 245312,
+"sha256": "4f3b09eebc12733e6cd10eb9ef54b1efbe0618071f7ad4519f41e99dafca1188"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1794174947733.parquet",
+"bytes": 245916,
+"sha256": "395aa59cc5d3570f73d613017a517251f6b6140d14394ac9f120e0a0bcb59f5c"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1794539741061.parquet",
+"bytes": 202920,
+"sha256": "a87453bbce5cbc48cb618f224312a582a0df08a823adadefb18f7a9dc4d15b9a"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1794540189969.parquet",
+"bytes": 223502,
+"sha256": "7ed2e31c9785dc2c7bd9d8f686c461ff8d46cad1d2b577eb51d106ecaa316948"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1794549373775.parquet",
+"bytes": 148898,
+"sha256": "7e66161d85bc3952751616aff270e05606d1f16e4dad2327bf817a48bae6f9c2"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1794623364004.parquet",
+"bytes": 178011,
+"sha256": "8a75428d140dd3465c25994ab835faec41483b9292c2d59ea8db71e28b972234"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1794623365491.parquet",
+"bytes": 178017,
+"sha256": "a09c2349e8d770f26d2bda72031be759e8eaa2a944dcedecd5da59f57e3ce02b"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1794623366782.parquet",
+"bytes": 178017,
+"sha256": "a09c2349e8d770f26d2bda72031be759e8eaa2a944dcedecd5da59f57e3ce02b"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1794627153521.parquet",
+"bytes": 138454,
+"sha256": "61cc51e1e7b18370e65093d603bf0b09a3e0fb6d03787239266e8da5b03efef3"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1794694234375.parquet",
+"bytes": 233890,
+"sha256": "1feccac3618610a3da798f62fc01a251f97a3e0127245a01dc477acb56a22148"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1794694236941.parquet",
+"bytes": 235152,
+"sha256": "db1b0ff7410e5802bd4e71b52bcc8ee7cb13c350fadd7090170a9e1077cbe0fd"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1795200432715.parquet",
+"bytes": 218473,
+"sha256": "8dd659e1ea1d702fd0e78ad68f8ba894b99a7241ac6aabac3c2eaf0acff1b39b"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1795200453139.parquet",
+"bytes": 219304,
+"sha256": "0ea76e092dbcbb129b23a5ca2619a3cda0a44775e2a71544f8b1497c7124190f"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1795200455567.parquet",
+"bytes": 219505,
+"sha256": "cbd21682ef49423ba0e5c25cac10534caf9cc4167ea75e9bc01b6db6e3ab8191"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1795940545927.parquet",
+"bytes": 103115,
+"sha256": "a4a1f1adda2abbf47a4de99f1a0d599d3e17cb751a10a3e3583fec9af714d009"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1795940570058.parquet",
+"bytes": 104110,
+"sha256": "73a8e4758e88ea23ea77ce6bf8bcdea8a645acd0ef8c26925b1520ba1ca26384"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796290792621.parquet",
+"bytes": 595827,
+"sha256": "302edb22bb8dcc6c910210cb5875ad463adfdea21f3fb915e32cab86872d2dc0"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796291541589.parquet",
+"bytes": 515922,
+"sha256": "431fc64d572f3e3fffe2bfd8f3a298240236ffb18f74c344920aa1886c35c8a4"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796291580216.parquet",
+"bytes": 508382,
+"sha256": "ecbc88da61bc159b6466472e9a14ef147141cb39f8b2399f2fee5aed88356a4a"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796291679251.parquet",
+"bytes": 492779,
+"sha256": "7f7ec5f34343dc3c6374b90076002c66384fb8246027e2f5da527478be6442d7"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796294715612.parquet",
+"bytes": 227752,
+"sha256": "904a45e6e3f46e8a3dcd186d0335cd813133811c84ca8f5fe8b848b6f5696af4"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796299825212.parquet",
+"bytes": 459606,
+"sha256": "a88616b3549977e71179dba3b93ceb41303d0c6496d9e5a51540d1d87dbd89b7"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796299835301.parquet",
+"bytes": 457119,
+"sha256": "891d0ae79bfbf8fbadc58035908ed23c23be6a6e52d50327421d008b23a9bfd2"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796300044443.parquet",
+"bytes": 452386,
+"sha256": "edad03640556aa680f73322feb0c4337019fd35f4854d604fb9c16cd724259bf"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796300177682.parquet",
+"bytes": 460420,
+"sha256": "4fa407b2020cd8dfffc31d4a3651d1d00394b6328bf0b8e8d0987b574f46efb7"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796302527476.parquet",
+"bytes": 362863,
+"sha256": "8935f8bbd0c93074979aad708ee4c51fd042cab0ca5d03426e4d6f0e105e05c2"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796407276800.parquet",
+"bytes": 299390,
+"sha256": "c024ddffc16fd0a287ae653f73e61b8a3df46ed34f40d39a5848239a3bcfbea6"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796407353876.parquet",
+"bytes": 299627,
+"sha256": "a52544f2c64ca28e0b1608e39a60124aab3caa74ac325e7dd7d22468b6247071"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796410603197.parquet",
+"bytes": 302027,
+"sha256": "da1812ca230a0f277af069c21bd0171782c4ae72df024d78b83d0d8da3797b83"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796424423184.parquet",
+"bytes": 722709,
+"sha256": "9d5a35f2e555c107f3ca5f094820907a70d42eeaceae67c39dbc3a69c989c043"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796424424941.parquet",
+"bytes": 723904,
+"sha256": "0644d3747b1d489dba434a9c00270cab847f78fa5f027bf0af485651b1f5466d"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796424427858.parquet",
+"bytes": 724612,
+"sha256": "4746191c886cbd7f9950d15096adea1d7eb5ba06c9c5abd2cbd617912d2d01a2"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796424431401.parquet",
+"bytes": 725377,
+"sha256": "1d47ab2e81b1bc7b5db5f7f8dc64335760fe8d8dcaab018430f72a5d191c4003"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796424438410.parquet",
+"bytes": 726487,
+"sha256": "c58a88ff941a19739651d6fac84f0b857a932c18e7bf735c2236838a7fc09e1f"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796424546888.parquet",
+"bytes": 729936,
+"sha256": "38c52aa43f8bc2a3a3605eb0a0e6ad536092c8b7a36973ac4fe25b3ea1cdbe70"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796424556358.parquet",
+"bytes": 729750,
+"sha256": "0bbaf03592dc30ea11aa190cfc9f98a7e55f52184325c0b8fc0532c7b6d376ff"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796424580309.parquet",
+"bytes": 729865,
+"sha256": "f5c25de73f46b179308410b081e850eaf7d02d70914b7062f1d11efdb9260fb8"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796425566995.parquet",
+"bytes": 623981,
+"sha256": "d2551299c15b5c845f1430eaba75b21a2298d3684164f0f510cdb76087f4ede3"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796425610767.parquet",
+"bytes": 625886,
+"sha256": "7d097592a49502862cb815d5b833335daef0fc578717a8afaf79ab6b601afc4c"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796425638419.parquet",
+"bytes": 623824,
+"sha256": "c2955eb630a863e18aef79af147ae0ae8001be8defbb1abd05c945af1e8c3f5a"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796425642080.parquet",
+"bytes": 623550,
+"sha256": "8a952d9c63816e2a525fed4a99c00ed1fe6da9b2ae76ecce280ba52f08c57736"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796425739477.parquet",
+"bytes": 617880,
+"sha256": "ce0ba0a4bf63bfa3a788960a86c52ef9a9b4ae114c3216493563626c8ef1cbee"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796425742415.parquet",
+"bytes": 618828,
+"sha256": "c05a1e9f6b3d5a30e40c9556f1944c2ba504d3cb0ed9e32c2331f1f59f89530e"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796425750041.parquet",
+"bytes": 619131,
+"sha256": "9209f54fd8a39a3c777f19555facad1f61db710506b7b6c5408a5f1d24d124fd"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796425759373.parquet",
+"bytes": 621038,
+"sha256": "118408e0995a6a957b1030dea4e1db78d096fab7243bbbd47f5a62c28a58897e"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796425775541.parquet",
+"bytes": 623991,
+"sha256": "25d4b6b92f2e1bbb446eca60f4b08149e964b3512c749c331b876d706b3fbda3"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796475329303.parquet",
+"bytes": 461780,
+"sha256": "6c631c9b247f4c2cf8d340b3b9b1e41f76d437d7334a227d611236c57e94ea59"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796495492781.parquet",
+"bytes": 139982,
+"sha256": "9026176d9b0945c0e0ec6289dfc4dec2e1a6794b8f37a88a2c038e7c6cc3c786"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796510095456.parquet",
+"bytes": 95549,
+"sha256": "ef3e9ea02337a2d70f900a69bed4e13b5447985dffd4cb3cbf63b9c8134f08a5"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1796647354007.parquet",
+"bytes": 158761,
+"sha256": "8ea48376a5456d7c9f1968cceed7611f3c970e521be1d6e18e55940682301a86"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1797412712305.parquet",
+"bytes": 130219,
+"sha256": "65e4eecf8fe502fed278810c0780b1c7246318a43bcd984a4c49ae729186f7f8"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1797991507239.parquet",
+"bytes": 88093,
+"sha256": "68d14dc1e4a88f994793118263f41a8ce85002c7a3f525ebdc04714a736c1728"
+},
+{
+"path": "trades/PF_XBTUSD_Buy_1798032749978.parquet",
+"bytes": 106163,
+"sha256": "4e0c1b3168ec5bc01eb1b9dd5467aaacf2f5cb4fc722bd118215ebd6d5783ed4"
+},
+{
+"path": "trades/PF_XBTUSD_Sell_1791338481651.parquet",
+"bytes": 237423,
+"sha256": "78e77eaa3198f21408b0902cb412a19d6b993e3994433be51ab9809f54d72b7f"
+},
+{
+"path": "trades/PF_XBTUSD_Sell_1793803688210.parquet",
+"bytes": 310638,
+"sha256": "538ac8cf4747321fcc13366ec45cf03bac1a055c8505af54f708936a608a1a73"
+},
+{
+"path": "trades/PF_XBTUSD_Sell_1793805032419.parquet",
+"bytes": 287526,
+"sha256": "d24285f5f5da869997787fb8ee40a9047a7c48f9bba324334cbca04c07f1c5ba"
+},
+{
+"path": "trades/PF_XBTUSD_Sell_1795264532655.parquet",
+"bytes": 106404,
+"sha256": "3297213e3c74988e40072b3fe5c1f4736703b3e146f3c25d6bfe3161f7a7258d"
+},
+{
+"path": "trades/PF_XBTUSD_Sell_1795404091196.parquet",
+"bytes": 134293,
+"sha256": "db7be23e6798022ccbfdd5ad05479de698337ca2eb77458de530d3634cab6441"
+},
+{
+"path": "trades/PF_XBTUSD_Sell_1795746386514.parquet",
+"bytes": 101404,
+"sha256": "7ef6e62ee2b340554c5d8c64e5d7b086b6febd8039829fa39305373bc7cd0261"
+},
+{
+"path": "trades/PF_XBTUSD_Sell_1795958599256.parquet",
+"bytes": 170837,
+"sha256": "316ec8f607f5a2143f8a9e62269026c1daaf41079b80443149e579032f856890"
+},
+{
+"path": "trades/PF_XBTUSD_Sell_1796292135137.parquet",
+"bytes": 412797,
+"sha256": "9697d2d59c870cd5ce21764f175458ed66915eb438a8e88917999c53aa50f1a9"
+},
+{
+"path": "trades/PF_XBTUSD_Sell_1796311990488.parquet",
+"bytes": 275883,
+"sha256": "d24330c9a4703837968112af1b1f80b7b19e3caec50531aae28b260be73b46c0"
+},
+{
+"path": "trades/PF_XBTUSD_Sell_1796416527413.parquet",
+"bytes": 383384,
+"sha256": "7a05aa042cff981972ffe5a5a1a12eac5853cc0acddf12a3d28d12e0326b9c10"
+},
+{
+"path": "trades/PF_XBTUSD_Sell_1796476379500.parquet",
+"bytes": 344738,
+"sha256": "a565427b3254518654748fbbf93804c465444b61f684b94541f4c1757ed1c1bd"
+},
+{
+"path": "trades/PF_XBTUSD_Sell_1796491350552.parquet",
+"bytes": 324415,
+"sha256": "845c69142af205f218bc2904e255b503408a46c46eb8fa7fb7c170ff5720f0ea"
+},
+{
+"path": "trades/PF_XBTUSD_Sell_1796827155410.parquet",
+"bytes": 303559,
+"sha256": "fbdd059e80f3f17876a78b9a058f4fd04d0901807bab96101731f75c205f5284"
+},
+{
+"path": "trades/PF_XBTUSD_Sell_1797467691218.parquet",
+"bytes": 125437,
+"sha256": "b21b069c7dbf0ffe437b4fc3cc2cb9ea7f96a91b8519a838160dd2f3fdeacb08"
+},
+{
+"path": "trades/PF_XBTUSD_Sell_1797519277324.parquet",
+"bytes": 223318,
+"sha256": "ec12517811981d0bb476f32f5f2f751755c599e4f16b871e3179b9d7c03d8194"
+},
+{
+"path": "trades/PF_XBTUSD_Sell_1797643756913.parquet",
+"bytes": 262255,
+"sha256": "a1b0720031bbce3555fd14ce4434a152a213c2407c45858d1b540081833a0a90"
+},
+{
+"path": "trades/PF_XBTUSD_Sell_1797643765369.parquet",
+"bytes": 262829,
+"sha256": "99fd51913e55b7565f37486cd05dfb08c5869780f6d9d01870d7ef2a7c168916"
+},
+{
+"path": "trades/PF_XBTUSD_Sell_1797643767314.parquet",
+"bytes": 262725,
+"sha256": "e89060b9d205068ab75e7685b6623c1c495df04674759540ad867f41143debe3"
+},
+{
+"path": "trades/PF_XBTUSD_Sell_1797978197395.parquet",
+"bytes": 247908,
+"sha256": "a15d6d4341539a37e3a60aa52e835563ac29a692ab67ddf7973322adff647599"
+},
+{
+"path": "trades/PF_XBTUSD_Sell_1798124627181.parquet",
+"bytes": 243941,
+"sha256": "1a69969f292181f7792a7c4132194e91c9e0e2f589afcff27814e69d0393e086"
+}
+]
+}

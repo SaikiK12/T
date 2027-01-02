@@ -1,41 +1,41 @@
 {
- "last_hour": "2026-12-28T16:00:00+00:00",
- "days_scored": 88,
+ "last_hour": "2027-01-02T09:00:00+00:00",
+ "days_scored": 93,
  "short_now": {
   "tvc": [
-   "BNBUSDT",
    "KORUUSDT",
+   "MSTRUSDT",
+   "QQQUSDT",
    "SAMSUNGUSDT",
-   "SNXXUSDT",
-   "SOXLUSDT",
-   "XAGUSDT"
+   "SKHYNIXUSDT",
+   "SOXLUSDT"
   ],
   "t24": [
-   "BTWUSDT",
-   "EDENUSDT",
    "ENAUSDT",
    "EVAAUSDT",
-   "NVDAUSDT",
-   "RIVERUSDT"
+   "MAGMAUSDT",
+   "SKYAIUSDT",
+   "SOLUSDT",
+   "XRPUSDT"
   ],
   "t4": [
-   "BZUSDT",
-   "CLUSDT",
-   "EDENUSDT",
    "EVAAUSDT",
-   "SOXSUSDT",
-   "XRPUSDT"
+   "NVDAUSDT",
+   "SKYAIUSDT",
+   "SNDKUSDT",
+   "SOXLUSDT",
+   "STRKUSDT"
   ]
  },
  "A": {
-  "days": 88,
-  "total": -0.9011762915762395,
-  "total_2x": -0.9565086948612116,
-  "total_3x": -1.0118410981461836,
+  "days": 93,
+  "total": -0.7368034239198592,
+  "total_2x": -0.795259485433465,
+  "total_3x": -0.8537155469470706,
   "go_real": {
-   "n": 88,
-   "mean": -0.01024063967700272,
-   "hit": 0.5227272727272727,
+   "n": 93,
+   "mean": -0.007922617461503863,
+   "hit": 0.5376344086021505,
    "worst": -0.9831884646654894,
    "invalid_n": 0,
    "n_clusters": null,
@@ -48,26 +48,26 @@
    },
    "pass": false
   },
-  "ann": -3.737833482105993,
-  "sharpe": -1.7388586170814149,
-  "t_nw": -0.7992117696554483,
+  "ann": -2.89175537344891,
+  "sharpe": -1.3744346745477707,
+  "t_nw": -0.6345281655124766,
   "max_dd": 1.3626505498681154,
   "prereg": {
    "pass_now": false,
    "decision_at_days": 90,
-   "verdict": "PENDING",
+   "verdict": "FAIL",
    "stop_rule_hit_day": "2026-10-26"
   }
  },
  "B": {
-  "days": 88,
-  "total": -0.6532078070239759,
-  "total_2x": -0.663236312433086,
-  "total_3x": -0.6732648178421958,
+  "days": 93,
+  "total": -0.6386732706972273,
+  "total_2x": -0.6495128061187786,
+  "total_3x": -0.6603523415403292,
   "go_real": {
-   "n": 88,
-   "mean": -0.007422815988908816,
-   "hit": 0.5454545454545454,
+   "n": 93,
+   "mean": -0.0068674545236261,
+   "hit": 0.5483870967741935,
    "worst": -0.7113375968618669,
    "invalid_n": 0,
    "n_clusters": null,
@@ -80,14 +80,14 @@
    },
    "pass": false
   },
-  "ann": -2.7093278359517177,
-  "sharpe": -1.8156808095389276,
-  "t_nw": -0.8749140809450118,
+  "ann": -2.5066209011235268,
+  "sharpe": -1.725153546324884,
+  "t_nw": -0.8514086708073242,
   "max_dd": 0.8646517775786027,
   "prereg": {
    "pass_now": false,
    "decision_at_days": 90,
-   "verdict": "PENDING",
+   "verdict": "FAIL",
    "stop_rule_hit_day": null
   }
  }

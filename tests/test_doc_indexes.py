@@ -1,6 +1,6 @@
 """The two maintained indexes stay complete: every document is listed where a reader looks for it.
 
-- README.md#docs lists every Markdown file under docs/ (supporting files of a dated review's own folder excepted).
+- docs/README.md lists every Markdown file under docs/ (supporting files of a dated review's own folder excepted).
 - research/intake/README.md lists every entry of research/intake/.
 Both checks read tracked paths and index text only; no document body or result is opened.
 """
@@ -19,16 +19,16 @@ def tracked(pattern):
 
 class DocIndexTests(unittest.TestCase):
     def test_root_index_lists_every_doc(self):
-        index = (ROOT / "README.md").read_text(encoding="utf-8")
+        index = (ROOT / "docs/README.md").read_text(encoding="utf-8")
         missing = []
         for path in tracked("docs/*.md"):
             parts = PurePosixPath(path).parts
             # docs/reviews/<review>/<file>.md are a dated review's supporting files, linked from that review.
             if len(parts) == 4 and parts[1] == "reviews":
                 continue
-            if f"({path}" not in index:
+            if path != "docs/README.md" and f"({path[5:]}" not in index:
                 missing.append(path)
-        self.assertEqual(missing, [], "add these to the grouped index in README.md#docs")
+        self.assertEqual(missing, [], "add these to the grouped index in docs/README.md")
 
     def test_intake_index_lists_every_entry(self):
         index = (ROOT / "research/intake/README.md").read_text(encoding="utf-8")

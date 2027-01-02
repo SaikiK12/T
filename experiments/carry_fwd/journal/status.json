@@ -1,42 +1,42 @@
 {
- "last_scored_hour": "2026-12-28T15:00:00+00:00",
- "days_ticketed": 88,
+ "last_scored_hour": "2027-01-02T08:00:00+00:00",
+ "days_ticketed": 93,
  "BIN": {
   "coverage": {
-   "symbols": 86,
+   "symbols": 87,
    "with_spot_pair": 38
   },
   "held_now": [
    {
     "symbol": "HOMEUSDT",
-    "apr": 0.236045496785664
+    "apr": 0.203986330331342
    }
   ],
-  "market_mean_apr_now": -0.1752040887117194,
+  "market_mean_apr_now": -0.013967553638069815,
   "top_apr_now": [
    {
+    "symbol": "MAGMAUSDT",
+    "apr": 2.8425542753151,
+    "spot": false
+   },
+   {
     "symbol": "POWERUSDT",
-    "apr": 0.465511266526543,
-    "spot": false
-   },
-   {
-    "symbol": "RIVERUSDT",
-    "apr": 0.40152555253371247,
-    "spot": false
-   },
-   {
-    "symbol": "FIGHTUSDT",
-    "apr": 0.30104835194530705,
+    "apr": 0.24534083361989664,
     "spot": false
    },
    {
     "symbol": "HOMEUSDT",
-    "apr": 0.236045496785664,
+    "apr": 0.203986330331342,
     "spot": true
    },
    {
-    "symbol": "SKYAIUSDT",
-    "apr": 0.19391963122567785,
+    "symbol": "RIVERUSDT",
+    "apr": 0.1926323971201782,
+    "spot": false
+   },
+   {
+    "symbol": "EVAAUSDT",
+    "apr": 0.13717064839511295,
     "spot": false
    }
   ],
@@ -55,32 +55,32 @@
    "go_real_invested": null
   },
   "ontime": {
-   "days": 69,
-   "days_invested": 1,
-   "total": -0.0003027979979175,
-   "total_2x": -0.0004827979958965,
-   "total_3x": -0.0006627979938755,
-   "total_spot5": -0.0002527979979175,
-   "total_r191_timing": -0.0001934419964323,
-   "funding": 4.5606000639963895e-05,
-   "basis": -0.0001684040005784,
+   "days": 74,
+   "days_invested": 6,
+   "total": 6.528999585709455e-05,
+   "total_2x": -0.00011471000212190548,
+   "total_3x": -0.0002947100001009055,
+   "total_spot5": 0.00011528999585709451,
+   "total_r191_timing": 0.00017464599734229452,
+   "funding": 0.00034019099584838843,
+   "basis": -9.490100201215148e-05,
    "cost": 0.000179999997979,
-   "avg_open": 0.004830917874396135,
-   "ann": -0.001601757525215761,
-   "sharpe": -2.299968493798071,
-   "t_nw": -1.0116475584209934,
-   "max_dd": 0.0003027979979175,
+   "avg_open": 0.07207207207207207,
+   "ann": 0.0003220384930789123,
+   "sharpe": 0.3651404730716164,
+   "t_nw": 0.2800584919707114,
+   "max_dd": 0.00032947099423616616,
    "go_real_invested": {
-    "n": 1,
-    "mean": -0.0003027979979175,
-    "hit": 0.0,
+    "n": 6,
+    "mean": 1.0881665976182424e-05,
+    "hit": 0.5,
     "worst": -0.0003027979979175,
     "invalid_n": 0,
     "n_clusters": null,
     "checks": {
      "finite_returns": true,
      "enough_scored": false,
-     "mean_positive": false,
+     "mean_positive": true,
      "hit_rate": false,
      "no_tail_event": true
     },
@@ -90,58 +90,54 @@
  },
  "MEXC": {
   "coverage": {
-   "symbols": 86,
-   "with_spot_pair": 54,
-   "mapped": 55,
-   "spot_taker_mean": 0.0006388888888888889
+   "symbols": 87,
+   "with_spot_pair": 55,
+   "mapped": 56,
+   "spot_taker_mean": 0.0006418181818181819
   },
   "held_now": [
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.1582883320346203
+    "apr": 0.13760499878117116
    },
    {
-    "symbol": "FIGHTUSDT",
-    "apr": 0.3019766670937922
+    "symbol": "MAGMAUSDT",
+    "apr": 2.8701166645381213
    },
    {
     "symbol": "POWERUSDT",
-    "apr": 0.4622116624705086
+    "apr": 0.24175166750865174
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.39809333088972687
-   },
-   {
-    "symbol": "SKYAIUSDT",
-    "apr": 0.19430166472375276
+    "apr": 0.19259833037115945
    }
   ],
-  "market_mean_apr_now": -0.25559462888954115,
+  "market_mean_apr_now": -0.048508953393361844,
   "top_apr_now": [
    {
+    "symbol": "MAGMAUSDT",
+    "apr": 2.8701166645381213,
+    "spot": true
+   },
+   {
     "symbol": "POWERUSDT",
-    "apr": 0.4622116624705086,
+    "apr": 0.24175166750865174,
     "spot": true
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.39809333088972687,
-    "spot": true
-   },
-   {
-    "symbol": "FIGHTUSDT",
-    "apr": 0.3019766670937922,
-    "spot": true
-   },
-   {
-    "symbol": "SKYAIUSDT",
-    "apr": 0.19430166472375276,
+    "apr": 0.19259833037115945,
     "spot": true
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.1582883320346203,
+    "apr": 0.13760499878117116,
+    "spot": true
+   },
+   {
+    "symbol": "SKYAIUSDT",
+    "apr": 0.13614499673773633,
     "spot": true
    }
   ],
@@ -175,25 +171,25 @@
    }
   },
   "ontime": {
-   "days": 69,
-   "days_invested": 61,
-   "total": 0.013462489743244462,
-   "total_2x": 0.005802489810663286,
-   "total_3x": -0.0018575101219176619,
-   "total_spot5": 0.015612489743244412,
-   "total_r191_timing": 0.01315348796625793,
-   "funding": 0.014010099872891217,
-   "basis": 0.0071123898029319226,
-   "cost": 0.007659999932580399,
-   "avg_open": 2.194444444444444,
-   "ann": 0.07121461965629317,
-   "sharpe": 4.623726040197405,
-   "t_nw": 2.037760970591374,
+   "days": 74,
+   "days_invested": 66,
+   "total": 0.019577909620765662,
+   "total_2x": 0.011377909694247425,
+   "total_3x": 0.0031779097677295375,
+   "total_spot5": 0.021877909620765613,
+   "total_r191_timing": 0.01827861839408733,
+   "funding": 0.01975639989991282,
+   "basis": 0.008021509647368499,
+   "cost": 0.008199999926517399,
+   "avg_open": 2.3789414414414414,
+   "ann": 0.09656671637269548,
+   "sharpe": 5.624519821017889,
+   "t_nw": 2.3555582379254814,
    "max_dd": 0.0027393937607531,
    "go_real_invested": {
-    "n": 61,
-    "mean": 0.00022069655316794197,
-    "hit": 0.6557377049180327,
+    "n": 66,
+    "mean": 0.0002966349942540252,
+    "hit": 0.6666666666666666,
     "worst": -0.001551788276204,
     "invalid_n": 0,
     "n_clusters": null,
@@ -208,5 +204,5 @@
    }
   }
  },
- "corr_BIN_MEXC_daily": -0.02734746330555947
+ "corr_BIN_MEXC_daily": 0.2435191714772
 }

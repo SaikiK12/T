@@ -1,0 +1,19 @@
+t first >= 2: 22 rules, 55% above zero, mean t +0.53
+   swing 0.5 purse: +0.32 purses a lead (error 0.20, chance under zero 5%), without the two best +0.15, purses lost whole or nearly 5%
+   swing 1 purse: +0.69 purses a lead (error 0.37, chance under zero 3%), without the two best +0.36, purses lost whole or nearly 32%
+   swing 2 purse: +1.52 purses a lead (error 0.67, chance under zero 1%), without the two best +0.87, purses lost whole or nearly 41%
+t first >= 1.4: 32 rules, 62% above zero, mean t +0.79
+   swing 0.5 purse: +0.43 purses a lead (error 0.16, chance under zero 0%), without the two best +0.32, purses lost whole or nearly 3%
+   swing 1 purse: +0.88 purses a lead (error 0.30, chance under zero 0%), without the two best +0.67, purses lost whole or nearly 25%
+   swing 2 purse: +1.79 purses a lead (error 0.55, chance under zero 0%), without the two best +1.36, purses lost whole or nearly 31%
+2026-12 lanes, >=1.4: 13 rules, 46% above zero, mean t +0.85
+   swing 0.5 purse: +0.42 purses a lead (error 0.27, chance under zero 6%), without the two best +0.12, purses lost whole or nearly 0%
+   swing 1 purse: +0.83 purses a lead (error 0.54, chance under zero 6%), without the two best +0.23, purses lost whole or nearly 31%
+   swing 2 purse: +1.86 purses a lead (error 0.97, chance under zero 2%), without the two best +0.71, purses lost whole or nearly 46%
+>=2 without tonight's two: 20 rules, 60% above zero, mean t +0.68
+   swing 0.5 purse: +0.40 purses a lead (error 0.21, chance under zero 2%), without the two best +0.22, purses lost whole or nearly 5%
+   swing 1 purse: +0.86 purses a lead (error 0.39, chance under zero 1%), without the two best +0.51, purses lost whole or nearly 25%
+   swing 2 purse: +1.77 purses a lead (error 0.71, chance under zero 0%), without the two best +1.08, purses lost whole or nearly 35%
+
+Read by a critic, 31 December 2026: NOT SHOWN that starting small beats waiting. This table never computes the waiting; five rows are one Paradex order, two follow the same announced orders, two are the same Brazilian twins (error 0.40, not 0.37).
+Five rules are out of a small French account's reach (R241, R535, R583, R586, R1410: the critic's judgement). The 17 others: mean second t +0.30, 47% above zero, +0.50 purse a lead (error 0.44), +0.02 without the two best. None of these gains was made with real orders.

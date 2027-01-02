@@ -1,0 +1,36 @@
+== Bitcoin and Ether, 121 days of winter
+THE RULE, hedged and patient: +1.91 $ a day, t +3.02, worst day -12.9, five worst -9.5 on average, best +44.3, days won 32%, skew +3.2, without the five best days +0.73
+  121 days, 486 services, 3,795 $ served a day, 5 coin-days with something left at 23:20
+the same order sold in a hurry, no hedge: +1.31 $ a day, t +2.23, worst day -36.6, five worst -16.8 on average, best +26.2, days won 36%, skew -1.0, without the five best days +0.54
+the difference, day by day: +0.60 $ a day, t +0.74, worst day -21.4, five worst -13.5 on average, best +80.9, days won 21%, skew +6.3, without the five best days -0.69
+by month: 2025-10 +112 (+55 in a hurry), 2025-11 +18 (+31 in a hurry), 2025-12 +52 (+39 in a hurry), 2026-01 +40 (+9 in a hurry), 2026-02 +24 (+39 in a hurry), 2026-03 -14 (-14 in a hurry)
+worst days, and the same days in a hurry: 2026-03-01 -13 / -13, 2026-01-25 -9 / -3, 2026-03-16 -9 / +7, 2026-02-26 -9 / -6, 2026-03-13 -8 / -7
+BTC alone: +0.70 $ a day, t +2.53, worst day -8.9, five worst -3.2 on average, best +16.0, days won 13%, skew +3.1, without the five best days +0.16
+ETH alone: +1.21 $ a day, t +2.54, worst day -12.9, five worst -9.3 on average, best +30.6, days won 28%, skew +2.7, without the five best days +0.38
+beside, hedge 4 s after: +1.43 $ a day, t +2.68, worst day -15.1, five worst -10.6 on average, best +33.7, days won 33%, skew +2.4, without the five best days +0.47
+beside, hedge 10 s after: +1.40 $ a day, t +2.13, worst day -41.8, five worst -16.0 on average, best +32.0, days won 32%, skew -0.3, without the five best days +0.44
+beside, our price 2 s old: -4.35 $ a day, t -4.05, worst day -69.1, five worst -47.5 on average, best +27.6, days won 18%, skew -2.5, without the five best days -4.92
+beside, open at 15 bp: +0.57 $ a day, t +0.84, worst day -21.8, five worst -13.7 on average, best +54.6, days won 33%, skew +3.5, without the five best days -0.52
+beside, open at 30 bp: +1.53 $ a day, t +2.67, worst day -9.7, five worst -5.6 on average, best +45.8, days won 16%, skew +4.4, without the five best days +0.41
+beside, close at 10 bp: +1.94 $ a day, t +2.95, worst day -17.9, five worst -8.5 on average, best +45.6, days won 34%, skew +3.1, without the five best days +0.72
+beside, hedge at 2 bp each way: +1.53 $ a day, t +2.59, worst day -14.1, five worst -10.3 on average, best +40.6, days won 31%, skew +3.0, without the five best days +0.44
+beside, hedge at 5 bp each way: +0.40 $ a day, t +0.79, worst day -17.5, five worst -12.5 on average, best +29.5, days won 26%, skew +2.1, without the five best days -0.45
+beside, 500 dollars a lot: +0.51 $ a day, t +2.81, worst day -5.7, five worst -3.1 on average, best +12.9, days won 31%, skew +2.9, without the five best days +0.19
+WORD: PAYS; the losses: NOT CUT
+
+== Ether alone, 2026: no word of its own
+THE RULE, hedged and patient: +1.24 $ a day, t +3.38, worst day -27.5, five worst -15.1 on average, best +40.9, days won 31%, skew +1.8, without the five best days +0.72
+  241 days, 907 services, 3,145 $ served a day, 26 coin-days with something left at 23:20
+the same order sold in a hurry, no hedge: -2.08 $ a day, t -1.76, worst day -201.8, five worst -108.7 on average, best +38.7, days won 30%, skew -7.3, without the five best days -2.54
+the difference, day by day: +3.31 $ a day, t +2.66, worst day -19.6, five worst -15.0 on average, best +214.8, days won 22%, skew +7.4, without the five best days +0.91
+by month: 2026-04 +44 (+11 in a hurry), 2026-05 -2 (+4 in a hurry), 2026-06 -8 (+2 in a hurry), 2026-07 -5 (+11 in a hurry), 2026-08 +82 (-78 in a hurry), 2026-10 +104 (+67 in a hurry), 2026-11 +64 (-201 in a hurry), 2026-12 +18 (-316 in a hurry)
+worst days, and the same days in a hurry: 2026-12-19 -27 / -15, 2026-11-10 -22 / -2, 2026-12-16 -11 / +6, 2026-11-29 -10 / -14, 2026-06-21 -6 / +1
+beside, hedge 4 s after: +1.21 $ a day, t +3.37, worst day -21.8, five worst -14.4 on average, best +42.0, days won 31%, skew +2.3, without the five best days +0.69
+beside, hedge 10 s after: +1.51 $ a day, t +3.93, worst day -18.4, five worst -13.2 on average, best +46.2, days won 34%, skew +3.1, without the five best days +0.89
+beside, our price 2 s old: +0.03 $ a day, t +0.06, worst day -49.0, five worst -21.8 on average, best +33.9, days won 27%, skew -0.5, without the five best days -0.45
+beside, open at 15 bp: +0.88 $ a day, t +2.53, worst day -31.9, five worst -18.4 on average, best +34.3, days won 34%, skew -0.0, without the five best days +0.44
+beside, open at 30 bp: +1.73 $ a day, t +4.22, worst day -25.5, five worst -13.0 on average, best +42.4, days won 26%, skew +2.7, without the five best days +1.06
+beside, close at 10 bp: +0.80 $ a day, t +2.47, worst day -25.4, five worst -14.9 on average, best +23.6, days won 29%, skew +1.1, without the five best days +0.35
+beside, hedge at 2 bp each way: +0.91 $ a day, t +2.68, worst day -27.9, five worst -15.9 on average, best +36.5, days won 28%, skew +1.1, without the five best days +0.45
+beside, hedge at 5 bp each way: -0.05 $ a day, t -0.19, worst day -31.5, five worst -18.8 on average, best +23.3, days won 26%, skew -1.9, without the five best days -0.34
+beside, 500 dollars a lot: +0.47 $ a day, t +3.81, worst day -6.9, five worst -4.2 on average, best +12.0, days won 31%, skew +2.5, without the five best days +0.28

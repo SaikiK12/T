@@ -1,0 +1,11 @@
+{
+ "scripts/run_people_norun.py": "de1566a00d0a01f5c82dd18fb5cf71649e1b2623becc515f84ac98f96993c7e9",
+ "scripts/run_people_only.py": "fda75f42949033d4c1298e4ce54714153f32c116182ef3db89e78a4a02c12190",
+ "scripts/run_assignee.py": "627f94ee171f26d78fbd19244ae22eb070951f5bf9d9ac5f5a23e9795ba4018d",
+ "docs/provenance/paradex_btc.json": "febee9d91230772796fc587041213a4054bf8a56bb84a86f6b96d42e1f18f630",
+ "tests/test_run_people_norun.py": "182be15d226781129f2d6bcd98940bf023a240d937f73a39b8c86b11b65e849f",
+ "experiments/people_norun_v1/results/power.txt": "37c1c73528248ae6b74657ea0a96f2faff97f8f1039f222bdd804caf6819ef66",
+ "experiments/people_norun_v1/results/seen.txt": "3311787afae51e93fd3c3a34b7326d9c4f641269f3d939bf3854db83606aa1fe",
+ "experiments/people_norun_v1/results/tries.py": "cf951d5378a2bfa96d9eb7dceaa25e975f1372f99d5bc2c4f3a7135750dc12e6",
+ "experiments/people_norun_v1/results/tries.txt": "e726b1395161331cf6b337f45c9bed2c4ca6d35dfc48bba4ce0030c0de8cc8be"
+}

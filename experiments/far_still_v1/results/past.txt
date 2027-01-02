@@ -1,0 +1,11 @@
+49 closures already read: +167 bp a fill after costs (deviation 126, t 9.3), 94% above zero, 16 fills a closure
+runs of three: lowest +49, middle +162; small accounts +116 bp, 68% of 5409 above zero
+  2025Q4: 4 closures +300 bp, small accounts +253
+  2026Q1: 13 closures +147 bp, small accounts +104
+  2026Q2: 13 closures +192 bp, small accounts +119
+  2026Q3: 13 closures +116 bp, small accounts +72
+  2026Q4: 6 closures +182 bp, small accounts +136
+  if 100% of the gain since April is left: STILL PAID 90%, LESS 9%, GONE 1%
+  if 50% of the gain since April is left: STILL PAID 51%, LESS 37%, GONE 12%
+  if 25% of the gain since April is left: STILL PAID 27%, LESS 45%, GONE 28%
+  if 0% of the gain since April is left: STILL PAID 13%, LESS 35%, GONE 51%

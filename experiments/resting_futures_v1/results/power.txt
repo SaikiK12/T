@@ -1,0 +1,3 @@
+gain real at 100%: 20 week-ends, 19 fills; PAYS 57%, UNDECIDED 39%, LOSES 4%
+gain real at  50%: 20 week-ends, 19 fills; PAYS 29%, UNDECIDED 49%, LOSES 22%
+gain real at   0%: 20 week-ends, 19 fills; PAYS 10%, UNDECIDED 35%, LOSES 55%

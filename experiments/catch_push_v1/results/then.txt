@@ -1,0 +1,6 @@
+true gain 0 euros a day (weight 0.19): PAYS 0.06, above zero 0.82
+true gain 1 euros a day (weight 0.30): PAYS 0.15, above zero 0.92
+true gain 2 euros a day (weight 0.29): PAYS 0.30, above zero 0.97
+true gain 3 euros a day (weight 0.12): PAYS 0.49, above zero 0.99
+true gain 4 euros a day (weight 0.10): PAYS 0.66, above zero 1.00
+together: PAYS 0.27, above zero 0.93

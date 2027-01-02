@@ -1,0 +1,25 @@
+name: Loop latency (Claude)
+# How long from Binance's trade to this machine to Paradex's door (experiments/people_patient_v1/results/loop.py; R1439 and R1440). By hand only. Public pages: no key, no order, no price printed.
+on:
+  workflow_dispatch:
+    inputs:
+      seconds:
+        description: 'How long to listen'
+        type: string
+        default: '300'
+permissions:
+  contents: read
+jobs:
+  time:
+    if: github.repository == 'SaikiK12/T'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - env:
+          SECONDS_TO_HEAR: ${{ inputs.seconds }}
+        run: |
+          set -eu
+          python3 -m venv "$RUNNER_TEMP/v"; "$RUNNER_TEMP/v/bin/pip" install -q websockets==16.0
+          curl -s -m 5 -H Metadata:true "http://169.254.169.254/metadata/instance/compute/location?api-version=2021-02-01&format=text" || true; echo
+          "$RUNNER_TEMP/v/bin/python" experiments/people_patient_v1/results/loop.py "$SECONDS_TO_HEAR"

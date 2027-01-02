@@ -1,0 +1,455 @@
+{
+"folder": "data/paradex_sept",
+"source": "Paradex public trades and marks of 36 crypto contracts, September 2026",
+"script": "experiments/people_only_v1/PREREG.md",
+"recorded_utc": "2026-12-29T13:48:21Z",
+"excluded": [],
+"files": 87,
+"bytes": 34180598,
+"combined_sha256": "ec97b59bfa3060be6eb90d090c466bc206d0208620d2c5198c6340c0d8d55508",
+"subfolders": {
+".": {
+"files": 87,
+"bytes": 34180598
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "AAVE-USD-PERP.marks.parquet",
+"bytes": 711352,
+"sha256": "6a4d8f6d31491aeb032d70145d07ea71f228273dc0d5fe9229d51a049cd9b2a9"
+},
+{
+"path": "AAVE-USD-PERP.trades.parquet",
+"bytes": 7710,
+"sha256": "690e16dbc5dc52cd826134d6215a07d515d08527589693069687b84ccf5ab144"
+},
+{
+"path": "ADA-USD-PERP.marks.parquet",
+"bytes": 711376,
+"sha256": "2b677fcffc513f3d098cef7c311bd9f5fbe6da904d7c579580467804b3a2bf73"
+},
+{
+"path": "ADA-USD-PERP.trades.parquet",
+"bytes": 8685,
+"sha256": "872ba89a025ad5ab844d04617e0cf5ac53db56d4b8055d44c69e346fb40f8edc"
+},
+{
+"path": "AVAX-USD-PERP.marks.parquet",
+"bytes": 711376,
+"sha256": "48379e9e70f0cbeeddd8ab854746666dbf1f66a0beddd93f75256a07dce280f7"
+},
+{
+"path": "AVAX-USD-PERP.trades.parquet",
+"bytes": 9169,
+"sha256": "9c924d7ef44717c3c4455bca3ba8a39cf8ed7ebad40cae82e2dc934a263a2a3a"
+},
+{
+"path": "BNB-USD-PERP.marks.parquet",
+"bytes": 711375,
+"sha256": "de7a927f40732866534797a1cc72b0ddba2f289a0897014e3b84781f5855fd55"
+},
+{
+"path": "BNB-USD-PERP.trades.parquet",
+"bytes": 44512,
+"sha256": "f68d01fd64f8592891daacce04cca7dc7b6d0428471a1c156001f398be75fd3d"
+},
+{
+"path": "BTC-USD-PERP.marks.parquet",
+"bytes": 711392,
+"sha256": "32cf962ee809dfc68adc436b3a14692bf18d1b8ac55d1b3f29041a67a1e2cb79"
+},
+{
+"path": "BTC-USD-PERP.trades.parquet",
+"bytes": 1849166,
+"sha256": "724bf4b2cebd6199e2410b804679c2f16d882ed6cf9ff2a14f7bc1033284aca4"
+},
+{
+"path": "DOGE-USD-PERP.marks.parquet",
+"bytes": 711408,
+"sha256": "3dde4383ee3377c80abf60ee61b90808495ca6d208e56c8a427428d2642c720f"
+},
+{
+"path": "DOGE-USD-PERP.trades.parquet",
+"bytes": 38482,
+"sha256": "d8d9d0ad578d57f75d82867b5ad741f92898c0d178d3679c9936f0ad9bff39d6"
+},
+{
+"path": "ENA-USD-PERP.marks.parquet",
+"bytes": 711368,
+"sha256": "24e4423eb11bd56eba4c1355021a825065aadda9ada75130b47ae852bb445a13"
+},
+{
+"path": "ENA-USD-PERP.trades.parquet",
+"bytes": 10035,
+"sha256": "9aace505ab158cce2e7bcdc7a66b26b86c1b79ed79f3ee6c398c2ccaffd55be0"
+},
+{
+"path": "ETH-USD-PERP.marks.parquet",
+"bytes": 711400,
+"sha256": "971c3a7dc3312da81099d9c1ba68d83a4f69ba029a40fb7bafeb77e8ee432bb7"
+},
+{
+"path": "ETH-USD-PERP.trades.parquet",
+"bytes": 754607,
+"sha256": "2e1d3c21124e87d5326009d40ed4313a737eca2bcb3d6725c95416928ac2df28"
+},
+{
+"path": "ETHFI-USD-PERP.marks.parquet",
+"bytes": 711394,
+"sha256": "6826d9ba64de0231e3f26e788eb1ea648eb7762ebab6503fd5fabd8c8137191b"
+},
+{
+"path": "ETHFI-USD-PERP.trades.parquet",
+"bytes": 7722,
+"sha256": "4a2d8da2f97be1ac2cc97ed92d8a1e6d4602c1b8c160a4a065073916247c18f4"
+},
+{
+"path": "EWY-USD-PERP.marks.parquet",
+"bytes": 709118,
+"sha256": "83239717689086c2a2b466dbb860bc98e1213b63540646134635368ddf883281"
+},
+{
+"path": "EWY-USD-PERP.trades.parquet",
+"bytes": 4760,
+"sha256": "324649fdb6cbbdf1b79fbb0d63aae8b0e02c617240512b13218b3544a5b1add4"
+},
+{
+"path": "GRAM-USD-PERP.marks.parquet",
+"bytes": 710384,
+"sha256": "adfa672f02b1418fc38e2f29fbb00b151775a38484f335705972cc8f6cd66580"
+},
+{
+"path": "GRAM-USD-PERP.trades.parquet",
+"bytes": 6851,
+"sha256": "c9a7587f7f320276199e47d78b45805cc47b84fe50162738c6ce7e9002c70e62"
+},
+{
+"path": "HYPE-USD-PERP.marks.parquet",
+"bytes": 711360,
+"sha256": "88e7405e168459f55eb2a55db4500e326af16eeb793825567195cbfcf495edcb"
+},
+{
+"path": "HYPE-USD-PERP.trades.parquet",
+"bytes": 104775,
+"sha256": "33ff58dc408ee12763d1ca4bbc9971262134fad32b301ff6efe134ec89623040"
+},
+{
+"path": "INTC-USD-PERP.marks.parquet",
+"bytes": 709024,
+"sha256": "27a412e013bcec8f24770d2c4d02503efc77f31302b0bf88367bcd7d15b92b66"
+},
+{
+"path": "INTC-USD-PERP.trades.parquet",
+"bytes": 5167,
+"sha256": "5a84613f093854f02c0ec85c8e2c644a6f075dbc7b8196d5cba72ea073ed5e8a"
+},
+{
+"path": "JUP-USD-PERP.marks.parquet",
+"bytes": 711296,
+"sha256": "d78908ad5e50fee6b37435f2d22bdf373256de0962e744ef32eb3851e7254ba8"
+},
+{
+"path": "JUP-USD-PERP.trades.parquet",
+"bytes": 10975,
+"sha256": "8d2b1a3910e12a40b8fd8e60a79eb6c7d71b6d92c816fc062bd8dfdb7ce7120f"
+},
+{
+"path": "LDO-USD-PERP.marks.parquet",
+"bytes": 711408,
+"sha256": "92e8c4c5fa9e3e3468f915eeae0924cf46d2a1441345ec6a6e323f462df5f5f8"
+},
+{
+"path": "LDO-USD-PERP.trades.parquet",
+"bytes": 8724,
+"sha256": "e428d3194e5c4239c28f5f71794dd45cd9a0fbacb0b2992416c54caafac3728c"
+},
+{
+"path": "LINK-USD-PERP.marks.parquet",
+"bytes": 711400,
+"sha256": "34df958dc3ba89f80bab470ce29e6d36d94b046f91f67dfe5b320dbec39cf7b2"
+},
+{
+"path": "LINK-USD-PERP.trades.parquet",
+"bytes": 22439,
+"sha256": "a1d5a5c7723cd0f1d1405c78c9bc153a6ecc39bad9dc964b9889f48877534456"
+},
+{
+"path": "LIT-USD-PERP.marks.parquet",
+"bytes": 711376,
+"sha256": "63196c5292d440377d708aea98c1b94089b0da54493faedc1a3f27c44cce78c1"
+},
+{
+"path": "LIT-USD-PERP.trades.parquet",
+"bytes": 20073,
+"sha256": "5b35c4a95dd8531ef82ab5307eb8b70587cf03ef627c6e548d8142357bd54eb3"
+},
+{
+"path": "LTC-USD-PERP.marks.parquet",
+"bytes": 711408,
+"sha256": "cde642f378e2e5e7c5527cc687e7fe62969c18ea1fa1e48c8fba1526724b294b"
+},
+{
+"path": "LTC-USD-PERP.trades.parquet",
+"bytes": 12739,
+"sha256": "d18d509ad0f3dd1a4d9304d6a41935345e7cc3ec457344fc33f5c206f8f49b2b"
+},
+{
+"path": "MON-USD-PERP.marks.parquet",
+"bytes": 711376,
+"sha256": "4bd62f3b38479672c555dde66f4c18e2fffaa361f1c0e72a35eb612ada17f029"
+},
+{
+"path": "MON-USD-PERP.trades.parquet",
+"bytes": 6686,
+"sha256": "fea2e2e4a7d509938a2f45aef73223c0e80a3a2e699b9951ae613cc00f48b255"
+},
+{
+"path": "MORPHO-USD-PERP.marks.parquet",
+"bytes": 711248,
+"sha256": "7f99201346b8114a82188cf9a3035bfe22dd8f673de6ab5240e065844a322212"
+},
+{
+"path": "MORPHO-USD-PERP.trades.parquet",
+"bytes": 6469,
+"sha256": "a21518cafb0d6fefd23d6f0c03ce23d1fe27a026549ce821eb0949994d9e139d"
+},
+{
+"path": "MRVL-USD-PERP.marks.parquet",
+"bytes": 706760,
+"sha256": "534529789f64428409b0118c7cc3c6c29565a49798ba8739bd812025eab97b85"
+},
+{
+"path": "MRVL-USD-PERP.trades.parquet",
+"bytes": 5694,
+"sha256": "7a01e6692ec0754edecc7770788f6af237c5aca6b1498e1ab27ab594a74c2f6e"
+},
+{
+"path": "MU-USD-PERP.marks.parquet",
+"bytes": 706676,
+"sha256": "84df078abbb6b828c573b034313ec12995d6427ef317bbe4bfd45f404a2bf281"
+},
+{
+"path": "MU-USD-PERP.trades.parquet",
+"bytes": 5177,
+"sha256": "f07b57bc1fd573c5d393474f53e5b4a7a2d309e2f79d09d7e2ba139731af1492"
+},
+{
+"path": "NEAR-USD-PERP.marks.parquet",
+"bytes": 710880,
+"sha256": "c32d067be84bc943fc0a2a51385278439bababefad93bf86e4a78121e5145034"
+},
+{
+"path": "NEAR-USD-PERP.trades.parquet",
+"bytes": 13262,
+"sha256": "a2d88def1c908b02da2c57cf0b8705540c8843a2c514bca39304275dcdc8f4c6"
+},
+{
+"path": "ONDO-USD-PERP.marks.parquet",
+"bytes": 711392,
+"sha256": "9fb7e1ec0022c899081a6f06f4584eaeed63ddebc9df02046b3c4d2b3b785015"
+},
+{
+"path": "ONDO-USD-PERP.trades.parquet",
+"bytes": 8943,
+"sha256": "4691b583470a474d9e42c7e2bf6f24e563dc360d1f4496565d53c60e3cbac2bf"
+},
+{
+"path": "PAXG-USD-PERP.marks.parquet",
+"bytes": 710059,
+"sha256": "0439282e64ecefc49077b0026249c25a246515d5771ea59e8e0a4c8385219c8c"
+},
+{
+"path": "PAXG-USD-PERP.trades.parquet",
+"bytes": 109349,
+"sha256": "4a9220c46c518b7bc09f78e0dd1ce610db563532630fa252f7e6df0b22b5e1c8"
+},
+{
+"path": "PENDLE-USD-PERP.marks.parquet",
+"bytes": 711344,
+"sha256": "1c31b8d8479cbe2ff9b8aaaf5995f86ac8b25cc3df2e16c474dceb1fd62270e5"
+},
+{
+"path": "PENDLE-USD-PERP.trades.parquet",
+"bytes": 11021,
+"sha256": "98c22ef6c16e912c3a0d256f15ceac738e1e2770b1945ade3a921b5f253ddd31"
+},
+{
+"path": "PUMP-USD-PERP.marks.parquet",
+"bytes": 711384,
+"sha256": "c4f598a761b3271dcd3af32b912bc70ccfde6d55a913960eaad16275d54643e7"
+},
+{
+"path": "PUMP-USD-PERP.trades.parquet",
+"bytes": 13834,
+"sha256": "efb7fdf46f232753cdc9a548ae893be653350698eb462700fe66996eb289494f"
+},
+{
+"path": "PYTH-USD-PERP.marks.parquet",
+"bytes": 711368,
+"sha256": "743828e9e91aeb5522e1dcd65ce5a2fba086929fbcf4c0bab93954b3e2a9ca46"
+},
+{
+"path": "PYTH-USD-PERP.trades.parquet",
+"bytes": 7911,
+"sha256": "88a69b65c0886a379e9fa77ecf4699e8a7021de34158567e61104619603338bf"
+},
+{
+"path": "SNDK-USD-PERP.marks.parquet",
+"bytes": 708377,
+"sha256": "c28cd324170cb22c5ae9e2f9513f403e229a5bd63bcbc9be6b99f3c64bfad3e0"
+},
+{
+"path": "SNDK-USD-PERP.trades.parquet",
+"bytes": 6563,
+"sha256": "84624498c979e6e44478503842652dcaf3d5c967fc51fed0bf109e45d5107cd4"
+},
+{
+"path": "SOL-USD-PERP.marks.parquet",
+"bytes": 711224,
+"sha256": "cde0df052c409bf8b9ba0e1cbb8da4bfb6100611bda92e967a31914a224c40dd"
+},
+{
+"path": "SOL-USD-PERP.trades.parquet",
+"bytes": 169713,
+"sha256": "ccbbf769be7ade2f7f39ddd11ba980a4e7ff91eae759fc3326960e4180dbeddf"
+},
+{
+"path": "STRK-USD-PERP.marks.parquet",
+"bytes": 711384,
+"sha256": "415cf9c74d825cb19bd353e9b44c8079d3d2ba4f42f0e1d716982b5b816e0e03"
+},
+{
+"path": "STRK-USD-PERP.trades.parquet",
+"bytes": 9785,
+"sha256": "5be25abe5167e2bdb05d7986cdcfbaea348a0c8bfa0169368564418c91ab9499"
+},
+{
+"path": "SUI-USD-PERP.marks.parquet",
+"bytes": 711384,
+"sha256": "d24dd0c5c08a131510d2c356ac78b2a626221b4f3a9f0c7b43525ca4524152f8"
+},
+{
+"path": "SUI-USD-PERP.trades.parquet",
+"bytes": 22634,
+"sha256": "4215f9f0e42a6c303433d205556dd2169e15c3d34110fef93d3c848ffcc882a5"
+},
+{
+"path": "TAO-USD-PERP.marks.parquet",
+"bytes": 711128,
+"sha256": "0365ce3d9676e12e172e753ceb643cfccf31a98e8648a77340a7f0e6d07cd706"
+},
+{
+"path": "TAO-USD-PERP.trades.parquet",
+"bytes": 13420,
+"sha256": "496960bdf276d5f98fb55715a47eade4e01437a3be2780c1e1b2758447b30756"
+},
+{
+"path": "TRUMP-USD-PERP.marks.parquet",
+"bytes": 711408,
+"sha256": "8d456ae343d28af8449042fae75a3762457419e7e6d3c53f2900c39919e9bac8"
+},
+{
+"path": "TRUMP-USD-PERP.trades.parquet",
+"bytes": 7246,
+"sha256": "6cbf75ad6c011e133f19a66a911a092ea52dde4a49883204c920f821d0c7d9b3"
+},
+{
+"path": "TRX-USD-PERP.marks.parquet",
+"bytes": 711038,
+"sha256": "8bd771bd4c682ed843acefd19bc1f5184cdbc2f005d65f11d5dc7009e4fc3225"
+},
+{
+"path": "TRX-USD-PERP.trades.parquet",
+"bytes": 9347,
+"sha256": "c58f3d9596f9800ee1439f0724d99b9e8b9ca0f39af52bb38a0266a6214a3344"
+},
+{
+"path": "UNI-USD-PERP.marks.parquet",
+"bytes": 711336,
+"sha256": "fc2bf45afc8027a850294db3b3019cfd8037476d6342e5d91e4e0ba1746f0f58"
+},
+{
+"path": "UNI-USD-PERP.trades.parquet",
+"bytes": 10506,
+"sha256": "ad4d062a53b4f105935f737118d2691f9283ebb29702d018165dc1e91ddff17e"
+},
+{
+"path": "VVV-USD-PERP.marks.parquet",
+"bytes": 711400,
+"sha256": "8d91458a45c49a1a9c9088bf9c9b0df57c1a4ee7bf32e2ee66ea08c9fd82a0f6"
+},
+{
+"path": "VVV-USD-PERP.trades.parquet",
+"bytes": 8486,
+"sha256": "5070be0caae462ef86dc3f399798e152bd5b9530ae097cebe85fb85fdd14b9ea"
+},
+{
+"path": "XAG-USD-PERP.marks.parquet",
+"bytes": 707537,
+"sha256": "aa548110592703a8489fc1eab6f06ecc591ead6e40250520fef45687ba3581da"
+},
+{
+"path": "XAG-USD-PERP.trades.parquet",
+"bytes": 9278,
+"sha256": "6941d2ef9f8e2555cff2502bd8028c1c5a1e9bb4fe5d0298a6a87962193b822a"
+},
+{
+"path": "XMR-USD-PERP.marks.parquet",
+"bytes": 711336,
+"sha256": "f780393dcd3daa5d0e02e756ab8233140501a539da3b821d0d35a86e13c1d993"
+},
+{
+"path": "XMR-USD-PERP.trades.parquet",
+"bytes": 9044,
+"sha256": "e0925478e82da066696ad06ed1559a18d0b103d8b47adf13811a54953e9c5239"
+},
+{
+"path": "XRP-USD-PERP.marks.parquet",
+"bytes": 710953,
+"sha256": "fadde770489f1aec2adc76bbcbe8fa2df2232ae3225b7e8e11167b8021e1a04b"
+},
+{
+"path": "XRP-USD-PERP.trades.parquet",
+"bytes": 20505,
+"sha256": "1290f1f76f548cfef1d7f34be678c4e5c0322cfefdbcfa1c72710940d589feb6"
+},
+{
+"path": "ZEC-USD-PERP.marks.parquet",
+"bytes": 665385,
+"sha256": "bc85485eac305c7b9d5aef4c59c159b9a04ed4ade451d5615458e4ff9bf4e185"
+},
+{
+"path": "ZEC-USD-PERP.trades.parquet",
+"bytes": 53213,
+"sha256": "27e75152abea895551780e067e70dae862ffc265d9939c527cc82f78cbeef4c8"
+},
+{
+"path": "_far.parquet",
+"bytes": 201135,
+"sha256": "5806efcc1abfd44c8fa5a521433b2e8e194fb8cb9f92dc36836728ef938c55fe"
+},
+{
+"path": "kPEPE-USD-PERP.marks.parquet",
+"bytes": 709688,
+"sha256": "f5fc750ab59e7252ee984e1cda5d880513a1cc91de894d46e26ba6bd9cd7494e"
+},
+{
+"path": "kPEPE-USD-PERP.trades.parquet",
+"bytes": 5917,
+"sha256": "012efd7ab53122e85ac381489f7f61c37111ecee5484a0789d2f1a937a2f45b9"
+},
+{
+"path": "kSHIB-USD-PERP.marks.parquet",
+"bytes": 698296,
+"sha256": "3bede1c43ce1930b549b7156d2f38359d776082b774284aae53c644c3b224569"
+},
+{
+"path": "kSHIB-USD-PERP.trades.parquet",
+"bytes": 5293,
+"sha256": "ee6953e79d2dee451c254448e4be09bbbfc33952ed0501b0e861b8e3ec651a89"
+}
+]
+}

@@ -1,0 +1,27 @@
+
+period that chose the rule, from 15 December 2025: 3687 orders
+  line of 50: priced 0.999, book deep enough 0.999; cost in and out, mean 18.8 bp, median 9.6, dearest tenth from 37, purchases 19.5, sales 18.3
+    at the last trade, 12 bp: 3687 served, 2339 taken, mean 145 bp, above zero 0.63; euros a day +5.00, t 4.25, less five best days +3.43, days up 0.70, worst day -72, deepest fall -73, months {'2025-12': 109, '2026-01': 442, '2026-02': 281, '2026-03': 115, '2026-04': 89, '2026-05': 6, '2026-06': 220, '2026-07': 117, '2026-08': 56, '2026-09': 10}
+    at the book: 3687 served, 2339 taken, mean 138 bp, above zero 0.63; euros a day +4.80, t 4.07, less five best days +3.23, days up 0.70, worst day -72, deepest fall -81, months {'2025-12': 91, '2026-01': 426, '2026-02': 276, '2026-03': 115, '2026-04': 81, '2026-05': -6, '2026-06': 219, '2026-07': 113, '2026-08': 58, '2026-09': 14}
+  line of 200: priced 0.999, book deep enough 0.999; cost in and out, mean 20.8 bp, median 10.2, dearest tenth from 40, purchases 21.8, sales 20.1
+    at the last trade, 12 bp: 3687 served, 2184 taken, mean 145 bp, above zero 0.63; euros a day +15.83, t 4.56, less five best days +12.66, days up 0.70, worst day -288, deepest fall -293, months {'2025-12': 437, '2026-01': 1256, '2026-02': 516, '2026-03': 461, '2026-04': 384, '2026-05': 24, '2026-06': 701, '2026-07': 466, '2026-08': 352, '2026-09': -22}
+    at the book: 3687 served, 2184 taken, mean 136 bp, above zero 0.63; euros a day +14.79, t 4.29, less five best days +11.65, days up 0.70, worst day -289, deepest fall -328, months {'2025-12': 357, '2026-01': 1161, '2026-02': 492, '2026-03': 459, '2026-04': 365, '2026-05': -33, '2026-06': 691, '2026-07': 447, '2026-08': 346, '2026-09': -11}
+  line of 1000: priced 0.999, book deep enough 0.995; cost in and out, mean 28.0 bp, median 12.5, dearest tenth from 46, purchases 29.6, sales 27.0
+    at the last trade, 12 bp: 3687 served, 1455 taken, mean 145 bp, above zero 0.63; euros a day +53.73, t 3.93, less five best days +43.68, days up 0.67, worst day -1324, deepest fall -1759, months {'2025-12': 1240, '2026-01': 4237, '2026-02': 1546, '2026-03': 1764, '2026-04': 1388, '2026-05': -554, '2026-06': 2189, '2026-07': 2688, '2026-08': -116, '2026-09': 1147}
+    at the book: 3687 served, 1455 taken, mean 129 bp, above zero 0.62; euros a day +45.83, t 3.35, less five best days +36.05, days up 0.66, worst day -1335, deepest fall -1987, months {'2025-12': 699, '2026-01': 3385, '2026-02': 1455, '2026-03': 1717, '2026-04': 1303, '2026-05': -871, '2026-06': 2102, '2026-07': 2538, '2026-08': -234, '2026-09': 1152}
+   by quarter, at the book, euros a day: {'2025Q4': np.float64(5.34), '2026Q1': np.float64(9.08), '2026Q2': np.float64(3.24), '2026Q3': np.float64(2.03)}
+
+82 days never opened before R1449: 1320 orders
+  line of 50: priced 1.000, book deep enough 1.000; cost in and out, mean 29.6 bp, median 9.0, dearest tenth from 35, purchases 16.0, sales 47.0
+    at the last trade, 12 bp: 1320 served, 718 taken, mean 50 bp, above zero 0.54; euros a day +2.56, t 0.96, less five best days -0.02, days up 0.66, worst day -167, deepest fall -189, months {'2026-09': 7, '2026-10': -2, '2026-11': 214, '2026-12': -10}
+    at the book: 1320 served, 718 taken, mean 32 bp, above zero 0.54; euros a day +1.91, t 0.73, less five best days -0.39, days up 0.65, worst day -167, deepest fall -189, months {'2026-09': 7, '2026-10': 3, '2026-11': 200, '2026-12': -53}
+  line of 200: priced 1.000, book deep enough 1.000; cost in and out, mean 31.0 bp, median 9.7, dearest tenth from 37, purchases 17.4, sales 48.3
+    at the last trade, 12 bp: 1320 served, 628 taken, mean 50 bp, above zero 0.54; euros a day +14.13, t 1.94, less five best days +4.61, days up 0.67, worst day -325, deepest fall -414, months {'2026-09': 28, '2026-10': 44, '2026-11': 784, '2026-12': 303}
+    at the book: 1320 served, 628 taken, mean 31 bp, above zero 0.54; euros a day +11.29, t 1.61, less five best days +2.92, days up 0.66, worst day -328, deepest fall -417, months {'2026-09': 28, '2026-10': 53, '2026-11': 717, '2026-12': 127}
+  line of 1000: priced 1.000, book deep enough 0.998; cost in and out, mean 35.8 bp, median 12.6, dearest tenth from 46, purchases 22.1, sales 53.4
+    at the last trade, 12 bp: 1320 served, 400 taken, mean 50 bp, above zero 0.54; euros a day +30.44, t 1.22, less five best days -3.06, days up 0.57, worst day -519, deepest fall -1136, months {'2026-09': 139, '2026-10': 59, '2026-11': 854, '2026-12': 1444}
+    at the book: 1320 served, 400 taken, mean 26 bp, above zero 0.54; euros a day +13.43, t 0.55, less five best days -16.10, days up 0.56, worst day -530, deepest fall -1251, months {'2026-09': 139, '2026-10': 45, '2026-11': 388, '2026-12': 529}
+   by quarter, at the book, euros a day: {'2026Q3': np.float64(6.98), '2026Q4': np.float64(1.85)}
+
+spread at the way out: median 9.1 bp, mean 34.9, dearest tenth from 37
+ONE WORD: DEARER (21.7 bp in and out, 5007 orders; counted 12)

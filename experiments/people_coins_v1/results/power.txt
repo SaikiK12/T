@@ -1,0 +1,4 @@
+as in September, +4.52 a day: PAYS 0.996, UNDECIDED 0.004
+six tenths, the fall of the dollars traded, +2.71 a day: PAYS 0.789, UNDECIDED 0.211
+a third, +1.51 a day: UNDECIDED 0.664, PAYS 0.335, LOSES 0.001
+nothing, -0.00 a day: UNDECIDED 0.940, LOSES 0.036, PAYS 0.024

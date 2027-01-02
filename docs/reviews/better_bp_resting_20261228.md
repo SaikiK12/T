@@ -23,26 +23,29 @@ Books: cost columns only, week-ends of 14 November to 26 December 2026 ([output]
 | | median bp |
 |---|---|
 | half-spread of 1,000 dollars, before 11 December | 2.84 |
-| maker in, taker out, a fill | **4.25** |
+| maker in, taker out, a fill, pooled over names and hours | **4.25** |
 | taker both sides, a fill | 7.90 |
 | R1422 charged | 7.85 |
 | from 11 December, maker in taker out | 3.38 |
 | Monday 04:00 UTC exit, half-spread | 2.08 |
 
-The mean maker-taker cost is 9.08 bp: a few thin names pull it. The median is the figure R530 used for 7.85.
+The pooled median is 4.25 bp. The mean maker-taker cost over those hours is 9.08 bp: a few thin names pull it. R1422's fills land on those thinner names, so the pooled median is not the account's cost.
 
 ## Recost of R1422
 Public 4-hour candles fetched again through 9 November 2026. The frozen read is reproduced: 319 fills, **+168.8 bp, t 3.63, 4.16 € a day** ([output](better_bp_resting_20261228/recost.txt)).
 
-At 4.25 bp a fill: **+173.7 bp, t 3.70, 4.28 € a day**. The cheaper cost adds 4.9 bp of capital a week-end, 0.12 € a day. At twice 4.25 bp the account is +167.9 bp, still PAYS.
+Charging each of those 319 fills with its own contract's recorded cost ([own cost](../../experiments/resting_weekend_v1/results/own_cost.txt)): **+168.0 bp, 4.14 € a day** at each contract's own median (mean fill cost 7.8 bp), and **+165.2 bp, 4.07 € a day** at each contract's own third quartile (mean fill cost 9.7 bp). The cheaper pooled median does not raise the book: 4.14 and 4.07 sit beside the frozen 4.16. A first recost that applied 4.25 bp to every fill printed 4.28 €; that figure used the pooled median, not the contracts R1422 actually filled.
 
 Cost is not the wall of this book. The wall is still the queue: no order of ours has waited there.
 
 ## Same rule on the 14 other markets
-[The non-stock read](../../experiments/resting_ns_v1/FINDINGS.md): **UNDECIDED**, +12.5 bp a week-end (t 0.76), 0.31 € a day, 0.12 € without the best week-end. EUR, GBP, JPY, SP500 and XYZ100 never filled at 200 bp. CL and BRENTOIL lose. Not a second book.
+[The non-stock read](../../experiments/resting_ns_v1/FINDINGS.md), registered as R1428 (the page was frozen as R1426 before that id was taken by the Asian nights): **UNDECIDED**, +12.5 bp a week-end (t 0.76), 0.31 € a day, 0.12 € without the best week-end. EUR, GBP, JPY, SP500 and XYZ100 never filled at 200 bp. CL and BRENTOIL lose. Not a second book.
+
+A later page asked a different distance on a subset of those markets: [R1452](../../experiments/resting_futures_v1/FINDINGS.md) waited 1% on indices, metals and currencies while Chicago was shut, and said PAYS narrowly on twenty unread winter week-ends (1.18 € a day, 0.38 without the three best). That read does not rewrite R1428.
 
 ## What stays open
 - R1425, one look from 8 June 2027. Fill and queue still unproven.
+- R1453, the 1% orders on indices, metals and currencies, one look from 8 June 2027.
 - R1416, Sunday fade from 11 December, looks in 2027. Prices of those week-ends stay shut.
 - Carry R509, about 17 February 2027.
 - R596's Hyperliquid BVIV cost look stops unless the contract reopens. Bitfinex R597 is unchanged.

@@ -1,11 +1,11 @@
 {
  "lane": "xfund_eea_fwd",
  "rid": "R509",
- "updated": "2026-12-28T01:20:10.134639+00:00",
+ "updated": "2027-01-02T01:21:14.938635+00:00",
  "waiting": false,
  "ready": {
   "kraken": 1.0,
-  "hyperliquid": 1.0
+  "hyperliquid": 0.991
  },
  "data": {
   "kraken": {
@@ -16,9 +16,11 @@
   },
   "hyperliquid": {
    "files": 111,
-   "failed": 0,
+   "failed": 1,
    "changed_on_overlap": 0,
-   "failed_some": []
+   "failed_some": [
+    "SNX"
+   ]
   }
  },
  "A": {
@@ -71,22 +73,10 @@
     "spread_in": 0.5843
    },
    {
-    "coin": "BIO",
-    "long": "kraken",
-    "short": "hyperliquid",
-    "spread_in": 0.464
-   },
-   {
     "coin": "POPCAT",
     "long": "kraken",
     "short": "hyperliquid",
     "spread_in": 0.7053
-   },
-   {
-    "coin": "SUPER",
-    "long": "kraken",
-    "short": "hyperliquid",
-    "spread_in": 0.5572
    },
    {
     "coin": "ZK",
@@ -101,28 +91,10 @@
     "spread_in": 0.6527
    },
    {
-    "coin": "FLOKI",
-    "long": "kraken",
-    "short": "hyperliquid",
-    "spread_in": 0.6849
-   },
-   {
-    "coin": "KAS",
-    "long": "kraken",
-    "short": "hyperliquid",
-    "spread_in": 0.6936
-   },
-   {
     "coin": "ZEN",
     "long": "kraken",
     "short": "hyperliquid",
     "spread_in": 0.5111
-   },
-   {
-    "coin": "NOT",
-    "long": "hyperliquid",
-    "short": "kraken",
-    "spread_in": 0.5615
    },
    {
     "coin": "BRETT",
@@ -147,18 +119,48 @@
     "long": "kraken",
     "short": "hyperliquid",
     "spread_in": 0.4617
+   },
+   {
+    "coin": "AXS",
+    "long": "kraken",
+    "short": "hyperliquid",
+    "spread_in": 0.3019
+   },
+   {
+    "coin": "EIGEN",
+    "long": "hyperliquid",
+    "short": "kraken",
+    "spread_in": 0.396
+   },
+   {
+    "coin": "MON",
+    "long": "kraken",
+    "short": "hyperliquid",
+    "spread_in": 0.3593
+   },
+   {
+    "coin": "GRASS",
+    "long": "kraken",
+    "short": "hyperliquid",
+    "spread_in": 0.3306
+   },
+   {
+    "coin": "BONK",
+    "long": "hyperliquid",
+    "short": "kraken",
+    "spread_in": 0.3066
    }
   ],
-  "scored_days": 39,
+  "scored_days": 44,
   "late_days": 1,
-  "total": 0.015098478799999999,
-  "total_2x": 0.0135584788,
-  "total_3x": 0.0120184788,
-  "total_close": 0.017256499199999997,
-  "nw_t": 3.1700593631387752,
+  "total": 0.016728315400000002,
+  "total_2x": 0.0146983154,
+  "total_3x": 0.0126683154,
+  "total_close": 0.018374431900000005,
+  "nw_t": 3.3599661893241115,
   "max_drawdown": -0.0029268430999999998,
   "replay_days": 28,
   "replay_total": 0.0007422842
  },
- "last_day": "2026-12-28"
+ "last_day": "2027-01-02"
 }

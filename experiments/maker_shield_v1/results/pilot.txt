@@ -1,0 +1,8 @@
+3,830,629 trades, 1,629,793,144 dollars, 163 contracts, 20 days
+first wave, before: 5,134,817 dollars a day; half +11.62, kept after a minute +1.00, after five +0.08
+first wave, after: 10,518,109 dollars a day; half +5.51, kept after a minute +0.19, after five +0.33
+the others, before: 64,336,383 dollars a day; half +11.10, kept after a minute +1.12, after five +0.73
+the others, after: 99,014,615 dollars a day; half +11.93, kept after a minute +2.44, after five +2.65
+change of half due to the switch: -3.43 bp, error 0.97 (34 contracts against 129)
+change of keep1 due to the switch: +1.00 bp, error 0.68 (34 contracts against 129)
+change of keep5 due to the switch: +1.75 bp, error 0.91 (34 contracts against 129)

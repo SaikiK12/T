@@ -1,0 +1,29 @@
+"""Dollars really traded beyond each of R1454's orders, from every public trade of trade.xyz (Hydromancer's copy). Week-ends of R1454's single read only. Prints dollars and gains, no price."""
+import sys; sys.path[:0]=["/home/user/T/scripts"]
+import run_resting_asia_weekend as r,fetch_xyz_fills as f,pandas as pd,numpy as np,pyarrow as pa,pyarrow.compute as pc,pyarrow.parquet as pq,time,os
+from concurrent.futures import ProcessPoolExecutor
+OUT="/tmp/claude-0/s/502728273239/scratchpad/wfut/asia_trades/"; os.makedirs(OUT,exist_ok=True)
+def orders():
+    x=r.load(r.HOME); q=r.play(x,r.HOME); L=[]
+    for z in q.itertuples():
+        y=x[(x.coin==z.coin)&(x.d<r.shut(r.HOME[z.coin])(z.s)[2])]; L.append(dict(s=z.s,coin=z.coin,side=z.side,t=z.t,gross=z.gross,p=y.close.iloc[-1]/(1+z.side*z.gross/1e4)))
+    return pd.DataFrame(L)
+def get(a):
+    d,coins=a; o=f"{OUT}{d}.parquet"
+    if os.path.exists(o): return d,"held"
+    t0=time.time()
+    for k in range(5):
+        try:
+            q=pq.ParquetFile(f.Far(f"fills_perp/xyz/fills_perp_xyz_{d}.parquet")); K=[]; C=pa.array([f"xyz:{c}" for c in coins]); i=q.schema_arrow.names.index("coin")
+            for g in range(q.metadata.num_row_groups):
+                st=q.metadata.row_group(g).column(i).statistics
+                if st is not None and st.has_min_max and not any(st.min<=c<=st.max for c in C.to_pylist()): continue
+                t=q.read_row_group(g,columns=["coin","price","size","timestamp","crossed"]); K.append(t.filter(pc.and_(pc.is_in(pc.cast(t["coin"],"string"),value_set=C),t["crossed"])).to_pandas())
+            pd.concat(K).to_parquet(o); return d,sum(map(len,K)),round(time.time()-t0)
+        except Exception as e:
+            err=repr(e)[:80]; time.sleep(8*(k+1))
+    return d,"FAILED",err
+if __name__=="__main__":
+    q=orders(); q.to_parquet(OUT+"../asia_orders.parquet"); need=q.groupby(q.t.dt.strftime("%Y-%m-%d")).coin.unique(); print(len(q),"orders,",len(need),"days",flush=True)
+    with ProcessPoolExecutor(3) as p:
+        for v in p.map(get,[(d,sorted(c)) for d,c in need.items()]): print(*v,flush=True)

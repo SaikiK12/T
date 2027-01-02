@@ -1,0 +1,32 @@
+sample            autumn      crash     sept
+after5  mean        -1.8       19.8      1.9
+        median       0.9        4.7     -1.0
+after30 mean        -8.6       28.8     -2.4
+        median      -6.3        7.0     -3.4
+before  mean        17.4       17.9     12.1
+        median      13.3        8.0      7.0
+v10     mean        28.7       28.4     15.4
+        median      21.2       16.9      9.2
+v30     mean        60.9       54.5     31.1
+        median      44.1       32.3     20.0
+v60     mean        94.4       72.1     43.2
+        median      62.2       45.3     35.3
+range60 mean       165.9      140.8     60.3
+        median      93.2       82.1     46.7
+liq60   mean    668628.5  2020593.6  75672.5
+        median  201716.7   372472.7  25948.3
+sample
+autumn    133
+crash     170
+sept       79
+dtype: int64
+rank correlation with the gap 5 s after:
+         autumn  crash  sept
+before    -0.07   0.15 -0.05
+v10       -0.02   0.07 -0.16
+v30       -0.19   0.15 -0.04
+v60       -0.23   0.18 -0.02
+range60   -0.19   0.12 -0.08
+liq60     -0.24  -0.01  0.09
+vol60     -0.24   0.09 -0.00
+usd        0.08   0.01 -0.10

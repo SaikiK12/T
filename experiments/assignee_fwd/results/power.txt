@@ -1,0 +1,7 @@
+rehearsal: 46 lots, +2.23 dollars a day, +23.1 bp a dollar
+edge x 1.0, lots x 1.0: +2.22 dollars a day (error 1.04), t +2.73; {'PAYS': 0.78, 'UNDECIDED': 0.17, 'TOO SMALL': 0.05, 'TOO FEW': 0.0}
+edge x 1.0, lots x 0.5: +1.12 dollars a day (error 0.66), t +2.10; {'PAYS': 0.31, 'UNDECIDED': 0.3, 'TOO FEW': 0.23, 'TOO SMALL': 0.17}
+edge x 0.5, lots x 1.0: +1.12 dollars a day (error 0.89), t +1.63; {'UNDECIDED': 0.67, 'PAYS': 0.3, 'TOO SMALL': 0.03, 'LOSES': 0.0, 'TOO FEW': 0.0}
+edge x 0.5, lots x 0.5: +0.55 dollars a day (error 0.59), t +1.13; {'UNDECIDED': 0.67, 'TOO FEW': 0.23, 'PAYS': 0.06, 'TOO SMALL': 0.04, 'LOSES': 0.0}
+edge x 0.0, lots x 1.0: +0.01 dollars a day (error 0.74), t +0.02; {'UNDECIDED': 0.91, 'LOSES': 0.08, 'PAYS': 0.01, 'TOO FEW': 0.0, 'TOO SMALL': 0.0}
+edge x 0.0, lots x 0.5: +0.01 dollars a day (error 0.53), t -0.09; {'UNDECIDED': 0.68, 'TOO FEW': 0.23, 'LOSES': 0.08, 'PAYS': 0.0, 'TOO SMALL': 0.0}

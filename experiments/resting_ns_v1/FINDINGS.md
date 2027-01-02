@@ -32,4 +32,4 @@ By contract, fills and mean bp before costs: CL 17 −43, BRENTOIL 15 −30, HO 
 5. A 2% wait never fills on FX or the two indices: the distance copied from the share book is the wrong size there. Trying 50 bp after the read lost money.
 
 ## What it changes
-The waiting order stays a share-book rule. The 14 markets stay closed at 200 bp. Costs of the share book are measured beside this read: [cost](../../docs/reviews/better_bp_resting_20261228/cost.txt), [recost](../../docs/reviews/better_bp_resting_20261228/recost.txt).
+The waiting order stays a share-book rule at 200 bp. The 14 markets stay closed at that distance. Costs of the share book are measured beside this read: [cost](../../docs/reviews/better_bp_resting_20261228/cost.txt), [own cost](../../experiments/resting_weekend_v1/results/own_cost.txt). A later page asked 1% on indices, metals and currencies over an unread winter and said PAYS narrowly ([R1452](../resting_futures_v1/FINDINGS.md)); that is a different distance, a different window, and a different id. This read stays R1428, UNDECIDED.

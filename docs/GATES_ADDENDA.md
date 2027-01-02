@@ -106,3 +106,15 @@ right choices). Kiro adopted it. He can reverse it by saying so.
   allocator's page still prints it.
 - **Unchanged:** a frozen test passed on unseen data first, small stakes, placed by the owner, no order from the lab.
 - **Today it changes nothing:** no lane has 20 weeks of forward results.
+
+## 2026-12-28: four reserved Kraken contracts opened by mistake (Claude)
+- **What happened.** For a pilot I downloaded one-minute trade and mark candles of 149 Kraken coin contracts, 1 to 14 July
+  2026, without taking out the reserved ones. Four were reserved (no Binance perp): CRO, CSPR, MNT and ZIG. No frozen page
+  declared `RESERVED-VENUE-READ`. This broke the rule of 2026-12-07 above.
+- **What was seen.** Only totals over all the coins together; no figure of any of the four by name. The four were taken out
+  of the scratch file the same hour and the pilot was run again without them.
+- **Consequence.** Those four contracts, 1 to 14 July 2026, are spent: no later batch may count them as unread. The read
+  budget is left at 1/4, because no candidate was tested; the owner or another agent may count it as a read.
+- **Why it could happen.** I built the list from the exchange's own page. `data/kraken_hist/contracts.csv` here marks all 195
+  contracts `reserved` since the download of 2026-12-22, so its `route` column no longer tells which are. Until it is
+  rebuilt, the list to use is the 31 names under `reserved/candles_1d/` in `docs/provenance/kraken_hist.json`.

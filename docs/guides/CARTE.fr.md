@@ -24,19 +24,19 @@
 |---|---|---|---|---|---|---|
 | [Portage de financement crypto entre plateformes](#carry) | 117 | 9 | 8 | 22 | 41 | 37 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
-| [Autour de l'heure de paiement du financement](#settle) | 13 | 0 | 3 | 5 | 3 | 2 |
+| [Autour de l'heure de paiement du financement](#settle) | 14 | 0 | 3 | 5 | 3 | 3 |
 | [Événements et annonces](#events) | 34 | 1 | 3 | 14 | 4 | 12 |
-| [Flux d'ordres et positionnement des traders](#flow) | 30 | 1 | 0 | 16 | 9 | 4 |
+| [Flux d'ordres et positionnement des traders](#flow) | 32 | 1 | 0 | 16 | 9 | 6 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 43 | 3 | 4 | 25 | 0 | 11 |
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
-| [Week-ends, sessions et calendrier](#calendar) | 47 | 0 | 5 | 10 | 9 | 23 |
+| [Week-ends, sessions et calendrier](#calendar) | 52 | 0 | 5 | 10 | 9 | 28 |
 | [Options, volatilité et signaux de marché](#options) | 24 | 0 | 1 | 14 | 0 | 9 |
-| [Très court terme (secondes, minutes)](#micro) | 25 | 0 | 1 | 10 | 1 | 13 |
+| [Très court terme (secondes, minutes)](#micro) | 37 | 0 | 1 | 10 | 1 | 25 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
-| [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 24 | 1 | 3 | 8 | 5 | 7 |
+| [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 26 | 1 | 3 | 8 | 5 | 9 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
-| [Mesures de coûts, de données et outils (sans pari)](#infra) | 40 | 0 | 16 | 1 | 3 | 20 |
-| **Total** | **466** | **17** | **52** | **156** | **87** | **154** |
+| [Mesures de coûts, de données et outils (sans pari)](#infra) | 44 | 0 | 16 | 1 | 3 | 24 |
+| **Total** | **492** | **17** | **52** | **156** | **87** | **180** |
 
 <a id="carry"></a>
 
@@ -210,6 +210,7 @@ Encaisser le financement juste avant et après l'heure où il est payé. Quelque
 | R1405 | [`two_clocks_v1`](../../experiments/two_clocks_v1) | TWOCLK1: the distance that opens during New York's day between a Seoul contract and its New York line on trad… | enregistré |
 | R1406 | [`two_clocks_fwd`](../../experiments/two_clocks_fwd) | TWOCLK1 forward: R1405's rule on Korea's fund against Samsung and SK hynix, the fund alone; look 1 on candles… | en cours |
 | R1405 | [`two_clocks_v1`](../../experiments/two_clocks_v1) | TWOCLK1: the distance that opens during New York's day between a Seoul contract and its New York line on trad… | done / pass |
+| R1431 | [`token_premium_v1`](../../experiments/token_premium_v1) | TOKPREM: a hedged holder of Robinhood's share tokens sells into the week-end premium while nobody can make ne… | enregistré |
 
 <a id="events"></a>
 
@@ -292,6 +293,8 @@ Suivre ou contrer les gros comptes et le flux acheteur ou vendeur. Un livre a pa
 | R652 | [`b_liqlag_v1`](../../experiments/b_liqlag_v1) | M952 gate 0/1: after R650's liquidation burst on venue A (imported detector; Tardis free first-of-month files… | nul |
 | R863 | [`x_attention_v1`](../../experiments/x_attention_v1) | Gate-0 (seen prices < 2026-10-01, 2020 reserved) of investor attention from Wikipedia pageviews (M937, Liu-Ts… | nul |
 | R1410 | [`letf_close_v1`](../../experiments/letf_close_v1/) | LETF1: Samsung and SK Hynix bet against last night's New York move from Seoul's close to the next one, 4 Augu… | enregistré |
+| R1445 | [`announced_v1`](../../experiments/announced_v1) | Follow the large sliced orders (TWAP) that traders announce on Hyperliquid, at Lighter's prices, orders of Ju… | enregistré |
+| R1446 | [`announced_big`](../../experiments/announced_big) | R1445's rule unchanged on Bitcoin, Ether, Solana and HYPE only, orders of 1 October to 27 December 2026 | enregistré |
 
 <a id="xsec"></a>
 
@@ -442,6 +445,11 @@ Effets de week-end, d'ouverture de séance, de clôture asiatique, de fin de moi
 | R1425 | [`resting_fwd`](../../experiments/resting_fwd) | RESTFWD: one waiting purchase and one waiting sale at a time while New York is shut, trade.xyz, 23 closures f… | enregistré |
 | R1426 | [`resting_asia_v1`](../../experiments/resting_asia_v1) | RESTASIA: orders left waiting 200 bp away on eight Asian share contracts, weekday nights, one read of 41 nigh… | enregistré |
 | R1427 | [`resting_kraken_v1`](../../experiments/resting_kraken_v1) | RESTKRK: R1422's waiting orders on Kraken's own share contracts at week-ends, served by real trades and close… | enregistré |
+| R1429 | [`resting_okx_fwd`](../../experiments/resting_okx_fwd) | RESTOKX: R1425's single waiting purchase and sale on OKX Europe's 51 share contracts, 49 closures from 3 July… | enregistré |
+| R1447 | [`far_still_v1`](../../experiments/far_still_v1) | On three week-ends nobody here had read (14, 21, 28 November 2026), were those who wait 200 bp from the fair… | enregistré |
+| R1452 | [`resting_futures_v1`](../../experiments/resting_futures_v1) | Orders left waiting 1% away on trade.xyz's index, metal and currency contracts from Friday 17:00 to Sunday 18… | enregistré |
+| R1453 | [`resting_futures_fwd`](../../experiments/resting_futures_fwd) | R1452's waiting orders, 1% from the last trade on trade.xyz's index, metal and currency contracts, on the 23… | enregistré |
+| R1454 | [`resting_asia_weekend_v1`](../../experiments/resting_asia_weekend_v1) | R1452's waiting orders, 2% from the last trade, on trade.xyz's eight Asian share contracts, week-ends of 21 F… | enregistré |
 
 <a id="options"></a>
 
@@ -509,6 +517,18 @@ Aller plus vite que le carnet d'ordres. Presque tout est nul : le délai de cett
 | R880 | [`x_deepbid_v1`](../../experiments/x_deepbid_v1) | Gate-0 (seen data < 2026-10-01) of a daily-refreshed resting bid k% below the Kraken mark (k 5/10/15/20, 20%… | nul |
 | R865 | [`x_thinmm_v1`](../../experiments/x_thinmm_v1) | Thin-book passive quotes on Kraken Futures hedged on a deep venue (M1227-M1229; seen rows < 2026-10-01, no Kr… | nul |
 | R589 | [`zero_fee_book_v1`](../../experiments/zero_fee_book_v1) | Does the gain per unit traded of an adaptive book of 21 minute signals on BTC, ETH, SOL, XRP and BNB, relearn… | enregistré |
+| R1432 | [`prize_quoters_v1`](../../experiments/prize_quoters_v1) | LITLP1: what small accounts paid by Lighter's weekly maker prize really keep, prize plus trading, twelve week… | enregistré |
+| R1436 | [`people_only_v1`](../../experiments/people_only_v1) | PEOPLE1: orders that only people can take on Paradex, Bitcoin, one small order a side whose distance follows… | enregistré |
+| R1437 | [`people_far_v1`](../../experiments/people_far_v1) | PEOPLE1, second try: the order only people can take, alone at 50 bp from the fair price, Bitcoin on Paradex,… | enregistré |
+| R1438 | [`people_norun_v1`](../../experiments/people_norun_v1) | One repair for a waiting order: absent on the side the market is running to; Bitcoin and Ether on Paradex, ev… | enregistré |
+| R1439 | [`people_patient_v1`](../../experiments/people_patient_v1) | The repair at the exit: an order only people can take on Paradex (Bitcoin and Ether, 20 bp from the fair pric… | enregistré |
+| R1440 | [`people_patient_fwd`](../../experiments/people_patient_fwd) | Rehearsal of R1439 on days that do not exist yet: the order only people can take on Paradex (Bitcoin and Ethe… | enregistré |
+| R1441 | [`people_coins_v1`](../../experiments/people_coins_v1) | R1440's order unchanged on six other coins of Paradex (SOL, HYPE, ZEC, BNB, XRP, PAXG): 20 bp from the fair p… | enregistré |
+| R1433 | [`lighter_quoters_v1`](../../experiments/lighter_quoters_v1) | What a served waiting order is worth 300 seconds later on Lighter, for every small quoter of 38 rewarded mark… | enregistré |
+| R1448 | [`whole_tape_v1`](../../experiments/whole_tape_v1) | On every trade of Hyperliquid's own contracts for ten months: when a coin is pushed 1 to 8% within an hour, i… | enregistré |
+| R1449 | [`catch_push_v1`](../../experiments/catch_push_v1) | A small robot on Hyperliquid: when a coin has moved 3% from the last price of the hour before, one order thre… | enregistré |
+| R1450 | [`push_exit_v1`](../../experiments/push_exit_v1) | What it really costs R1449's robot to get out: every order it was served since 15 December 2025, closed again… | enregistré |
+| R1451 | [`push_law_v1`](../../experiments/push_law_v1) | R1449's push robot, unchanged, on every USDT perpetual of Binance from 2021 to October 2025, dead ones includ… | enregistré |
 
 <a id="vaults"></a>
 
@@ -569,6 +589,8 @@ Combiner les stratégies, les dimensionner, simuler les règles des challenges d
 | R1411 | [`weekend_pool_v1`](../../experiments/weekend_pool_v1) | Three frozen week-end books held together in equal amounts (shares against their median R530, near-twins R140… | enregistré |
 | R945 | [`x_conviction_v1`](../../experiments/x_conviction_v1) | Forward monitor (owner 2026-12-26): do stakes proportional to the written, updated probability beat equal sta… | en cours |
 | R946 | [`x_ruleseq_v1`](../../experiments/x_ruleseq_v1) | Is the forward judging rule (NW t >= 2.5 at day 90 or 180) the best one? Five rules and pooling on made-up bo… | confirmé (historique) |
+| R1442 | [`companion_v1`](../../experiments/companion_v1) | Once a strategy pays, which second one is held with it: the most opposite, the best in its bad months, the be… | enregistré |
+| R1444 | [`account_v1`](../../experiments/account_v1) | The account of 2,000 dollars: the week-end orders with each line isolated at 8x, read by the money rule with… | enregistré |
 
 <a id="reserved"></a>
 
@@ -629,3 +651,7 @@ Coûts réels des carnets d'ordres, frais, fidélité des données, outils du co
 | R497 | [`gatemaker_v1`](../../experiments/gatemaker_v1) | M546 measurement: what a resting order at the touch earns or loses on Gate's USDT perps (5-second markout) ag… | mesure faite |
 | R498 | [`gatefill_fwd`](../../experiments/gatefill_fwd) | M546 forward on paper: R390's C14 Gate leg as a resting order (inside the spread when there is room, else at… | en cours |
 | R596 | [`vol_cost_v1`](../../experiments/vol_cost_v1) | Hyperliquid's perpetual on bitcoin's 30-day implied volatility (mkts:BVIV): what does one side of 1,000 dolla… | enregistré |
+| R1430 | [`resting_served`](../../experiments/resting_served) | RESTSERVED: would R1425's waiting orders have been served in full by the real trades of trade.xyz, closures f… | enregistré |
+| R1434 | [`assignee_v1`](../../experiments/assignee_v1) | ASSIGN1: one small volunteer in Kraken's Assignment Program, present only while the mark is honest, 1 October… | enregistré |
+| R1435 | [`assignee_fwd`](../../experiments/assignee_fwd) | ASSIGN2: the volunteer on Bitcoin and Ether alone, with an ask chosen every Monday from the four weeks before… | enregistré |
+| R1443 | [`bases_v1`](../../experiments/bases_v1) | Does a rule that rests on several bases go on winning more often: 153 published strategies outside America, a… | enregistré |

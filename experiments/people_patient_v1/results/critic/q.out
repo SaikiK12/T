@@ -1,0 +1,84 @@
+===== WINTER read, both 121 days
+age0            +5.47 t +5.82 services 764 usd/day 5601 no5best +3.79
+age1            +1.91 t +3.02 services 486 usd/day 3795 no5best +0.73
+age2            -4.35 t -4.05 services 1564 usd/day 10444 no5best -4.92
+lat0.1          +1.11 t +1.94 services 585 usd/day 4220 no5best +0.12
+lat0.2          +0.82 t +1.29 services 671 usd/day 4708 no5best -0.19
+lat0.3          +0.12 t +0.20 services 765 usd/day 5261 no5best -0.79
+lat0.5          -0.91 t -1.29 services 1023 usd/day 6892 no5best -1.82
+lat0.8          -2.35 t -2.56 services 1339 usd/day 8965 no5best -3.15
+half            +1.68 t +2.97 services 523 usd/day 3269 no5best +0.67
+beyond2         +1.39 t +2.58 services 373 usd/day 2926 no5best +0.38
+beyond2_lat0.3  -0.29 t -0.55 services 517 usd/day 3806 no5best -1.02
+months {'2025-10': 112.0, '2025-11': 18.0, '2025-12': 52.0, '2026-01': 40.0, '2026-02': 24.0, '2026-03': -14.0}
+ without 2025-10: +1.19 t +1.88 without 2025-11: +2.12 t +2.84 without 2025-12: +1.80 t +2.49 without 2026-01: +1.92 t +3.10 without 2026-02: +2.01 t +2.85 without 2026-03: +2.46 t +3.37
+without 5 best days: per day of all +0.73 t +2.12; top5 share 0.62
+without 10 best days: per day of all +0.19 t +0.77; top10 share 0.90
+/tmp/claude-0/s/502728273239/scratchpad/critic_people/q.py:44: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  f=pd.concat([z[4] for z in R]); f["day"]=f.d; tot=f.pnl.sum(); print("sum fills pnl",round(tot),"residual(leftover)",round(sum(z[6] for z in R),1),"total",round(y.sum()))
+sum fills pnl 232 residual(leftover) -0.1 total 232
+by fraction of second
+                 n       usd   pnl    bp
+fr                                      
+(-0.001, 0.1]   38   49072.4  81.5  16.6
+(0.1, 0.2]      30   39291.6  46.4  11.8
+(0.2, 0.3]      41   41167.4  36.2   8.8
+(0.3, 0.5]      82   79790.3  25.4   3.2
+(0.5, 0.7]      88   64266.6  11.8   1.8
+(0.7, 1.0]     207  185618.3  30.4   1.6
+by lot size
+                n       usd    pnl   bp
+usd                                    
+(0, 100]       69    3437.4   -1.0 -2.8
+(100, 500]    143   36765.9   -1.1 -0.3
+(500, 1500]   106   93140.5   -7.6 -0.8
+(1500, 2001]  145  279684.1  272.0  9.7
+opening/closing
+         n       usd    pnl    bp
+back                             
+False  193  229701.9  332.9  14.5
+True   293  229504.7 -101.2  -4.4
+first print of sweep (no same side in prior 1 s)
+         n       usd    pnl   bp
+first                           
+False  169  195817.3  169.8  8.7
+True   317  263389.2   61.9  2.4
+bursts (60s gaps) 244 top5 share 0.42 top20 share 0.98 days with a service 62
+hours held per coin-day mean 0.05 max 1.7
+/home/user/T/scripts/run_people_norun.py:58: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  m = pd.read_parquet(Path(folder) / f"{c}_{d}.marks.parquet").set_index("t").mark; m = m[~m.index.duplicated()].reindex(range(t0, t0 + 86_400, 60)).ffill().to_numpy()
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/concurrent/futures/process.py", line 255, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "/usr/local/lib/python3.13/concurrent/futures/process.py", line 204, in _process_chunk
+    return [fn(*args) for args in chunk]
+            ~~^^^^^^^
+  File "/tmp/claude-0/s/502728273239/scratchpad/critic_people/q.py", line 23, in one
+    assert abs(o["age1"][0]-g.money(g.play(x,b,m),b,m)[0])<1e-9
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/tmp/claude-0/s/502728273239/scratchpad/critic_people/q.py", line 34, in <module>
+    with ProcessPoolExecutor(3) as p: R=list(p.map(one,J,chunksize=4))
+                                        ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/concurrent/futures/process.py", line 621, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "/usr/local/lib/python3.13/concurrent/futures/_base.py", line 625, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/local/lib/python3.13/concurrent/futures/_base.py", line 318, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/usr/local/lib/python3.13/concurrent/futures/_base.py", line 453, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/concurrent/futures/_base.py", line 402, in __get_result
+    raise self._exception
+AssertionError

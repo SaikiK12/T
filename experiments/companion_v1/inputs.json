@@ -1,0 +1,7 @@
+{
+ "scripts/run_companion.py": "0fe550d764edc9edef54d7258347c31a1a18a31c86972e2e9dc92b04b8b054e5",
+ "scripts/run_world_rules.py": "b7120d3b9628a822171693c74cf723514be1917191279ba8822e8234beeb4535",
+ "docs/provenance/jkp_202612.json": "749eb3077e148303870f34d2706fe067c8bb584a4a044e2dfeaed1ca3d4c896a",
+ "tests/test_run_companion.py": "f98a971c437102282e5011c1d3bc04270eca300e3da515a6ad4d646d503bc26b",
+ "experiments/companion_v1/results/learn.txt": "c902836d4098057b256436c8ed14f4970ee9381ecb198631c3a2678d0f6f963e"
+}

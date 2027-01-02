@@ -1,0 +1,10 @@
+THE RULE, 50 bp: +0.30 $ a day, t +2.08, 10 lots on 10 days, 14,010 $, +32.6 bp a dollar, 80% won, worst day -3.4, best +12.1, days won 5%, skew +5.1, without the best five lots or the best day -3 $
+by month: 2026-04 +30, 2026-05 +10, 2026-06 +7, 2026-07 -2, 2026-08 +0
+beside, 30 bp: -0.07 $ a day, t -0.32, 43 lots on 35 days, 63,603 $, -1.7 bp a dollar, 60% won, worst day -16.8, best +12.1, days won 13%, skew -1.6, without the best five lots or the best day -42 $
+beside, 500 $ a lot: +0.09 $ a day, t +2.21, 10 lots on 10 days, 4,147 $, +31.4 bp a dollar, 80% won, worst day -1.0, best +3.3, days won 5%, skew +4.7, without the best five lots or the best day +1 $
+beside, fair price one second old: +0.33 $ a day, t +2.32, 7 lots on 7 days, 10,109 $, +49.6 bp a dollar, 100% won, worst day +0.0, best +10.7, days won 5%, skew +5.3, without the best five lots or the best day +1 $
+beside, five seconds old: -0.03 $ a day, t -0.14, 20 lots on 19 days, 27,340 $, -1.6 bp a dollar, 55% won, worst day -15.9, best +15.4, days won 7%, skew -0.5, without the best five lots or the best day -51 $
+beside, sold after 60 seconds: +0.27 $ a day, t +2.36, 10 lots on 10 days, 14,010 $, +30.0 bp a dollar, 90% won, worst day -1.5, best +9.3, days won 6%, skew +5.3, without the best five lots or the best day +2 $
+beside, every sale 5 bp worse: +0.25 $ a day, t +1.91, 10 lots on 10 days, 14,010 $, +27.6 bp a dollar, 80% won, worst day -4.4, best +11.1, days won 5%, skew +4.8, without the best five lots or the best day -5 $
+beside, every lot sold at the worst of the trades that cover it: +0.23 $ a day, t +1.78, 10 lots on 10 days, 14,010 $, +25.4 bp a dollar, 70% won, worst day -5.3, best +8.8, days won 5%, skew +4.1, without the best five lots or the best day -7 $
+WORD: TOO FEW

@@ -1,0 +1,11 @@
+THE RULE: 2419 orders, +11.3 bp each, 55% above zero, held 25 min; +7.51 $ a day, t +7.43, days above zero 62%, worst day -57, best +90, skew +0.6; last 30 days +5.62; without the ten best days +5.68
+  by month, $ a day: 2025-10 +8.27, 2025-11 +12.68, 2025-12 +19.73, 2026-01 +11.72, 2026-02 +5.45, 2026-03 +6.69, 2026-04 +4.69, 2026-05 +6.13, 2026-06 +2.11, 2026-07 +4.24, 2026-08 +2.43, 2026-09 +5.62
+  BTC: 444 orders, +4.1 bp each, 56% above zero, held 20 min; +0.50 $ a day, t +2.63, days above zero 35%, worst day -22, best +20, skew -0.1; last 30 days +0.67; without the ten best days +0.17
+  ETH: 385 orders, +2.1 bp each, 48% above zero, held 14 min; +0.22 $ a day, t +1.39, days above zero 20%, worst day -20, best +14, skew -0.1; last 30 days +0.49; without the ten best days -0.07
+  SOL: 322 orders, +15.2 bp each, 58% above zero, held 27 min; +1.34 $ a day, t +4.27, days above zero 30%, worst day -21, best +55, skew +3.3; last 30 days +1.22; without the ten best days +0.68
+  HYPE: 1268 orders, +15.7 bp each, 56% above zero, held 31 min; +5.45 $ a day, t +6.37, days above zero 54%, worst day -49, best +81, skew +0.8; last 30 days +3.24; without the ten best days +3.90
+  5 bp more a round trip: 2419 orders, +6.3 bp each, 48% above zero, held 25 min; +4.20 $ a day, t +4.17, days above zero 55%, worst day -66, best +83, skew +0.3; last 30 days +2.87; without the ten best days +2.54
+  entry five minutes later: 1944 orders, +9.9 bp each, 56% above zero, held 27 min; +5.25 $ a day, t +6.10, days above zero 56%, worst day -61, best +73, skew +0.4; last 30 days +4.29; without the ten best days +3.81
+  without the account that sent the most: 2213 orders, +10.5 bp each, 54% above zero, held 26 min; +6.35 $ a day, t +6.85, days above zero 60%, worst day -52, best +76, skew +0.5; last 30 days +5.62; without the ten best days +4.76
+  without the five that sent the most: 1540 orders, +8.0 bp each, 52% above zero, held 25 min; +3.40 $ a day, t +4.40, days above zero 52%, worst day -58, best +67, skew +0.5; last 30 days +2.92; without the ten best days +2.01
+  accounts that had no part in the first page: 759 orders, +7.6 bp each, 50% above zero, held 19 min; +1.58 $ a day, t +3.05, days above zero 31%, worst day -35, best +62, skew +2.4; last 30 days +0.39; without the ten best days +0.38

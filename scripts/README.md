@@ -7,7 +7,10 @@ Source: tracked and staged Git-index metadata; untracked files and unstaged edit
 Everything here is run from the repository root, e.g. `python scripts/<name>.py --help`. Each
 line is the first line of the script's own docstring.
 
-## Fetch: download archives and public history (86)
+## Fetch: download archives and public history (87)
+
+<details>
+<summary>Open the list</summary>
 
 - [`fetch_adlstress.py`](fetch_adlstress.py): Inputs for adlstress_v1 (R487, M534): public daily candles (and 1h candles of 2025-10-09/10) for every (venue, coin) leg of the carry pairs open on 2025-10-10.
 - [`fetch_allvenue_funding.py`](fetch_allvenue_funding.py): All-venue funding and price panel for the Track A carry lanes (edge campaign 1, R600-R602).
@@ -91,12 +94,18 @@ line is the first line of the script's own docstring.
 - [`fetch_vault_nav.py`](fetch_vault_nav.py): Public NAV and return history of house vaults and LP tokens, cut at the last unreserved date (VAULTS unit, 2026-12-22).
 - [`fetch_venue_history.py`](fetch_venue_history.py): Funding and candle history from two more perp venues, public APIs, no keys.
 - [`fetch_xvfund.py`](fetch_xvfund.py): Inputs for R470 xvfund_v1 (cross-venue funding carry on the same US stock perp, trade.xyz against Lighter).
+- [`fetch_xyz_fills.py`](fetch_xyz_fills.py): Every fill of trade.xyz's 76 share contracts on closed days, with both sides, read from afar in the free copy that Hydromancer publishes (Hugging Face, CC BY 4.0).
 - [`fetch_xyz_ns.py`](fetch_xyz_ns.py): Inputs for R464 xyzns_wknd_v1 (trade.xyz index, commodity and FX perps over the weekend).
 - [`fetch_xyz_premium.py`](fetch_xyz_premium.py): Hourly funding rate and premium of the trade.xyz (HIP-3) equity perps that shared a Binance dividend atom in 2026-05..09 (docs/reviews/d1_dividend_audit_20261201.md).
 - [`fetch_xyz_wknd.py`](fetch_xyz_wknd.py): Inputs for R462 xyzwknd_v1 (trade.xyz US-equity perps over the weekend).
 - [`fetch_xyztwin.py`](fetch_xyztwin.py): Inputs for R477 xyztwin_v1: xyz index, ETF and metal perps against a USD UCITS ETF or ETC twin on the LSE. Keyless.
 
-## Record: point-in-time collectors (cannot be backfilled) (46)
+</details>
+
+## Record: point-in-time collectors (cannot be backfilled) (50)
+
+<details>
+<summary>Open the list</summary>
 
 - [`record_book_costs.py`](record_book_costs.py): book_costs_v1 (R404): what a taker order costs on dYdX v4, KuCoin futures and MEXC futures for every listed perp, measured from the public order books, as set out in ...
 - [`record_cboe_chain.py`](record_cboe_chain.py): Twice-daily snapshot of the Cboe delayed option chains for QQQ, SPY and SPX: open interest, volume, implied volatility, delta, gamma, bid and ask of every listed option, from Cboe's free public ...
@@ -115,9 +124,11 @@ line is the first line of the script's own docstring.
 - [`record_hl_vaults.py`](record_hl_vaults.py): Recorder for Hyperliquid's vaults, closed ones included (M507): the list of every vault and each vault's whole account-value and pnl history.
 - [`record_hlp_positions.py`](record_hlp_positions.py): Hourly recorder of HLP's inventory on Hyperliquid: the positions of HLP's child vaults (the protocol's market-making and liquidation vaults) and each perp's market context.
 - [`record_kraken_stock_books.py`](record_kraken_stock_books.py): Hourly book costs of Kraken's contracts on shares, funds and pre-listed names (register row KRKWK1): what a small market order costs, week-ends included.
+- [`record_lighter_best.py`](record_lighter_best.py): Lighter's best bid and ask of Bitcoin and Ether, second by second, for the rehearsal of R1439 (January to March 2027): at which price could the lot have been hedged, and was the best price deep ...
 - [`record_lighter_book.py`](record_lighter_book.py): Hourly snapshot of what a taker order costs on Lighter, the zero-fee perp DEX (docs/VENUE_STRUCTURE.md): for every active perp, the best bid and ask, the cost per side of a market order of USD 1k ...
 - [`record_lighter_costs.py`](record_lighter_costs.py): Hourly book costs on every active Lighter perp, on GitHub: what a market order costs, for measured-cost reads of lanes traded on Lighter (R455 llpinv_v1 at 9 bp; any later Lighter lane).
 - [`record_lighter_index.py`](record_lighter_index.py): Lighter's public market_stats stream for the oil perps (M462): index, mark, mid, best bid and ask, last trade, the funding fields and open interest, as Lighter sends them (about one message a ...
+- [`record_lighter_quoters.py`](record_lighter_quoters.py): Who quotes on Lighter's rewarded markets, how close to the best price, and what each of their fills was worth a little later.
 - [`record_lighter_trades.py`](record_lighter_trades.py): Lighter public trade and best-quote stream for the commodity perps (M441, M443): every trade with both account ids, who was the maker, each side's position and entry value before the fill, the ...
 - [`record_listings.py`](record_listings.py): Perp contract-list watcher: the public contract list of eight venues diffed every few minutes, so the moment a contract appears, disappears or changes status, funding interval, tick, lot size, ...
 - [`record_lit_hedge.py`](record_lit_hedge.py): Recorder for Lighter's LIT markets (R447): the LIT perp's hourly funding and daily candles, and the LIT/USDC spot pair's daily candles.
@@ -127,6 +138,7 @@ line is the first line of the script's own docstring.
 - [`record_mexc_ticker.py`](record_mexc_ticker.py): Hourly snapshot of every MEXC perpetual: the displayed funding rate with its next settlement time, cycle and caps (funding_rate), and the ticker (last, bid/ask, index and fair price, 24 h volume, ...
 - [`record_news.py`](record_news.py): Point-in-time headline recorder: every FEEDS source polled every POLL_S seconds, each new item kept once with the time we first saw it.
 - [`record_notices.py`](record_notices.py): Binance announcement catalogs (Delisting, New Cryptocurrency Listing, Latest Binance News) as an append-only journal: one row per article with its id, title, release time (ms, as published) and ...
+- [`record_okx_share_4h.py`](record_okx_share_4h.py): Keeps the four-hour candles of the 51 share contracts of R1429 (experiments/resting_okx_fwd/universe.csv), because OKX stops serving a contract it has closed.
 - [`record_okx_xperp.py`](record_okx_xperp.py): Daily recorder of OKX Europe X-Perps (MiFID, 5-year expiry, funding-like payments; M484/M490): public data, no key.
 - [`record_option_expiry.py`](record_option_expiry.py): Minute snapshots of the Deribit BTC option chain around the 08:00 UTC expiry (M440).
 - [`record_participant_windows.py`](record_participant_windows.py): R428 counts-only native participant windows; no local recorder or PnL reader.
@@ -142,10 +154,16 @@ line is the first line of the script's own docstring.
 - [`record_wallets.py`](record_wallets.py): Hourly record of which coins can be deposited and withdrawn on Bithumb, Gate, KuCoin, HTX and Bitget (M294).
 - [`record_xyz_books.py`](record_xyz_books.py): Hourly recorder of order-book costs on Hyperliquid's HIP-3 markets (trade.xyz's `xyz` dex by default): what a market order of a given size would pay against the book, by side.
 - [`record_xyz_minutes.py`](record_xyz_minutes.py): One-minute candles of every trade.xyz contract over the closed week-end (Friday 23:00 to Monday 06:00 UTC; from Thursday 23:00 or to Tuesday 06:00 when New York keeps the Friday or the Monday as a ...
+- [`record_xyz_trades.py`](record_xyz_trades.py): Every public trade of trade.xyz's share contracts while New York is shut, added up by minute, side and price.
 - [`scrape_hyperliquid.py`](scrape_hyperliquid.py): Forward collector of on-chain trader data from Hyperliquid, for docs/archive/CLAIMS.md C04 (do top on-chain traders keep winning; does mirroring their positions pay).
 - [`scrape_leaderboards.py`](scrape_leaderboards.py): Daily snapshots of public copy-trading leaderboards (Binance, OKX) for a forward persistence test (docs/archive/CLAIMS.md C02, C21, C22).
 
+</details>
+
 ## Forward: paper lanes and the loops that run them (43)
+
+<details>
+<summary>Open the list</summary>
 
 - [`archive_recordings.sh`](archive_recordings.sh): Pack the live recordings into the `data-archive` branch and push it (the owner chose this place on 2026-10-29).
 - [`forward_a_orderly_clamp.py`](forward_a_orderly_clamp.py): Forward paper lane a_orderly_clamp_fwd (R620, ORDERLYFWD 2026-12-22): long Orderly / short Extended, clamp gap.
@@ -191,7 +209,12 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (376)
+</details>
+
+## Run: one lane's frozen measurement (401)
+
+<details>
+<summary>Open the list</summary>
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -202,14 +225,19 @@ line is the first line of the script's own docstring.
 - [`run_adlstress.py`](run_adlstress.py): adlstress_v1 (R487, M534, gate 0): a worst-case auto-deleveraging (ADL) stress bound on 2025-10-10 for the audited cross-venue carry books.
 - [`run_allocation.py`](run_allocation.py): R228: a frozen, descriptive allocation diagnostic on previously seen books.
 - [`run_amihud.py`](run_amihud.py): amihud_v1 (R236): 30-day Amihud illiquidity as one-week spread books, as set out in experiments/amihud_v1/PREREG.md.
+- [`run_announced_big.py`](run_announced_big.py): R1446 (M666), `experiments/announced_big/PREREG.md`: R1445's rule, unchanged, on the four large coins only, October to December 2026.
+- [`run_announced_orders.py`](run_announced_orders.py): R1445 (M665), `experiments/announced_v1/PREREG.md`: follow the large sliced orders that Hyperliquid's traders announce, at Lighter's prices.
 - [`run_asiaclose.py`](run_asiaclose.py): R468 asiaclose_v1 runner, frozen in experiments/asiaclose_v1/PREREG.md: Asian single-stock perps on trade.xyz and Lighter across the daily closure of their local exchange (M526).
 - [`run_asiaclose_c.py`](run_asiaclose_c.py): R469 asiaclose_c, frozen in experiments/asiaclose_c/PREREG.md: R468's frozen rule (scripts/asiaclose_rule.py) and universe (experiments/asiaclose_v1/universe.csv) read once on openings that no ...
+- [`run_assignee.py`](run_assignee.py): R1434 `assignee_v1`: what one small member of Kraken's Assignment Program earns when it is present only while the mark is honest.
+- [`run_assignee_fwd.py`](run_assignee_fwd.py): R1435, forward: R1434's volunteer on BTC and ETH alone, with an ask that follows the competition.
 - [`run_atlas.py`](run_atlas.py): atlas_v1 (R185): the gross-edge atlas, as set out in experiments/atlas_v1/PREREG.md.
 - [`run_atlas_tape.py`](run_atlas_tape.py): R386 atlas_tape_v1: one large gate-0 screen of short-horizon conditional forward returns on the recorded tape-scale data.
 - [`run_auction.py`](run_auction.py): auction_v1 (R290): auction-market levels on 1-minute bars of the BTC, ETH and SOL perps, from real session anchors and from placebo clocks, as set out in experiments/auction_v1/PREREG.md (M305, ...
 - [`run_b_etffix.py`](run_b_etffix.py): R651 b_etffix_v1: the US spot-ETF fixing hour (15:00-16:00 New York) on Binance USDT-M BTC and ETH perps.
 - [`run_b_liqflow.py`](run_b_liqflow.py): R650 b_liqflow_v1: fade a burst of forced-liquidation prints with a passive limit order posted 1-10 s after it.
 - [`run_b_liqlag.py`](run_b_liqlag.py): R652 b_liqlag_v1: follow a forced-liquidation burst on venue A with a taker order on the same coin on venue B.
+- [`run_bases.py`](run_bases.py): R1443: is a rule that rests on several bases more likely to go on winning? On published strategies outside America (A), and on the lab's own tests, those that failed included (B, C).
 - [`run_battery.py`](run_battery.py): Run the battery_v1 lane for one walk-forward fold, as set out in experiments/battery_v1/PREREG.md.
 - [`run_big_trend.py`](run_big_trend.py): R573: the move of one to eight weeks, followed on Bitcoin and Ether, on the years nobody here has opened (Bitcoin at Bitstamp from September 2011, Ether at Bitfinex from March 2016, both to ...
 - [`run_big_trend_fwd.py`](run_big_trend_fwd.py): R574 big_trend_fwd_v1: R573's book on Kraken's Bitcoin and Ether perps, from 2026-12-24, read on its dates only.
@@ -234,6 +262,7 @@ line is the first line of the script's own docstring.
 - [`run_carrycrash.py`](run_carrycrash.py): carrycrash_v1 (R207): high market-wide carry as a BTC crash signal, as set out in experiments/carrycrash_v1/PREREG.md.
 - [`run_carryhurdle.py`](run_carryhurdle.py): carryhurdle_v1 (R483, M478/M481, gate 0): do the lab's audited cross-venue carry books beat the passive stablecoin yields that harvest the same payer (Ethena sUSDe) or lend the same dollars (Aave ...
 - [`run_cascmkt.py`](run_cascmkt.py): cascmkt_v1 (R253): buy the equal-weight market for 24 h after an hour in which at least 3 top-50 perps show R252's long-cascade trigger, as set out in experiments/cascmkt_v1/PREREG.md.
+- [`run_catch_push.py`](run_catch_push.py): Catch a push (M669): when a coin has moved 3% from the last price of the hour before, a small robot leaves one order further away; served or not on every real trade of Hyperliquid ...
 - [`run_cbprem.py`](run_cbprem.py): cbprem_v1 (R210): the Coinbase premium as a BTC/ETH signal, as set out in experiments/cbprem_v1/PREREG.md.
 - [`run_cde_carry_screen.py`](run_cde_carry_screen.py): R424 sole offline fixed CDE/Kraken net proxy screen; no native journal or HTTP.
 - [`run_cde_rate_contract.py`](run_cde_rate_contract.py): R423 one-run exact Advanced/MDA field qualification; no return or rate summary.
@@ -250,6 +279,7 @@ line is the first line of the script's own docstring.
 - [`run_cmeterm_grid.py`](run_cmeterm_grid.py): R506 cmeterm_grid_v1 (M551): a pre-registered grid of 432 cost- and confidence-aware variants of R503's commodity carry book, on R505's CME data, read with walk-forward selection, CSCV PBO, ...
 - [`run_cmeterm_v2.py`](run_cmeterm_v2.py): R504 cmeterm_v2 (supersedes R503 for data plumbing only; R503's fetch could not finish): commodity term-structure carry on 13 CME futures roots, 2010-09..2026-10, at daily settlements.
 - [`run_cmeterm_v3.py`](run_cmeterm_v3.py): R505 cmeterm_v3 (supersedes R504, whose frozen fetch crashed on 2010 definition rows without a unit of measure, before any settlement was pulled): commodity term-structure carry on 13 CME futures ...
+- [`run_companion.py`](run_companion.py): R1442: once a strategy pays, which second one should be held with it? Three ways to choose the companion, on published strategies.
 - [`run_confidence.py`](run_confidence.py): R331 four committed stages: train, calibrate, select, evaluate.
 - [`run_context_atlas.py`](run_context_atlas.py): atlas_ctx (R192): context lifts of the atlas signals, as set out in experiments/atlas_ctx/PREREG.md.
 - [`run_continuation_control.py`](run_continuation_control.py): R323 fixed conditional continuation policies and common-account replay.
@@ -287,6 +317,7 @@ line is the first line of the script's own docstring.
 - [`run_eventdrift.py`](run_eventdrift.py): R368 eventdrift_v1 runner, frozen in experiments/eventdrift_v1/PREREG.md: do Binance's crude-oil and natural-gas perpetuals keep moving the way their first minute after an EIA release moved, far ...
 - [`run_eventlag.py`](run_eventlag.py): R369 eventlag_fwd runner, frozen in experiments/eventlag_fwd/PREREG.md: at each EIA release, does Lighter still show the old price after Binance or Hyperliquid has moved, long enough that a taker ...
 - [`run_famswitch.py`](run_famswitch.py): R414 famswitch_v1: can a blind switch between the lab's strategy streams beat holding them all equally? As set out in experiments/famswitch_v1/PREREG.md.
+- [`run_far_still.py`](run_far_still.py): R1447 (M667), experiments/far_still_v1/PREREG.md: on three week-ends nobody here has read, were those who waited far from the fair price still paid? Real trades of trade.xyz, read in the free copy ...
 - [`run_flow72.py`](run_flow72.py): flow72_v1 (R196): short the coins with heavy taker selling / top traders short vs the crowd, 72 h, universe-hedged, as set out in experiments/flow72_v1/PREREG.md.
 - [`run_flow72_holdout.py`](run_flow72_holdout.py): flow72_holdout (R198): one shot of the frozen 72 h flow slice book on 2025-07-01..2026-09-30, as set out in experiments/flow72_holdout/PREREG.md.
 - [`run_flow72_slices.py`](run_flow72_slices.py): flow72_v2 (R197): the three 72 h flow cells as overlapping slices, as set out in experiments/flow72_v2/PREREG.md.
@@ -347,6 +378,7 @@ line is the first line of the script's own docstring.
 - [`run_levels_mexc0.py`](run_levels_mexc0.py): R336 levels_mexc0_v1: R333's level model on MEXC's zero-fee perps, at the measured MEXC spread (gate 0).
 - [`run_levels_v2.py`](run_levels_v2.py): R333 level_probability_v2: the owner's break-or-rebound probability model (M412) on the top 100 Binance perps.
 - [`run_lighter_flow.py`](run_lighter_flow.py): R433 lighter_flow_v1 (M441): does Lighter's public, account-level taker flow carry information that persists out of sample, and can a slow follower (or fader) of the accounts that were informed on ...
+- [`run_lighter_served.py`](run_lighter_served.py): R1433 (M655), `experiments/lighter_quoters_v1/PREREG.md`: what is a served waiting order worth a few minutes later on Lighter's rewarded markets, for everybody who leaves small orders there? Reads ...
 - [`run_lighter_trade_contract.py`](run_lighter_trade_contract.py): R427 one-run recorded trade-role qualification, without prices, markouts or returns.
 - [`run_linstart.py`](run_linstart.py): linstart_v1 (R485, M538): short an OKX USDT swap from the 1Dutc close of D-7 to the 1Dutc close of D+14 around an insiders/privateSale linear-vesting start D, as set out in ...
 - [`run_listing_young.py`](run_listing_young.py): R570 listing_young_v1: does carry pay more in a contract's first weeks? R516's rule, unchanged, on Binance + Gate + KuCoin.
@@ -373,6 +405,7 @@ line is the first line of the script's own docstring.
 - [`run_maker_latency.py`](run_maker_latency.py): R543 maker_latency_v1: does R513's resting-order saving on Kraken's thin perps rest on fills in the first minutes after the decision, where a stale decision price or latency would act? And is the ...
 - [`run_maker_pilot.py`](run_maker_pilot.py): R426 sole registered partial-fill/inventory diagnostic on fixed archived Lighter fragments.
 - [`run_maker_seconds.py`](run_maker_seconds.py): R544 maker_seconds_v1: R543 found that R513's resting-order saving on Kraken's thin perps rests on fills in the first five-minute candle.
+- [`run_maker_shield.py`](run_maker_shield.py): What does the average resting order keep on Kraken's contracts, before and after a rule that delays the takers by 20 milliseconds? Kraken calls it Maker Protection and switched it on by waves (24 ...
 - [`run_market_rule.py`](run_market_rule.py): R577 market_rule_v1: how to hold the stock market: always, or by one of eight rules made from published ones?.
 - [`run_mechanism_placebo.py`](run_mechanism_placebo.py): R533 mechanism_placebo_v1: is the funding floor what makes cross-venue carry pay? (plan step 1, L068).
 - [`run_merge.py`](run_merge.py): merge_v1 (R186): walk-forward merge of many signals into one forecast, traded only where it clears costs, as set out in experiments/merge_v1/PREREG.md.
@@ -415,13 +448,22 @@ line is the first line of the script's own docstring.
 - [`run_pendle_hazard.py`](run_pendle_hazard.py): R556 pendle_hazard_v1: the durable-failure rate per coin-year of the tokens Pendle's Ethereum stablecoin PTs pay in.
 - [`run_pendle_pt.py`](run_pendle_pt.py): R549 pendle_pt_v1: Ethereum stablecoin Pendle PTs held to maturity, failures included (experiments/pendle_pt_v1).
 - [`run_pendle_pt_fix.py`](run_pendle_pt_fix.py): R551 pendle_pt_fix_v1: R549's frozen rule (scripts/run_pendle_pt.py, PREREG sha 09bbd60d) with one change, the units.
+- [`run_people_coins.py`](run_people_coins.py): R1441, people_coins_v1: R1440's order, unchanged, on six other coins of Paradex, 1 October to 27 December 2026, days never opened for them.
+- [`run_people_far.py`](run_people_far.py): R1437: R1436's order, alone at 50 bp from Bitcoin's fair price on Paradex, on the five months before September 2026.
+- [`run_people_fwd.py`](run_people_fwd.py): R1440, people_patient_fwd: R1439's order repeated on days that do not exist yet, at a constant age of our price and with the hedge at Lighter's own recorded best prices.
+- [`run_people_norun.py`](run_people_norun.py): R1438: the order only people can take on Paradex (R1436), with one repair: no order on the side the market is running to.
+- [`run_people_only.py`](run_people_only.py): R1436: on Paradex an order marked RPI can only be taken by people.
+- [`run_people_patient.py`](run_people_patient.py): R1439, people_patient_v1: the order only people can take, hedged elsewhere at once, then closed by waiting, not by selling in a hurry.
 - [`run_pick_costs.py`](run_pick_costs.py): R542 pick_costs_v1: what a taker pays today, per leg-side, on the Gate and Hyperliquid coins that R541's picks and R275's best book traded in 2024-2026, against the cost per leg-side that would ...
 - [`run_pivotfade.py`](run_pivotfade.py): pivotfade_v1 (R248): fade a close beyond the prior day's floor pivot R1/S1 (the mirror of R243/R247's PIVOT_BREAK) on daily world indices and forex (validation 2013-19, then the 2020-26 holdout ...
 - [`run_posfam.py`](run_posfam.py): posfam_v1 (R211): the two halves of top_vs_crowd and the top-account ratio as 72 h slice books; posfam_v2 (R212): the top-account ratio as a contrarian book.
 - [`run_posimpulse.py`](run_posimpulse.py): posimpulse_v1 (R234): the 24 h and 72 h change in top-vs-crowd positioning as 72 h spread books, tested for information beyond the level book, as set out in experiments/posimpulse_v1/PREREG.md.
 - [`run_posimpulse_v2.py`](run_posimpulse_v2.py): posimpulse_v2 (R240): imp24/H and imp72/H from R234 tested on validation only, with K fixed on 2023, as set out in experiments/posimpulse_v2/PREREG.md.
 - [`run_presence.py`](run_presence.py): R383 presence_v1: does R282's oi_mcap book depend on whether a row has Binance metrics?.
+- [`run_prize_quoters.py`](run_prize_quoters.py): What a small account paid by Lighter's Liquidity Partner Program really earns (R1432): the weekly prize in LIT plus everything its trading made or lost, over the money it had on the platform.
 - [`run_propfirm.py`](run_propfirm.py): propfirm_v1 (R202): the lab's return streams under prop-firm rule sets, as set out in experiments/propfirm_v1/PREREG.md.
+- [`run_push_exit.py`](run_push_exit.py): R1450: what it really costs R1449's robot to get out.
+- [`run_push_law.py`](run_push_law.py): R1451: R1449's robot, unchanged, on another venue and other years, and one question: is a push paid when other coins fall (or rise) with it, or when the coin is alone? Every USDT perpetual of ...
 - [`run_qbasis.py`](run_qbasis.py): qbasis_v1 (R301): the dated-futures basis as a cross-sectional signal on Binance perps (M170, from Chi, Hao, Hu and Ran, J. Futures Markets 2023).
 - [`run_rawlead.py`](run_rawlead.py): R431 rawlead_v1 (M430 + M431): the sub-second lead of Binance's USDT perp book over its USDC perp book on the raw event tape, and what is left of it after this machine's latency and the taker fee.
 - [`run_rebalancing.py`](run_rebalancing.py): R232: fixed equal-weight rebalance cadences versus unchanged buy-and-hold units.
@@ -430,10 +472,14 @@ line is the first line of the script's own docstring.
 - [`run_reserved_batch.py`](run_reserved_batch.py): Reserved batch 1 (docs/GATES.md): every candidate the earlier lanes pre-committed, read once on the reserved samples and decided together.
 - [`run_reserved_batch3.py`](run_reserved_batch3.py): R392 reserved batch 3 (docs/GATES.md): three pre-committed candidates, read once, as set out in experiments/reserved_batch3/PREREG.md.
 - [`run_resting_asia.py`](run_resting_asia.py): R1426 (M648), `experiments/resting_asia_v1/PREREG.md`: waiting orders like R1422's, renewed every hour, on eight Asian share contracts of trade.xyz, on the weekday nights their home exchange is shut.
+- [`run_resting_asia_weekend.py`](run_resting_asia_weekend.py): R1454: orders left 2% from the last trade on trade.xyz's shares of Seoul, Tokyo, Hong Kong and Shanghai at week-ends, when their exchange and New York are both shut.
+- [`run_resting_futures.py`](run_resting_futures.py): Orders left waiting 1% away on trade.xyz's index, metal and currency contracts while their own futures market is shut for the week-end (R1452).
+- [`run_resting_futures_fwd.py`](run_resting_futures_fwd.py): R1453: R1452's orders, 1% from the last trade on trade.xyz's index, metal and currency contracts, on the week-ends of January to June 2027.
 - [`run_resting_fwd.py`](run_resting_fwd.py): R1425 (M647), `experiments/resting_fwd/PREREG.md`: one waiting purchase and one waiting sale at a time while New York is shut, on closures from 1 January 2027 on.
 - [`run_resting_holiday.py`](run_resting_holiday.py): R1424 (M646), `experiments/resting_holiday_v1/PREREG.md`: R1422's waiting orders over the seven long week-ends of 2026 (three closed days instead of two), never read before.
 - [`run_resting_kraken.py`](run_resting_kraken.py): R1427 (M649), `experiments/resting_kraken_v1/PREREG.md`: R1422's waiting orders on Kraken's own share contracts at week-ends, judged on Kraken's real books and raw trades.
 - [`run_resting_lighter.py`](run_resting_lighter.py): R1423 (M645), `experiments/resting_lighter_v1/PREREG.md`: R1422's waiting orders, rule unchanged, in another platform's book (Lighter's share contracts, no fee), one read.
+- [`run_resting_okx.py`](run_resting_okx.py): R1429 (M651), `experiments/resting_okx_fwd/PREREG.md`: R1425's rule, one waiting purchase and one waiting sale at a time while New York is shut, on OKX Europe's own share contracts, at the cost ...
 - [`run_resting_weekend.py`](run_resting_weekend.py): R1422 (M644), `experiments/resting_weekend_v1/PREREG.md`: orders left waiting far from the price while New York is shut, on trade.xyz's share contracts, one read.
 - [`run_risk_limits.py`](run_risk_limits.py): R526 risk_limits_v1: what the live risk limits cost R525's design-gap books, and whether they remove the tail, as set out in experiments/risk_limits_v1/PREREG.md.
 - [`run_rnfade.py`](run_rnfade.py): rnfade_v1 (R249): fade the day's first close through a round-number level (two- or one-significant-figure grid), held 4 h or 24 h, against the same book on a half-step-shifted grid, on the crypto ...
@@ -464,6 +510,7 @@ line is the first line of the script's own docstring.
 - [`run_tapelag_lighter_v2.py`](run_tapelag_lighter_v2.py): R348 tapelag_lighter_v2: R347's frozen rule, rerun after R347's runner crashed before any statistic.
 - [`run_tltcarry.py`](run_tltcarry.py): R474 tltcarry_fwd, frozen in experiments/tltcarry_fwd/PREREG.md: a hedged carry on trade.xyz's TLT perp.
 - [`run_tlteom.py`](run_tlteom.py): R473 tlteom_v1, frozen in experiments/tlteom_v1/PREREG.md: the end-of-month Treasury rally (Hartley and Schwarz, "Predictable End-of-Month Treasury Returns", 2019) as a long TLT position over the ...
+- [`run_token_premium.py`](run_token_premium.py): R1431 TOKPREM: when the creation of Robinhood's share tokens is shut for the week-end, does their price on the chain rise far enough above the share contract to pay someone who already holds them, ...
 - [`run_token_sales.py`](run_token_sales.py): R588 / M616 / SALE1: what a place in a public token sale gives a person who has cash and no platform token.
 - [`run_tradesize.py`](run_tradesize.py): tradesize_v1 (R226): trade count and mean print size as 72 h spread books, tested for information beyond quote volume, as set out in experiments/tradesize_v1/PREREG.md.
 - [`run_tradlead.py`](run_tradlead.py): tradlead_v1 (R261): does the last hour of TradFi perps (commodities CMD, US equities EQ) lead crypto? A market-timing book (TS) and a beta cross-section (XS), holds 1/4/24 h, sign chosen in ...
@@ -500,6 +547,7 @@ line is the first line of the script's own docstring.
 - [`run_vrpexec.py`](run_vrpexec.py): R410 vrpexec_v1 (M477): R409's weekly short straddle with a maker sale, band hedges and maker-first hedges, as set out in experiments/vrpexec_v1/PREREG.md.
 - [`run_vrpsell.py`](run_vrpsell.py): R408 vrpsell_v1 (M477): sell the crypto variance risk premium on Deribit, as set out in experiments/vrpsell_v1/PREREG.md.
 - [`run_vrpsell2.py`](run_vrpsell2.py): R409 vrpsell_v2 (M477; R408 with its stats call fixed): sell the crypto variance risk premium on Deribit, as set out in experiments/vrpsell_v2/PREREG.md.
+- [`run_weekend_account.py`](run_weekend_account.py): R1444 (M664), `experiments/account_v1/PREREG.md`: the account of 2,000 dollars.
 - [`run_weekend_pool.py`](run_weekend_pool.py): R1411 (M636), `experiments/weekend_pool_v1/PREREG.md`: three week-end books held together in equal amounts (shares against their median, R530; near-twins, R1404; funds against their share, R1408).
 - [`run_weekend_reopen.py`](run_weekend_reopen.py): R432 weekend_reopen_v1 (M321 + M188): do Binance's 24/7 TradFi perps continue or reverse their weekend move when the CME Globex week reopens on Sunday at 18:00 New York? Gate 0, files only, no orders.
 - [`run_weekend_size.py`](run_weekend_size.py): R1415: on R530's own week-ends, does an amount in proportion to the size of the relative move beat the same amount in every contract? Protocol: experiments/weekend_size_fwd/PREREG.md.
@@ -570,7 +618,12 @@ line is the first line of the script's own docstring.
 - [`run_xyzwknd_fwd.py`](run_xyzwknd_fwd.py): xyzwknd_fwd (R463): R462's weekend fade of trade.xyz US-stock perps, tested forward on fresh weekends from 2026-11-13, as set out in experiments/xyzwknd_fwd/PREREG.md.
 - [`run_zero_fee_book.py`](run_zero_fee_book.py): R589: many small signals, minute by minute, in one book that relearns every day and knows what each trade costs, at the prices of a venue without fees (Lighter).
 
-## Check: parity, audits and integrity (53)
+</details>
+
+## Check: parity, audits and integrity (54)
+
+<details>
+<summary>Open the list</summary>
 
 - [`audit_fee_routes.py`](audit_fee_routes.py): R317 fixed fee-route decomposition on already-seen sealed R316 books.
 - [`audit_funding_notional.py`](audit_funding_notional.py): Run an invented funding-notional sign-flip demo; never reads market files.
@@ -616,6 +669,7 @@ line is the first line of the script's own docstring.
 - [`check_paper_solvency.py`](check_paper_solvency.py): Read a paper snapshot and report capital capacity; never starts a runner.
 - [`check_quote_deployment.py`](check_quote_deployment.py): Read-only R429 canonical-state receipt/hash audit; never invokes a native writer or scores PnL.
 - [`check_research_integrity.py`](check_research_integrity.py): Audit the research register and local preregistrations without changing files.
+- [`check_resting_served.py`](check_resting_served.py): R1430: were the orders of R1425 really served? Page: experiments/resting_served/PREREG.md.
 - [`check_spot_costs.py`](check_spot_costs.py): Independent exact-rational audit of R325 raw quote cash and capital costs.
 - [`check_spot_costs_v2.py`](check_spot_costs_v2.py): R326 scope over the frozen raw rational oracle; no input acquisition.
 - [`check_spot_perp_account.py`](check_spot_perp_account.py): Independent literal cash-flow oracle for R324's fixed constructed accounts.
@@ -626,7 +680,12 @@ line is the first line of the script's own docstring.
 - [`verify_literature_edges.py`](verify_literature_edges.py): Independent mathematical & empirical verification suite for literature-sourced edges.
 - [`xfund_parity.py`](xfund_parity.py): lab.xfund (the Python twin of qx spread) against a frozen engine run's output on the archive.
 
+</details>
+
 ## Build: tables, views and symbol maps (12)
+
+<details>
+<summary>Open the list</summary>
 
 - [`build_daily.py`](build_daily.py): Build the daily point-in-time panel (lab/daily.py): one row per (day, Binance perp) from every source the lab holds, plus the market-wide series, into data/daily/.
 - [`build_daily_v2.py`](build_daily_v2.py): Build the daily panel again with the complete Binance metrics (data/metrics_full/metrics_1h, from scripts/fetch_metrics_full.py) in place of data/metrics_1h, into data/daily_v2/. Same code ...
@@ -641,7 +700,12 @@ line is the first line of the script's own docstring.
 - [`venue_symbols_kd.py`](venue_symbols_kd.py): Symbol table for the KuCoin / dYdX venue replication of R275 and R276: one row per Binance USD-M perp with the file stem of the same coin on Gate, KuCoin and dYdX (empty where it is not listed or ...
 - [`venue_table.py`](venue_table.py): Write a qx spread symbol table from lab.venues: one row per Binance perp found on at least one of the venues asked for, columns `key`, `binance` and one per venue (the venue's symbol, '' where it ...
 
+</details>
+
 ## Research: videos, podcasts and transcripts (docs/archive/VIDEO_DIG.md) (5)
+
+<details>
+<summary>Open the list</summary>
 
 - [`dig_comments.py`](dig_comments.py): Comment sections as searchable text: where practitioners answer each other, not where they present.
 - [`dig_podcasts.py`](dig_podcasts.py): Practitioner podcasts as searchable text: the people of docs/archive/VIDEO_DIG.md through their shows' RSS feeds.
@@ -649,7 +713,12 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (306)
+</details>
+
+## Tools and everything else (309)
+
+<details>
+<summary>Open the list</summary>
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -682,6 +751,7 @@ line is the first line of the script's own docstring.
 - [`c_run_leadlag.py`](c_run_leadlag.py): R701 c_leadlag_v1: does Binance USD-M lead Bybit linear (and OKX swap) for SOL/DOGE/LINK by enough that an actor with latency L can act on the lagger, as a taker on the lagger's book or as a gate ...
 - [`c_run_maker_lat.py`](c_run_maker_lat.py): R700 c_maker_lat_v1: a passive order joined at Binance USD-M's touch, posted and cancelled with latency L, gated by L1 queue imbalance and signed aggTrade flow, scored net of the maker fee on ...
 - [`c_run_zerofee.py`](c_run_zerofee.py): R702 c_zerofee_hedge_v1: a passive touch quote on a zero or near-zero maker-fee venue (Lighter Standard, MEXC USDT-M), filled only by public trades strictly through the limit, held to a markout or ...
+- [`calepin.py`](calepin.py): The owner's notebook: the few methods that gained, their months, their state now and the day they are checked next (owner, 2026-12-31).
 - [`calib_settlelit_fwd.py`](calib_settlelit_fwd.py): R364 settlelit_fwd: the look bounds' size and power, from R363's frozen hops, before the freeze.
 - [`capture_mexc_funding_forecasts.py`](capture_mexc_funding_forecasts.py): One-shot public MEXC next-funding capture.
 - [`carry_audit.py`](carry_audit.py): Engine against clean room on pre-forward data (CARRYAUDIT, 2026-12-22; docs/reviews/carry_audit_20261222.md).
@@ -879,6 +949,7 @@ line is the first line of the script's own docstring.
 - [`rev_hl_fetch.py`](rev_hl_fetch.py): Bounded collection of Hyperliquid's pre-cut leaderboard captures for REVERSE-2, step 1 (REV2-DATA, 2026-12-23).
 - [`rev_map_probe.py`](rev_map_probe.py): Feasibility probes for the REVERSE track, step 1 (REV-MAP, 2026-12-23).
 - [`rule_check.py`](rule_check.py): Are the lab's own rules too strict, too loose or biased? (RULE1, M599, 2026-12-22; read in docs/GATES_ADDENDA.md).
+- [`scan_tape.py`](scan_tape.py): Every fill of Hyperliquid's own crypto contracts, week by week, on GitHub's machines (R1448, experiments/whole_tape_v1/PREREG.md).
 - [`score_forecasts.py`](score_forecasts.py): Score the lab's written probability forecasts (register Q25; docs/archive/reflection_20261125_calibration.md).
 - [`score_lighter_roll.py`](score_lighter_roll.py): R389 lighter_roll_fwd: does Lighter's BRENTOIL book lag the documented index roll steps? (M462, SRC1103-014).
 - [`seen_rounds.py`](seen_rounds.py): Which registered rounds could have read a window on given venues? (L071: the "seen" section is searched, not remembered.).
@@ -919,6 +990,7 @@ line is the first line of the script's own docstring.
 - [`waitprice_fetch.py`](waitprice_fetch.py): Fetch the WAITPRICE inputs (R885-R889) into data/wait_price_20261223; every point at or after 2026-10-01 is dropped in memory before anything is written.
 - [`watch_reel.py`](watch_reel.py): Watch a reel or short video the owner sends: the video, its speech and its frames, not only its caption.
 - [`web_search_ledger.py`](web_search_ledger.py): Check, query and append the web search ledger (registry/web_searches.csv) without any network access.
+- [`weekend_orders.py`](weekend_orders.py): The two orders of R1425 (`experiments/resting_fwd/PREREG.md`) for the coming four hours, written out for a person.
 - [`winddown.py`](winddown.py): x_winddown_v1 (R876): dYdX v4 governance wind-downs, orderbook mid against the oracle into FINAL_SETTLEMENT.
 - [`world_rules_posthoc.py`](world_rules_posthoc.py): R580, after the read (it decides nothing): is the gain more than the luck of how the marks fall on the factors, do the two marks say the same thing, and what does a backtest's Sharpe leave later.
 - [`x_eueu_posthoc.py`](x_eueu_posthoc.py): x_eueu_v1 (R924) post hoc labels (not in the frozen PREREG; reported as post hoc, decide nothing).
@@ -957,3 +1029,5 @@ line is the first line of the script's own docstring.
 - [`xyzns_rule.py`](xyzns_rule.py): R464 xyzns_wknd_v1 rule, frozen in experiments/xyzns_wknd_v1/PREREG.md: R462's weekend fade moved from trade.xyz US-stock perps to its US equity-index, commodity and FX perps.
 - [`xyzwknd_rule.py`](xyzwknd_rule.py): R462 xyzwknd_v1 rule, frozen in experiments/xyzwknd_v1/PREREG.md: trade.xyz (Hyperliquid HIP-3) US-equity perps are priced internally from Friday 20:00 to Sunday 20:05 New York time.
 - [`yieldtri_fetch.py`](yieldtri_fetch.py): Fetch the yield-triangle inputs (YIELDTRI, R884): LST and underlying daily prices and LST staking-yield charts.
+
+</details>

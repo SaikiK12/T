@@ -1,0 +1,20 @@
+THE RULE                                    3336 orders  +23.2 bp +28.36 $ a day t +9.5 worst day -260; by month +29 +30 +33 +23 +31 +17 +29 +38 +26
+  59% of the orders above zero, held 31 min, days above zero 72%, best day +228, skew +0.2, without its ten best days +22.38 $ a day
+  size from 1%                              4758 orders  +16.7 bp +29.08 $ a day t +8.5 worst day -255; by month +33 +28 +30 +22 +28 +13 +35 +43 +29
+  from 5%                                   2655 orders  +27.1 bp +26.37 $ a day t +9.6 worst day -274; by month +26 +27 +32 +21 +32 +16 +23 +34 +27
+  from 10%                                  1827 orders  +31.4 bp +21.00 $ a day t +9.3 worst day -84; by month +18 +21 +30 +17 +26 +12 +21 +24 +20
+  30 minutes at least                       2331 orders  +27.9 bp +23.79 $ a day t +8.7 worst day -260; by month +23 +27 +28 +16 +27 +8 +27 +35 +24
+  up to a day                               3447 orders  +24.1 bp +30.38 $ a day t +10.0 worst day -179; by month +30 +35 +35 +26 +27 +20 +27 +41 +32
+  one at once                               2086 orders  +23.1 bp +17.63 $ a day t +7.3 worst day -323; by month +21 +12 +19 +18 +22 +9 +16 +18 +25
+  eight at once                             3542 orders  +24.1 bp +31.22 $ a day t +9.7 worst day -260; by month +31 +35 +37 +26 +32 +17 +33 +39 +31
+  the other side                            3336 orders  -33.1 bp -40.44 $ a day t -12.3 worst day -255; by month -40 -47 -44 -34 -39 -25 -38 -57 -40
+  entry five minutes later                  3012 orders  +16.5 bp +18.19 $ a day t +6.8 worst day -266; by month +19 +16 +22 +15 +22 +10 +18 +24 +17
+  the same hours the day before             3334 orders   -5.9 bp  -7.26 $ a day t -3.3 worst day -116; by month -12 +4 -19 -5 -7 -1 +1 -26 +1
+accounts with five orders or more: 63, 73% above zero, middle one +20.5 bp; the largest sends 15% of the orders; without it +23.3 bp
+orders a day in the read against these days: x1.64
+  100% of the learning gain kept (+46.6 $ a day): PAYS 100%, UNDECIDED 0%, GONE 0%, LOSES 0%
+  50% of the learning gain kept (+23.3 $ a day): PAYS 90%, UNDECIDED 10%, GONE 0%, LOSES 0%
+  25% of the learning gain kept (+11.7 $ a day): PAYS 41%, UNDECIDED 52%, GONE 7%, LOSES 0%
+  10% of the learning gain kept (+4.7 $ a day): PAYS 13%, UNDECIDED 58%, GONE 27%, LOSES 1%
+  0% of the learning gain kept (+0.0 $ a day): PAYS 4%, UNDECIDED 44%, GONE 46%, LOSES 6%
+one order by hand: HYPE 2025-10-13 01:42:58.881000 buy 30 min planned, 30 held; prices 39.956 then 39.994; +9.5 bp before cost

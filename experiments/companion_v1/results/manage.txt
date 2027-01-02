@@ -1,0 +1,47 @@
+== any four: 225 cells of 60 draws, 7 places, starts 1965 to 2016
+           euros a month  swing  red months  -200 in 3 months, 1st year  -200, 5 years  worst 3 months  up 1y  up 2y  up 5y  ahead of one 1y    2y    5y
+one                 10.5   67.4        0.42                        0.16           0.54          -275.1   0.69   0.73   0.80             0.00  0.00  0.00
+mix                  7.8   37.1        0.39                        0.05           0.20          -145.5   0.74   0.79   0.87             0.44  0.42  0.40
+mix, same           14.1   65.0        0.39                        0.14           0.48          -253.3   0.74   0.79   0.87             0.57  0.59  0.63
+switch 3            13.7   68.4        0.40                        0.14           0.51          -242.8   0.75   0.81   0.89             0.49  0.54  0.58
+switch 12           13.4   67.5        0.40                        0.15           0.53          -254.4   0.73   0.80   0.88             0.45  0.50  0.56
+mix x0.83           11.7   54.0        0.39                        0.10           0.37          -210.3   0.74   0.79   0.87             0.52  0.53  0.54
+mix x0.77           10.9   50.1        0.39                        0.08           0.33          -195.1   0.74   0.79   0.87             0.50  0.51  0.51
+sleep               13.1   53.7        0.37                        0.10           0.35          -197.9   0.74   0.80   0.89             0.53  0.54  0.58
+red stop            11.5   50.0        0.22                        0.05           0.21          -148.3   0.72   0.79   0.88             0.50  0.51  0.53
+gain over swing a month, mix, same less one: +0.064 (t +6.1 on 6 blocks of ten starts (their lived years barely overlap), 6 above zero)
+gain over swing a month, sleep less mix, same: +0.028 (t +5.2 on 6 blocks of ten starts (their lived years barely overlap), 6 above zero)
+gain over swing a month, red stop less mix, same: -0.018 (t -1.5 on 6 blocks of ten starts (their lived years barely overlap), 2 above zero)
+gain over swing a month, switch 12 less mix, same: -0.022 (t -1.7 on 6 blocks of ten starts (their lived years barely overlap), 1 above zero)
+gain over swing a month, switch 3 less mix, same: -0.044 (t -2.4 on 6 blocks of ten starts (their lived years barely overlap), 0 above zero)
+lived from 2010 on: euros a month {'one': 6.8, 'mix': 5.3, 'mix, same': 9.6, 'switch 3': 9.5, 'switch 12': 9.7, 'mix x0.83': 8.0, 'mix x0.77': 7.4, 'sleep': 9.4, 'red stop': 7.3} | ahead of one, 5y {'one': 0.0, 'mix': 0.44, 'mix, same': 0.63, 'switch 3': 0.59, 'switch 12': 0.57, 'mix x0.83': 0.56, 'mix x0.77': 0.53, 'sleep': 0.6, 'red stop': 0.52}
+outside America: euros a month {'one': 8.2, 'mix': 6.5, 'mix, same': 11.6, 'switch 3': 12.1, 'switch 12': 11.1, 'mix x0.83': 9.6, 'mix x0.77': 8.9, 'sleep': 10.7, 'red stop': 9.8} | ahead of one, 5y {'one': 0.0, 'mix': 0.42, 'mix, same': 0.63, 'switch 3': 0.61, 'switch 12': 0.57, 'mix x0.83': 0.55, 'mix x0.77': 0.52, 'sleep': 0.58, 'red stop': 0.54}
+== four that did not move together (past links of 0.3 at most): 114 cells of 60 draws, 7 places, starts 1965 to 2016
+           euros a month  swing  red months  -200 in 3 months, 1st year  -200, 5 years  worst 3 months  up 1y  up 2y  up 5y  ahead of one 1y    2y    5y
+one                 12.4   73.4        0.42                        0.16           0.57          -295.5   0.70   0.74   0.81             0.00  0.00  0.00
+mix                  9.2   36.3        0.38                        0.04           0.17          -135.3   0.77   0.81   0.90             0.43  0.41  0.41
+mix, same           19.3   75.7        0.38                        0.16           0.56          -281.7   0.77   0.81   0.90             0.60  0.63  0.68
+switch 3            16.4   75.8        0.40                        0.15           0.55          -258.2   0.75   0.82   0.90             0.48  0.53  0.59
+switch 12           15.8   74.7        0.40                        0.15           0.56          -277.3   0.73   0.80   0.89             0.43  0.48  0.56
+mix x0.83           16.0   62.8        0.38                        0.11           0.45          -233.8   0.77   0.81   0.90             0.55  0.56  0.60
+mix x0.77           14.9   58.3        0.38                        0.09           0.39          -216.9   0.77   0.81   0.90             0.53  0.54  0.58
+sleep               17.8   63.9        0.37                        0.10           0.41          -225.2   0.78   0.82   0.91             0.55  0.59  0.65
+red stop            15.6   58.8        0.22                        0.05           0.27          -165.0   0.75   0.80   0.89             0.52  0.53  0.59
+gain over swing a month, mix, same less one: +0.095 (t +4.9 on 6 blocks of ten starts (their lived years barely overlap), 6 above zero)
+gain over swing a month, sleep less mix, same: +0.016 (t +1.8 on 6 blocks of ten starts (their lived years barely overlap), 5 above zero)
+gain over swing a month, red stop less mix, same: -0.027 (t -2.1 on 6 blocks of ten starts (their lived years barely overlap), 0 above zero)
+gain over swing a month, switch 12 less mix, same: -0.044 (t -2.5 on 6 blocks of ten starts (their lived years barely overlap), 1 above zero)
+gain over swing a month, switch 3 less mix, same: -0.059 (t -3.1 on 6 blocks of ten starts (their lived years barely overlap), 0 above zero)
+lived from 2010 on: euros a month {'one': 6.2, 'mix': 5.1, 'mix, same': 10.6, 'switch 3': 9.5, 'switch 12': 9.8, 'mix x0.83': 8.8, 'mix x0.77': 8.2, 'sleep': 10.7, 'red stop': 8.0} | ahead of one, 5y {'one': 0.0, 'mix': 0.47, 'mix, same': 0.65, 'switch 3': 0.59, 'switch 12': 0.58, 'mix x0.83': 0.58, 'mix x0.77': 0.57, 'sleep': 0.66, 'red stop': 0.56}
+outside America: euros a month {'one': 9.0, 'mix': 7.2, 'mix, same': 15.1, 'switch 3': 14.2, 'switch 12': 12.7, 'mix x0.83': 12.6, 'mix x0.77': 11.7, 'sleep': 14.0, 'red stop': 12.6} | ahead of one, 5y {'one': 0.0, 'mix': 0.42, 'mix, same': 0.66, 'switch 3': 0.62, 'switch 12': 0.57, 'mix x0.83': 0.6, 'mix x0.77': 0.58, 'sleep': 0.64, 'red stop': 0.58}
+== our four books, 42 months, 2023-04 to 2026-09, in sample
+           euros a month  swing  gain over swing  red months  worst month  worst 3 months  best month
+carry              45.81  93.44             0.49        0.10       -39.96          -40.16      550.83
+weekend            25.15  48.22             0.52        0.36       -54.19         -111.67      215.12
+trend               8.76  44.92             0.19        0.62       -42.24          -59.46      169.04
+sale                5.36  21.14             0.25        0.43       -37.96          -42.48       47.10
+mix                21.27  30.43             0.70        0.12       -16.86          -10.44      143.94
+switch 3           16.72  44.29             0.38        0.38       -48.96          -96.91      221.27
+switch 12          26.87  52.68             0.51        0.24       -48.96          -45.92      221.27
+sleep              18.77  29.98             0.63        0.12       -18.61          -18.52      140.65
+red stop           17.87  32.15             0.56        0.26       -18.16          -33.91      143.94

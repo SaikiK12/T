@@ -1,11 +1,11 @@
 {
  "lane": "xfund_lt_fwd",
  "rid": "R294",
- "updated": "2026-12-28T01:01:07.146658+00:00",
+ "updated": "2027-01-02T01:01:55.755858+00:00",
  "waiting": false,
  "ready": {
   "mexc": 1.0,
-  "lighter": 1.191
+  "lighter": 0.925
  },
  "data": {
   "mexc": {
@@ -131,12 +131,6 @@
     "spread_in": 0.1444
    },
    {
-    "coin": "VVVUSDT",
-    "long": "lighter",
-    "short": "mexc",
-    "spread_in": 0.1162
-   },
-   {
     "coin": "ARBUSDT",
     "long": "lighter",
     "short": "mexc",
@@ -147,18 +141,24 @@
     "long": "lighter",
     "short": "mexc",
     "spread_in": 0.0847
+   },
+   {
+    "coin": "CAPUSDT",
+    "long": "lighter",
+    "short": "mexc",
+    "spread_in": 0.4488
    }
   ],
-  "scored_days": 66,
+  "scored_days": 71,
   "late_days": 19,
-  "total": 0.0010795199999999996,
-  "total_2x": -0.0025504800000000004,
-  "total_3x": -0.00618048,
-  "total_close": 0.0020404217000000004,
-  "nw_t": 0.40840646041995476,
+  "total": 0.0017426273999999993,
+  "total_2x": -0.0018873726000000002,
+  "total_3x": -0.005517372600000001,
+  "total_close": 0.0027035291000000006,
+  "nw_t": 0.6362891558992416,
   "max_drawdown": -0.0045535545,
   "replay_days": 62,
   "replay_total": 0.0068659169
  },
- "last_day": "2026-12-28"
+ "last_day": "2027-01-02"
 }

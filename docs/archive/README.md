@@ -142,7 +142,8 @@
 | [SIZING_EVIDENCE.md](SIZING_EVIDENCE.md) | Confidence-scaled sizing: what the evidence supports (2026-10-19) |
 | [SOURCES.md](SOURCES.md) | Sources: who makes money, where it shows, and what the research says |
 | [stake_dhl_20261123.md](stake_dhl_20261123.md) | Leverage and margin for a Deribit + Hyperliquid design-gap stake, 2026-11-23 |
-| [status_entries_202612.md](status_entries_202612.md) | Status entries of 2026-11-17 to 2026-12-18, moved out of the state page |
+| [claude_rules_20261231.md](claude_rules_20261231.md) | Claude's working rules before they were cut to one page, with their stories |
+| [status_entries_202612.md](status_entries_202612.md) | Status entries of 2026-11-17 to 2026-12-18, then the whole state page as it stood on 2026-12-31 |
 | [STEPBACK_ROOM_20261116.md](STEPBACK_ROOM_20261116.md) | The seven reports behind the step back of 2026-11-16 |
 | [TARGET_INTEGRITY_FIX.md](TARGET_INTEGRITY_FIX.md) | Opt-in gap-aware labels and protected holdout prices |
 | [TRADER_TALKS.md](TRADER_TALKS.md) | What proven traders let slip about how they make money (2026-10-21) |
@@ -238,6 +239,7 @@
 | `docs/ROOM.md` | `docs/guides/ROOM.md` |
 | `docs/WEB_SEARCH.md` | `docs/guides/WEB_SEARCH.md` |
 | `docs/DATA_SOURCES.md` | `docs/guides/DATA_SOURCES.md` |
+| `docs/guides/carte_du_lab.html` | `docs/archive/carte_du_lab.html` |
 | `docs/reviews/answers_20261124.md` | `docs/archive/answers_20261124.md` |
 | `docs/reviews/best_edge_proved_and_live_paper_20261207.md` | `docs/archive/best_edge_proved_and_live_paper_20261207.md` |
 | `docs/reviews/breadth_sweep_20261209.md` | `docs/archive/breadth_sweep_20261209.md` |

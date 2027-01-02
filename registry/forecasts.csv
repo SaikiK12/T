@@ -978,3 +978,186 @@ F891,forecast,RESTNS-pays,2026-12-28T18:40Z,waiting orders on the 14 non-stock m
 F892,forecast,RESTNS-loses,2026-12-28T18:40Z,waiting orders on the 14 non-stock markets say LOSES,0.40,experiments/resting_ns_v1/PREREG.md,,
 F893,resolve,RESTNS-pays,2026-12-28T18:55Z,,,experiments/resting_ns_v1/FINDINGS.md,0,UNDECIDED
 F894,resolve,RESTNS-loses,2026-12-28T18:55Z,,,experiments/resting_ns_v1/FINDINGS.md,0,UNDECIDED
+F895,resolve,R1427-pays,2026-12-28T17:27Z,,,experiments/resting_kraken_v1/FINDINGS.md,0,"UNDECIDED, +11.7 bp a week-end, t 1.05"
+F896,resolve,R1427-loses,2026-12-28T17:27Z,,,experiments/resting_kraken_v1/FINDINGS.md,0,
+F897,resolve,R1427-served,2026-12-28T17:27Z,,,experiments/resting_kraken_v1/FINDINGS.md,1,65%
+F898,forecast,R1429-pays,2026-12-28T17:38Z,R1429: over 49 closures the account's mean on OKX Europe is above zero at the one-sided 5% bar and the closures of 2027 alone have a t of 1 or more (PAYS),0.27,experiments/resting_okx_fwd/PREREG.md,,the critic says 0.27
+F899,forecast,R1429-loses,2026-12-28T17:38Z,R1429: its mean is zero or less (LOSES),0.2,experiments/resting_okx_fwd/PREREG.md,,the critic says 0.28
+F1100,forecast,R1430-served,2026-12-28T21:06Z,"R1430: with served orders only, the mean account of the closures heard is above zero at the one-sided 5% bar (SERVED)",0.27,experiments/resting_served/PREREG.md,,0 if fewer than fifteen closures were heard
+F1101,forecast,R1431-pays,2026-12-28T21:30Z,"R1431: mean 25 bp or more per dollar held a week-end, two week-ends or more over zero, 5 bp or more without the best (PAYS)",0.14,experiments/token_premium_v1/PREREG.md,,
+F1102,forecast,R1431-gone,2026-12-28T21:30Z,R1431: mean under 5 bp per dollar held a week-end (GONE),0.6,experiments/token_premium_v1/PREREG.md,,
+F1103,resolve,R1431-pays,2026-12-28T21:32Z,,,experiments/token_premium_v1/FINDINGS.md,0,GONE
+F1104,resolve,R1431-gone,2026-12-28T21:32Z,,,experiments/token_premium_v1/FINDINGS.md,1,no sale in eight week-ends
+F1105,forecast,R1432-pays,2026-12-28T22:12Z,R1432 reads PAYS,0.08,experiments/prize_quoters_v1/PREREG.md,,
+F1106,forecast,R1432-loses,2026-12-28T22:12Z,R1432 reads LOSES,0.17,experiments/prize_quoters_v1/PREREG.md,,
+F1107,resolve,R1432-pays,2026-12-28T22:15Z,,,experiments/prize_quoters_v1/FINDINGS.md,1,PAYS as written; judged UNDECIDED after the read (a few addresses make it)
+F1108,resolve,R1432-loses,2026-12-28T22:15Z,,,experiments/prize_quoters_v1/FINDINGS.md,0,
+F1109,forecast,R1422-stack,2026-12-29T00:55Z,"Stacking ten clues to size R1422's fills adds a gain at t 2 or more over equal stakes, on the last 28 week-ends (descriptive, already read)",0.1,experiments/resting_weekend_v1/results/stack.py,,written in the program before its run
+F1110,resolve,R1422-stack,2026-12-29T00:55Z,,,experiments/resting_weekend_v1/results/stack.txt,0,t 0.2 and 0.9; only an improvement near 50% could be seen
+F1111,forecast,R1434-pays,2026-12-29T02:21Z,R1434 reads PAYS on 1 October to 27 December 2026,0.33,experiments/assignee_v1/PREREG.md,,"infra 2 of 3, micro 1 of 11; rehearsal t 1.95"
+F1112,forecast,R1434-undecided,2026-12-29T02:21Z,R1434 reads UNDECIDED,0.61,experiments/assignee_v1/PREREG.md,,
+F1113,forecast,R1434-loses,2026-12-29T02:21Z,R1434 reads LOSES,0.05,experiments/assignee_v1/PREREG.md,,
+F1114,resolve,R1434-pays,2026-12-29T02:37Z,,,experiments/assignee_v1/FINDINGS.md,1,"PAYS, t 2.09, bar passed by 0.09"
+F1115,resolve,R1434-undecided,2026-12-29T02:37Z,,,experiments/assignee_v1/FINDINGS.md,0,
+F1116,resolve,R1434-loses,2026-12-29T02:37Z,,,experiments/assignee_v1/FINDINGS.md,0,
+F1117,forecast,R1435-pays,2026-12-29T02:56Z,R1435 reads PAYS on 30 December 2026 to 31 March 2027,0.24,experiments/assignee_fwd/PREREG.md,,
+F1118,forecast,R1435-undecided,2026-12-29T02:56Z,R1435 reads UNDECIDED,0.56,experiments/assignee_fwd/PREREG.md,,
+F1119,forecast,R1435-toofew,2026-12-29T02:56Z,R1435 reads TOO FEW,0.12,experiments/assignee_fwd/PREREG.md,,
+F1120,forecast,R1435-toosmall,2026-12-29T02:56Z,R1435 reads TOO SMALL,0.05,experiments/assignee_fwd/PREREG.md,,
+F1121,forecast,R1435-loses,2026-12-29T02:56Z,R1435 reads LOSES,0.03,experiments/assignee_fwd/PREREG.md,,
+F1122,forecast,R1436-pays,2026-12-29T03:43Z,R1436 reads PAYS,0.2,experiments/people_only_v1/PREREG.md,,
+F1123,forecast,R1436-stopped,2026-12-29T03:43Z,R1436 reads STOPPED,0.12,experiments/people_only_v1/PREREG.md,,
+F1124,forecast,R1436-toosmall,2026-12-29T03:43Z,R1436 reads TOO SMALL,0.05,experiments/people_only_v1/PREREG.md,,
+F1125,forecast,R1436-loses,2026-12-29T03:43Z,R1436 reads LOSES,0.05,experiments/people_only_v1/PREREG.md,,
+F1126,forecast,R1436-toofew,2026-12-29T03:43Z,R1436 reads TOO FEW,0.1,experiments/people_only_v1/PREREG.md,,
+F1127,forecast,R1436-undecided,2026-12-29T03:43Z,R1436 reads UNDECIDED,0.48,experiments/people_only_v1/PREREG.md,,
+F1128,resolve,R1436-pays,2026-12-29T03:46Z,,,experiments/people_only_v1/results/read.txt,0,
+F1129,resolve,R1436-stopped,2026-12-29T03:46Z,,,experiments/people_only_v1/results/read.txt,0,
+F1130,resolve,R1436-toosmall,2026-12-29T03:46Z,,,experiments/people_only_v1/results/read.txt,0,
+F1131,resolve,R1436-loses,2026-12-29T03:46Z,,,experiments/people_only_v1/results/read.txt,0,
+F1132,resolve,R1436-toofew,2026-12-29T03:46Z,,,experiments/people_only_v1/results/read.txt,0,
+F1133,resolve,R1436-undecided,2026-12-29T03:46Z,,,experiments/people_only_v1/results/read.txt,1,
+F1134,forecast,R1437-pays,2026-12-29T03:52Z,R1437 reads PAYS,0.25,experiments/people_far_v1/PREREG.md,,
+F1135,forecast,R1437-toosmall,2026-12-29T03:52Z,R1437 reads TOO SMALL,0.12,experiments/people_far_v1/PREREG.md,,
+F1136,forecast,R1437-loses,2026-12-29T03:52Z,R1437 reads LOSES,0.02,experiments/people_far_v1/PREREG.md,,
+F1137,forecast,R1437-toofew,2026-12-29T03:52Z,R1437 reads TOO FEW,0.1,experiments/people_far_v1/PREREG.md,,
+F1138,forecast,R1437-undecided,2026-12-29T03:52Z,R1437 reads UNDECIDED,0.51,experiments/people_far_v1/PREREG.md,,
+F1139,resolve,R1437-pays,2026-12-29T03:56Z,,,experiments/people_far_v1/results/read.txt,0,
+F1140,resolve,R1437-toosmall,2026-12-29T03:56Z,,,experiments/people_far_v1/results/read.txt,0,
+F1141,resolve,R1437-loses,2026-12-29T03:56Z,,,experiments/people_far_v1/results/read.txt,0,
+F1142,resolve,R1437-toofew,2026-12-29T03:56Z,,,experiments/people_far_v1/results/read.txt,1,
+F1143,resolve,R1437-undecided,2026-12-29T03:56Z,,,experiments/people_far_v1/results/read.txt,0,
+F1144,forecast,R1438-pays,2026-12-29T11:11Z,R1438 reads PAYS,0.1,experiments/people_norun_v1/PREREG.md,,
+F1145,forecast,R1438-toosmall,2026-12-29T11:11Z,R1438 reads TOO SMALL,0.06,experiments/people_norun_v1/PREREG.md,,
+F1146,forecast,R1438-loses,2026-12-29T11:11Z,R1438 reads LOSES,0.14,experiments/people_norun_v1/PREREG.md,,
+F1147,forecast,R1438-toofew,2026-12-29T11:11Z,R1438 reads TOO FEW,0.06,experiments/people_norun_v1/PREREG.md,,
+F1148,forecast,R1438-undecided,2026-12-29T11:11Z,R1438 reads UNDECIDED,0.64,experiments/people_norun_v1/PREREG.md,,
+F1149,forecast,R1438-helps,2026-12-29T11:11Z,R1438: the repair HELPS (difference t 2 or more),0.06,experiments/people_norun_v1/PREREG.md,,
+F1150,resolve,R1438-pays,2026-12-29T12:00Z,,,experiments/people_norun_v1/results/read.txt,0,
+F1151,resolve,R1438-toosmall,2026-12-29T12:00Z,,,experiments/people_norun_v1/results/read.txt,0,
+F1152,resolve,R1438-loses,2026-12-29T12:00Z,,,experiments/people_norun_v1/results/read.txt,0,
+F1153,resolve,R1438-toofew,2026-12-29T12:00Z,,,experiments/people_norun_v1/results/read.txt,0,
+F1154,resolve,R1438-undecided,2026-12-29T12:00Z,,,experiments/people_norun_v1/results/read.txt,1,
+F1155,resolve,R1438-helps,2026-12-29T12:00Z,,,experiments/people_norun_v1/results/read.txt,0,
+F1156,forecast,R1439-pays,2026-12-29T12:30Z,R1439 reads PAYS,0.15,experiments/people_patient_v1/PREREG.md,,"as seen 0.2, half 0.4, nothing 0.4; power 0.75, 0.11, 0.00"
+F1157,forecast,R1439-toosmall,2026-12-29T12:30Z,R1439 reads TOO SMALL,0.04,experiments/people_patient_v1/PREREG.md,,"as seen 0.2, half 0.4, nothing 0.4; power 0.75, 0.11, 0.00"
+F1158,forecast,R1439-undecided,2026-12-29T12:30Z,R1439 reads UNDECIDED,0.71,experiments/people_patient_v1/PREREG.md,,"as seen 0.2, half 0.4, nothing 0.4; power 0.75, 0.11, 0.00"
+F1159,forecast,R1439-loses,2026-12-29T12:30Z,R1439 reads LOSES,0.08,experiments/people_patient_v1/PREREG.md,,"as seen 0.2, half 0.4, nothing 0.4; power 0.75, 0.11, 0.00"
+F1160,forecast,R1439-toofew,2026-12-29T12:30Z,R1439 reads TOO FEW,0.02,experiments/people_patient_v1/PREREG.md,,"as seen 0.2, half 0.4, nothing 0.4; power 0.75, 0.11, 0.00"
+F1161,forecast,R1439-cut,2026-12-29T12:30Z,R1439's second word is CUT,0.72,experiments/people_patient_v1/PREREG.md,,"as seen 0.2, half 0.4, nothing 0.4; power 0.75, 0.11, 0.00"
+F1162,resolve,R1439-pays,2026-12-29T14:01Z,,,experiments/people_patient_v1/results/read.txt,1,"read once 29 December 2026: PAYS (+1.91 a day, t 3.02); the losses NOT CUT (five worst 57% of the hurried ones, half was asked)"
+F1163,resolve,R1439-toosmall,2026-12-29T14:01Z,,,experiments/people_patient_v1/results/read.txt,0,"read once 29 December 2026: PAYS (+1.91 a day, t 3.02); the losses NOT CUT (five worst 57% of the hurried ones, half was asked)"
+F1164,resolve,R1439-undecided,2026-12-29T14:01Z,,,experiments/people_patient_v1/results/read.txt,0,"read once 29 December 2026: PAYS (+1.91 a day, t 3.02); the losses NOT CUT (five worst 57% of the hurried ones, half was asked)"
+F1165,resolve,R1439-loses,2026-12-29T14:01Z,,,experiments/people_patient_v1/results/read.txt,0,"read once 29 December 2026: PAYS (+1.91 a day, t 3.02); the losses NOT CUT (five worst 57% of the hurried ones, half was asked)"
+F1166,resolve,R1439-toofew,2026-12-29T14:01Z,,,experiments/people_patient_v1/results/read.txt,0,"read once 29 December 2026: PAYS (+1.91 a day, t 3.02); the losses NOT CUT (five worst 57% of the hurried ones, half was asked)"
+F1167,resolve,R1439-cut,2026-12-29T14:01Z,,,experiments/people_patient_v1/results/read.txt,0,"read once 29 December 2026: PAYS (+1.91 a day, t 3.02); the losses NOT CUT (five worst 57% of the hurried ones, half was asked)"
+F1168,forecast,R1440_pays,2026-12-29T15:05Z,R1440 says PAYS at one of its two looks,0.3,experiments/people_patient_fwd/PREREG.md,,
+F1169,forecast,R1440_undecided,2026-12-29T15:05Z,R1440 ends UNDECIDED,0.47,experiments/people_patient_fwd/PREREG.md,,
+F1170,forecast,R1440_loses,2026-12-29T15:05Z,R1440 says LOSES,0.1,experiments/people_patient_fwd/PREREG.md,,
+F1171,forecast,R1440_toofew,2026-12-29T15:05Z,R1440 ends TOO FEW,0.07,experiments/people_patient_fwd/PREREG.md,,
+F1172,forecast,R1440_toosmall,2026-12-29T15:05Z,R1440 ends TOO SMALL,0.04,experiments/people_patient_fwd/PREREG.md,,
+F1173,forecast,R1440_look1,2026-12-29T15:05Z,R1440 says PAYS already at look 1,0.12,experiments/people_patient_fwd/PREREG.md,,
+F1174,forecast,R1441_pays,2026-12-29T15:51Z,R1441 says PAYS,0.28,experiments/people_coins_v1/PREREG.md,,
+F1175,forecast,R1441_undecided,2026-12-29T15:51Z,R1441 ends UNDECIDED,0.52,experiments/people_coins_v1/PREREG.md,,
+F1176,forecast,R1441_loses,2026-12-29T15:51Z,R1441 says LOSES,0.08,experiments/people_coins_v1/PREREG.md,,
+F1177,forecast,R1441_toofew,2026-12-29T15:51Z,R1441 ends TOO FEW,0.06,experiments/people_coins_v1/PREREG.md,,
+F1178,forecast,R1441_toosmall,2026-12-29T15:51Z,R1441 ends TOO SMALL,0.06,experiments/people_coins_v1/PREREG.md,,
+F1179,resolve,R1441_pays,2026-12-29T16:27Z,,,experiments/people_coins_v1/results/read.txt,1,"read once 29 December 2026: PAYS (+3.28 dollars a day, t 4.63); by month +195, +85, +8"
+F1180,resolve,R1441_undecided,2026-12-29T16:27Z,,,experiments/people_coins_v1/results/read.txt,0,"read once 29 December 2026: PAYS (+3.28 dollars a day, t 4.63); by month +195, +85, +8"
+F1181,resolve,R1441_loses,2026-12-29T16:27Z,,,experiments/people_coins_v1/results/read.txt,0,"read once 29 December 2026: PAYS (+3.28 dollars a day, t 4.63); by month +195, +85, +8"
+F1182,resolve,R1441_toofew,2026-12-29T16:27Z,,,experiments/people_coins_v1/results/read.txt,0,"read once 29 December 2026: PAYS (+3.28 dollars a day, t 4.63); by month +195, +85, +8"
+F1183,resolve,R1441_toosmall,2026-12-29T16:27Z,,,experiments/people_coins_v1/results/read.txt,0,"read once 29 December 2026: PAYS (+3.28 dollars a day, t 4.63); by month +195, +85, +8"
+F1184,forecast,R1442 A,2026-12-30T18:30Z,GOOD FIRST,0.85,experiments/companion_v1/PREREG.md,,
+F1185,forecast,R1442 B,2026-12-30T18:30Z,OPPOSITE BEATS CHANCE,0.65,experiments/companion_v1/PREREG.md,,
+F1186,forecast,R1442 C,2026-12-30T18:30Z,HOLD ALL,0.45,experiments/companion_v1/PREREG.md,,
+F1187,forecast,R1442 D,2026-12-30T18:30Z,THE LINK HELPS,0.08,experiments/companion_v1/PREREG.md,,
+F1188,resolve,R1442 A,2026-12-30T18:32Z,,,experiments/companion_v1/results/read.txt,1,"read once 30 December 2026: A GOOD FIRST (t 4.4), B UNDECIDED (t 1.7), C HOLD ALL (t 4.3), D UNDECIDED (t 1.3)"
+F1189,resolve,R1442 B,2026-12-30T18:32Z,,,experiments/companion_v1/results/read.txt,0,"read once 30 December 2026: A GOOD FIRST (t 4.4), B UNDECIDED (t 1.7), C HOLD ALL (t 4.3), D UNDECIDED (t 1.3)"
+F1190,resolve,R1442 C,2026-12-30T18:32Z,,,experiments/companion_v1/results/read.txt,1,"read once 30 December 2026: A GOOD FIRST (t 4.4), B UNDECIDED (t 1.7), C HOLD ALL (t 4.3), D UNDECIDED (t 1.3)"
+F1191,resolve,R1442 D,2026-12-30T18:32Z,,,experiments/companion_v1/results/read.txt,0,"read once 30 December 2026: A GOOD FIRST (t 4.4), B UNDECIDED (t 1.7), C HOLD ALL (t 4.3), D UNDECIDED (t 1.3)"
+F1192,forecast,R1433 PAYS,2026-12-30T18:35Z,PAYS,0.15,experiments/lighter_quoters_v1/PREREG.md,,0 for every word if fewer than 240 hours are heard
+F1193,forecast,R1433 TOO SMALL,2026-12-30T18:35Z,TOO SMALL,0.01,experiments/lighter_quoters_v1/PREREG.md,,0 for every word if fewer than 240 hours are heard
+F1194,forecast,R1433 LOSES,2026-12-30T18:35Z,LOSES,0.4,experiments/lighter_quoters_v1/PREREG.md,,0 for every word if fewer than 240 hours are heard
+F1195,forecast,R1433 UNDECIDED,2026-12-30T18:35Z,UNDECIDED,0.44,experiments/lighter_quoters_v1/PREREG.md,,0 for every word if fewer than 240 hours are heard
+F1196,forecast,R1443 SEVERAL BEAT ONE,2026-12-30T19:27Z,SEVERAL BEAT ONE,0.4,experiments/bases_v1/PREREG.md,,
+F1197,forecast,R1443 THE COUNT TELLS,2026-12-30T19:27Z,THE COUNT TELLS,0.52,experiments/bases_v1/PREREG.md,,
+F1198,forecast,R1443 OUTSIDE BASES ADD,2026-12-30T19:27Z,OUTSIDE BASES ADD,0.35,experiments/bases_v1/PREREG.md,,
+F1199,resolve,R1443 SEVERAL BEAT ONE,2026-12-30T19:29Z,,,experiments/bases_v1/FINDINGS.md,0,
+F1200,resolve,R1443 THE COUNT TELLS,2026-12-30T19:29Z,,,experiments/bases_v1/FINDINGS.md,0,
+F1201,resolve,R1443 OUTSIDE BASES ADD,2026-12-30T19:29Z,,,experiments/bases_v1/FINDINGS.md,0,
+F1202,forecast,R1444 PAYS,2026-12-31T01:16Z,the word is PAYS at look 1 or look 2,0.17,experiments/account_v1/PREREG.md,,
+F1203,forecast,R1444 PAYS AT LOOK 1,2026-12-31T01:16Z,the word at look 1 is PAYS,0.05,experiments/account_v1/PREREG.md,,
+F1204,forecast,R1444 LOSES,2026-12-31T01:16Z,the word is LOSES at look 1 or look 2,0.24,experiments/account_v1/PREREG.md,,
+F1205,forecast,R1444 NOT YET,2026-12-31T01:16Z,the last word is NOT YET,0.53,experiments/account_v1/PREREG.md,,
+F1206,forecast,R1444 NO WORD,2026-12-31T01:16Z,no word by the end of 2027,0.06,experiments/account_v1/PREREG.md,,
+F1207,forecast,R1445 PAYS,2026-12-31T01:48Z,the read says PAYS,0.47,experiments/announced_v1/PREREG.md,,
+F1208,forecast,R1445 UNDECIDED,2026-12-31T01:48Z,the read says UNDECIDED,0.32,experiments/announced_v1/PREREG.md,,
+F1209,forecast,R1445 GONE,2026-12-31T01:48Z,the read says GONE,0.17,experiments/announced_v1/PREREG.md,,
+F1210,forecast,R1445 LOSES,2026-12-31T01:48Z,the read says LOSES,0.04,experiments/announced_v1/PREREG.md,,
+F1207,resolve,R1445 PAYS,2026-12-31T02:06Z,,,experiments/announced_v1/FINDINGS.md,0,
+F1208,resolve,R1445 UNDECIDED,2026-12-31T02:06Z,,,experiments/announced_v1/FINDINGS.md,0,
+F1209,resolve,R1445 GONE,2026-12-31T02:06Z,,,experiments/announced_v1/FINDINGS.md,1,
+F1210,resolve,R1445 LOSES,2026-12-31T02:06Z,,,experiments/announced_v1/FINDINGS.md,0,
+F1211,forecast,R1446 PAYS,2026-12-31T02:06Z,the read says PAYS,0.27,experiments/announced_big/PREREG.md,,
+F1212,forecast,R1446 UNDECIDED,2026-12-31T02:06Z,the read says UNDECIDED,0.51,experiments/announced_big/PREREG.md,,
+F1213,forecast,R1446 GONE,2026-12-31T02:06Z,the read says GONE,0.21,experiments/announced_big/PREREG.md,,
+F1214,forecast,R1446 LOSES,2026-12-31T02:06Z,the read says LOSES,0.01,experiments/announced_big/PREREG.md,,
+F1211,resolve,R1446 PAYS,2026-12-31T02:09Z,,,experiments/announced_big/FINDINGS.md,0,
+F1212,resolve,R1446 UNDECIDED,2026-12-31T02:09Z,,,experiments/announced_big/FINDINGS.md,0,
+F1213,resolve,R1446 GONE,2026-12-31T02:09Z,,,experiments/announced_big/FINDINGS.md,1,
+F1214,resolve,R1446 LOSES,2026-12-31T02:09Z,,,experiments/announced_big/FINDINGS.md,0,
+F1215,forecast,R1447 STILL PAID,2026-12-31T11:19Z,STILL PAID,0.55,experiments/far_still_v1/PREREG.md,,
+F1216,forecast,R1447 LESS,2026-12-31T11:19Z,LESS,0.28,experiments/far_still_v1/PREREG.md,,
+F1217,forecast,R1447 GONE,2026-12-31T11:19Z,GONE,0.17,experiments/far_still_v1/PREREG.md,,
+F1215,resolve,R1447 STILL PAID,2026-12-31T11:23Z,,,experiments/far_still_v1/FINDINGS.md,1,
+F1216,resolve,R1447 LESS,2026-12-31T11:23Z,,,experiments/far_still_v1/FINDINGS.md,0,
+F1217,resolve,R1447 GONE,2026-12-31T11:23Z,,,experiments/far_still_v1/FINDINGS.md,0,
+F1218,forecast,R1440 above zero,2026-12-31T12:29Z,R1440: the mean a day after costs is above zero at its first look (16 February 2027),0.7,docs/CALEPIN.md,,F1170 gives LOSES 0.10; written for the notebook
+F1219,forecast,R509 above zero,2026-12-31T12:29Z,R509: the 90 days' mean net a day is above zero (about 17 February 2027),0.85,docs/CALEPIN.md,,"the lane made 1 to 2 bp a day in October, less than zero 1 to 15 November, 3.4 over R510's days"
+F1220,forecast,R597 above zero,2026-12-31T12:29Z,R597: mean after costs above zero at look 1 (5 July 2027),0.5,docs/CALEPIN.md,,without January 2026 the seen months lose
+F1221,forecast,R1435 above zero,2026-12-31T12:29Z,R1435: the mean a day after costs is above zero at its look (2 April 2027),0.6,docs/CALEPIN.md,,"F1117 PAYS 0.24, LOSES 0.05"
+F1222,forecast,R1448 HELD,2026-12-31T12:44Z,word A is HELD: at least one chosen cell has t 2 or more after costs on the answering half,0.8,experiments/whole_tape_v1/PREREG.md,,
+F1223,forecast,R1448 main,2026-12-31T12:44Z,"the main cell (waits, 800 bp, next fifty coins, every day, four hours) is held",0.6,experiments/whole_tape_v1/PREREG.md,,
+F1224,forecast,R1448 euro,2026-12-31T12:44Z,"a held cell makes 1 euro a day or more on 2,000 in the answering half",0.7,experiments/whole_tape_v1/PREREG.md,,
+F1225,forecast,R1448 A WAY,2026-12-31T12:44Z,word B is A WAY,0.25,experiments/whole_tape_v1/PREREG.md,,
+F1222,resolve,R1448 HELD,2026-12-31T13:00Z,,,experiments/whole_tape_v1/results/read.txt,1,15 of 24 chosen cells held
+F1223,resolve,R1448 main,2026-12-31T13:00Z,,,experiments/whole_tape_v1/results/read.txt,1,net t 3.32 on 22 unread weeks; five coins make 138% of the summed gain
+F1224,resolve,R1448 euro,2026-12-31T13:00Z,,,experiments/whole_tape_v1/results/read.txt,1,"4.34 as written, orders on every coin; not a plan for 2,000"
+F1225,resolve,R1448 A WAY,2026-12-31T13:00Z,,,experiments/whole_tape_v1/results/read.txt,0,37 ways asked
+F1226,forecast,R1449 look 1 PAYS,2026-12-31T13:05Z,look 1 of catch_push_v1 says PAYS (t 2 or more on 82 unread days),0.17,experiments/catch_push_v1/PREREG.md,,
+F1227,forecast,R1449 look 1 LOSES,2026-12-31T13:05Z,look 1 says LOSES (t -1 or less),0.09,experiments/catch_push_v1/PREREG.md,,
+F1228,forecast,R1449 above zero,2026-12-31T13:05Z,the 82 unread days of look 1 sum above zero,0.7,experiments/catch_push_v1/PREREG.md,,
+F1229,forecast,R1449 ever PAYS,2026-12-31T13:05Z,catch_push_v1 says PAYS at look 1 or look 2,0.36,experiments/catch_push_v1/PREREG.md,,
+F1226,resolve,R1449 look 1 PAYS,2026-12-31T13:08Z,,,experiments/catch_push_v1/results/read.txt,0,"CONTINUE: +2.56 a day, t 0.96"
+F1227,resolve,R1449 look 1 LOSES,2026-12-31T13:08Z,,,experiments/catch_push_v1/results/read.txt,0,CONTINUE
+F1228,resolve,R1449 above zero,2026-12-31T13:08Z,,,experiments/catch_push_v1/results/read.txt,1,+210 euros in 82 days
+F1230,forecast,R1449 look 2 PAYS,2026-12-31T13:08Z,look 2 of catch_push_v1 says PAYS (t 1.75 or more on 183 days to 31 March 2027),0.27,experiments/catch_push_v1/results/then.txt,,
+F1231,forecast,R1449 183 days above zero,2026-12-31T13:08Z,the 183 days of look 2 sum above zero,0.9,experiments/catch_push_v1/results/then.txt,,
+F1232,forecast,R1450 AS COUNTED,2026-12-31T14:42Z,the read says AS COUNTED,0.2,experiments/push_exit_v1/PREREG.md,,
+F1233,forecast,R1450 DEARER,2026-12-31T14:42Z,the read says DEARER,0.7,experiments/push_exit_v1/PREREG.md,,
+F1234,forecast,R1450 TOO DEAR,2026-12-31T14:42Z,the read says TOO DEAR,0.1,experiments/push_exit_v1/PREREG.md,,
+F1235,forecast,R1450 82 days at the book,2026-12-31T14:42Z,the 82 days earn 2.00 euros a day or more when closed at the book,0.6,experiments/push_exit_v1/PREREG.md,,
+F1232,resolve,R1450 AS COUNTED,2026-12-31T14:51Z,,,experiments/push_exit_v1/results/first.txt,0,
+F1233,resolve,R1450 DEARER,2026-12-31T14:51Z,,,experiments/push_exit_v1/results/first.txt,1,
+F1234,resolve,R1450 TOO DEAR,2026-12-31T14:51Z,,,experiments/push_exit_v1/results/first.txt,0,
+F1235,resolve,R1450 82 days at the book,2026-12-31T14:51Z,,,experiments/push_exit_v1/results/first.txt,0,
+F1236,forecast,R1451 the rule PAYS,2026-12-31T15:03Z,R1449's rule PAYS on Binance 2021 to October 2025,0.65,experiments/push_law_v1/PREREG.md,,
+F1237,forecast,R1451 in company PAYS,2026-12-31T15:03Z,the orders in company PAY,0.7,experiments/push_law_v1/PREREG.md,,
+F1238,forecast,R1451 BETTER,2026-12-31T15:03Z,company is BETTER against both comparisons,0.6,experiments/push_law_v1/PREREG.md,,
+F1239,forecast,R1451 A SISTER PAGE,2026-12-31T15:03Z,the read ends with A SISTER PAGE,0.42,experiments/push_law_v1/PREREG.md,,
+F1236,resolve,R1451 the rule PAYS,2026-12-31T15:37Z,,,experiments/push_law_v1/FINDINGS.md,1,t 3.08
+F1237,resolve,R1451 in company PAYS,2026-12-31T15:37Z,,,experiments/push_law_v1/FINDINGS.md,1,t 3.14
+F1238,resolve,R1451 BETTER,2026-12-31T15:37Z,,,experiments/push_law_v1/FINDINGS.md,1,t 3.48 and 2.70
+F1239,resolve,R1451 A SISTER PAGE,2026-12-31T15:37Z,,,experiments/push_law_v1/FINDINGS.md,0,last 365 days -3.27 euros a day
+F1240,forecast,R1452 PAYS,2026-12-31T18:37Z,the rule PAYS on the winter 2025-26,0.3,experiments/resting_futures_v1/PREREG.md,,
+F1241,forecast,R1452 LOSES,2026-12-31T18:37Z,the rule LOSES on the winter 2025-26,0.27,experiments/resting_futures_v1/PREREG.md,,
+F1242,forecast,R1452 oil lowers the mean,2026-12-31T18:37Z,with oil and gas the mean of a week-end is lower than without,0.6,experiments/resting_futures_v1/PREREG.md,,
+F1243,forecast,R1453 PAYS,2026-12-31T18:46Z,the rule PAYS on the week-ends of January to June 2027,0.38,experiments/resting_futures_fwd/PREREG.md,,
+F1244,forecast,R1453 LOSES,2026-12-31T18:46Z,the rule LOSES on the week-ends of January to June 2027,0.18,experiments/resting_futures_fwd/PREREG.md,,
+F1240,resolve,R1452 PAYS,2026-12-31T18:46Z,,,experiments/resting_futures_v1/FINDINGS.md,1,t 2.22 against a bar of 1.73
+F1241,resolve,R1452 LOSES,2026-12-31T18:46Z,,,experiments/resting_futures_v1/FINDINGS.md,0,mean +41 bp
+F1242,resolve,R1452 oil lowers the mean,2026-12-31T18:46Z,,,experiments/resting_futures_v1/FINDINGS.md,1,"+39.5 with, +41.4 without"
+F1245,forecast,R1454 PAYS,2026-12-31T19:08Z,t at Student's one-sided 5% bar,0.32,experiments/resting_asia_weekend_v1/PREREG.md,,critic 0.3
+F1246,forecast,R1454 LOSES,2026-12-31T19:08Z,mean zero or less,0.3,experiments/resting_asia_weekend_v1/PREREG.md,,critic 0.3
+F1245,resolve,R1454 PAYS,2026-12-31T19:16Z,,,experiments/resting_asia_weekend_v1/FINDINGS.md,1,t 2.15; 1.77 on real trades
+F1246,resolve,R1454 LOSES,2026-12-31T19:16Z,,,experiments/resting_asia_weekend_v1/FINDINGS.md,0,mean +59 bp

@@ -128,3 +128,8 @@ run,day,book,kind,exits,entries,held,ready
 2026-12-26T01:09:04Z,2026-12-26,A,ontime,1,1,20,"{""binance"": 1.001, ""gate"": 0.964, ""hyperliquid"": 0.994, ""kucoin"": 0.997, ""mexc"": 0.947}"
 2026-12-27T01:09:58Z,2026-12-27,A,ontime,0,0,20,"{""binance"": 1.0, ""gate"": 0.979, ""hyperliquid"": 0.988, ""kucoin"": 0.997, ""mexc"": 1.0}"
 2026-12-28T01:10:04Z,2026-12-28,A,ontime,2,2,20,"{""binance"": 1.0, ""gate"": 1.162, ""hyperliquid"": 0.983, ""kucoin"": 0.997, ""mexc"": 1.0}"
+2026-12-29T01:19:59Z,2026-12-29,A,ontime,0,0,20,"{""binance"": 1.0, ""gate"": 0.995, ""hyperliquid"": 0.977, ""kucoin"": 1.01, ""mexc"": 1.0}"
+2026-12-30T01:10:56Z,2026-12-30,A,ontime,2,2,20,"{""binance"": 0.997, ""gate"": 0.938, ""hyperliquid"": 0.983, ""kucoin"": 1.0, ""mexc"": 1.0}"
+2026-12-31T01:09:46Z,2026-12-31,A,ontime,0,0,20,"{""binance"": 1.001, ""gate"": 1.044, ""hyperliquid"": 0.988, ""kucoin"": 1.0, ""mexc"": 1.0}"
+2027-01-01T01:09:26Z,2027-01-01,A,ontime,0,0,20,"{""binance"": 1.0, ""gate"": 1.151, ""hyperliquid"": 1.0, ""kucoin"": 1.0, ""mexc"": 0.98}"
+2027-01-02T01:11:03Z,2027-01-02,A,ontime,0,0,20,"{""binance"": 1.0, ""gate"": 0.994, ""hyperliquid"": 0.988, ""kucoin"": 0.998, ""mexc"": 1.0}"

@@ -1,0 +1,16 @@
+import sys; sys.path.insert(0,"/home/user/T/scripts"); import run_resting_futures as r,pandas as pd,numpy as np
+from concurrent.futures import ProcessPoolExecutor
+def late(sat):
+    a,b,e=r.shut(sat); return sat,b,e                         # Saturday 00:00 UTC, like the share orders
+def sample(name):
+    x=r.load(name); return x[x.coin.map(r.KIND)!="energy"]
+def job(a):
+    name,win,D,kw,times=a; x=sample(name); q,s=r.play(x,window=dict(shut=r.shut,late=late)[win],away=D,**kw); f=min(v for v in s if v>=x.d.min()+pd.Timedelta(days=7)); e,n=r.book(q,s,times,f); return a,e,n
+if __name__=="__main__":
+    J=[(n,w,D,k,t) for n in ("winter","pilot") for w in ("shut","late") for D in (75.,100.,150.,200.) for k,t in (({},1.),(dict(beyond=20.),2.))]
+    with ProcessPoolExecutor(3) as p: R=list(p.map(job,J))
+    T={}
+    for (n,w,D,k,t),e,m in R: T.setdefault((w,D,"harder" if k else "rule"),{})[n]=(e,m)
+    for k,v in T.items():
+        e=pd.concat([v["winter"][0],v["pilot"][0]]); m=pd.concat([v["winter"][1],v["pilot"][1]]); print(k,f"49 week-ends: fills {len(m)/len(e):.2f} a fill {m.mean():+.0f} a week-end {e.mean():+.1f} sd {e.std():.0f} t {r.word(e)[1]:.2f} | winter {v['winter'][0].mean():+.0f} pilot {v['pilot'][0].mean():+.0f} | without 5 best {e.sort_values().iloc[:-5].mean():+.0f} worst {e.min():+.0f} skew {e.skew():+.1f} above0 {(e>0).mean():.0%}")
+        if k[1] in (100.,150.) and k[2]=="rule": e.to_csv(f"/tmp/claude-0/s/502728273239/scratchpad/wfut/e_{k[0]}_{k[1]:.0f}.csv")

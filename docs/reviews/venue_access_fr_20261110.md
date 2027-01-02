@@ -33,10 +33,17 @@ The forward lanes still measure whether the edge exists. They do not measure a b
 | **KuCoin** | **Excluded.** Global terms (last updated 29 Oct 2026), Article 17(5): France is a "Restricted Location". | KuCoin EU Exchange GmbH holds a MiCA licence (Austrian FMA), passported to France from 27 Nov 2025 (AMF page dated 4 Dec 2025). It lists custody, exchange, placing and transfer, but no derivatives. | **Downloaded and matched** |
 | **Gate** | **Excluded on the global platform.** User agreement, clause 2.5: France is a Restricted Location (also Germany, Spain, the Netherlands, Austria and Malta). | Gate Technology Limited holds a MiCA licence (Malta MFSA), passported to France from 30 Sep 2025 (AMF white list page dated 28 May 2026). It lists custody, trading platform, exchange, order execution and transfer, but no derivatives. | Fetch tool, paraphrased (no date found on the agreement) |
 | **Binance** | **Stopped serving France on 1 Jul 2026.** Binance had no MiCA licence. Reports say French users lost spot, margin and futures and kept withdrawals only. | Not on the ESMA interim register as of an August 2026 report. A French application is reported; no decision found. | Secondary only (Cointelegraph, The Block, several others); Binance's own notice not read |
-| **Hyperliquid** | **Not excluded, as reported.** Secondary sources say the terms restrict the US, Ontario and sanctioned regions. | No authorisation anywhere. | Primary terms **not read**: hyperliquid.xyz returns 403, and the docs URL tried returns 404 |
-| **Lighter** | **Not excluded.** Terms (last updated 29 Dec 2025) restrict the US, Canada, the UK, China, North Korea, Russia, Ukraine, Cuba, Iran, Venezuela, Sudan, Belarus, Myanmar and Syria. France and the EU are not named. | No authorisation anywhere. | Fetch tool, quoted |
+| **Hyperliquid** | **Not named.** Terms ([app.hyperliquid.xyz/terms](https://app.hyperliquid.xyz/terms), last updated 15 Jun 2026), clause 1.6: the US, Ontario and sanctioned territories. Clause 1.9: the user alone judges whether their own law allows it. Clause 1.7: outcome markets are closed wherever the law would ask for a licence nobody holds. | No authorisation anywhere. | Page read in the browser, 29 Dec 2026 |
+| **trade.xyz** (share contracts on Hyperliquid) | **Not named, but a catch-all.** Terms ([trade.xyz/terms](https://trade.xyz/terms), 6 Sep 2026), clause 2.2: the US, Canada, the UK, sanctioned territories, and (e) anyone under the laws of a place where access "would be unlawful or would require us or any third party to obtain any license" not obtained. Whether French law puts a resident there is **not settled**. | No authorisation found; not searched. | Page downloaded and read, 29 Dec 2026 |
+| **Lighter** | **Not excluded.** Terms (last updated 21 Dec 2026, read 29 Dec 2026) restrict the US, Canada, the UK, China, North Korea, Russia, Ukraine, Cuba, Iran, Venezuela, Sudan, Belarus, Myanmar, Syria and now Turkey. France and the EU are not named. No clause against collecting public data by program. | No authorisation anywhere. | Page downloaded and read |
 
 ## EU rules that apply to all of them
+- **France, AMF decision of 1 August 2019 as amended on 19 November 2026, published 3 December** (read 30 December on a law firm's page, [ORWL](https://www.orwl.fr/en/crypto-perpetual-futures-france/), and in the
+  [trade press](https://forextraders.com/forex-news/frances-amf-brings-crypto-perpetual-futures-under-retail-cfd-rules/); the AMF's own text not reached): perpetual contracts on crypto-assets offered to French retail clients follow the CFD rules.
+  Leverage up to 10 on a trading venue of the EU, through an authorised investment firm; up to 2 elsewhere, still through an authorised firm; with no authorised firm the **offer** is unlawful. According to that firm a decentralised venue cannot
+  qualify. **What it changes here:** the duty is on the platform, not on the client, but Lighter, Paradex, Hyperliquid and trade.xyz can be blocked or close to French residents at any time (one decentralised perpetual exchange was put on the AMF's
+  blacklist on 27 February 2026), and trade.xyz's clause 2.2 (e) seems to point at France more than before (my reading). The decision names crypto-assets; share contracts already fell under the 2019 rules on CFDs. **OKX Europe Markets** (Malta, investment firm) and Kraken's European firm are the
+  two places where our leads can be held under a licence. Leads on the other four carry this risk on their card.
 - **France:** the MiCA transition ended on 1-2 July 2026 (AMF notices of 5 Feb and 6 Jul 2026). Unauthorised crypto
   providers must stop serving French clients. The AMF's crypto blacklist (latest 8 Oct 2026) names none of the six
   venues, but the list is not exhaustive.
@@ -129,9 +136,21 @@ Each lane was frozen before its own statistic. Excess is over a 4% hurdle on the
     The staking reward and the short's funding make back most of the dilution.
 - The +10 to +18%/yr carry books stay on venues that exclude France (table above).
 
+## May a program copy their public data? (read 29 Dec 2026, L184)
+| Source | What the page says | Decision |
+|---|---|---|
+| Derive | [Terms](https://www.derive.xyz/terms-of-use) 10.3: no storing or collecting by automated means without written consent | nothing copied; earlier copies deleted |
+| Paradex | [Terms](https://www.paradex.trade/terms-of-service): no "data mining, robots, scraping" of the Services, APIs included; their guide invites trading programs | read by program without keeping a copy (owner, 30 December 2026) |
+| Cboe | [Terms](https://www.cboe.com/terms): one personal copy of the site's materials, no storing or publishing without consent | recorder switched off; it had written nothing since 19 Nov; the public branch `claude/cboe-chain-data` waits for the owner |
+| Kraken, EEA | [Terms](https://www.kraken.com/legal/eea-terms) section 11, for clients: no automated extraction from "Our Content", pricing data included; their [documentation](https://docs.kraken.com/exchange/guides/rest/api-keys) opens market data to programs without a key | documented public endpoints only, nothing republished |
+| trade.xyz | Clause 4.1.5 covers the website only; prices come from Hyperliquid's API | unchanged |
+| Hyperliquid | Only abuse and going round the rate limits are forbidden (3.1.8) | unchanged |
+| Lighter | No clause ([terms](https://lighter.xyz/terms), 21 Dec 2026) | unchanged |
+| OKX Europe, Pendle, Binance, Bitfinex, Deribit, Bitstamp, Orderly | Terms not reached | to read before the next new copy |
+
 ## Not checked
 - Binance's own notice and restricted-country page.
-- Hyperliquid's primary terms.
+- Whether clause 2.2 (e) of trade.xyz's terms covers a French resident.
 - ESMA's MiCA register CSVs.
 - dYdX's terms.
 - Whether any venue blocks French IP addresses in practice.

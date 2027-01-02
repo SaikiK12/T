@@ -8,6 +8,9 @@ One folder per lane. A lane is frozen (`PREREG.md`) before any statistic and rep
 forward paper lane also keeps a `journal/`. The ids, statuses and trial counts come from
 [`registry/rounds.csv`](../registry/rounds.csv). Newest first.
 
+Looking for an idea rather than a number? `python scripts/edge_map.py --ask WORDS`, or
+[every experiment by family, in French](../docs/guides/CARTE.fr.md).
+
 Status: RUNNING, DONE, ARMED (waits for an event), REGISTERED or PLANNED.
 Verdict: CONFIRMED, PARTIAL, NULL, DATA_PASS (a measurement), PENDING.
 
@@ -15,6 +18,9 @@ These are recorded statuses, not process-health or freshness checks. Running rou
 batch or a measurement; this heading does not turn them into forward paper evidence.
 
 ## Running or armed registered rounds (87)
+
+<details>
+<summary>Open the list</summary>
 
 - **[two_clocks_fwd](two_clocks_fwd/)** R1406, RUNNING PENDING, 1 trial. TWOCLK1 forward: R1405's rule on Korea's fund against Samsung and SK hynix, the fund alone; look 1 on candles of openings 2026-10-01 to 11-10, looks 2 (2027-02-09) and 3 (2027-05-11) at recorded quotes from 2026-11-17 ([PREREG](two_clocks_fwd/PREREG.md), [FINDINGS](two_clocks_fwd/FINDINGS.md))
 - **[twin_weekend_fwd2](twin_weekend_fwd2/)** R1404, RUNNING PENDING, 1 trial. TWINWK1 forward (supersedes R1403, withdrawn before any read: a failing test in its test file): the week-end gap between near-twin contracts (S&P/Nasdaq, WTI/Brent, platinum/palladium, euro/yen) at recorded quotes of 5,000 dollars, New York clock (Friday 20, Sunday 16, Sunday 20), week-ends from 2026-11-13; looks at 13, 26 and 39 week-ends (2027-02-09, 05-11, 08-10) ([PREREG](twin_weekend_fwd2/PREREG.md))
@@ -104,9 +110,40 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[mexc_fwd](mexc_fwd/)** R215, RUNNING PENDING, 2 trials. R200 forward signals traded on MEXC prices and funding, one bar late (owner venue) ([PREREG](mexc_fwd/PREREG.md), [journal](mexc_fwd/journal/))
 - **[flow72_fwd3](flow72_fwd3/)** R214, RUNNING PENDING, 3 trials. R200 forward books entered one bar after the signal bar (Codex timing finding) ([PREREG](flow72_fwd3/PREREG.md), [journal](flow72_fwd3/journal/))
 
-## Other registered rounds (done, registered or planned) (370)
+</details>
 
-- **[resting_kraken_v1](resting_kraken_v1/)** R1427, REGISTERED PENDING, 1 trial. RESTKRK: R1422's waiting orders on Kraken's own share contracts at week-ends, served by real trades and closed at the real book, one read of 33 week-ends of 2026 ([PREREG](resting_kraken_v1/PREREG.md))
+## Other registered rounds (done, registered or planned) (396)
+
+<details>
+<summary>Open the list</summary>
+
+- **[resting_asia_weekend_v1](resting_asia_weekend_v1/)** R1454, REGISTERED PENDING, 1 trial. R1452's waiting orders, 2% from the last trade, on trade.xyz's eight Asian share contracts, week-ends of 21 February to 9 November 2026 ([PREREG](resting_asia_weekend_v1/PREREG.md), [FINDINGS](resting_asia_weekend_v1/FINDINGS.md))
+- **[resting_futures_fwd](resting_futures_fwd/)** R1453, REGISTERED PENDING, 1 trial. R1452's waiting orders, 1% from the last trade on trade.xyz's index, metal and currency contracts, on the 23 week-ends of 2 January to 5 June 2027 ([PREREG](resting_futures_fwd/PREREG.md))
+- **[resting_futures_v1](resting_futures_v1/)** R1452, REGISTERED PENDING, 1 trial. Orders left waiting 1% away on trade.xyz's index, metal and currency contracts from Friday 17:00 to Sunday 18:00 New York, while their futures market is shut: the winter of 2025-26, never read for this ([PREREG](resting_futures_v1/PREREG.md), [FINDINGS](resting_futures_v1/FINDINGS.md))
+- **[push_law_v1](push_law_v1/)** R1451, REGISTERED PENDING, 2 trials. R1449's push robot, unchanged, on every USDT perpetual of Binance from 2021 to October 2025, dead ones included; and is a push paid only when other coins are pushed with it ([PREREG](push_law_v1/PREREG.md), [FINDINGS](push_law_v1/FINDINGS.md))
+- **[push_exit_v1](push_exit_v1/)** R1450, REGISTERED PENDING, 0 trials. What it really costs R1449's robot to get out: every order it was served since 15 December 2025, closed against the order book photographed at that minute instead of the last trade ([PREREG](push_exit_v1/PREREG.md), [FINDINGS](push_exit_v1/FINDINGS.md))
+- **[catch_push_v1](catch_push_v1/)** R1449, REGISTERED PENDING, 1 trial. A small robot on Hyperliquid: when a coin has moved 3% from the last price of the hour before, one order three seconds later at 8%, out four hours after; 2,000 euros, 40 lines of 50; 30 September to 20 December 2026, never opened ([PREREG](catch_push_v1/PREREG.md), [FINDINGS](catch_push_v1/FINDINGS.md))
+- **[whole_tape_v1](whole_tape_v1/)** R1448, REGISTERED PENDING, 282 trials. On every trade of Hyperliquid's own contracts for ten months: when a coin is pushed 1 to 8% within an hour, is the one who waited there paid, or the one who follows; and which way of trading of small accounts goes on earning ([PREREG](whole_tape_v1/PREREG.md), [FINDINGS](whole_tape_v1/FINDINGS.md))
+- **[far_still_v1](far_still_v1/)** R1447, REGISTERED PENDING, 1 trial. On three week-ends nobody here had read (14, 21, 28 November 2026), were those who wait 200 bp from the fair price on trade.xyz's share contracts still paid? Real trades of the whole platform ([PREREG](far_still_v1/PREREG.md), [FINDINGS](far_still_v1/FINDINGS.md))
+- **[announced_big](announced_big/)** R1446, REGISTERED PENDING, 2 trials. R1445's rule unchanged on Bitcoin, Ether, Solana and HYPE only, orders of 1 October to 27 December 2026 ([PREREG](announced_big/PREREG.md), [FINDINGS](announced_big/FINDINGS.md))
+- **[announced_v1](announced_v1/)** R1445, REGISTERED PENDING, 12 trials. Follow the large sliced orders (TWAP) that traders announce on Hyperliquid, at Lighter's prices, orders of July to September 2026 ([PREREG](announced_v1/PREREG.md), [FINDINGS](announced_v1/FINDINGS.md))
+- **[account_v1](account_v1/)** R1444, REGISTERED PENDING, 1 trial. The account of 2,000 dollars: the week-end orders with each line isolated at 8x, read by the money rule with its own imagined worst (7.5%) ([PREREG](account_v1/PREREG.md))
+- **[bases_v1](bases_v1/)** R1443, REGISTERED PENDING, 3 trials. Does a rule that rests on several bases go on winning more often: 153 published strategies outside America, and the lab's own 99 fresh reads coded blind on seven questions ([PREREG](bases_v1/PREREG.md), [FINDINGS](bases_v1/FINDINGS.md))
+- **[companion_v1](companion_v1/)** R1442, REGISTERED PENDING, 1 trial. Once a strategy pays, which second one is held with it: the most opposite, the best in its bad months, the best Sharpe of the two, the best alone or all; stock factors outside America, 60 months known, 36 after, starts 1988 to 2015 ([PREREG](companion_v1/PREREG.md), [FINDINGS](companion_v1/FINDINGS.md))
+- **[people_coins_v1](people_coins_v1/)** R1441, REGISTERED PENDING, 1 trial. R1440's order unchanged on six other coins of Paradex (SOL, HYPE, ZEC, BNB, XRP, PAXG): 20 bp from the fair price for people only, hedged at Binance 2 to 3 seconds after at 2 bp, closed by a second waiting order; read once on 1 October to 27 December 2026, days never opened for them ([PREREG](people_coins_v1/PREREG.md), [FINDINGS](people_coins_v1/FINDINGS.md))
+- **[people_patient_fwd](people_patient_fwd/)** R1440, REGISTERED PENDING, 1 trial. Rehearsal of R1439 on days that do not exist yet: the order only people can take on Paradex (Bitcoin and Ether), our price a steady 300 ms old, hedged at Lighter's recorded best prices, closed by a second waiting order; 1 January to 31 March 2027, looks from 16 February and 2 April ([PREREG](people_patient_fwd/PREREG.md))
+- **[people_patient_v1](people_patient_v1/)** R1439, REGISTERED PENDING, 1 trial. The repair at the exit: an order only people can take on Paradex (Bitcoin and Ether, 20 bp from the fair price, one lot of 2,000 dollars), hedged elsewhere 2 to 3 seconds after and closed by a second waiting order at 2 bp; read once on 121 never opened days of October 2025 to March 2026, Ether alone in 2026 beside ([PREREG](people_patient_v1/PREREG.md), [FINDINGS](people_patient_v1/FINDINGS.md))
+- **[people_norun_v1](people_norun_v1/)** R1438, REGISTERED PENDING, 3 trials. One repair for a waiting order: absent on the side the market is running to; Bitcoin and Ether on Paradex, every third day from 1 October 2025 to 30 March 2026, one read ([PREREG](people_norun_v1/PREREG.md), [FINDINGS](people_norun_v1/FINDINGS.md))
+- **[people_far_v1](people_far_v1/)** R1437, REGISTERED PENDING, 2 trials. PEOPLE1, second try: the order only people can take, alone at 50 bp from the fair price, Bitcoin on Paradex, 1 April to 31 August 2026, one read ([PREREG](people_far_v1/PREREG.md), [FINDINGS](people_far_v1/FINDINGS.md))
+- **[people_only_v1](people_only_v1/)** R1436, REGISTERED PENDING, 1 trial. PEOPLE1: orders that only people can take on Paradex, Bitcoin, one small order a side whose distance follows the four weeks before, 1 October to 27 December 2026, one read ([PREREG](people_only_v1/PREREG.md), [FINDINGS](people_only_v1/FINDINGS.md))
+- **[assignee_fwd](assignee_fwd/)** R1435, REGISTERED PENDING, 1 trial. ASSIGN2: the volunteer on Bitcoin and Ether alone, with an ask chosen every Monday from the four weeks before, 30 December 2026 to 31 March 2027, one read from 2 April 2027 ([PREREG](assignee_fwd/PREREG.md))
+- **[assignee_v1](assignee_v1/)** R1434, REGISTERED PENDING, 2 trials. ASSIGN1: one small volunteer in Kraken's Assignment Program, present only while the mark is honest, 1 October to 27 December 2026, one read ([PREREG](assignee_v1/PREREG.md), [FINDINGS](assignee_v1/FINDINGS.md))
+- **[lighter_quoters_v1](lighter_quoters_v1/)** R1433, REGISTERED PENDING, 1 trial. What a served waiting order is worth 300 seconds later on Lighter, for every small quoter of 38 rewarded markets (10,000 dollars resting or less), 30 December 2026 to 18 January 2027, read once from 19 January ([PREREG](lighter_quoters_v1/PREREG.md))
+- **[prize_quoters_v1](prize_quoters_v1/)** R1432, REGISTERED PENDING, 1 trial. LITLP1: what small accounts paid by Lighter's weekly maker prize really keep, prize plus trading, twelve weeks from 28 September to 21 December 2026, one read ([PREREG](prize_quoters_v1/PREREG.md), [FINDINGS](prize_quoters_v1/FINDINGS.md))
+- **[token_premium_v1](token_premium_v1/)** R1431, REGISTERED PENDING, 1 trial. TOKPREM: a hedged holder of Robinhood's share tokens sells into the week-end premium while nobody can make new ones; one read of the eight week-ends 19 September to 8 November 2026 ([PREREG](token_premium_v1/PREREG.md), [FINDINGS](token_premium_v1/FINDINGS.md))
+- **[resting_served](resting_served/)** R1430, REGISTERED PENDING, 1 trial. RESTSERVED: would R1425's waiting orders have been served in full by the real trades of trade.xyz, closures from 1 January 2027, read once after R1425's look ([PREREG](resting_served/PREREG.md))
+- **[resting_okx_fwd](resting_okx_fwd/)** R1429, REGISTERED PENDING, 1 trial. RESTOKX: R1425's single waiting purchase and sale on OKX Europe's 51 share contracts, 49 closures from 3 July 2026 to 5 June 2027, one look from 8 June 2027 ([PREREG](resting_okx_fwd/PREREG.md))
+- **[resting_kraken_v1](resting_kraken_v1/)** R1427, REGISTERED PENDING, 1 trial. RESTKRK: R1422's waiting orders on Kraken's own share contracts at week-ends, served by real trades and closed at the real book, one read of 33 week-ends of 2026 ([PREREG](resting_kraken_v1/PREREG.md), [FINDINGS](resting_kraken_v1/FINDINGS.md))
 - **[resting_asia_v1](resting_asia_v1/)** R1426, REGISTERED PENDING, 1 trial. RESTASIA: orders left waiting 200 bp away on eight Asian share contracts, weekday nights, one read of 41 nights from 31 August to 9 November 2026 ([PREREG](resting_asia_v1/PREREG.md), [FINDINGS](resting_asia_v1/FINDINGS.md))
 - **[resting_fwd](resting_fwd/)** R1425, REGISTERED PENDING, 1 trial. RESTFWD: one waiting purchase and one waiting sale at a time while New York is shut, trade.xyz, 23 closures from 1 January to 4 June 2027 ([PREREG](resting_fwd/PREREG.md))
 - **[resting_holiday_v1](resting_holiday_v1/)** R1424, REGISTERED PENDING, 1 trial. RESTHOL: R1422's waiting orders over the seven long week-ends of 2026 (three closed days), never read before ([PREREG](resting_holiday_v1/PREREG.md), [FINDINGS](resting_holiday_v1/FINDINGS.md))
@@ -478,6 +515,8 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[atlas_v1](atlas_v1/)** R185, DONE CONFIRMED, 338,240 trials. gross-edge atlas: 284 price + 6 clock + 37 flow views x bins x 5 horizons x groupings ([PREREG](atlas_v1/PREREG.md), [FINDINGS](atlas_v1/FINDINGS.md))
 - **[battery_v1](battery_v1/)** R184, PLANNED PENDING, trials not set. adaptive selection: does recent performance pick next week winners out of a mined rule library? ([PREREG](battery_v1/PREREG.md))
 
+</details>
+
 ## Registered rounds with no local folder (6)
 
 The registry retains these rounds. Missing local evidence may be a legacy import or an incomplete checkout;
@@ -497,7 +536,7 @@ it is neither a null result nor permission to recreate the round. Paths below ar
 - **[propsim_v1](propsim_v1/)** Edge map used by the prop-firm simulation (R202 propfirm_v1)
 - **[recorders](recorders/)** Point-in-time recorders: MEXC tickers, Binance notices, unlock calendar; digests of what was recorded
 
-## Unregistered folders (3)
+## Unregistered folders (4)
 
 These have no registry row and are not classified as collection folders. Inspect their scope and freeze
 state before use; their presence does not establish a registered or completed study.
@@ -505,3 +544,4 @@ state before use; their presence does not establish a registered or completed st
 - **[a_carrypool_fwd](a_carrypool_fwd/)** No registry row; scope unclassified.
 - **[fx_weekend_v1](fx_weekend_v1/)** No registry row; scope unclassified.
 - **[idx_residual_v1](idx_residual_v1/)** No registry row; scope unclassified.
+- **[maker_shield_v1](maker_shield_v1/)** No registry row; scope unclassified.
