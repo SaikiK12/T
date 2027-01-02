@@ -16,6 +16,11 @@ name: Clock for time-bound paper runs (Claude)
 #   claude-carry-paper.yml at 00:31 and 02:31 UTC (from 2026-11-20): its own cron at :29 fired once a day, often
 #                          after 07:00, when the carry lanes count a day as late (no live fills, and for R509/R512
 #                          no book records). A lane with its day already decided exits at once.
+#   claude-deribit-chain.yml at :11 each hour: backup to its own :11 cron. The recorder keeps its :41 catch-up.
+#                          A complete <day>/<HH>.parquet is never rewritten.
+#   claude-xyz-minutes.yml on Monday from 07:11 Paris and before 10:30 Paris, and on Tuesday in the same
+#                          Paris window when Monday is an NYSE holiday. The frozen recorder writes nothing
+#                          after 10:30 Paris and does nothing when the Saturday file already exists.
 # and then dispatches itself; the next run waits in the concurrency group until this one ends. The cron restarts the
 # chain if a run is lost. The dispatched workflows keep their own guarded crons as a second path. This job reads and
 # writes no journal, calls no market API and needs only the right to start workflows (and to read the repository).
@@ -60,6 +65,7 @@ jobs:
             h=$(date -u +%Y%m%d%H); m=$((10#$(date -u +%M)))
             if [ $m -lt 5 ]; then fire "v$h" claude-vol-books.yml; fi
             if [ $m -ge 7 ] && [ $m -lt 12 ]; then fire "x$h" claude-xyz-books.yml -f if_due=true; fi
+            if [ $m -ge 11 ] && [ $m -lt 16 ]; then fire "d$h" claude-deribit-chain.yml; fi
             if [ $m -ge 14 ] && [ $m -lt 19 ]; then fire "f$h" claude-flow-paper.yml -f if_due=true; fi
             if [ $m -ge 35 ] && [ $m -lt 40 ]; then fire "y$h" claude-xyz-books.yml -f if_due=true; fi
             if [ $m -ge 40 ] && [ $m -lt 45 ]; then fire "g$h" claude-flow-paper.yml -f if_due=true; fi
@@ -82,6 +88,20 @@ jobs:
               k="$(TZ=America/New_York date +%Y%m%d)$((ny / 100))"
               fire "xw$k" claude-xyzwknd-tick.yml
               fire "lw$k" claude-ltwknd-tick.yml
+            fi
+            # R1453 minutes: frozen recorder window ends at 10:30 Paris. Dispatch only inside that window.
+            paris_wd=$(TZ=Europe/Paris date +%u)
+            paris_hm=$((10#$(TZ=Europe/Paris date +%H%M)))
+            paris_day=$(TZ=Europe/Paris date +%Y-%m-%d)
+            minutes_day=0
+            if [ "$paris_wd" -eq 1 ]; then minutes_day=1; fi
+            if [ "$paris_wd" -eq 2 ]; then
+              case "$(TZ=Europe/Paris date -d yesterday +%Y-%m-%d)" in
+                2027-01-18|2027-02-15|2027-05-31|2027-07-05|2027-09-06) minutes_day=1 ;;
+              esac
+            fi
+            if [ "$minutes_day" -eq 1 ] && [ "$paris_hm" -ge 711 ] && [ "$paris_hm" -lt 1030 ]; then
+              fire "xm${paris_day}$(TZ=Europe/Paris date +%H)" claude-xyz-minutes.yml
             fi
             sleep 20
           done

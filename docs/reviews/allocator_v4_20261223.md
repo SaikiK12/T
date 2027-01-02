@@ -1,5 +1,8 @@
 # Allocator v4: a decay prior on the carry's level, the netted tail on priced days, a transfer-freeze stress, EU-EU rows (2026-12-23)
 
+**Levier de la mise, depuis SLOT2 et [la fiche A1](../STRATEGY_BOOK.md) : 1x.** Les colonnes `@2x` et le barbell à 1,5x de
+cette page sont les sorties de l'allocateur du 2026-12-23. Ils ne sont pas la règle de mise.
+
 ## Résumé pour le propriétaire
 - **Mise à jour v4.1 (soir du 2026-12-23).** La queue de risque du carry utilise maintenant les 297 jours avec de vrais
   prix de SIZING2 (R928) : à 10 000 €, +139 €/an sur l'échelle au lieu de +114 €. Voir la section « v4.1 » en fin de
@@ -251,7 +254,7 @@ de v4 reste comme scénario de stress « été 2026 ».
   chiffres de ce matin.
 - **Le levier.** Le demi-Kelly de 1,5x (la poche du barbell) tient sur les 297 jours. Sur l'été 2026 seul, le même
   calcul donne environ 1,1x. L'allocateur choisit 2x dans les deux cas, avec une autre règle (le meilleur gain sous une
-  limite de perte, faillites des plateformes comprises).
+  limite de perte, faillites des plateformes comprises). La mise, elle, reste à 1x ([fiche A1](../STRATEGY_BOOK.md), SLOT2).
 - Les 297 jours ne contiennent aucun krach. Ce risque reste porté par le scénario de krach (mèche de -43,8 %) et par
   la faillite des plateformes, qui fixent la perte d'une année sur 100.
 

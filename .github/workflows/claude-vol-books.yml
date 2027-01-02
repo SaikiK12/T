@@ -54,7 +54,7 @@ jobs:
           git commit -q -m "Volatility books ${GITHUB_RUN_ID}"
           for i in 1 2 3; do
             if git push -q origin HEAD:claude/vol-books-data; then echo "pushed"; exit 0; fi
-            git pull -q --rebase origin claude/vol-books-data || true
+            git pull -q --rebase origin claude/vol-books-data || { git rebase --abort 2>/dev/null || true; }
             sleep $((i * 10))
           done
           echo "push failed"; exit 1
