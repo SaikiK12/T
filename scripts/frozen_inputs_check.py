@@ -63,7 +63,8 @@ def pins(inputs):
 def load_map():
     tracked = set(git("ls-files").split("\n"))
     texts = [(ROOT / p).read_text(errors="replace") for p in git("ls-files", "experiments/*/PREREG.md").split()]
-    return frozen_map(texts + [pins(json.loads((ROOT / p).read_text())) for p in git("ls-files", "experiments/*/inputs.json").split()], tracked)
+    pin_files = git("ls-files", "experiments/*/inputs.json", "experiments/*/inputs_fixed.json").split()
+    return frozen_map(texts + [pins(json.loads((ROOT / p).read_text())) for p in pin_files if p], tracked)
 
 
 def sha_of_rev(rev, path):
