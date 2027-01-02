@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2027-01-02T15:00:00+00:00",
+ "last_scored_hour": "2027-01-02T16:00:00+00:00",
  "days_ticketed": 93,
  "BIN": {
   "coverage": {
@@ -12,11 +12,11 @@
     "apr": 0.203986330331342
    }
   ],
-  "market_mean_apr_now": -0.016916364302177224,
+  "market_mean_apr_now": -0.03100239547496447,
   "top_apr_now": [
    {
     "symbol": "MAGMAUSDT",
-    "apr": 2.629192311433144,
+    "apr": 2.454498445610322,
     "spot": false
    },
    {
@@ -36,7 +36,7 @@
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.17988051397575572,
+    "apr": 0.15891004688455723,
     "spot": false
    }
   ],
@@ -98,11 +98,11 @@
   "held_now": [
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.13760499878117116
+    "apr": 0.11825999887150829
    },
    {
     "symbol": "MAGMAUSDT",
-    "apr": 2.6552533168918067
+    "apr": 2.483581646107875
    },
    {
     "symbol": "POWERUSDT",
@@ -110,14 +110,14 @@
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.1803099968613727
+    "apr": 0.15950499734268914
    }
   ],
-  "market_mean_apr_now": -0.0609550033291804,
+  "market_mean_apr_now": -0.08197629951144017,
   "top_apr_now": [
    {
     "symbol": "MAGMAUSDT",
-    "apr": 2.6552533168918067,
+    "apr": 2.483581646107875,
     "spot": true
    },
    {
@@ -127,17 +127,17 @@
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.1803099968613727,
-    "spot": true
-   },
-   {
-    "symbol": "EVAAUSDT",
-    "apr": 0.13760499878117116,
+    "apr": 0.15950499734268914,
     "spot": true
    },
    {
     "symbol": "SKYAIUSDT",
-    "apr": 0.13614499673773633,
+    "apr": 0.1404033299634951,
+    "spot": true
+   },
+   {
+    "symbol": "EVAAUSDT",
+    "apr": 0.11825999887150829,
     "spot": true
    }
   ],
