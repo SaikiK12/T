@@ -35,8 +35,8 @@
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 26 | 1 | 3 | 8 | 5 | 9 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
-| [Mesures de coûts, de données et outils (sans pari)](#infra) | 44 | 0 | 16 | 1 | 3 | 24 |
-| **Total** | **494** | **17** | **52** | **156** | **87** | **182** |
+| [Mesures de coûts, de données et outils (sans pari)](#infra) | 45 | 0 | 16 | 1 | 3 | 25 |
+| **Total** | **495** | **17** | **52** | **156** | **87** | **183** |
 
 <a id="carry"></a>
 
@@ -657,3 +657,4 @@ Coûts réels des carnets d'ordres, frais, fidélité des données, outils du co
 | R1434 | [`assignee_v1`](../../experiments/assignee_v1) | ASSIGN1: one small volunteer in Kraken's Assignment Program, present only while the mark is honest, 1 October… | enregistré |
 | R1435 | [`assignee_fwd`](../../experiments/assignee_fwd) | ASSIGN2: the volunteer on Bitcoin and Ether alone, with an ask chosen every Monday from the four weeks before… | enregistré |
 | R1443 | [`bases_v1`](../../experiments/bases_v1) | Does a rule that rests on several bases go on winning more often: 153 published strategies outside America, a… | enregistré |
+| R1459 | [`assignee_fwd_1x`](../../experiments/assignee_fwd_1x) | ASSIGN1X: R1435 volunteer at leverage 1, never more than 2,000 dollars held, first come first served, 30 Dece… | enregistré |
