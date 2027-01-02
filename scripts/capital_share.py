@@ -73,6 +73,10 @@ LANES = {
         "eur_day": 4.32,
         "source": "experiments/far_still_v1/results/served.txt:4",
         "hold": "orders rest; fills exit Monday 04:00 UTC",
+        "lev1": False,
+        "peak_gross": 4.20,
+        "avg_gross": 244 / 49 * 0.30,
+        "exposure": "R1425: 30% of capital a fill, 5x isolated, at most 14 fills; 244/49 x 30% is cumulative notional a weekend, not simultaneous exposure",
     },
     "weekend_fut": {
         "ids": "R1452/R1453",
@@ -81,6 +85,10 @@ LANES = {
         "eur_day": 1.18,
         "source": "experiments/resting_futures_v1/results/read.txt:3",
         "hold": "Friday 17:00 to Sunday 20:00 New York",
+        "lev1": False,
+        "peak_gross": 4.00,
+        "avg_gross": 2.00 * 0.50,
+        "exposure": "R1452: 50% of capital a fill, first eight fills; winter read 2.00 fills a weekend",
     },
     "asia_weekend": {
         "ids": "R1454",
@@ -89,6 +97,10 @@ LANES = {
         "eur_day": 0.85,
         "source": "experiments/resting_asia_weekend_v1/results/replay.txt:3",
         "hold": "Saturday 00:00 to Monday 03:00 UTC",
+        "lev1": False,
+        "peak_gross": 2.40,
+        "avg_gross": None,
+        "exposure": "R1454: 30% a fill, first eight fills, page says 240% at most; frozen read 3.49 fills a weekend, replay at 1,000 dollars does not restate the count",
     },
     "asia_nights": {
         "ids": "R1426",
@@ -97,6 +109,10 @@ LANES = {
         "eur_day": -0.69,
         "source": "experiments/resting_asia_v1/results/read.txt:3",
         "hold": "Monday-Thursday nights after the Asian close",
+        "lev1": False,
+        "peak_gross": None,
+        "avg_gross": None,
+        "exposure": "R1426: 15% of capital a fill; peak not restated here. Losing lane, excluded from the sum",
     },
     "people": {
         "ids": "R1439/R1440",
@@ -105,6 +121,10 @@ LANES = {
         "eur_day": 1.91,
         "source": "experiments/people_patient_v1/results/read.txt:2",
         "hold": "00:10-23:20 UTC every day; half the capital on each venue",
+        "lev1": False,
+        "peak_gross": 2.00,
+        "avg_gross": None,
+        "exposure": "R1439: a lot is twice the money of its side; half the capital on each venue",
     },
     "push": {
         "ids": "R1449/R1450",
@@ -113,6 +133,10 @@ LANES = {
         "eur_day": 1.91,
         "source": "experiments/push_exit_v1/results/first.txt:17",
         "hold": "a fill holds about four hours; a wake can come any hour",
+        "lev1": True,
+        "peak_gross": 1.00,
+        "avg_gross": None,
+        "exposure": "R1449: 40 lines of 50 on 2,000; peak gross 100% if every line is filled",
     },
     "carry": {
         "ids": "R509/R510",
@@ -121,6 +145,10 @@ LANES = {
         "eur_day": 1.10,
         "source": "docs/STATUS.md:12-13",
         "hold": "both legs stay on all week",
+        "lev1": True,
+        "peak_gross": 1.00,
+        "avg_gross": 1.00,
+        "exposure": "R510: 1x of two-leg capital",
     },
     "assignee": {
         "ids": "R1434/R1435",
@@ -129,6 +157,10 @@ LANES = {
         "eur_day": 3.27,
         "source": "experiments/assignee_v1/results/read.txt:2",
         "hold": "a lot is sold in seconds; capital must sit on Kraken to be present",
+        "lev1": False,
+        "peak_gross": 2.00,
+        "avg_gross": None,
+        "exposure": "R1434/R1435: up to 2,000 a lot and 4,000 held, on a 2,000 account",
     },
     "insurance": {
         "ids": "R592/R593",
@@ -137,6 +169,10 @@ LANES = {
         "eur_day": 0.98,
         "source": "experiments/vol_sale_v1/FINDINGS.md:11",
         "hold": "Friday to Friday; the page says about 4,000 EUR to hold with others",
+        "lev1": False,
+        "peak_gross": None,
+        "avg_gross": None,
+        "exposure": "R592: figures are per euro of coin; margin on two venues is not in them",
     },
     "kraken_weekend": {
         "ids": "R1427",
@@ -145,6 +181,10 @@ LANES = {
         "eur_day": 0.29,
         "source": "experiments/resting_kraken_v1/results/read.txt:4",
         "hold": "same week-end clock as the share orders, on Kraken",
+        "lev1": False,
+        "peak_gross": None,
+        "avg_gross": None,
+        "exposure": "R1427: 15% of capital a fill; peak not restated as a leverage-1 result",
     },
 }
 
@@ -277,7 +317,7 @@ HAZARD = {
 # Access freeze is not a venue failure. Shown apart, as a sensitivity, never as a measured rate.
 FREEZE_P = (0.0, 0.05, 0.20, 0.50)
 
-# Auditor shrink study, 70 pairs, read-only at b0eaaa5. shrink.csv was not in this checkout.
+# Auditor shrink study, docs/reviews/shrink_20270102/, 70 included pairs at b0eaaa5.
 # Hand-picked sample; selection bias. Medians, not a lane's own verification.
 SHRINK = {
     "pooled": 0.26,
@@ -434,26 +474,52 @@ def added_eur(lane, drop, rots):
     return LANES[lane]["eur_day"]
 
 
+ALLOCATION = (
+    "only lanes with positive post-haircut expectancy",
+    "a losing or stopped lane is excluded",
+    "overlapping lanes are not added on one 2,000 account",
+    "transfer fees are charged only for lanes in the sum",
+    "an unknown fee stays unknown, never zero",
+)
+
+
+def post_haircut(lane):
+    figs = load_figures()
+    gain = figs.get(lane, LANES[lane]["eur_day"])
+    return haircut(gain, LANES[lane]["venue"])["net"]
+
+
 def honest_sum(drop_late):
-    """One 2,000 account. Add a lane only when it never overlaps and its hand-off is kept."""
+    """One 2,000 account. Allocation rule: positive post-haircut expectancy only."""
     figs = load_figures()
     rots = rotations()
-    total = figs["weekend_us"]
-    added = ["weekend_us"]
+    added = []
+    if post_haircut("weekend_us") > 0:
+        added.append("weekend_us")
     for lane in ("asia_nights",):
+        if post_haircut(lane) <= 0:
+            continue
         feeds = [r for r in rots if r["to"] == lane or r["from"] == lane]
         late = drop_late and any(r["drop"] for r in feeds)
         if overlap_hours("weekend_us", lane) == 0 and not late:
-            total += figs[lane]
             added.append(lane)
     fees = 0.0
+    unknown = False
     for r in rots:
-        if r["from"] in added and r["to"] in added and r["fee"]:
-            fees += r["fee"]
+        if r["from"] in added and r["to"] in added:
+            if r["fee"] is None:
+                unknown = True
+            else:
+                fees += r["fee"]
+    raw = sum(figs.get(lane, LANES[lane]["eur_day"]) for lane in added)
+    hair = haircut(figs["weekend_us"], "trade.xyz")["net"] if added == ["weekend_us"] else None
     return {
-        "eur_day": total - fees / 7.0,
-        "fees_day": fees / 7.0,
+        "eur_day": raw - fees / 7.0,
+        "haircut_day": hair,
+        "fees_day": None if unknown else fees / 7.0,
         "added": added,
+        "excluded": ["asia_nights"],
+        "lev1": all(LANES[lane]["lev1"] for lane in added),
         "n_drop": sum(1 for r in rots if r["drop"]),
         "n_rot": len(rots),
     }
@@ -506,7 +572,8 @@ def shrink_gain(gain, venue, kind="venue"):
     return gain * factor, factor
 
 
-# Ranking rule, frozen before any new read. Do not reorder after seeing a net.
+# Ranking rule used for the retrospective table. The published order saw the figures first.
+# The forward rule for unread lanes is docs/reviews/capital_rank_fwd_20270102.md.
 # 1. A frozen-read or corrected figure has already taken its verification shrink:
 #    net = gain - platform-failure haircut. Never shrink it again.
 # 2. A first paper figure that has not had a frozen read or a correction:
@@ -532,18 +599,19 @@ RANK_INPUTS = (
     ("kraken_weekend", 0.29, "kraken", "frozen_or_corrected"),
     ("insurance", 0.98, "deribit+lighter", "frozen_or_corrected"),
     ("asia_nights", -0.69, "trade.xyz", "frozen_or_corrected"),
-    ("notebook_weekend", 5.05, "trade.xyz", "first_paper"),
-    ("notebook_people", 2.43, "paradex+lighter", "first_paper"),
-    ("notebook_push", 3.44, "hyperliquid", "first_paper"),
+    ("notebook_people", 1.91, "paradex+lighter", "frozen_or_corrected"),
+    ("notebook_push", 1.91, "hyperliquid", "frozen_or_corrected"),
     ("notebook_volunteer", 2.31, "kraken", "first_paper"),
     ("notebook_insurance", 1.07, "deribit+lighter", "first_paper"),
-    ("notebook_trend", 1.11, "kraken", "first_paper"),
+    ("trend_low", 0.44, "kraken", "frozen_or_corrected"),
+    ("trend_high", 0.55, "kraken", "frozen_or_corrected"),
     ("notebook_fear", 0.80, "hyperliquid", "first_paper"),
 )
+RANKING_WHEN = "retrospective: written after the figures were read; not a frozen forecast"
 
 
 def adjusted(gain, venue, stage):
-    """Apply the frozen ranking rule to one figure."""
+    """Apply the ranking rule to one figure. The rule itself is retrospective."""
     if stage == "frozen_or_corrected":
         h = haircut(gain, venue)
         return {"gain": gain, "shrunk": gain, "factor": 1.0, "fail": h["fail"], "net": h["net"], "stage": stage}
@@ -572,8 +640,9 @@ def haircut(gain, venue, freeze_p=0.0, capital=CAPITAL):
 
 
 def calepin_overlap():
-    """Notebook months, already written. Not a new read. PR #218 disputes several of these months."""
-    rows = list(csv.DictReader(open(ROOT / "registry/calepin.csv", encoding="utf-8")))
+    """Notebook months, already written. Not a new read."""
+    with open(ROOT / "registry/calepin.csv", encoding="utf-8") as fh:
+        rows = list(csv.DictReader(fh))
     keys = ["weekend", "people", "carry", "push"]
     months = []
     for row in rows:
@@ -602,7 +671,10 @@ def report():
     p("capital_hours")
     for name, lane in LANES.items():
         h = len(lane["hours"]())
-        p(f"  {name} {lane['ids']} {lane['venue']} hours_week {h} eur_day {lane['eur_day']} {lane['source']}")
+        flag = "leverage_1" if lane["lev1"] else "not_leverage_1"
+        peak = "unknown" if lane["peak_gross"] is None else f"{lane['peak_gross']:.2f}"
+        avg = "unknown" if lane["avg_gross"] is None else f"{lane['avg_gross']:.2f}"
+        p(f"  {name} {lane['ids']} {lane['venue']} hours_week {h} eur_day {lane['eur_day']} {flag} peak_gross {peak} avg_gross {avg} {lane['source']}")
     p("overlaps_hours")
     names = list(LANES)
     for i, a in enumerate(names):
@@ -622,28 +694,29 @@ def report():
     mech_keep = mechanical_sum(False)
     mech_drop = mechanical_sum(True)
     cash = cash_rotation()
+    p("allocation")
+    for line in ALLOCATION:
+        p(f"  {line}")
     p("sums")
-    p(f"  honest_without_drops {honest_keep['eur_day']:.2f} fees_day {honest_keep['fees_day']:.4f} added {','.join(honest_keep['added'])}")
-    p(f"  honest_with_drops {honest_drop['eur_day']:.2f} fees_day {honest_drop['fees_day']:.4f} added {','.join(honest_drop['added'])}")
+    p(f"  headline_raw {figs['weekend_us']:.2f} not_leverage_1")
+    p(f"  headline_after_haircut {honest_keep['haircut_day']:.2f} not_leverage_1")
+    p(f"  honest_without_drops {honest_keep['eur_day']:.2f} fees_day {honest_keep['fees_day']} added {','.join(honest_keep['added'])} excluded {','.join(honest_keep['excluded'])}")
+    p(f"  honest_with_drops {honest_drop['eur_day']:.2f} fees_day {honest_drop['fees_day']} added {','.join(honest_drop['added'])} excluded {','.join(honest_drop['excluded'])}")
+    p("  naive_1454 lanes weekend_us,people,carry,push,assignee,weekend_fut,asia_weekend; no fee; overlapping; not one account")
+    p(f"  naive_1454 {figs['weekend_us'] + figs['people'] + 1.10 + figs['push'] + figs['assignee'] + figs['weekend_fut'] + figs['asia_weekend']:.2f}")
+    p("  mechanical_without_drops lanes weekend_us,asia_nights,assignee,people,push,carry; fees of every listed rotation")
     p(f"  mechanical_without_drops {mech_keep['eur_day']:.2f} fees_day {mech_keep['fees_day']:.4f} kept {','.join(mech_keep['kept'])}")
+    p("  mechanical_with_drops lanes weekend_us plus kept destinations asia_nights,push; fees of kept rotations")
     p(f"  mechanical_with_drops {mech_drop['eur_day']:.2f} fees_day {mech_drop['fees_day']:.4f} kept {','.join(mech_drop['kept'])}")
     p(f"  drops {honest_drop['n_drop']} of {honest_drop['n_rot']}")
-    p(f"  weekend_plus_idle_cash {cash['eur_day']:.2f} cash_idle {cash['cash_idle']:.3f} fees_day {cash['fees_day']:.4f}")
-    naive = (
-        figs["weekend_us"]
-        + figs["people"]
-        + 1.10
-        + figs["push"]
-        + figs["assignee"]
-        + figs["weekend_fut"]
-        + figs["asia_weekend"]
-    )
-    p(f"  naive_sum_overlapping {naive:.2f}")
+    p(f"  weekend_plus_idle_cash {cash['eur_day']:.2f} cash_idle {cash['cash_idle']:.3f} fees_day {cash['fees_day']:.4f} not_leverage_1")
+    p("  naive_leverage_bound not_a_result: do not divide 4.32 by 5; 1.49 is cumulative notional a weekend, not simultaneous exposure")
     p("rank_rule")
+    p(f"  {RANKING_WHEN}")
     for line in RANK_RULE:
         p(f"  {line}")
     p("ranking")
-    p("  shrink.csv not in checkout; auditor medians used as given")
+    p("  shrink medians from docs/reviews/shrink_20270102: pooled 0.26 young 0.08 established 0.22")
     for i, row in enumerate(ranking(), 1):
         p(
             f"  {i} {row['name']} stage {row['stage']} gain {row['gain']:.2f} "
@@ -663,6 +736,9 @@ def report():
     p(f"  worst_sum_month {ov['worst_sum'][0]} {ov['worst_sum'][2]:.0f}")
     p(f"  worst_weekend_month {ov['worst_weekend'][0]} {ov['worst_weekend'][1][0]:.0f}")
     p(f"  cash {CASH}")
+    p("pending_elsewhere")
+    p("  r1435_leverage_1_and_weekend_overlap bc-e44bc9c8")
+    p("  weekend_leverage_1_replay bc-6089b360")
     return "\n".join(lines) + "\n"
 
 

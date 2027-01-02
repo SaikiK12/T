@@ -46,11 +46,14 @@ class Rotations(unittest.TestCase):
         self.assertTrue(r["drop"])
         self.assertAlmostEqual(r["fee"], 1.0033)
 
-    def test_honest_sum_is_the_same_with_and_without_drops(self):
+    def test_honest_sum_excludes_the_losing_lane(self):
         a, b = cs.honest_sum(False), cs.honest_sum(True)
-        self.assertAlmostEqual(a["eur_day"], 4.32 - 0.69)
-        self.assertAlmostEqual(b["eur_day"], a["eur_day"])
-        self.assertEqual(a["added"], ["weekend_us", "asia_nights"])
+        self.assertAlmostEqual(a["eur_day"], 4.32)
+        self.assertAlmostEqual(a["haircut_day"], 4.32 - 0.052 * 0.49 * 2000 / 365)
+        self.assertEqual(a["added"], ["weekend_us"])
+        self.assertEqual(a["excluded"], ["asia_nights"])
+        self.assertEqual(b["added"], a["added"])
+        self.assertFalse(a["lev1"])
 
     def test_mechanical_sum_falls_when_late_rotations_are_dropped(self):
         keep, drop = cs.mechanical_sum(False), cs.mechanical_sum(True)
@@ -83,19 +86,34 @@ class HaircutAndShrink(unittest.TestCase):
             self.assertEqual(row["factor"], 1.0)
             self.assertAlmostEqual(row["net"], cs.haircut(1.91, venue)["net"])
 
-    def test_first_paper_notebook_weekend_is_shrunk_then_haircut(self):
-        row = cs.adjusted(5.05, "trade.xyz", "first_paper")
+    def test_first_paper_notebook_insurance_is_shrunk_then_haircut(self):
+        row = cs.adjusted(1.07, "deribit+lighter", "first_paper")
         self.assertEqual(row["factor"], 0.08)
-        self.assertAlmostEqual(row["shrunk"], 5.05 * 0.08)
-        self.assertAlmostEqual(row["net"], cs.haircut(5.05 * 0.08, "trade.xyz")["net"])
+        self.assertAlmostEqual(row["shrunk"], 1.07 * 0.08)
+        self.assertAlmostEqual(row["net"], cs.haircut(1.07 * 0.08, "deribit+lighter")["net"])
 
-    def test_ranking_rule_is_frozen_and_puts_haircut_weekend_first(self):
-        self.assertEqual(cs.RANK_RULE[0], "frozen_or_corrected: haircut only")
+    def test_ranking_is_labelled_retrospective(self):
+        self.assertIn("retrospective", cs.RANKING_WHEN)
         ranked = cs.ranking()
         self.assertEqual(ranked[0]["name"], "weekend_us")
-        self.assertEqual(ranked[0]["stage"], "frozen_or_corrected")
         names = [r["name"] for r in ranked]
-        self.assertLess(names.index("weekend_us"), names.index("notebook_weekend"))
+        self.assertNotIn("notebook_weekend", names)
+        self.assertIn("trend_low", names)
+
+    def test_weekend_exposure_is_not_leverage_one(self):
+        lane = cs.LANES["weekend_us"]
+        self.assertFalse(lane["lev1"])
+        self.assertAlmostEqual(lane["avg_gross"], 244 / 49 * 0.30)
+        self.assertAlmostEqual(lane["peak_gross"], 4.20)
+        self.assertIn("cumulative", lane["exposure"])
+
+    def test_report_leaves_the_leverage_one_companions_pending(self):
+        text = cs.report()
+        self.assertNotIn("r1435_weekend_pair", text)
+        self.assertIn("bc-e44bc9c8", text)
+        self.assertIn("bc-6089b360", text)
+        self.assertIn("headline_raw 4.32 not_leverage_1", text)
+        self.assertIn("headline_after_haircut 4.18 not_leverage_1", text)
 
     def test_pooled_and_family_medians_are_the_auditor_figures(self):
         self.assertEqual(cs.SHRINK["pooled"], 0.26)
