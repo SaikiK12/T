@@ -1,0 +1,95 @@
+{
+  "fetched_utc": "2026-12-27T19:34:03Z",
+  "orderly_symbol_requested": "PERP_BVIV_USDC",
+  "orderly_orderbook_error": "symbol PERP_BVIV_USDC not found",
+  "orderly_market_count": 11437,
+  "orderly_vol_hits": [
+    {
+      "symbol": "PERP_BVIV_USDC_mythos",
+      "mark_price": "66.217",
+      "index_price": "66.63490469",
+      "24h_open": "65.47",
+      "24h_close": "65.47",
+      "24h_high": "65.47",
+      "24h_low": "65.47",
+      "24h_volume": "0.0",
+      "24h_amount": "0.0",
+      "open_interest": "214.256",
+      "last_funding_rate": "-0.00021182",
+      "est_funding_rate": "-0.0002427",
+      "next_funding_time": 1798401600000,
+      "bid_price": "65.94",
+      "ask_price": "66.494",
+      "max_leverage": "10",
+      "min_notional": "10.00000000",
+      "quote_tick": "0.00100000",
+      "base_tick": "0.00100000"
+    }
+  ],
+  "orderly_futures_vol_hits": [
+    "PERP_BVIV_USDC_mythos"
+  ],
+  "orderly_restricted": {
+    "success": true,
+    "data": {
+      "invalid_web_country": "Afghanistan, American Samoa, Bahamas, Canada, Cuba, Democratic Republic of the Congo, Guam, Iran, Libya, Mali, Myanmar, North Korea, Northern Mariana Islands, Puerto Rico, South Sudan, Sudan, Syria, U.S. Virgin Islands, United States",
+      "invalid_web_city": "Ontario, Crimea, Sevastopol, Donetsk, Luhansk",
+      "languages": {
+        "en": "English"
+      }
+    },
+    "timestamp": 1798400045399
+  },
+  "gtrade_arbitrum": [
+    {
+      "pairIndex": 384,
+      "from": "BVIV",
+      "to": "USD",
+      "spreadP_raw": "500000000",
+      "spread_pct": 0.05,
+      "group": "altcoins",
+      "minLeverage": 1.1,
+      "maxLeverage": 0.001,
+      "override": 0.001,
+      "tradeable": false
+    },
+    {
+      "pairIndex": 385,
+      "from": "EVIV",
+      "to": "USD",
+      "spreadP_raw": "500000000",
+      "spread_pct": 0.05,
+      "group": "altcoins",
+      "minLeverage": 1.1,
+      "maxLeverage": 0.001,
+      "override": 0.001,
+      "tradeable": false
+    }
+  ],
+  "gtrade_base": [
+    {
+      "pairIndex": 384,
+      "from": "BVIV",
+      "to": "USD",
+      "spreadP_raw": "500000000",
+      "spread_pct": 0.05,
+      "group": "altcoins",
+      "minLeverage": 1.1,
+      "maxLeverage": 0.001,
+      "override": 0.001,
+      "tradeable": false
+    },
+    {
+      "pairIndex": 385,
+      "from": "EVIV",
+      "to": "USD",
+      "spreadP_raw": "500000000",
+      "spread_pct": 0.05,
+      "group": "altcoins",
+      "minLeverage": 1.1,
+      "maxLeverage": 0.001,
+      "override": 0.001,
+      "tradeable": false
+    }
+  ]
+}
