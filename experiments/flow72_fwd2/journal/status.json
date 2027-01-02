@@ -1,5 +1,5 @@
 {
- "last_hour": "2027-01-01T19:00:00+00:00",
+ "last_hour": "2027-01-01T22:00:00+00:00",
  "days_scored": 92,
  "short_now": {
   "tvc": [
@@ -8,23 +8,23 @@
    "SAMSUNGUSDT",
    "SKHYNIXUSDT",
    "SOXLUSDT",
-   "XAGUSDT"
+   "TQQQUSDT"
   ],
   "t24": [
-   "BTWUSDT",
+   "1000PEPEUSDT",
    "HOMEUSDT",
    "MAGMAUSDT",
+   "RIVERUSDT",
    "SKYAIUSDT",
-   "SUIUSDT",
    "XRPUSDT"
   ],
   "t4": [
-   "BNBUSDT",
-   "BTWUSDT",
-   "MAGMAUSDT",
+   "1000PEPEUSDT",
+   "CRCLUSDT",
+   "ENAUSDT",
+   "EVAAUSDT",
    "NEARUSDT",
-   "SKYAIUSDT",
-   "XRPUSDT"
+   "SKYAIUSDT"
   ]
  },
  "A": {
