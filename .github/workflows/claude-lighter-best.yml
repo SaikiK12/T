@@ -78,7 +78,7 @@ jobs:
               [ "${{ steps.listen.outcome }}" = "success" ] && exit 0
               echo "listen failed after hours were kept"; exit 1
             fi
-            git pull -q --rebase origin claude/lighter-best-data || true
+            git pull -q --rebase origin claude/lighter-best-data || { git rebase --abort; false; }
             if git push -q origin HEAD:claude/lighter-best-data; then
               echo "pushed after rebase"
               [ "${{ steps.listen.outcome }}" = "success" ] && exit 0

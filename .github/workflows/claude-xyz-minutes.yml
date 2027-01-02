@@ -50,7 +50,7 @@ jobs:
           git commit -q -m "Week-end minutes ${GITHUB_RUN_ID}"
           for i in 1 2 3; do
             if git push -q origin HEAD:claude/xyz-minutes-data; then echo "pushed"; exit 0; fi
-            git pull -q --rebase origin claude/xyz-minutes-data || true
+            git pull -q --rebase origin claude/xyz-minutes-data || { git rebase --abort; false; }
             sleep $((i * 10))
           done
           echo "push failed"; exit 1
