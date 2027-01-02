@@ -26,6 +26,7 @@ jobs:
         with:
           ref: ${{ github.event.repository.default_branch }}
       - name: Listen
+        id: listen
         env:
           MINUTES: ${{ inputs.minutes || '335' }}
           GH_TOKEN: ${{ github.token }}
@@ -44,9 +45,10 @@ jobs:
           "$RUNNER_TEMP/v/bin/pip" install -q websockets==16.0
           "$RUNNER_TEMP/v/bin/python" scripts/record_lighter_quoters.py --out "$RUNNER_TEMP/heard" --minutes "$MINUTES"
       - name: Keep the hours no earlier run wrote
+        if: always() && steps.listen.outcome != 'skipped'
         run: |
           set -eu
-          [ -d "$RUNNER_TEMP/heard" ] || { echo "no whole hour"; exit 0; }
+          [ -d "$RUNNER_TEMP/heard" ] || { echo "no whole hour"; [ "${{ steps.listen.outcome }}" = "success" ] && exit 0; exit 1; }
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           for i in 1 2 3 4; do
@@ -63,9 +65,17 @@ jobs:
             cp -r --update=none "$RUNNER_TEMP/heard/." .quoters-data/
             cd .quoters-data
             git add -A
-            if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+            if git diff --cached --quiet; then
+              echo "nothing new"
+              [ "${{ steps.listen.outcome }}" = "success" ] && exit 0
+              echo "listen failed and no new hour to keep"; exit 1
+            fi
             git commit -q -m "Lighter quoters ${GITHUB_RUN_ID}"
-            if git push -q origin HEAD:claude/lighter-quoters-data; then echo "pushed"; exit 0; fi
+            if git push -q origin HEAD:claude/lighter-quoters-data; then
+              echo "pushed"
+              [ "${{ steps.listen.outcome }}" = "success" ] && exit 0
+              echo "listen failed after hours were kept"; exit 1
+            fi
             cd ..
             sleep $((i * 15))
           done
