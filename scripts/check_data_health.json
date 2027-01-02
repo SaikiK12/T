@@ -179,6 +179,24 @@
       "cadence_min": 60
     },
     {
+      "id": "okx-share-4h",
+      "venue": "OKX",
+      "hourly": false,
+      "workflow_file": "claude-okx-recorder.yml",
+      "workflow_name": "OKX X-Perp recorder (Claude)",
+      "timeout_minutes": 100,
+      "branch": "claude/okx-xperp-data",
+      "extract": ["share_4h"],
+      "check": "okx_share_4h",
+      "dir": "share_4h",
+      "universe": "experiments/resting_okx_fwd/universe.csv",
+      "window_start": "2026-11-11",
+      "instruments": "https://eea.okx.com/api/v5/public/instruments?instType=FUTURES",
+      "recorder_slots_utc": ["02:37", "14:37"],
+      "recorder_grace_min": 120,
+      "cadence_min": 720
+    },
+    {
       "id": "pendle",
       "venue": "Pendle",
       "hourly": false,
