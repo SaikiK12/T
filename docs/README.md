@@ -248,6 +248,8 @@ Tous les documents, rangés par rôle. Chaque liste s'ouvre d'un clic.
 <summary>Audits et relectures (218 liens)</summary>
 
 - **Dated reviews in `docs/reviews/`, newest first:**
+  - [Kraken carry cost: 7 bp against the measured 23 bp, 2027-01-02](reviews/kraken_cost_20270102.md):
+    frozen 7 bp constants stay; R508 and R920 recosted from committed daily files; other Kraken lanes left unrecosted where the files cannot split the legs.
   - [Track A campaign summary: cross-venue funding, basis and carry, 2026-12-21](reviews/track_a_carry_campaign_20261221.md):
     R600-R602 all fail on the sealed window 2026-09-01..11-30 (NULL, NULL, LEVER_NONE), so no forward lane; the EEA
     subset is below the T-bill everywhere; next is a forward paper lane on R600's never-tested L14 K10 book.

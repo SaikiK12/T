@@ -7,16 +7,18 @@ jamais regardés, avant toute mise.
 <!-- calepin:start (scripts/calepin.py) -->
 Aujourd'hui, rien n'est misé : aucune méthode n'a encore passé la règle d'argent. Voici celles qui ont gagné sur le passé, et comment elles vont. Sur 2 000 €, l'argent qui dort donne 0,24 € par jour.
 
+Aucun de ces chiffres n'est encore ramené à levier 1. Le week-end, règle figée de R1425, place 30 % du capital par fill, isolé, à 5 fois, jusqu'à 14 fills (`experiments/resting_fwd/PREREG.md:13`, `scripts/run_resting_fwd.py:25`). Le rejeu à 700 dollars compte 244 fills sur 49 week-ends (`experiments/far_still_v1/results/served.txt:4`), soit environ 149 % du capital en notionnel cumulé par week-end, pas une exposition simultanée. Le compte préparé passe chaque ligne à 8x (`experiments/account_v1/PREREG.md:22`).
+
 | Méthode | € par jour, passé | Sans son meilleur mois | Mois rouges | État | Prochain contrôle | Chances de le réussir |
 |---|---|---|---|---|---|---|
-| [Attendre le week-end](experiments/far_still_v1/FINDINGS.md) | 4,32 | 3,28 | 1 sur 12 | En forme | 8 juin 2027 | 43 sur 100 |
-| [L'ordre réservé aux humains](experiments/people_patient_v1/FINDINGS.md) | 2,43 | 2,11 | 0 sur 12 | En forme | 16 février 2027 | 30 sur 100 |
-| [Le loyer entre deux plateformes](experiments/xfund_eea_v1/FINDINGS.md) | 1,10 | 0,95 | 1 sur 13 | S'essouffle | 17 février 2027 | 19 sur 100 |
-| [Attraper la secousse](experiments/catch_push_v1/FINDINGS.md) | 3,44 | 2,56 | 3 sur 14 | En forme | 2 avril 2027 | 27 sur 100 |
-| [Suivre la grande tendance](experiments/big_trend_v1/FINDINGS.md) | 1,11 | 0,39 | 6 sur 10 | Par à-coups | 2 avril 2027 | 5 sur 100 |
-| [Vendre l'assurance d'une semaine](experiments/vol_sale_v1/FINDINGS.md) | 1,07 | 0,81 | 1 sur 10 | En forme | 5 juillet 2027 | 24 sur 100 |
-| [Acheter la peur du week-end](experiments/vol_weekend_v1/PREREG.md) | 0,80 | −1,09 | 5 sur 10 | Par à-coups | 5 juillet 2027 | 25 sur 100 |
-| [Reprendre les positions liquidées](experiments/assignee_fwd/PREREG.md) | 2,31 | 1,34 | 0 sur 3 | En forme | 2 avril 2027 | 24 sur 100 |
+| [Attendre le week-end](experiments/far_still_v1/FINDINGS.md) | 4,32 | 3,28 € | 1 sur 12 | En forme | 8 juin 2027 | 43 sur 100 |
+| [L'ordre réservé aux humains](experiments/people_patient_v1/FINDINGS.md) | 1,91 $ | 1,19 $ | 1 sur 6 | En forme | 16 février 2027 | 30 sur 100 |
+| [Le loyer entre deux plateformes](experiments/xfund_eea_v1/FINDINGS.md) | 1,10 | 0,95 € | 1 sur 13 | S'essouffle | 17 février 2027 | 19 sur 100 |
+| [Attraper la secousse](experiments/catch_push_v1/FINDINGS.md) | 1,91 | −0,83 € | 1 sur 4 | Par à-coups | 2 avril 2027 | 27 sur 100 |
+| [Suivre la grande tendance](experiments/big_trend_v1/FINDINGS.md) | 0,44–0,55 | 0,10 € | — | Par à-coups | 2 avril 2027 | 5 sur 100 |
+| [Vendre l'assurance d'une semaine](experiments/vol_sale_v1/FINDINGS.md) | 1,07 | 0,81 € | 1 sur 10 | En forme | 5 juillet 2027 | 24 sur 100 |
+| [Acheter la peur du week-end](experiments/vol_weekend_v1/PREREG.md) | 0,80 | −1,09 € | 5 sur 10 | Par à-coups | 5 juillet 2027 | 25 sur 100 |
+| [Reprendre les positions liquidées](experiments/assignee_fwd/PREREG.md) | 2,31 | 1,34 € | 0 sur 3 | En forme | 2 avril 2027 | 24 sur 100 |
 
 **Comment lire.** Ce sont des calculs sur d'anciens prix, frais comptés, sans ordre réel. Presque tous ces mois ont servi à choisir les règles : attends-toi à moins. Le week-end compte comme le rejeu : euros d'un week-end × 45/365. *En forme* : les trois derniers mois connus gagnent au moins la moitié de l'habitude ; *s'essouffle* : moins que ça ; *par à-coups* : beaucoup de mois rouges, ou un seul mois fait tout. *Chances* : l'estimation, écrite d'avance, que le prochain contrôle, sur des jours que personne n'a encore vus, dise oui.
 
