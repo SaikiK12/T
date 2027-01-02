@@ -1,6 +1,6 @@
 # The owner's two reels: what the media actually says (2026-10-19)
 
-Latest additions: reels 32 and 33 of 2026-12-24 (a ranking of methods, the option Greeks), at the end; the [2026-10-29 IV Walls / TradeX ORB review](#the-owners-two-reels-of-2026-10-29-iv-walls-and-tradex-orb) distinguishes recovered captions/frames from unknown speech. Open community code is assessed in [the research review](archive/HYBRID_REVIEW_20261029.md#reels-and-tradingview-community-follow-up).
+Latest additions: reel 36 of 2027-01-02 (options strike and absorption on NQ), at the end; reels 32 and 33 of 2026-12-24 (a ranking of methods, the option Greeks); the [2026-10-29 IV Walls / TradeX ORB review](#the-owners-two-reels-of-2026-10-29-iv-walls-and-tradex-orb) distinguishes recovered captions/frames from unknown speech. Open community code is assessed in [the research review](archive/HYBRID_REVIEW_20261029.md#reels-and-tradingview-community-follow-up).
 
 How it was obtained:
 - **Download:** `yt-dlp` 2026.08.19, with no login. The public page itself is a login shell.
@@ -955,3 +955,18 @@ Sent by the owner on 2026-12-31. The first tries were refused (too many requests
   The reel is right here too, at the best price. My first table said the contrary: it held every level a large order sweeps, and the deep ones are paid because they are far, whoever comes.
 - **Near or far, for a robot without speed:** each minute one order at a fixed distance from the last trade, served when 200 dollars trade beyond it, left an hour later by crossing, fees in. 20 bp away: −7.2 bp a trade; 50: −0.9; 100: +20; 200: +69, for 519, 145, 46 and 10 trades a closure. Consistent with the order of R1425, 200 bp away; it opens no new test (same weeks, one more cut).
 - **What it is worth to us:** choosing who may take the order is the people-only order of Paradex (R1440, read from 16 February 2027). Its gain faded in December 2026 (R1441).
+
+### Reel 36: Instagram @dr1bex (Myroslav Poshtarenko; on-screen brand ABSORBED), "How I flipped my short (Options + Orderflow)", 2027-01-02, 75.8 s (https://www.instagram.com/reel/DhrCrkVpNHU/); English speech transcribed, caption read, 76 frames looked at
+Sent by the owner on 2027-01-02. Downloaded with yt-dlp, no login. Speech: faster-whisper small, language English p 1.00.
+- **Caption:** "I closed my short and bought 30 seconds later, almost at the same price." Three reasons: NDX 26,000 with 2,359 open options against about 10 next to it; 670 contracts sold inside the zone and the candle closed back on top; target where buyers got stuck 4 minutes earlier. Short +$4,210, long +$1,250, one NQ contract each, December 15. Ends: "Comment LEVELS and I'll send you the first 10 lessons for free." Hashtags include #absorbedgg.
+- **Speech** (Whisper; the owner's transcript matches):
+  - [0.0] "This short is up $4,000. I'm about to close it and buy almost the same price 30 seconds apart."
+  - [7.7] "Sounds dumb, right? Here's why see this gray zone. That's NDX 26,000 a lot of options sit on that number."
+  - [15.9] "It was on my chart before the open so that's where my short ends there. 210 points."
+  - [22.1] "But touching a zone is not a reason to buy price can go straight through it. I need to see the sellers fail first."
+  - [30.7] "670 contracts get sold right inside the zone that should push it lower. So where's the low at the bottom of the zone and the candle closes back on top? They sold the low now they're losing so I buy."
+  - [46.7] "My stop goes under the zone. 25 points on the short I risked 50, but where do I get out look back four minutes? Buyers got stuck up here when price comes back. They just want out. So that's my target one minute later. It's there 62 points. $1,250 with one contract."
+  - [67.1] "It closed my short and it opened my long the zones and the circles are my indicators links in the bio."
+- **Frames.** Chart NQH7 / NQ1!, 5-minute, "Powered by OMNE". Open-interest table, all expirations: 26,000 → 2,359; 25,990 → 9; 26,010 → 9. Other large strikes on the same table: 26,100 → 659, 25,950 → 343. Long fill mark 26,300.25 to 26,331; stop 26,275.25 (25 points); target at the earlier buy node; exit about +$1,250. Last frames: "GET MY INDICATORS / LINK IN BIO / ATAS, NinjaTrader 8, MotiveWave".
+- **What it does not show.** A losing trade, the count of trades, fees, the date of the OI snapshot beyond "before the open". +$1,250 is 62.5 points × $20; Whisper heard "62 points". One short and one long, chosen after the fact, plus a paid-indicator pitch: selection bias.
+- **Lab test.** R1455 froze a Binance 2023 translation and was left unread. R1456 (`experiments/oi_absorb_deribit_v1/`) freezes the same four rules on Deribit hourly OI. The local recorder kept only 90 patchy hours (2026-10-21 to 2026-11-06) and stopped on 7 November; that sample is too small to read. No free public history of Deribit OI by strike was found that the lab can use today (Tardis first-of-month files are 9–12 GB; Laevitas and Sharpe need a paid key; Deribit itself keeps no history). The look is from 2027-03-27, after 12 Friday expiries of the restarted recording. Nearby rounds already null: R559, R562, R349, R292, R289, R296. M175 and M289 stay untested and are a different question.

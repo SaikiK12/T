@@ -31,12 +31,12 @@
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
 | [Week-ends, sessions et calendrier](#calendar) | 53 | 0 | 5 | 10 | 9 | 29 |
 | [Options, volatilité et signaux de marché](#options) | 24 | 0 | 1 | 14 | 0 | 9 |
-| [Très court terme (secondes, minutes)](#micro) | 37 | 0 | 1 | 10 | 1 | 25 |
+| [Très court terme (secondes, minutes)](#micro) | 39 | 0 | 1 | 10 | 1 | 27 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 26 | 1 | 3 | 8 | 5 | 9 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 44 | 0 | 16 | 1 | 3 | 24 |
-| **Total** | **494** | **17** | **52** | **156** | **87** | **182** |
+| **Total** | **496** | **17** | **52** | **156** | **87** | **184** |
 
 <a id="carry"></a>
 
@@ -531,6 +531,8 @@ Aller plus vite que le carnet d'ordres. Presque tout est nul : le délai de cett
 | R1449 | [`catch_push_v1`](../../experiments/catch_push_v1) | A small robot on Hyperliquid: when a coin has moved 3% from the last price of the hour before, one order thre… | enregistré |
 | R1450 | [`push_exit_v1`](../../experiments/push_exit_v1) | What it really costs R1449's robot to get out: every order it was served since 15 December 2025, closed again… | enregistré |
 | R1451 | [`push_law_v1`](../../experiments/push_law_v1) | R1449's push robot, unchanged, on every USDT perpetual of Binance from 2021 to October 2025, dead ones includ… | enregistré |
+| R1455 | [`oi_absorb_v1`](../../experiments/oi_absorb_v1) | Reel 36: buy BTC after sellers fail inside an outsized option-OI strike zone; ETH beside | abandonné |
+| R1456 | [`oi_absorb_deribit_v1`](../../experiments/oi_absorb_deribit_v1) | Reel 36 on Deribit hourly OI: buy BTC after sellers fail inside a big-OI strike; look from 2027-03-27 | enregistré |
 
 <a id="vaults"></a>
 

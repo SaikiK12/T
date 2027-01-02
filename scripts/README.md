@@ -212,7 +212,7 @@ line is the first line of the script's own docstring.
 
 </details>
 
-## Run: one lane's frozen measurement (403)
+## Run: one lane's frozen measurement (405)
 
 <details>
 <summary>Open the list</summary>
@@ -428,6 +428,8 @@ line is the first line of the script's own docstring.
 - [`run_noise_area.py`](run_noise_area.py): PROP3: the published same-day trend rule on a US index (Zarattini, Aziz and Barbon 2024, "Beat the Market", final version of the rule, from the authors' own code), on free one-minute bid quotes ...
 - [`run_nq_absorb.py`](run_nq_absorb.py): R558 nq_absorb_v1 (experiments/nq_absorb_v1/PREREG.md): "key levels + absorption" (reel 26) on one week of NQ top-of-book trades (Databento GLBX.MDP3 tbbo, NQ.v.0 = NQZ6, 2026-11-30..12-04).
 - [`run_nq_absorb_weeks.py`](run_nq_absorb_weeks.py): R559 nq_absorb_conf_v1 (experiments/nq_absorb_conf_v1/PREREG.md): R558's absorption fade on nine 2026 NQ weeks never read by the lab, and a walk-forward optimisation of its knobs.
+- [`run_oi_absorb.py`](run_oi_absorb.py): R1455: buy BTC/ETH perpetuals after sellers fail inside an outsized option-OI strike zone.
+- [`run_oi_absorb_deribit.py`](run_oi_absorb_deribit.py): R1456: Reel 36 absorption at a Deribit big-OI strike, forward read from 2027-03-27.
 - [`run_oilwknd.py`](run_oilwknd.py): oilwknd_fwd (R459): R432's one lead, a fade of the oil perps' weekend move held through the CME Sunday reopen to the Monday cash open, tested forward on fresh weekends on Lighter (WTI and ...
 - [`run_oiwick.py`](run_oiwick.py): oiwick_v1 (R252): fade liquidation cascades proxied by a >= 3% hourly open-interest drop plus a >= 3 ATR wick, on the top-50 perps, as set out in experiments/oiwick_v1/PREREG.md.
 - [`run_okxcarry.py`](run_okxcarry.py): R430 okxcarry_v1 (M484, gate 0): a static cash-and-carry on OKX Europe X-Perps, as set out in experiments/okxcarry_v1/PREREG.md.
