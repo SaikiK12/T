@@ -334,6 +334,7 @@ Tous les documents, rangés par rôle. Chaque liste s'ouvre d'un clic.
   - [Empirical Proof Ledger: All 26 Previously UNTESTED Methods (M001–M046)](archive/untested_26_empirical_proof_20261208.md)
   - [Self-review 5, 2026-11-30 night: thirteen cycles, three NULLs, and a lab that does not read its own pages](reviews/self_review_20261130.md)
   - [Self-review 7, 2026-12-29: two of the four leads near a real stake came from a venue's guide, and first gains shrink to a tenth](reviews/self_review_20261229.md)
+  - [Waiting-order cost of R1422, charged contract by contract, 2026-12-28](reviews/better_bp_resting_20261228.md): the pooled median 4.25 bp is not the account's cost; own-contract median 4.14 € a day, third quartile 4.07 € (not leverage 1). R1428 on the 14 non-stock markets at 200 bp is UNDECIDED.
   - [Self-review 6, 2026-12-09: fifteen decided rounds, no money pass, and most of the yield was in finding my own artefacts](reviews/self_review_20261209.md)
   - [Self-review 4, 2026-11-26: nine cycles, 102 accepted errors, and which way they leaned](reviews/self_review_20261126.md)
   - [Self-review 3, 2026-11-25: the first ten cycles under rule 11 ("reflect more than I produce")](reviews/self_review_20261125.md)
